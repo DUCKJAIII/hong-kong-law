@@ -1,9 +1,3 @@
-An Ordinance to provide for the rights of employees to representation, consultation and collective bargaining; and to provide for matters incidental thereto or connected therewith.
+(As to the suspension of operation of this Ordinance, please see s. 4(1) and (2) of Cap. 538. On 31 October 1997, that s. 4(1) and (2), to the extent that it was in effect immediately before 31 October 1997, ceased to have effect (please see s. 14(2) of 135 of 1997). This Ordinance was repealed by s. 13 of 135 of 1997. As to the transitional provisions in relation to s. 13 of 135 of 1997, please see s. 14(1)(b) of and Part II of Schedule 2 to 135 of 1997.)
 
-[30 June 1997]
-
-____________________
-
-Editorial Note:
-
-The operation of this Ordinance was suspended on and from 18 July 1997. Please see s. 4(1) and (2) of Cap. 538.
+(Repealed 135 of 1997 s. 13)
