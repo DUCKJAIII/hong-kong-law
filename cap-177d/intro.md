@@ -1,5 +1,3 @@
-REGISTRATION OF PERSONS (APPLICATION FOR NEW IDENTITY CARDS) (CONSOLIDATION) ORDER
+Registration of Persons (Application for New Identity Cards) (Consolidation) Order
 
-(Cap. 177, section 7B(1))
-
-[19 June 1987]
+(Repealed L.N. 127 of 2003)
