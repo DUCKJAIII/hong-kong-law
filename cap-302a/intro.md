@@ -1,5 +1,3 @@
-HONG KONG TOURIST ASSOCIATION RULES
+Hong Kong Tourist Association Rules
 
-(Cap. 302 section 20)
-
-[31 October 1958]
+(Repealed 3 of 2001 s. 35)
