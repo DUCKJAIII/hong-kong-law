@@ -1,3 +1,1 @@
-For the prevention of corrupt and illegal practices at elections.
-
-[10 June 1955]
+(Repealed 10 of 2000 s. 46)
