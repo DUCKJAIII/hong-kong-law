@@ -1,5 +1,3 @@
-VENTILATION OF SCHEDULED PREMISES (REGIONAL COUNCIL) BY-LAWS
+Ventilation of Scheduled Premises (Regional Council) By-laws
 
-(Cap. 132 section 94A)
-
-[26 November 1977] L.N. 287 of 1977
+(Repealed 78 of 1999 s. 7)

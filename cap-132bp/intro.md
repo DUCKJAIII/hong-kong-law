@@ -1,5 +1,3 @@
-PUBLIC MARKET (URBAN COUNCIL) BY-LAWS
+Public Market (Urban Council) By-laws
 
-(Cap. 132 section 80)
-
-[11 November 1960] G.N.A. 132 of 1960
+(Repealed 78 of 1999 s. 7)

@@ -1,5 +1,3 @@
-DESIGNATION OF LIBRARIES (REGIONAL COUNCIL AREA) ORDER
+Designation of Libraries (Regional Council Area) Order
 
-(Cap. 132, section 105K)
-
-[21 November 1986]
+(Repealed 78 of 1999 s. 7)

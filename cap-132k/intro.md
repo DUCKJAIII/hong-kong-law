@@ -1,5 +1,3 @@
-CONSERVANCY (URBAN COUNCIL) BY-LAWS
+Conservancy (Urban Council) By-laws
 
-(Cap. 132 sections 15 and 29)
-
-[11 November 1960] G.N.A. 132 of 1960
+(Repealed 78 of 1999 s. 7)

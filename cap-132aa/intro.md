@@ -1,5 +1,3 @@
-FOOD BUSINESS (URBAN COUNCIL) BY-LAWS (EXEMPTION FROM BY-LAW 32(1)) (CONSOLIDATION) NOTICE
+Food Business (Urban Council) By-laws (Exemption from By-law 32(1)) (Consolidation) Notice
 
-(Food Business (Urban Council) By-laws, by law 32(7))
-
-[15 December 1978]
+(Repealed 78 of 1999 s. 7)

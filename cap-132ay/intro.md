@@ -1,5 +1,3 @@
-OFFENSIVE TRADES (URBAN COUNCIL) BY-LAWS
+Offensive Trades (Urban Council) By-laws
 
-(Cap. 132 section 49)
-
-[23 December 1960]
+(Repealed 78 of 1999 s. 7)

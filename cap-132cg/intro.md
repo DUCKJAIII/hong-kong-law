@@ -1,5 +1,3 @@
-WELLS AND WATER STORAGE (URBAN COUNCIL) BY-LAWS
+Wells and Water Storage (Urban Council) By-laws
 
-(Cap. 132 section 26)
-
-[26 May 1961]
+(Repealed 78 of 1999 s. 7)

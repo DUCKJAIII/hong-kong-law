@@ -1,5 +1,3 @@
-CIVIC CENTRES (URBAN COUNCIL) BY-LAWS
+Civic Centres (Urban Council) By-laws
 
-(Cap. 132 section 105O)
-
-[21 March 1980]
+(Repealed 78 of 1999 s. 7)

@@ -1,5 +1,3 @@
-HAWKER (REGIONAL COUNCIL) BY-LAWS
+Hawker (Regional Council) By-laws
 
-(Cap. 132 section 83A)
-
-[1 July 1963] L.N. 78 of 1963
+(Repealed 78 of 1999 s. 7)

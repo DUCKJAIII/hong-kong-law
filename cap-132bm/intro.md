@@ -1,5 +1,3 @@
-PUBLIC CONVENIENCES (REGIONAL COUNCIL) BY-LAWS
+Public Conveniences (Regional Council) By-laws
 
-(Cap. 132 section 35)
-
-[19 March 1971]
+(Repealed 78 of 1999 s. 7)

@@ -1,5 +1,3 @@
-UNDERTAKERS OF BURIALS (URBAN COUNCIL) BY-LAWS
+Undertakers of Burials (Urban Council) By-laws
 
-(Cap. 132 section 92B)
-
-[20 December 1974]
+(Repealed 78 of 1999 s. 7)

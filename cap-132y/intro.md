@@ -1,5 +1,3 @@
-FOOD BUSINESS (URBAN COUNCIL) BY-LAWS
+Food Business (Urban Council) By-laws
 
-(Cap. 132 section 56)
-
-[11 November 1960] G.N.A. 132 of 1960
+(Repealed 78 of 1999 s. 7)

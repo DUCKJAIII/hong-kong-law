@@ -1,5 +1,3 @@
-BATHING BEACH (REGIONAL COUNCIL) BY-LAWS
+Bathing Beach (Regional Council) By-laws
 
-(Cap. 132 section 109)
-
-[11 November 1960] G.N.A. 132 of 1960
+(Repealed 78 of 1999 s. 7)

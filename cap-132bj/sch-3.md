@@ -1,15 +1,3 @@
-# SCHEDULE 3
+# Schedule 3
 
-[by-law 3]
-
-SPECIFIED VEHICLES
-
-- 1. Goods vehicle.
-
-- 2. Invalid carriage.
-
-- 3. Motor cycle.
-
-- 4. Motor tricycle.
-
-- 5. Private car. (L.N. 59 of 1983)
+(Repealed 78 of 1999 s. 7)

@@ -1,3 +1,3 @@
 # Schedule 7
 
-(Omitted as spent)
+(Repealed 78 of 1999 s. 7)

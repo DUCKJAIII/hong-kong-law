@@ -1,5 +1,3 @@
-CREMATION AND GARDENS OF REMEMBRANCE (REGIONAL COUNCIL) BY-LAWS
+Cremation and Gardens of Remembrance (Regional Council) By-laws
 
-(Cap. 132 section 124E)
-
-[17 January 1975]
+(Repealed 78 of 1999 s. 7)

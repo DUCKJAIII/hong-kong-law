@@ -1,5 +1,3 @@
-DUTIABLE COMMODITIES (LIQUOR LICENCES) (SPECIFICATION OF FEES) (REGIONAL COUNCIL AREA) NOTICE
+Dutiable Commodities (Liquor Licences) (Specification of Fees) (Regional Council Area) Notice
 
-(Cap. 109, section 6(7))
-
-[1 April 1990]
+(Repealed 78 of 1999 s. 7)

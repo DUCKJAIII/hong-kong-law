@@ -1,5 +1,3 @@
-MILK (REGIONAL COUNCIL) BYLAWS
+Milk (Regional Council) Bylaws
 
-(Cap. 132 section 56)
-
-[1 July 1963]
+(Repealed 78 of 1999 s. 7)

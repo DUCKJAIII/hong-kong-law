@@ -1,5 +1,3 @@
-SLAUGHTERHOUSES (URBAN COUNCIL) BYLAWS
+Slaughtherhouses (Urban Council) Bylaws
 
-(Chapter 132 section 77)
-
-[19 October 1990]
+(Repealed 78 of 1999 s. 7)

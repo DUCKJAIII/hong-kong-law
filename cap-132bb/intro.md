@@ -1,5 +1,3 @@
-PLEASURE GROUNDS (REGIONAL COUNCIL) BYLAWS
+Pleasure Grounds (Regional Council) Bylaws
 
-(Cap. 132 section 109)
-
-[1 December 1972] L.N. 243 of 1972
+(Repealed 78 of 1999 s. 7)

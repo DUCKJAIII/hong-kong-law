@@ -1,5 +1,3 @@
-PUBLIC CLEANSING AND PREVENTION OF NUISANCES (REGIONAL COUNCIL) BY-LAWS
+Public Cleansing and Prevention of Nuisances (Regional Council) By-laws
 
-(Cap. 132 section 15)
-
-[1 September 1972]
+(Repealed 78 of 1999 s. 7)

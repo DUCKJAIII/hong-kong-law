@@ -1,5 +1,3 @@
-PUBLIC CEMETERIES (REGIONAL COUNCIL) BY-LAWS
+Public Cemeteries (Regional Council) By-laws
 
-(Cap. 132 section 116)
-
-[11 November 1960] G.N.A. 132 of 1960
+(Repealed 78 of 1999 s. 7)

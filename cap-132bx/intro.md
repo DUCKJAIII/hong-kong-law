@@ -1,5 +1,3 @@
-STADIA (REGIONAL COUNCIL) BY-LAWS
+Stadia (Regional Council) By-laws
 
-(Cap. 132 section 105D)
-
-[12 October 1973]
+(Repealed 78 of 1999 s. 7)

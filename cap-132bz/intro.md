@@ -1,5 +1,3 @@
-SWIMMING POOLS (REGIONAL COUNCIL) BYLAWS
+Swimming Pools (Regional Council) Bylaws
 
-(Cap. 132 section 42)
-
-[30 May 1969]
+(Repealed 78 of 1999 s. 7)

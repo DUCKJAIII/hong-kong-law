@@ -1,5 +1,3 @@
-DECLARATION OF URBAN COUNCIL AREA ORDER 1994
+Declaration of Urban Council Area Order 1994
 
-(Cap. 101, section 5A(1))
-
-[6 July 1994]
+(Repealed 78 of 1999 s. 3)

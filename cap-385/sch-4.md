@@ -1,3 +1,3 @@
 # Schedule 4
 
-(Omitted as spent)
+(Repealed 78 of 1999 s. 3)

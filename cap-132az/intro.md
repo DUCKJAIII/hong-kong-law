@@ -1,5 +1,3 @@
-PLACES OF AMUSEMENT (REGIONAL COUNCIL) BYLAWS
+Places of Amusement (Regional Council) Bylaws
 
-(Cap. 132 section 92B)
-
-[10 December 1976]
+(Repealed 78 of 1999 s. 7)

@@ -1,5 +1,3 @@
-MUSEUMS (URBAN COUNCIL) BYLAWS
+Museums (Urban Council) Bylaws
 
-(Cap. 132 section 105I)
-
-[24 May 1991]
+(Repealed 78 of 1999 s. 7)

@@ -1,5 +1,3 @@
-LIBRARY (URBAN COUNCIL) BY-LAWS
+Library (Urban Council) By-laws
 
-(Cap. 132 section 105L)
-
-[26 October 1973]
+(Repealed 78 of 1999 s. 7)

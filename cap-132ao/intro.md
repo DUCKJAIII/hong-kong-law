@@ -1,5 +1,3 @@
-DECLARATION OF MARKETS IN THE URBAN COUNCIL AREA
+Declaration of Markets in the Urban Council Area
 
-(Cap. 132, section 79(1))
-
-[28 October 1960]
+(Repealed 78 of 1999 s. 7)

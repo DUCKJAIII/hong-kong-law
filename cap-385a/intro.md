@@ -1,5 +1,3 @@
-REGIONAL COUNCIL FINANCIAL BY-LAWS
+Regional Council Financial By-laws
 
-(Cap. 385 section 39)
-
-[4 April 1986]
+(Repealed 78 of 1999 s. 3)

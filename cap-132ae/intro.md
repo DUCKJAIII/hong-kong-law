@@ -1,5 +1,3 @@
-FUNERAL PARLOUR (URBAN COUNCIL) BY-LAWS
+Funeral Parlour (Urban Council) By-laws
 
-(Cap. 132 section 123)
-
-[23 December 1960]
+(Repealed 78 of 1999 s. 7)

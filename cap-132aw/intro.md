@@ -1,5 +1,3 @@
-DECLARATION OF OFFENSIVE TRADES IN THE URBAN COUNCIL AREA
+Declaration of Offensive Trades in the Urban Council Area
 
-(Cap. 132, section 48)
-
-[24 October 1980]
+(Repealed 78 of 1999 s. 7)

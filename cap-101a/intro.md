@@ -1,5 +1,3 @@
-URBAN COUNCIL FINANCIAL BY-LAWS
+Urban Council Financial By-laws
 
-(Cap. 101, section 37)
-
-[29 March 1974]
+(Repealed 78 of 1999 s. 3)

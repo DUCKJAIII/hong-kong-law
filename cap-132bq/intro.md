@@ -1,5 +1,3 @@
-PUBLIC SWIMMING POOLS (REGIONAL COUNCIL) BYLAWS
+Public Swimming Pools (Regional Council) Bylaws
 
-(Cap. 132 section 42)
-
-[21 July 1975] L.N. 169 of 1975
+(Repealed 78 of 1999 s. 7)
