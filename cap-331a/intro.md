@@ -1,5 +1,3 @@
-IMMIGRATION SERVICE (WELFARE FUND) REGULATIONS
+Immigration Service (Welfare Fund) Regulations
 
-(Cap. 331 section 22)
-
-[15 July 1966]
+(Repealed L.N. 252 of 1999)
