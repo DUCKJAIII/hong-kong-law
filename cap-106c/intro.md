@@ -1,5 +1,3 @@
-CHARGES FOR RADIOTELEGRAMS ORDER
+Charges for Radiotelegrams Order
 
-(Cap. 106, section 38)
-
-[1 October 1981]
+(Repealed 36 of 2000 s. 28)

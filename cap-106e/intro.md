@@ -1,5 +1,3 @@
-TELECOMMUNICATION (CLOSED CIRCUIT TELEVISION SYSTEMS) REGULATIONS
+Telecommunication (Closed Circuit Television Systems) Regulations
 
-(Cap. 106, section 37)
-
-[23 November 1973]
+(Repealed 36 of 2000 s. 28)

@@ -1,5 +1,3 @@
-TELECOMMUNICATION (CABLE AND WIRELESS (HONG KONG) LIMITED) (EXEMPTION FROM LICENSING) ORDER
+Telecommunication (Cable and Wireless (Hong Kong) Limited) (Exemption from Licensing) Order
 
-(Cap. 106, section 39)
-
-[1 October 1981]
+(Repealed 36 of 2000 s. 28)
