@@ -1,5 +1,3 @@
-DESIGNATION OF PUBLIC FUNERAL HALL ORDER
+Designation of Public Funeral Hall Order
 
-(Cap. 132, section 123A)
-
-[18 November 1983]
+(Repealed L.N. 101 of 2002)
