@@ -1,5 +1,3 @@
-TELEPHONE REGULATION
+Telephone Regulation
 
-(Cap. 269 section 24)
-
-[18 June 1993]
+(Repealed L.N. 66 of 1998)
