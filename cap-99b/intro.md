@@ -1,5 +1,3 @@
-PENSION BENEFITS ORDINANCE (ESTABLISHED OFFICES) ORDER
+Pension Benefits Ordinance (Established Offices) Order
 
-(Cap. 99, section 2(1))
-
-[5 May 1995]
+(Repealed L.N. 22 of 2002)
