@@ -1,5 +1,3 @@
-NOISE CONTROL (CONSTRUCTION WORK DESIGNATED AREAS) NOTICE
+Noise Control (Construction Work Designated Areas) Notice
 
-(Cap. 400 section 8A(1))
-
-(1 May 1996)
+(Repealed L.N. 123 of 2001)
