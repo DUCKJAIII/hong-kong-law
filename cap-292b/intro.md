@@ -1,5 +1,3 @@
-HONG KONG AIRPORT (TRAFFIC) REGULATIONS
+Hong Kong Airport (Traffic) Regulations
 
-(Cap. 292 section 4)
-
-[1 December 1967] L.N. 183 of 1967
+(Repealed 23 of 2002 s. 85)

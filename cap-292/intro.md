@@ -1,3 +1,1 @@
-To control the user of the Hong Kong Airport.
-
-[25 May 1956]
+(Repealed 23 of 2002 s. 85)

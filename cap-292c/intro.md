@@ -1,5 +1,3 @@
-HONG KONG AIRPORT (RESTRICTED AREAS) REGULATIONS
+Hong Kong Airport (Restricted Areas) Regulations
 
-(Cap. 292 section 4)
-
-[1 December 1976] L.N. 280 of 1976
+(Repealed 23 of 2002 s. 85)

@@ -1,5 +1,3 @@
-CIVIL AVIATION (AIRCRAFT NOISE) (LIMITATION ON OPERATION OF ENGINES AND AUXILIARY POWER UNITS) REGULATIONS
+Civil Aviation (Aircraft Noise) (Limitation on Operation of Engines and Auxiliary Power Units) Regulations
 
-(Cap. 312 section 9)
-
-[1 November 1989]
+(Repealed 23 of 2002 s. 85)

@@ -1,5 +1,3 @@
-HONG KONG AIRPORT REGULATIONS
+Hong Kong Airport Regulations
 
-(Cap. 292 section 4)
-
-[8 June 1956]
+(Repealed 23 of 2002 s. 85)

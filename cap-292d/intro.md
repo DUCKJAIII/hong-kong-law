@@ -1,7 +1,3 @@
-HONG KONG AIRPORT (RESTRICTED AREAS AND TENANT RESTRICTED AREAS) ORDER
+Hong Kong Airport (Restricted Areas and Tenant Restricted Areas) Order
 
-(Regulation 3 of the Hong Kong Airport (Restricted
-
-Areas) Regulations(Cap. 292 sub. leg.))
-
-(8 December 1995)
+(Repealed 23 of 2002 s. 85)

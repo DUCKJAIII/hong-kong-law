@@ -1,5 +1,3 @@
-CIVIL AVIATION (AIRCRAFT NOISE) (LIMITATION ON LANDING OR TAKING OFF OF AIRCRAFT) NOTICE
+Civil Aviation (Aircraft Noise) (Limitation on Landing or Taking Off of Aircraft) Notice
 
-(Cap. 312 section 6)
-
-[1 November 1989]
+(Repealed 23 of 2002 s. 85)
