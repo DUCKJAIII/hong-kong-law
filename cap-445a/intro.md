@@ -1,5 +1,3 @@
-LAYOUT-DESIGN (TOPOGRAPHY) OF INTEGRATED CIRCUITS (DESIGNATION OF QUALIFYING COUNTRIES, TERRITORIES OR AREAS) REGULATION
+Layout-Design (Topography) of Integrated Circuits (Designation of Qualifying Countries, Territories or Areas) Regulation
 
-(Cap. 445, section 24)
-
-[20 December 1996] L.N. 555 of 1996
+(Repealed L.N. 67 of 2002)
