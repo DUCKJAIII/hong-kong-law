@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (LIMITATION OF SHIPOWNERS LIABILITY) ORDINANCE (RATE OF INTEREST) ORDER 1995
+Merchant Shipping (Limitation of Shipowners Liability) Ordinance (Rate of Interest) Order 1995
 
-(Cap. 434 section 19(1))
-
-[28 July 1995]
+(Repealed L.N. 86 of 2002)
