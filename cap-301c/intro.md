@@ -1,3 +1,3 @@
-HONG KONG AIRPORT (CONTROL OF OBSTRUCTIONS) ORDER 1997
+Hong Kong Airport (Control of Obstructions) Order 1997
 
-(Cap. 301 section 3(1AA) and (1A)) (3 March 1997) (L.N. 83 of 1997)
+(Repealed L.N. 116 of 1998)
