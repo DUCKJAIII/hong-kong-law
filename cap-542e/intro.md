@@ -1,5 +1,3 @@
-LEGISLATIVE COUNCIL (FORMATION OF ELECTION COMMITTEE) (APPEALS) REGULATION
+Legislative Council (Formation of Election Committee) (Appeals) Regulation
 
-(Cap. 542 section 82)
-
-[9 January 1998]
+(Repealed L.N. 198 of 2001)
