@@ -1,5 +1,3 @@
-PLUGS AND ADAPTORS (SAFETY)
+Plugs and Adaptors (Safety) Regulation
 
-(Cap. 406 section 59(1))
-
-(23 March 1995)
+(Repealed L.N. 187 of 1997)
