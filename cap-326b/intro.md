@@ -1,5 +1,3 @@
-DECLARATION OF ADDICTION TREATMENT CENTRE (CONSOLIDATION) ORDER
+Declaration of Addiction Treatment Centre (Consolidation) Order
 
-(Cap. 326 section 3(1) & (2))
-
-[17 May 1963]
+(Repealed 10 of 2001 s. 31)

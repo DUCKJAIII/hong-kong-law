@@ -1,5 +1,3 @@
-DRUG ADDICTS TREATMENT AND REHABILITATION REGULATIONS
+Drug Addicts Treatment and Rehabilitation Regulations
 
-(Cap. 326 section 21)
-
-[3 February 1961]
+(Repealed 10 of 2001 s. 31)
