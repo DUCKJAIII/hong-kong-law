@@ -1,5 +1,3 @@
-POLICE (WELFARE FUND) REGULATIONS
+Police (Welfare Fund) Regulations
 
-(Cap. 232 section 45)
-
-[16 January 1953]
+(Repealed L.N. 253 of 1999)
