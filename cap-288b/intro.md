@@ -1,5 +1,3 @@
-HEUNG YEE KUK ELECTION EXPENSES ORDER
+Heung Yee Kuk Election Expenses Order
 
-(Cap. 288 section 13)
-
-[18 December 1981]
+(Though the Corrupt and Illegal Practices Ordinance (Cap. 288) was repealed, this Order (now Cap. 554 sub. leg. E) continues in force so far as it is not inconsistent with the Elections (Corrupt and Illegal Conduct) Ordinance (Cap. 554) and has the like effect for all purposes as if made under Cap. 554 — see section 48 of Cap. 554.)
