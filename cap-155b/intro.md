@@ -1,5 +1,3 @@
-BANKING ORDINANCE (DESIGNATION OF PUBLIC STATUTORY CORPORATION) NOTICE
+Banking Ordinance (Designation of Public Statutory Corporation) Notice
 
-(Cap. 155, section 79(1))
-
-[1 September 1986]
+(Repealed 13 of 2000 s. 65)

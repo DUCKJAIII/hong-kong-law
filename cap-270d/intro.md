@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY CORPORATION (PERMITTED ACTIVITIES) (CONSOLIDATION) ORDER
+Mass Transit Railway Corporation (Permitted Activities) (Consolidation) Order
 
-(Cap. 270 section 3)
-
-[23 March 1984]
+(Repealed 13 of 2000 s. 64(1))

@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY (TRANSPORT INTERCHANGE) (DESIGNATION OF CAR PARK) NOTICE
+Mass Transit Railway (Transport Interchange) (Designation of Car Park) Notice
 
-(Mass Transit Railway (Transport Interchange) Regulation, section 10(1))
-
-[6 July 1998]
+(Repealed 13 of 2000 s. 64(1))

@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY (TRANSPORT INTERCHANGE) (DESIGNATION OF PROHIBITED AND RESTRICTED ZONES) NOTICE
+Mass Transit Railway (Transport Interchange) (Designation of Prohibited and Restricted Zones) Notice
 
-(Mass Transit Railway (Transport Interchange) Regulation, section 13(4))
-
-[19 June 1998]
+(Repealed 13 of 2000 s. 64(1))

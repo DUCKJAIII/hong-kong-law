@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY (TRANSPORT INTERCHANGE) (DEPOSIT OF PLANS) NOTICE
+Mass Transit Railway (Transport Interchange) (Deposit of Plans) Notice
 
-(Cap. 270 section 24A(6))
-
-[19 June 1998]
+(Repealed 13 of 2000 s. 64(1))

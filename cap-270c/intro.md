@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY CORPORATION (INCREASE IN AUTHORIZED CAPITAL) (CONSOLIDATION) ORDER
+Mass Transit Railway Corporation (Increase in Authorized Capital) (Consolidation) Order
 
-(Cap. 270 section 10)
-
-[27 March 1981]
+(Repealed 13 of 2000 s. 64(1))
