@@ -1,7 +1,3 @@
-CHINA FERRY TERMINAL RESTRICTED AREA BOUNDARIES NOTICE
+China Ferry Terminal Restricted Area Boundaries Notice
 
-(Shipping and Port Control (Hong Kong-China and Macau
-
-Ferry Terminals) Regulations, regulation 11)
-
-[8 November 1988]
+(Repealed L.N. 138 of 2002)
