@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY (TRANSPORT INTERCHANGE) BYLAW
+Mass Transit Railway (Transport Interchange) Bylaw
 
-(Cap. 270 section 25)
-
-[20 March 1998]
+(This Bylaw was originally made under the repealed Mass Transit Railway Corporation Ordinance (Cap. 270). It is adopted as and becomes a Bylaw made under the Mass Transit Railway Ordinance (Cap. 556) (now Cap. 556 sub. leg. D) — see section 64(3) of Cap. 556.)
