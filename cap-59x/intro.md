@@ -1,5 +1,3 @@
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (ASBESTOS) SPECIAL
+Factories and Industrial Undertakings (Asbestos) Special Regulations
 
-(Cap. 59 section 7(2) and (5))
-
-[1 August 1986] L.N. 160 of 1986
+(Repealed L.N. 74 of 1997)
