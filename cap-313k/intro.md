@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL REGULATIONS (SPEED RESTRICTED ZONES FOR PLEASURE VESSELS) NOTICE
+Shipping and Port Control Regulations (Speed Restricted Zones for Pleasure Vessels) Notice
 
-(Regulation 67(1) of the Shipping and Port Control Regulations)
-
-[1 May 1981]
+(Repealed L.N. 109 of 2000)
