@@ -1,5 +1,3 @@
-DISTRIBUTION OF NUMBER OF MEMBERS AMONG DESIGNATED BODIES (ELECTION COMMITTEE) (LEGISLATIVE COUNCIL) ORDER 1997
+Distribution of Number of Members Among Designated Bodies (Election Committee) (Legislative Council) Order 1997
 
-(Cap. 542, section 2(2) of schedule 2)
-
-[19 December 1997]
+(Repealed L.N. 15 of 2000)
