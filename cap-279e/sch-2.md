@@ -1,7 +1,3 @@
-# SCHEDULE 2
+# Schedule 2
 
-[section 2]
-
-APPROVED POST SECONDARY COLLEGES
-
-- 1. Hong Kong Shue Yan College
+(Repealed 50 of 1996 s. 44)

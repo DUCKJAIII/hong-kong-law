@@ -1,5 +1,3 @@
-EDUCATION (OVERSEAS TERTIARY INSTITUTIONS) (EXEMPTION)
+Education (Overseas Tertiary Institutions) (Exemption) Order
 
-(Cap. 279, section 9(3))
-
-[15 February 1994]
+(Repealed 50 of 1996 s. 44)
