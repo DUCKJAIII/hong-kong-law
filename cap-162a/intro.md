@@ -1,5 +1,3 @@
-MIDWIVES (REGISTRATION AND DISCIPLINARY PROCEDURE) REGULATIONS
+Midwives (Registration and Disciplinary Procedure) Regulations
 
-(Cap. 162 section 23)
-
-[9 December 1960]
+(Repealed 61 of 1997 s. 29)
