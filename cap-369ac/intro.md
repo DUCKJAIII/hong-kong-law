@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (LIFE-SAVING APPLIANCES) (SHIPS BUILT ON OR AFTER 1 JULY 1986) REGULATIONS
+Merchant Shipping (Safety) (Life-Saving Appliances) (Ships Built On or After 1 July 1986) Regulations
 
-(Cap. 369 sections 99, 107 and 112)
-
-[2 August 1991]
+(Repealed L.N. 157 of 2001)
