@@ -1,5 +1,3 @@
-CENSUS AND STATISTICS (ANNUAL SURVEY OF EXTERNAL INVESTMENTS IN NON-MANUFACTURING UNDERTAKINGS) ORDER
+Census and Statistics (Annual Survey of External Investments in Non-manufacturing Undertakings) Order
 
-(Cap. 316 section 11)
-
-[29 April 1994]
+(Repealed L.N. 36 of 1999)

@@ -1,5 +1,3 @@
-CENSUS AND STATISTICS (ANNUAL SURVEY OF EXTERNAL FACTOR INCOME FLOWS) ORDER
+Census and Statistics (Annual Survey of External Factor Income Flows) Order
 
-(Cap. 316 section 11)
-
-[3 June 1994]
+(Repealed L.N. 36 of 1999)
