@@ -1,5 +1,3 @@
-DISTRICT COURT CIVIL PROCEDURE (GENERAL) RULES
+District Court Civil Procedure (General) Rules
 
-(Cap. 336 section 72)
-
-[1 July 1963] L.N. 73 of 1963
+(Repealed L.N. 186 of 2000)

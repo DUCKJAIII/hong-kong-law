@@ -1,5 +1,3 @@
-DISTRICT COURT CIVIL PROCEDURE (FORMS) RULES
+District Court Civil Procedure (Forms) Rules
 
-(Cap. 336 section 72)
-
-[1 September 1963]
+(Repealed L.N. 186 of 2000)

@@ -1,5 +1,3 @@
-DISTRICT COURT CIVIL PROCEDURE (COSTS) RULES
+District Court Civil Procedure (Costs) Rules
 
-(Cap. 336 section 72)
-
-[1 December 1986]
+(Repealed L.N. 186 of 2000)
