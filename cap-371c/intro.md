@@ -1,5 +1,3 @@
-SMOKING (PUBLIC HEALTH) (SPECIFICATION OF NEWSPAPER CIRCULATION) NOTICE
+Smoking (Public Health) (Specification of Newspaper Circulation) Notice
 
-(Cap. 371 section 11(3)(aa))
-
-[15 September 1984]
+(Repealed 93 of 1997 s. 28)
