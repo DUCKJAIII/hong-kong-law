@@ -1,5 +1,3 @@
-TRADE DESCRIPTIONS (PLACE OF MANUFACTURE) NOTICE
+Trade Descriptions (Place of Manufacture) Notice
 
-(Cap. 362 section 2(2A))
-
-[1 August 1991]
+(Repealed L.N. 159 of 2004)
