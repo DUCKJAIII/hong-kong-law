@@ -1,5 +1,3 @@
-To provide for the establishment of a single, unified stock exchange in Hong Kong; to provide for an Exchange Company to operate the Unified Exchange; to provide for the winding up of existing exchanges; and to provide for related matters.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-(Amended 59 of 1985 s. 2)
-
-[1 February 1981] L.N. 29 of 1981
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-SECURITIES (DISCLOSURE OF INTERESTS) (EXCLUSIONS) REGULATIONS
+Securities (Disclosure of Interests) (Exclusions) Regulations
 
-(Cap. 396 section 53)
-
-[1 September 1991]
+(Repealed 5 of 2002 s. 406)

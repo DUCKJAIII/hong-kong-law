@@ -1,5 +1,3 @@
-SECURITIES (DEALERS, INVESTMENT ADVISERS, PARTNERSHIPS AND REPRESENTATIVES) RULES
+Securities (Dealers, Investment Advisers, Partnerships and Representatives) Rules
 
-(Cap. 333, section 146A)
-
-[8 June 1990]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-PROTECTION OF INVESTORS (GOLD PURCHASE) ORDER
+Protection of Investors (Gold Purchase) Order
 
-(Cap. 335 section 2A)
-
-[1 April 1983]
+(Repealed 5 of 2002 s. 406)

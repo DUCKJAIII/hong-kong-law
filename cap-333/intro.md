@@ -1,5 +1,3 @@
-To make provision in relation to stock markets and dealers in securities, to control trading in securities and the business of advising on making investments, and to provide for the protection of investors and associated matters.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-(Amended 58 of 1985 s. 32)
-
-[1 March 1974]
+(Repealed 5 of 2002 s. 406)

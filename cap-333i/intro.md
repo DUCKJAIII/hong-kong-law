@@ -1,5 +1,3 @@
-SECURITIES (REGISTRATION OF DEALERS) (APPROVED EXAMINATIONS) (CONSOLIDATION) NOTICE
+Securities (Registration of Dealers) (Approved Examinations) (Consolidation) Notice
 
-(Cap. 333 section 65A(2)(b))
-
-[8 August 1986]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-SECURITIES (OFFENCE AND PENALTY) REGULATIONS
+Securities (Offence and Penalty) Regulations
 
-(Cap. 333 section 146(2))
-
-[8 June 1990]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-SECURITIES (MISCELLANEOUS) RULES
+Securities (Miscellaneous) Rules
 
-(Cap. 333 section 146(1))
-
-[8 June 1990]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-COMMODITIES TRADING (OFFENCE AND PENALTY) REGULATIONS
+Commodities Trading (Offence and Penalty) Regulations
 
-(Chapter 250 section 109(2))
-
-[8 June 1990]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-COMMODITIES TRADING (ACCOUNTS AND AUDIT) RULES
+Commodities Trading (Accounts and Audit) Rules
 
-(Cap. 250 section 109)
-
-[1 December 1993]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-COMMODITIES TRADING (DEALERS, COMMODITY TRADING ADVISERS AND REPRESENTATIVES) RULES
+Commodities Trading (Dealers, Commodity Trading Advisers and Representatives) Rules
 
-(Cap. 250 section 109)
-
-[8 June 1990]
+(Repealed 5 of 2002 s. 406)

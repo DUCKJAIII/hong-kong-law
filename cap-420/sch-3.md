@@ -1,3 +1,3 @@
 # Schedule 3
 
-(Omitted as spent)
+(Repealed 5 of 2002 s. 406)

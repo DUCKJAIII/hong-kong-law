@@ -1,3 +1,3 @@
-To provide for the protection of investors in securities and other property.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[29 March 1974] L.N. 72 of 1974
+(Repealed 5 of 2002 s. 406)

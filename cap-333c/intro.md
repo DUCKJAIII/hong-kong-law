@@ -1,5 +1,3 @@
-SECURITIES (STOCK EXCHANGE LISTING) RULES
+Securities (Stock Exchange Listing) Rules
 
-(Cap. 333 section 14)
-
-[1 December 1989]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES COMMISSION (ANNUAL RETURNS) RULES
+Securities and Futures Commission (Annual Returns) Rules
 
-(Cap. 24, section 34)
-
-[2 April 1991]
+(Repealed 5 of 2002 s. 406)

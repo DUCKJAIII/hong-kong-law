@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES COMMISSION (LEVY) (FUTURES CONTRACTS) ORDER
+Securities and Futures Commission (Levy) (Futures Contracts) Order
 
-(Cap. 24, section 52(2))
-
-[31 October 1989]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-SECURITIES (EXCHANGE—TRADED STOCK OPTIONS) RULES
+Securities (Exchange—Traded Stock Options) Rules
 
-(Cap. 333 sections 80(4)(d) and 146(1))
-
-[18 August 1995]
+(Repealed 5 of 2002 s. 406)

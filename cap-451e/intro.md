@@ -1,5 +1,3 @@
-LEVERAGED FOREIGN EXCHANGE TRADING (EXEMPTION) RULES
+Leveraged Foreign Exchange Trading (Exemption) Rules
 
-(Cap. 451 sections 2(2)(k) and 73)
-
-[1 September 1994] L.N. 482 of 1994
+(Repealed 5 of 2002 s. 406)

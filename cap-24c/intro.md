@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES COMMISSION (FEES) RULES
+Securities and Futures Commission (Fees) Rules
 
-(Cap. 24, section 54)
-
-[1 April 1992]
+(Repealed 5 of 2002 s. 406)

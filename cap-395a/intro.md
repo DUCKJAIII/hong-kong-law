@@ -1,5 +1,3 @@
-SECURITIES (INSIDER DEALING) (REGISTRATION OF ORDERS) RULES
+Securities (Insider Dealing) (Registration of Orders) Rules
 
-(Cap. 395 sections 29 and 36)
-
-[23 June 1995]
+(Repealed 5 of 2002 s. 406)

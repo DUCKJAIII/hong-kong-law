@@ -1,5 +1,3 @@
-SECURITIES (RECOGNITION OF STOCK MARKETS) (CONSOLIDATION) NOTICE
+Securities (Recognition of Stock Markets) (Consolidation) Notice
 
-(Cap. 333 section 65A(2)(a)(ii))
-
-[21 February 1986]
+(Repealed 5 of 2002 s. 406)

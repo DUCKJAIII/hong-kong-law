@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES COMMISSION (TRANSFER OF FUNCTIONS) ORDER
+Securities and Futures Commission (Transfer of Functions) Order
 
-(Cap. 24, section 47)
-
-[1 February 1993]
+(Repealed 5 of 2002 s. 406)

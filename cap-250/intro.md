@@ -1,3 +1,3 @@
-To provide for the establishment of a commodity exchange, to control the trading in commodity futures contracts and to provide for matters connected therewith and incidental thereto.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[1 September 1976]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-COMMODITIES TRADING (CONTRACT LEVY) RULES
+Commodities Trading (Contract Levy) Rules
 
-(Cap. 250 section 79A)
-
-[1 November 1985]
+(Repealed 5 of 2002 s. 406)

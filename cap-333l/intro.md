@@ -1,5 +1,3 @@
-SECURITIES (SECURITIES MARGIN FINANCIERS AND REPRESENTATIVES) RULES
+Securities (Securities Margin Financiers and Representatives) Rules
 
-(Cap. 333, section 146)
-
-[12 June 2000]
+(Repealed 5 of 2002 s. 406)

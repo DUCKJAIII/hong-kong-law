@@ -1,5 +1,3 @@
-LEVERAGED FOREIGN EXCHANGE TRADING (ARBITRATION) RULES
+Leveraged Foreign Exchange Trading (Arbitration) Rules
 
-(Cap. 451 sections 7(5) and 73)
-
-[1 September 1994] L.N. 482 of 1994
+(Repealed 5 of 2002 s. 406)

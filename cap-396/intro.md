@@ -1,3 +1,3 @@
-To require certain persons holding shares in or debentures of listed companies to disclose their interest in those shares or debentures.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[1 September 1991] L.N. 268 of 1991
+(Repealed 5 of 2002 s. 406)

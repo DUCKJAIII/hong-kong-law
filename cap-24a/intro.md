@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES COMMISSION (LEVY) (SECURITIES) ORDER
+Securities and Futures Commission (Levy) (Securities) Order
 
-(Cap. 24, section 52(1) and (3)(c))
-
-[1 May 1989]
+(Repealed 5 of 2002 s. 406)

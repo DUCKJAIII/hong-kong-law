@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES APPEALS PANEL (FEE) ORDER
+Securities and Futures Appeals Panel (Fee) Order
 
-(Cap. 24, section 22(4)(a))
-
-[1 April 1994]
+(Repealed 5 of 2002 s. 406)

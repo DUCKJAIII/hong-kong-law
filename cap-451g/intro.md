@@ -1,5 +1,3 @@
-LEVERAGED FOREIGN EXCHANGE TRADING (FINANCIAL RESOURCES) RULES
+Leveraged Foreign Exchange Trading (Financial Resources) Rules
 
-(Cap. 451 sections 17 and 73)
-
-[1 September 1994] L.N. 482 of 1994
+(Repealed 5 of 2002 s. 406)

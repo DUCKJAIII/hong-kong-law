@@ -1,5 +1,3 @@
-SECURITIES (ACCOUNTS AND AUDIT) RULES
+Securities (Accounts and Audit) Rules
 
-(Cap. 333 section 146)
-
-[1 August 1991] L.N. 246 of 1991
+(Repealed 5 of 2002 s. 406)

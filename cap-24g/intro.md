@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES COMMISSION (LEVY) RULES
+Securities and Futures Commission (Levy) Rules
 
-(Cap. 24, section 52(8))
-
-[1 April 1991]
+(Repealed 5 of 2002 s. 406)

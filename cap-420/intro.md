@@ -1,3 +1,3 @@
-An Ordinance to empower the Commission to declare clearing houses to be recognized clearing houses for the purposes of this Ordinance, to provide for the approval by the Commission of the rules of recognized clearing houses, to make provision for safeguarding the operations and procedures of recognized clearing houses, and to provide for matters incidental thereto or connected therewith.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[7 October 1992] L.N. 324 of 1992
+(Repealed 5 of 2002 s. 406)

@@ -1,3 +1,3 @@
-An Ordinance to regulate leveraged foreign exchange trading.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[30 May 1997]
+(Repealed 5 of 2002 s. 406)

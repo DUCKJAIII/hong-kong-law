@@ -1,5 +1,3 @@
-LEVERAGED FOREIGN EXCHANGE TRADING (CALLS) RULES
+Leveraged Foreign Exchange Trading (Calls) Rules
 
-(Cap. 451 sections 39(2)(b) and 73)
-
-[28 July 1995]
+(Repealed 5 of 2002 s. 406)

@@ -1,5 +1,3 @@
-SECURITIES (STOCK LENDING) RULES
+Securities (Stock Lending) Rules
 
-(Cap. 333, section 146(1)(oa))
-
-[3 July 2000]
+(Repealed 5 of 2002 s. 406)

@@ -1,7 +1,3 @@
-To establish the Securities and Futures Commission and to amend the law relating to dealing in securities and trading in futures contracts; and to provide for connected or incidental matters.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[1 May 1989]
-
-_
-
-* See, for s. 65 and Schedule 2, Ord. 10 of 1989.
+(Repealed 5 of 2002 s. 406)

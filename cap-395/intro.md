@@ -1,5 +1,3 @@
-To amend the law relating to insider dealing in relation to listed corporations; and for connected purposes.
+(This Ordinance was repealed by s. 406 (1) of Ord. No. 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-(Amended 29 of 1994 s. 2)
-
-[1 September 1991] L.N. 269 of 1991
+(Repealed 5 of 2002 s. 406)

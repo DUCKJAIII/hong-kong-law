@@ -1,5 +1,3 @@
-FINANCIAL RESOURCES RULES
+Financial Resources Rules
 
-(Cap. 24, section 28)
-
-[12 June 2000]
+(Repealed 5 of 2002 s. 406)

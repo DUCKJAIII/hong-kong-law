@@ -1,5 +1,3 @@
-FINANCIAL RESOURCES RULES (EXEMPTION) NOTICE 2000
+Financial Resources Rules (Exemption) Notice 2000
 
-(Cap. 24, section 29AA)
-
-[20 June 2000]
+(Repealed 5 of 2002 s. 406)

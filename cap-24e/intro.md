@@ -1,5 +1,3 @@
-SECURITIES AND FUTURES APPEALS PANEL PROCEEDINGS RULES
+Securities and Futures Appeals Panel Proceedings Rules
 
-(Cap. 24 section 21(1) and (9))
-
-[9 November 1990]
+(Repealed 5 of 2002 s. 406)

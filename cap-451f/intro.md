@@ -1,5 +1,3 @@
-LEVERAGED FOREIGN EXCHANGE TRADING (FEES) RULES
+Leveraged Foreign Exchange Trading (Fees) Rules
 
-(Cap. 451 section 72)
-
-[1 September 1994] L.N. 482 of 1994
+(Repealed 5 of 2002 s. 406)

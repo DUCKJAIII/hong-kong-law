@@ -1,3 +1,3 @@
-An Ordinance to prohibit persons from being controllers of Exchange Companies or clearing houses unless the persons are recognized exchange controllers; to regulate recognized exchange controllers; to regulate Exchange Companies and clearing houses which have recognized exchange controllers as their controllers; to regulate the ownership of recognized exchange controllers, Exchange Companies and clearing houses; and to provide for matters incidental thereto or connected therewith.
+(This Ordinance was repealed by s. 406(1) of 5 of 2002. The savings, transitional and supplemental arrangements are set out in Part 1 of Schedule 10 to the Securities and Futures Ordinance (Cap. 571).)
 
-[25 February 2000]
+(Repealed 5 of 2002 s. 406)

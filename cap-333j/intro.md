@@ -1,3 +1,3 @@
-SECURITIES (SPECIFICATION OF APPROVED ASSETS, LIQUID ASSETS AND RANKING LIABILITIES) NOTICE
+Securities (Specification of Approved Assets, Liquid Assets and Ranking Liabilities) Notice
 
-(Ceased to have effect)
+(Repealed 5 of 2002 s. 406)

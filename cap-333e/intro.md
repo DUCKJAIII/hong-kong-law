@@ -1,3 +1,3 @@
-SECURITIES (DISCIPLINARY COMMITTEE PROCEEDINGS) RULES
+Securities (Disciplinary Committee Proceedings) Rules
 
-(Ceased to have effect)
+(Repealed 5 of 2002 s. 406)

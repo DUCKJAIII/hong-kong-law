@@ -1,5 +1,3 @@
-SECURITIES (STOCK EXCHANGE LISTING) (APPROVED SHARE REGISTRAR) RULES
+Securities (Stock Exchange Listing) (Approved Share Registrar) Rules
 
-(Cap. 333 section 14)
-
-[27 August 1976]
+(Repealed 5 of 2002 s. 406)

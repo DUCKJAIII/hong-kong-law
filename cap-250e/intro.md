@@ -1,5 +1,3 @@
-COMMODITIES TRADING (TRADING LIMITS AND POSITION LIMITS)
+Commodities Trading (Trading Limits and Position Limits) Rules
 
-(Cap. 250 section 59)
-
-(10 February 1995)
+(Repealed 5 of 2002 s. 406)
