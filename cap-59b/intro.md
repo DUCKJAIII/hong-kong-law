@@ -1,5 +1,3 @@
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (CONFINED SPACES) REGULATIONS
+Factories and Industrial Undertakings (Confined Spaces) Regulations
 
-(Cap. 59, section 7)
-
-[1 November 1973] L.N. 185 of 1973
+(Repealed L.N. 18 of 1999)
