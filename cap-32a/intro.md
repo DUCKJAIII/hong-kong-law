@@ -1,5 +1,3 @@
-COMPANIES (REQUIREMENTS FOR DOCUMENTS) REGULATION
+Companies (Requirements for Documents) Regulation
 
-(Cap. 32, sections 346 and 359A)
-
-[21 January 1993]
+(Repealed 28 of 2003 s. 121)

@@ -1,5 +1,3 @@
-COMPANIES ORDINANCE (FEE FOR TAKING AFFIDAVIT, AFFIRMATION OR DECLARATION)
+Companies Ordinance (Fee for Taking Affidavit, Affirmation or Declaration) Notice
 
-(Cap. 32, section 303A(2))
-
-[28 May 1993]
+(Repealed 28 of 2003 s. 122)
