@@ -1,5 +1,3 @@
-ROAD TRAFFIC (TRAFFIC CONTROL) (DESIGNATION OF PROHIBITED AND RESTRICTED ZONES) NOTICE
+Road Traffic (Traffic Control) (Designation of Prohibited and Restricted Zones) Notice
 
-(Cap. 374 sub. leg., regulation 14(1))
-
-[3 July 1998]
+(Repealed L.N. 310 of 1999)
