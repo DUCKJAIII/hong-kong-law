@@ -1,5 +1,3 @@
-DRUG ADDICTION TREATMENT CENTRE (CHI MA WAN DRUG ADDICTION TREATMENT CENTRE) ORDER
+Drug Addiction Treatment Centre (Chi Ma Wan Drug Addiction Treatment Centre) Order
 
-(Cap. 244 section 3)
-
-[16 December 1996]
+(Repealed L.N. 177 of 2004)
