@@ -1,5 +1,3 @@
-CONTINUING LEGAL EDUCATION
+Continuing Legal Education Rules
 
-(Cap. 159 section 73)
-
-[1 August 1991] L.N. 284 of 1991
+(Repealed L.N. 628 of 1997)
