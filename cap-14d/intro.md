@@ -1,5 +1,3 @@
-CORONERS (WITNESSES’ ALLOWANCES)
+Coroners (Witnesses’ Allowances) Rules
 
-(Cap. 14 section 22A)
-
-[19 November 1971]
+(Repealed 27 of 1997 s. 57(1))

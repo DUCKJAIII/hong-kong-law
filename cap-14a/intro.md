@@ -1,5 +1,3 @@
-CORONERS
+Coroners Rules
 
-(Cap. 14 section 22)
-
-[29 August 1969]
+(Repealed 27 of 1997 s. 57(1))

@@ -1,5 +1,3 @@
-PLACES FOR POST-MORTEM EXAMINATION
+Places for Post-Mortem Examination Order
 
-(Cap. 14 section 4)
-
-[20 November 1967]
+(Repealed 27 of 1997 s. 57(1))

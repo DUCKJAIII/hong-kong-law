@@ -1,5 +1,3 @@
-CORONERS (FEES)
+Coroners (Fees) Rules
 
-(Cap. 14 section 22)
-
-[26 February 1988]
+(Repealed 27 of 1997 s. 57(1))

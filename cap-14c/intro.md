@@ -1,5 +1,3 @@
-CORONERS (FORMS)
+Coroners (Forms) Rules
 
-(Cap. 14 section 22)
-
-[20 November 1967]
+(Repealed 27 of 1997 s. 57(1))
