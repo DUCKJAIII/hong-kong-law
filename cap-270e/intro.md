@@ -1,5 +1,3 @@
-MASS TRANSIT RAILWAY (TRANSPORT INTERCHANGE) REGULATION
+Mass Transit Railway (Transport Interchange) Regulation
 
-(Cap. 270 section 24(3))
-
-[13 February 1998]
+(This Regulation was originally made under the repealed Mass Transit Railway Corporation Ordinance (Cap. 270). It is adopted as and becomes a Regulation made under the Mass Transit Railway Ordinance (Cap. 556) (now Cap. 556 sub. leg. C) — see section 64(2) of Cap. 556.)
