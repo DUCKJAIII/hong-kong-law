@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (ANGOLA) (SUSPENSION OF OPERATION) REGULATION 2002
+United Nations Sanctions (Angola) (Suspension of Operation) Regulation 2002
 
-(Cap. 537, section 3)
-
-[18 October 2002]
+(Repealed L.N. 95 of 2003)

@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (ANGOLA) REGULATION
+United Nations Sanctions (Angola) Regulation
 
-(Cap. 537 section 3)
-
-[22 August 1997]
+(Repealed L.N. 95 of 2003)
