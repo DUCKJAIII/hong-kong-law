@@ -1,3 +1,3 @@
-MERCHANT SHIPPING (CONDUCT OF INQUIRIES) RULES
+Merchant Shipping (Conduct of Inquiries) Rules
 
-(Ceased to be in force)
+(Repealed 32 of 2000 s. 49)

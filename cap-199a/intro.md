@@ -1,3 +1,3 @@
-ROYAL HONG KONG REGIMENT REGULATIONS
+Royal Hong Kong Regiment Regulations
 
-(Ceased to be in force)
+(Repealed 32 of 2000 s. 49)

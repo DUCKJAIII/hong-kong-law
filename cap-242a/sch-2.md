@@ -1,3 +1,3 @@
-# Schedule 2 D.D. 80, HEUNG UN, PLAN.
+# Schedule 2
 
-(Map omitted)
+(Repealed 32 of 2000 s. 49)

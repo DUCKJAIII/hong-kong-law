@@ -1,7 +1,3 @@
-ESSENTIAL COMMODITIES RESERVES REGULATIONS
+Essential Commodities Reserves Regulations
 
-(Ceased to be in force)
-
-Editorial Note:
-
-* Please see 14 of 1997.
+(Repealed 32 of 2000 s. 49)

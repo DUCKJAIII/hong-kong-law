@@ -1,5 +1,3 @@
-SMUGGLING INTO CHINA (CONTROL) SPECIFICATION
+Smuggling into China (Control) Specification
 
-(Cap. 242 section 8(1))
-
-[6 May 1949]
+(Repealed 32 of 2000 s. 49)

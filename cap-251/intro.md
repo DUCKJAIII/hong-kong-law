@@ -1,1 +1,1 @@
-See expiry declaration in L.N. 191 of 1997.
+(Repealed 32 of 2000 s. 49)

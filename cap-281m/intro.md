@@ -1,3 +1,3 @@
-MERCHANT SHIPPING (CREW ACCOMMODATION) REGULATIONS (EXEMPTION) NOTICE
+Merchant Shipping (Crew Accomodation) Regulations (Exemption) Notice
 
-(Ceased to be in force)
+(Repealed 32 of 2000 s. 49)

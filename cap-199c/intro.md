@@ -1,3 +1,3 @@
-ROYAL HONG KONG REGIMENT (PENSIONS) REGULATIONS
+Royal Hong Kong Regiment (Pensions) Regulations
 
-(Ceased to be in force)
+(Repealed 32 of 2000 s. 49)

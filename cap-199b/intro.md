@@ -1,3 +1,3 @@
-ROYAL HONG KONG REGIMENT (RESERVE OF OFFICERS AND MEMBERS) REGULATIONS
+Royal Hong Kong Regiment (Reserve of Officers and Members) Regulations
 
-(Ceased to be in force)
+(Repealed 32 of 2000 s. 49)
