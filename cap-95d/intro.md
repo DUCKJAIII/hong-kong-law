@@ -1,7 +1,3 @@
-FIRE SERVICES DEPARTMENT (WELFARE FUND) REGULATIONS
+Fire Services Department (Welfare Fund) Regulations
 
-(Cap. 95, section 25)
-
-[13 August 1954]
-
-(32 of 1954 Fourth Schedule)
+(Repealed L.N. 251 of 1999)
