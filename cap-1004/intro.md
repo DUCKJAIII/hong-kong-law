@@ -1,3 +1,1 @@
-To provide for the incorporation of the Bishop of Victoria in the Colony of Hong Kong.
-
-[6 March 1925]
+(Repealed 93 of 1995 s. 14)
