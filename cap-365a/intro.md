@@ -1,5 +1,3 @@
-EMPLOYEES COMPENSATION ASSISTANCE (NOTICE OF INSOLVENCY OF INSURER) REGULATION
+Employees Compensation Assistance (Notice of Insolvency of Insurer) Regulation
 
-(Cap. 365, section 41)
-
-[27 April 2001]
+(Repealed 16 of 2002 s. 33)
