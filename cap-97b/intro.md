@@ -1,7 +1,3 @@
-NEW TERRITORIES (LAND REGISTRIES APPROVAL) ORDER
+New Territories (Land Registries Approval) Order
 
-(8 of 1993 s. 30)
-
-(Cap, 97 section 10(1))
-
-[23 November 1973]
+(Repealed 20 of 2002 s. 5)
