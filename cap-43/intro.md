@@ -1,3 +1,3 @@
-To amend and consolidate the law relating to the registration of trade marks.
+(Please see the Trade Marks Ordinance (Cap. 559) which came into operation on 4 April 2003.)
 
-[1 January 1955] G.N.A. 143 of 1954
+(Repealed 35 of 2000 s. 99)

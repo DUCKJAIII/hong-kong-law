@@ -1,5 +1,3 @@
-TRADE MARKS (EMERGENCY) RULES
+Trade Marks (Emergency) Rules
 
-(Cap. 263 section 8)
-
-[19 April 1940]
+(Repealed 35 of 2000 s. 99)
