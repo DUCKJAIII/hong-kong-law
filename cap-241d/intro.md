@@ -1,0 +1,3 @@
+Emergency (Principal) Regulations
+
+(Repealed L.N. 254 of 1995)
