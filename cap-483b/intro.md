@@ -1,5 +1,3 @@
-AIRPORT AUTHORITY ORDINANCE (MAP OF AIRPORT AREA) ORDER
+Airport Authority Ordinance (Map of Airport Area) Order
 
-(Cap. 483 section 37)
-
-[16 January 1998]
+(Repealed L.N. 198 of 2002)
