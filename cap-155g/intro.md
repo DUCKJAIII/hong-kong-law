@@ -1,5 +1,3 @@
-BANKING ORDINANCE (DECLARATION UNDER SECTION 2(14)(d)) (NO. 2) NOTICE 1997
+Banking Ordinance (Declaration under Section 2(14)(d)) (No. 2) Notice 1997
 
-(Cap. 155, section 2(14)(d))
-
-[28 August 1997]
+(Repealed L.N. 267 of 2000)
