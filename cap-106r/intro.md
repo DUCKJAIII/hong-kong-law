@@ -1,9 +1,3 @@
-TELECOMMUNICATIONS (FIXED TELECOMMUNICATIONS NETWORK SERVICES) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (Fixed Telecommunications Network Services) (Exemption from Licensing) Order
 
-(Cap. 106, section 39(1))
-
-[1 July 1995]
-
-Editorial Note:
-
-The title of this Order was amended from “Telecommunication (Fixed Telecommunication Network Services) (Exemption from Licensing) Order” to “Telecommunications (Fixed Telecommunications Network Services) (Exemption from Licensing) Order” — see 36 of 2000 s. 28.
+(Repealed L.N. 4 of 2003)

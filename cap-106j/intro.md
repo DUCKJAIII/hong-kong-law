@@ -1,5 +1,3 @@
-TELECOMMUNICATIONS (PUBLIC NON-EXCLUSIVE TELECOMMUNICATIONS SERVICE CUSTOMERS) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (Public Non-exclusive Telecommunications Service Customers) (Exemption from Licensing) Order
 
-(Cap. 106, section 39)
-
-[6 January 1984]
+(Repealed L.N. 4 of 2003)

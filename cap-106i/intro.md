@@ -1,5 +1,3 @@
-TELECOMMUNICATIONS (MODEL CONTROL EQUIPMENT) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (Model Control Equipment) (Exemption from Licensing) Order
 
-(Cap. 106, section 39)
-
-[2 October 1981]
+(Repealed L.N. 4 of 2003)

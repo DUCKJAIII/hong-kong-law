@@ -1,5 +1,3 @@
-TELECOMMUNICATIONS (PUBLIC RADIOCOMMUNICATIONS SERVICE CUSTOMERS) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (Public Radiocommunications Service Customers) (Exemption from Licensing) Order
 
-(Cap. 106, section 39)
-
-[21 December 1990]
+(Repealed L.N. 4 of 2003)

@@ -1,5 +1,3 @@
-TELECOMMUNICATIONS (LOW POWER DEVICES) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (Low Power Devices) (Exemption from Licensing) Order
 
-(Cap. 106, section 39)
-
-[23 June 1989]
+(Repealed L.N. 4 of 2003)
