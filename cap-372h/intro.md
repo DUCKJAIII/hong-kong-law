@@ -1,5 +1,3 @@
-KOWLOON-CANTON RAILWAY (RESTRICTED AREA) NOTICE 1997
+Kowloon-Canton Railway (Restricted Area) Notice 1997
 
-(Kowloon-Canton Railway Corporation By-law, by law 77)
-
-[27 January 1997]
+(Repealed L.N. 600 of 1997)
