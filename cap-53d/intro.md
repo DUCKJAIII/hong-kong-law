@@ -1,5 +1,3 @@
-ANTIQUITIES AND MONUMENTS (DECLARATION OF PROPOSED MONUMENT) NOTICE 2003
+Antiquities and Monuments (Declaration of Proposed Monument) Notice 2003
 
-(Cap. 53, section 2A(1))
-
-[11 April 2003]
+(Repealed L.N. 48 of 2004)
