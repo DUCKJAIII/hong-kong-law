@@ -1,5 +1,3 @@
-CUSTOMS AND EXCISE SERVICE (WELFARE FUND) REGULATIONS
+Customs and Excise Service (Welfare Fund) Regulations
 
-(Cap. 342 section 22)
-
-[16 October 1963]
+(Repealed L.N. 250 of 1999)
