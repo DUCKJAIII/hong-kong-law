@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (LIBYA) (PROHIBITION OF FLIGHTS) (SUSPENSION OF OPERATION) REGULATION 1999
+United Nations Sanctions (Libya) (Prohibition of Flights) (Suspension of Operation) Regulation 1999
 
-(Cap. 537, section 3)
-
-[2 July 1999]
+(Repealed L.N. 23 of 2004)
