@@ -1,5 +1,3 @@
-BANKING (SPECIFICATION OF CLASS OF EXEMPTED CHARGES) NOTICE
+Banking (Specification of Class of Exempted Charges) Notice
 
-(Cap. 155, section 106(2))
-
-[31 December 1993]
+(Repealed L.N. 70 of 2005)
