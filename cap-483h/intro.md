@@ -1,5 +1,3 @@
-AIRPORT AUTHORITY ORDINANCE (MAP OF RESTRICTED AREA) ORDER
+Airport Authority Ordinance (Map of Restricted Area) Order
 
-(Cap. 483, section 37)
-
-[9 July 2004]
+(Repealed L.N. 115 of 2006)
