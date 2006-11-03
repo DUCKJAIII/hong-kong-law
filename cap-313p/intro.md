@@ -1,7 +1,3 @@
-CHINA FERRY TERMINAL BOUNDARIES ORDER
+China Ferry Terminal Boundaries Order
 
-(Shipping and Port Control
-
-(Ferry Terminals) Regulations, regulation 3)
-
-[30 October 1992]
+(Repealed L.N. 58 of 2004)
