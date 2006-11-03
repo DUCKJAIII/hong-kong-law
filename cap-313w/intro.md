@@ -1,5 +1,3 @@
-CHINA FERRY TERMINAL RESTRICTED AREA BOUNDARIES NOTICE
+China Ferry Terminal Restricted Area Boundaries Notice
 
-(Cap. 313H, section 11)
-
-[6 September 2002]
+(Repealed L.N. 59 of 2004)

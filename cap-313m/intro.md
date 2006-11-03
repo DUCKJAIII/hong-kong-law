@@ -1,7 +1,3 @@
-HONG KONG—MACAU FERRY TERMINAL RESTRICTED AREA BOUNDARIES NOTICE
+Hong Kong—Macau Ferry Terminal Restricted Area Boundaries Notice
 
-(Regulation 11 of the Shipping and Port Control (Hong Kong-China and Macau
-
-Ferry Terminals) Regulations)
-
-[31 October 1985]
+(Repealed L.N. 59 of 2004)
