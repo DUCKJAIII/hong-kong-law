@@ -1,5 +1,3 @@
-ANIMALS AND PLANTS (PROTECTION OF ENDANGERED SPECIES) (EXEMPTION) ORDER
+Animals and Plants (Protection of Endangered Species) (Exemption) Order
 
-(Cap. 187 section 18)
-
-[22 September 1978]
+(Repealed 3 of 2006 s. 54)
