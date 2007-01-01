@@ -1,7 +1,3 @@
-BANKING (SPECIFICATION OF PUBLIC SECTOR ENTITIES IN HONG KONG)
+Banking (Specification of Public Sector Entities in Hong Kong) Notice
 
-(Cap. 155, the definition of “public sector entity in
-
-Hong Kong” in paragraph 1 of the Third Schedule)
-
-[16 April 1992]
+(Repealed 19 of 2005 s. 7)
