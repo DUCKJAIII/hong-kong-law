@@ -1,5 +1,3 @@
-LIFE SAVING APPLIANCES (EXEMPTION) NOTICE
+Life Saving Appliances (Exemption) Notice
 
-(Cap. 369 section 114)
-
-[12 September 1986]
+(Repealed 24 of 2005 s. 54)

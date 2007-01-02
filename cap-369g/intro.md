@@ -1,5 +1,3 @@
-SIDEWALL HOVERCRAFT (EXEMPTION) (CONSOLIDATION) NOTICE
+Sidewall Hovercraft (Exemption) (Consolidation) Notice
 
-(Cap. 369, section 114)
-
-[25 November 1981]
+(Repealed 24 of 2005 s. 52)
