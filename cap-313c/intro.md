@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL (DWELLING VESSELS) REGULATIONS
+Shipping and Port Control (Dwelling Vessels) Regulations
 
-(Cap. 313, section 33)
-
-[13 April 1983]
+(Repealed 43 of 1999 s. 91)

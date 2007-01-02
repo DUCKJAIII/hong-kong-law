@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL (TYPHOON SHELTERS) REGULATIONS
+Shipping and Port Control (Typhoon Shelters) Regulations
 
-(Cap. 313, section 80)
-
-[29 December 1978] L.N. 294 of 1978
+(Repealed 43 of 1999 s. 91)

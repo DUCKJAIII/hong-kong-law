@@ -1,7 +1,3 @@
-SHIPPING AND PORT CONTROL (DWELLING VESSELS) (CLOSED AREAS) (CONSOLIDATION) ORDER
+Shipping and Port Control (Dwelling Vessels) (Closed Areas) (Consolidation) Order
 
-(Regulation 16(1) of the Shipping and Port Control
-
-(Dwelling Vessels) Regulations)
-
-[9 September 1983]
+(Repealed 43 of 1999 s. 91)

@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL (PLEASURE VESSELS) (CERTIFICATES OF COMPETENCY) RULES
+Shipping and Port Control (Pleasure Vessels) (Certificates of Competency) Rules
 
-(Cap. 313 section 29)
-
-[8 August 1986]
+(Repealed 43 of 1999 s. 91)

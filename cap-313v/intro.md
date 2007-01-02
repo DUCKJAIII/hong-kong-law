@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL ORDINANCE (EXEMPTION) NOTICE 1994
+Shipping and Port Control Ordinance (Exemption) Notice 1994
 
-(Cap. 313 section 63)
-
-[1 January 1995]
+(Repealed 43 of 1999 s. 91)

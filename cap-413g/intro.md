@@ -1,7 +1,3 @@
-MERCHANT SHIPPING (PREVENTION OF OIL POLLUTION) REGULATIONS (EXEMPTION) NOTICE
+Merchant Shipping (Prevention of Oil Pollution) Regulations (Exemption) Notice
 
-(Merchant Shipping (Prevention of Oil Pollution)
-
-Regulations, regulation 2(5))
-
-[16 February 1994]
+(Repealed 43 of 1999 s. 91)

@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL (LOCAL CERTIFICATE OF COMPETENCY EXPIRY AND REVALIDATION) RULES
+Shipping and Port Control (Local Certificate of Competency Expiry and Revalidation) Rules
 
-(Cap. 313 section 29)
-
-[8 August 1986]
+(Repealed 43 of 1999 s. 91)

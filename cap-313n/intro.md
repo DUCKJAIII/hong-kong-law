@@ -1,5 +1,3 @@
-SHIPPING AND PORT CONTROL ORDINANCE (EXEMPTION) (1984-89 CONSOLIDATION) NOTICE
+Shipping and Port Control Ordinance (Exemption) (1984-89 Consolidation) Notice
 
-(Cap. 313, section 63)
-
-[1 August 1984]
+(Repealed 43 of 1999 s. 91)

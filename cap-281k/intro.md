@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (COMPULSORY THIRD PARTY RISKS INSURANCE) REGULATIONS
+Merchant Shipping (Compulsory Third Party Risks Insurance) Regulations
 
-(Cap. 281 section 114(1))
-
-[17 May 1990]
+(Repealed 43 of 1999 s. 91)
