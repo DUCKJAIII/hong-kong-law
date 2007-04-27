@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (CÔTE D’IVOIRE) REGULATION 2006
+United Nations Sanctions (Côte d’Ivoire) Regulation 2006
 
-(Cap. 537, section 3)
-
-[17 March 2006]
+(Repealed L.N. 65 of 2007)
