@@ -1,9 +1,3 @@
-ST. STEPHEN’S COLLEGE REGULATIONS
+St. Stephen’s College Regulations
 
-(Cap. 1049 section 6)
-
-[27 May 1932]
-
-INTERPRETATION
-
-“College” (書院) means St. Stephen’s College carried on by the corporation.
+(Repealed 7 of 2006 s. 12)
