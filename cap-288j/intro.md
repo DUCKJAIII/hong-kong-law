@@ -1,5 +1,3 @@
-MAXIMUM SCALE OF ELECTION EXPENSES (DISTRICT COUNCILS) ORDER 1999
+Maximum Scale of Election Expenses (District Councils) Order 1999
 
-(Cap. 288, section 13(1))
-
-[7 May 1999]
+(Repealed L.N. 78 of 2007)
