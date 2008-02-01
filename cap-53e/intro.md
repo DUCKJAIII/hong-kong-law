@@ -1,5 +1,3 @@
-ANTIQUITIES AND MONUMENTS (DECLARATION OF PROPOSED MONUMENT) (NO. 128 POK FU LAM ROAD) NOTICE
+Antiquities and Monuments (Declaration of Proposed Monument) (No. 128 Pok Fu Lam Road) Notice
 
-(Cap. 53, section 2A(1))
-
-[20 April 2007]
+(Withdrawn L.N. 21 of 2008)
