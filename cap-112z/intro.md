@@ -1,5 +1,3 @@
-SPECIFICATION OF ARRANGEMENTS (THE MAINLAND OF CHINA CONCERNING AIR SERVICES) (DOUBLE TAXATION) ORDER
+Specification of Arrangements (The Mainland of China Concerning Air Services) (Double Taxation) Order
 
-(Cap. 112, section 49)
-
-[19 May 2000]
+(Revoked L.N. 90 of 2008)

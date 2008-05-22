@@ -1,5 +1,3 @@
-SPECIFICATION OF ARRANGEMENTS (ARRANGEMENTS WITH THE MAINLAND OF CHINA FOR THE AVOIDANCE OF DOUBLE TAXATION ON INCOME) ORDER
+Specification of Arrangements (Arrangements with the Mainland of China for the Avoidance of Double Taxation on Income) Order
 
-(Cap. 112, section 49)
-
-[27 February 1998]
+(Revoked L.N. 90 of 2008)
