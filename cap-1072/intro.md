@@ -1,3 +1,1 @@
-To provide for the incorporation of the Executive Committee of The Alice Ho Miu Ling Nethersole Hospital.
-
-[18 June 1954]
+(Repealed 13 of 2008 s. 12)
