@@ -1,5 +1,3 @@
-MUNSANG COLLEGE RULES
+Munsang College Rules
 
-(Cap. 1094 section 9)
-
-[24 May 1957]
+(Repealed 12 of 2008 s. 15)
