@@ -1,5 +1,3 @@
-AIRPORT AUTHORITY ORDINANCE (MAP OF RESTRICTED AREA) (NO.2) ORDER 2006
+Airport Authority Ordinance (Map of Restricted Area) (No.2) Order 2006
 
-(Cap. 483, section 37)
-
-[1 December 2006]
+(Repealed L.N. 73 of 2008)
