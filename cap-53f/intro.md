@@ -1,5 +1,3 @@
-ANTIQUITIES AND MONUMENTS (DECLARATION OF PROPOSED MONUMENT) (NO. 45 STUBBS ROAD) NOTICE
+Antiquities and Monuments (Declaration of Proposed Monument) (No. 45 Stubbs Road) Notice
 
-(Cap. 53, section 2A(1))
-
-[15 September 2007]
+(Withdrawn L.N. 200 of 2008)
