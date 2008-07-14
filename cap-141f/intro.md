@@ -1,5 +1,3 @@
-QUARANTINE AND PREVENTION OF DISEASE ORDINANCE (SANITARY AERODROME) DECLARATION 1998
+Quarantine and Prevention of Disease Ordinance (Sanitary Aerodrome) Declaration 1998
 
-(Cap. 141 section 2(1))
-
-[26 June 1998]
+(Repealed 14 of 2008 s. 16)

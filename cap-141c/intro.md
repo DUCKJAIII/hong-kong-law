@@ -1,5 +1,3 @@
-QUARANTINE (MEASURES ON DEPARTURE) REGULATIONS
+Quarantine (Measures on Departure) Regulations
 
-(Cap. 141 section 8)
-
-[28 June 1939]
+(Repealed 14 of 2008 s. 16)

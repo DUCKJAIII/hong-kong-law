@@ -1,5 +1,3 @@
-QUARANTINE AND PREVENTION OF DISEASE (SCALE OF CHARGES) REGULATIONS
+Quarantine and Prevention of Disease (Scale of Charges) Regulations
 
-(Cap. 141 section 8)
-
-[14 December 1951]
+(Repealed 14 of 2008 s. 16)

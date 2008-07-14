@@ -1,5 +1,3 @@
-PREVENTION OF THE SPREAD OF INFECTIOUS DISEASES REGULATIONS
+Prevention of the Spread of Infectious Diseases Regulations
 
-(Cap. 141 section 8)
-
-[16 September 1955]
+(Repealed 14 of 2008 s. 16)

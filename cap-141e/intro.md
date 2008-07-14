@@ -1,5 +1,3 @@
-QUARANTINE AND PREVENTION OF DISEASE ORDINANCE (DECLARATION UNDER SECTION 2(1)) NOTICE 1998
+Quarantine and Prevention of Disease Ordinance (Declaration under Section 2(1)) Notice 1998
 
-(Cap. 141 section 2(1))
-
-[26 June 1998]
+(Repealed 14 of 2008 s. 16)
