@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (FEDERAL REPUBLIC OF YUGOSLAVIA) (PROHIBITION ON TERRORIST ACTIVITY) REGULATION
+United Nations Sanctions (Federal Republic of Yugoslavia) (Prohibition on Terrorist Activity) Regulation
 
-(Cap. 537 section 3)
-
-[4 December 1998]
+(Repealed L.N. 237 of 2008)
