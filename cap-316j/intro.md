@@ -1,5 +1,3 @@
-CENSUS AND STATISTICS (ANNUAL SURVEY OF TRANSPORT AND RELATED SERVICES) ORDER
+Census and Statistics (Annual Survey of Transport and Related Services) Order
 
-(Cap. 316 section 11)
-
-[13 January 1984]
+(Repealed L.N. 218 of 2009)

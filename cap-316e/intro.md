@@ -1,5 +1,3 @@
-CENSUS AND STATISTICS (ANNUAL SURVEY OF BUILDING, CONSTRUCTION AND REAL ESTATE SECTORS) ORDER
+Census and Statistics (Annual Survey of Building, Construction and Real Estate Sectors) Order
 
-(Cap. 316 section 11)
-
-[13 January 1984]
+(Repealed L.N. 218 of 2009)

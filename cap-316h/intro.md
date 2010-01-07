@@ -1,5 +1,3 @@
-CENSUS AND STATISTICS (ANNUAL SURVEY OF BANKS, DEPOSIT-TAKING COMPANIES, RESTRICTED LICENCE BANKS AND REPRESENTATIVE OFFICES OF FOREIGN BANKS) ORDER
+Census and Statistics (Annual Survey of Banks, Deposit-taking Companies, Restricted Licence Banks and Representative Offices of Foreign Banks) Order
 
-(Cap. 316 section 11)
-
-[14 January 1983]
+(Repealed L.N. 218 of 2009)

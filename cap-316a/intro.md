@@ -1,5 +1,3 @@
-CENSUS AND STATISTICS (ANNUAL SURVEY OF INDUSTRIAL PRODUCTION) ORDER
+Census and Statistics (Annual Survey of Industrial Production) Order
 
-(Cap. 316 section 11)
-
-[13 January 1984]
+(Repealed L.N. 218 of 2009)
