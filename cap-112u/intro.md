@@ -1,5 +1,3 @@
-SPECIFICATION OF ARRANGEMENTS (GOVERNMENT OF THE KINGDOM OF BELGIUM CONCERNING AIR SERVICES) (DOUBLE TAXATION) ORDER
+Specification of Arrangements (Government of the Kingdom of Belgium Concerning Air Services) (Double Taxation) Order
 
-(Cap. 112, section 49)
-
-[23 October 1998]
+(Repealed 4 of 2010 s. 21)
