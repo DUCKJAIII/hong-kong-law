@@ -1,5 +1,3 @@
-TOYS AND CHILDREN’S PRODUCTS SAFETY (SAFETY STANDARDS) NOTICE
+Toys and Children’s Products Safety (Safety Standards) Notice
 
-(Cap. 424 sections 4 and 6)
-
-(8 December 1995)
+(Repealed 5 of 2010 s. 22)
