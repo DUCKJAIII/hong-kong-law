@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (LIBERIA) REGULATION 2009
+United Nations Sanctions (Liberia) Regulation 2009
 
-(Cap. 537, section 3)
-
-[13 March 2009]
+(Repealed L.N. 49 of 2010)
