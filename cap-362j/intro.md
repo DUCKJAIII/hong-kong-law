@@ -1,5 +1,3 @@
-TRADE DESCRIPTIONS (PLACE OF MANUFACTURE) (TEXTILE MADE-UP ARTICLES) NOTICE
+Trade Descriptions (Place of Manufacture) (Textile Made-up Articles) Notice
 
-(Cap. 362, section 2(2A))
-
-[1 January 2005]
+(Repealed L.N. 116 of 2010)
