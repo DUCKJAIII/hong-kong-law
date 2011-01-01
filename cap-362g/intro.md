@@ -1,5 +1,3 @@
-TRADE DESCRIPTIONS (PLACE OF MANUFACTURE) (PIECE-KNITTED GARMENTS) NOTICE
+Trade Descriptions (Place of Manufacture) (Piece-Knitted Garments) Notice
 
-(Cap. 362, section 2(2A))
-
-[1 January 2004]
+(Repealed L.N. 115 of 2010)
