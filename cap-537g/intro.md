@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (SIERRA LEONE) (IMMIGRATION CONTROL) REGULATION
+United Nations Sanctions (Sierra Leone) (Immigration Control) Regulation
 
-(Cap. 537 section 3)
-
-[4 December 1998]
+(Repealed L.N. 11 of 2011)
