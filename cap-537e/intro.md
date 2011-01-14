@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (ARMS EMBARGOES) REGULATION
+United Nations Sanctions (Arms Embargoes) Regulation
 
-(Cap. 537 section 3)
-
-[22 August 1997]
+(Repealed L.N. 10 of 2011)
