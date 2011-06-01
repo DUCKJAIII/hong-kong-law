@@ -1,5 +1,3 @@
-ARBITRATION (APPOINTMENT OF ARBITRATORS AND UMPIRES) RULES
+Arbitration (Appointment of Arbitrators and Umpires) Rules
 
-(Cap. 341 sections 12 and 34C)
-
-[16 May 1997]
+(Though the Arbitration Ordinance (Cap. 341) was repealed, these Rules (now Cap. 609 sub. leg. B) continue in force so far as they were not inconsistent with the Arbitration Ordinance (Cap. 609) and have the like effect for all purposes as if made under Cap. 609 — see section 110 of Cap. 609.)
