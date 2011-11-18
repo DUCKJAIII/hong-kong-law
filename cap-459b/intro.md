@@ -1,5 +1,3 @@
-RESIDENTIAL CARE HOMES (ELDERLY PERSONS) (APPEAL BOARD) REGULATION
+Residential Care Homes (Elderly Persons) (Appeal Board) Regulation
 
-(Cap. 459 section 23)
-
-[1 April 1995]
+(Repealed 12 of 2011 s. 45)
