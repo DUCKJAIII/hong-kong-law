@@ -1,9 +1,9 @@
-MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS (SOUTH AFRICA) ORDER
+Mutual Legal Assistance in Criminal Matters (South Africa) Order
 
-(Made by the Chief Executive in Council under section 4 of the Mutual
+(Cap. 525, section 4)
 
-Legal Assistance in Criminal Matters Ordinance (Cap. 525)
-
-with the approval of the Legislative Council)
+(Enacting provision omitted—E.R. 1 of 2012)
 
 [2 December 2011] L.N. 163 of 2011
+
+(Format changes—E.R. 1 of 2012)

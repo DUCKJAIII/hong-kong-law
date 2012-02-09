@@ -1,5 +1,9 @@
-HOTEL AND GUESTHOUSE ACCOMMODATION (EXCLUSION) ORDER
+Hotel and Guesthouse Accommodation (Exclusion) Order
 
-(Made under section 3 of the Hotel and Guesthouse Accommodation Ordinance (Cap. 349))
+(Cap. 349, section 3)
+
+(Enacting provision omitted—E.R. 1 of 2012)
 
 [18 December 1998]
+
+(Format changes—E.R. 1 of 2012)

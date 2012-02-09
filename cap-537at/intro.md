@@ -1,5 +1,5 @@
 United Nations Sanctions (Democratic Republic of the Congo) Regulation 2011
 
-(Cap. 537, section 3)
+(Omitted as expired—E.R. 1 of 2012)
 
-[25 March 2011]
+(This Regulation has expired at midnight on 30 November 2011.)

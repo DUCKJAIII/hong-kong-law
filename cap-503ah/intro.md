@@ -1,7 +1,9 @@
-FUGITIVE OFFENDERS (SOUTH AFRICA) ORDER
+Fugitive Offenders (South Africa) Order
 
-(Made by the Chief Executive in Council under section 3 of the
+(Cap. 503, section 3)
 
-Fugitive Offenders Ordinance (Cap. 503))
+(Enacting provision omitted—E.R. 1 of 2012)
 
 [2 December 2011] L.N. 162 of 2011
+
+(Format changes—E.R. 1 of 2012)
