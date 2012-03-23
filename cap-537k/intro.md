@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (AFGHANISTAN) REGULATION
+United Nations Sanctions (Afghanistan) Regulation
 
-(Cap. 537, section 3)
-
-[23 June 2000]
+(Repealed L.N. 44 of 2012)
