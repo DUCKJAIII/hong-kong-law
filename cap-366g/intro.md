@@ -1,7 +1,3 @@
-DECLARATION OF NUMBER OF PROPOSED DISTRICTS AND SPECIFICATION OF DISTRICT NAMES ORDER
+Declaration of Number of Proposed Districts and Specification of District Names Order
 
-(Ceased to be in force)
-
-Editorial Note:
-
-* Please see 8 of 1999 s. 88(1).
+(Repealed 26 of 2012 s. 72)

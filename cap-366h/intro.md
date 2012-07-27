@@ -1,3 +1,3 @@
-DECLARATION OF DISTRICTS ORDER 1994
+Declaration of Districts Order 1994
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)

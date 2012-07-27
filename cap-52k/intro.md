@@ -1,3 +1,3 @@
-TELEVISION (DATE OF RENEWAL OF LICENCE) (HONG KONG CABLE TELEVISION LIMITED) ORDER 2000
+Television (Date of Renewal of Licence) (Hong Kong Cable Television Limited) Order 2000
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)

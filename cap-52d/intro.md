@@ -1,3 +1,3 @@
-TELEVISION (PERIOD OF VALIDITY OF LICENCE) (ASIA TELEVISION LIMITED) ORDER
+Television (Period of Validity of Licence) (Asia Television Limited) Order
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)

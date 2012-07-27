@@ -1,7 +1,3 @@
-TELEVISION (PERIOD OF VALIDITY OF LICENCE) (TELEVISION BROADCASTS LIMITED) ORDER
+Television (Period of Validity of Licence) (Television Broadcasts Limited) Order
 
-(Ceased to be in force)
-
-Editorial Note:
-
-* Please see 48 of 2000 s. 44(1).
+(Repealed 26 of 2012 s. 72)

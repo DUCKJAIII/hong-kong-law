@@ -1,3 +1,3 @@
-TELEVISION (PERIOD OF VALIDITY OF LICENCE) (WHARF CABLE LIMITED) ORDER
+Television (Period of Validity of Licence) (Wharf Cable Limited) Order
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)

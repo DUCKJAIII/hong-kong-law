@@ -1,3 +1,3 @@
-TELEVISION (ADVERTISING) REGULATION
+Television (Advertising) Regulation
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)

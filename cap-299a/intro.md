@@ -1,5 +1,3 @@
-(Ceased to be in force)
+Watchmen Regulations
 
-Editorial Note:
-
-* Please see 94 of 1994 s. 32.
+(Repealed 26 of 2012 s. 72)

@@ -1,3 +1,3 @@
-HONG KONG AIRPORT (CONTROL OF OBSTRUCTIONS) (CONSOLIDATION) ORDER
+Hong Kong Airport (Control of Obstructions) (Consolidation) Order
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)

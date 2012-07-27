@@ -1,7 +1,3 @@
-# Schedule 6 Ceased to be in force*
+# Schedule 6
 
-_
-
-Note:
-
-* Please see 48 of 2000 s. 44(1).
+(Repealed 26 of 2012 s. 72)

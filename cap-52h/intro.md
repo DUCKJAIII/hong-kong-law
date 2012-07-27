@@ -1,3 +1,3 @@
-TELEVISION (DATE OF RENEWAL OF LICENCE) (TELEVISION BROADCASTS LIMITED) ORDER 1995
+Television (Date of Renewal of Licence) (Television Broadcasts Limited) Order 1995
 
-(Ceased to be in force)
+(Repealed 26 of 2012 s. 72)
