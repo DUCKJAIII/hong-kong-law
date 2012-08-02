@@ -1,10 +1,12 @@
-TELECOMMUNICATIONS (POSSESSION AND EXPORT OF RADIOCOMMUNICATIONS APPARATUS BY VISITORS) (EXEMPTION) ORDER
+Telecommunications (Possession and Export of Radiocommunications Apparatus by Visitors) (Exemption) Order
 
-(Made by the Governor in Council under section 39
+(Cap. 106, section 39)
 
-of the Telecommunication Ordinance (Cap. 106))
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [23 October 1992]
+
+(Format changes—E.R. 2 of 2012)
 
 Editorial Note:
 

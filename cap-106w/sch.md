@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 3]
 
-CERTIFICATES OF COMPETENCY, AUTHORITIES TO OPERATE AND ENDORSEMENTS
+Certificates of Competency, Authorities to Operate and Endorsements
 
-- PART 1 EXAMINATIONS AND TESTS
+- Part 1 Examinations and Tests
 
 Item | Fee
 
@@ -14,7 +14,7 @@ Item | Fee
 
 3. | Amateur Morse test | $ 80
 
-- PART 2 CERTIFICATES OF COMPETENCY
+- Part 2 Certificates of Competency
 
 Item | Fee
 
@@ -34,7 +34,7 @@ Item | Fee
 
 8. | Revalidation of certificate mentioned in item 7 insofar as it relates to endorsement in certificate | $160
 
-- PART 3 AUTHORITY TO OPERATE
+- Part 3 Authority to Operate
 
 Item | Fee
 

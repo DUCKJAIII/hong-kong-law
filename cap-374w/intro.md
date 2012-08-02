@@ -1,9 +1,7 @@
 Road Traffic (Impairment Test) Notice
 
-(Made by the Commissioner of Police under section 39T(1) of the
+(Cap. 374, section 39T(1))
 
-Road Traffic Ordinance (Cap. 374) as amended by the Road
-
-Traffic (Amendment) Ordinance 2011 (24 of 2011))
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [15 March 2012]

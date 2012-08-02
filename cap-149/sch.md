@@ -1,10 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 3 & 6]
 
-GENERAL HOLIDAYS
-
-(31 December 1999 was appointed as an additional general holiday under section 6(1) of this Ordinance (see L.N. 191 of 1999).)
+General Holidays
 
 - (a) every Sunday;
 
@@ -43,3 +41,7 @@ GENERAL HOLIDAYS
 - (r) the first weekday after Christmas Day.
 
 (Replaced 35 of 1998 s. 4)
+
+Editorial Note:
+
+31 December 1999 was appointed as an additional general holiday under section 6(1) of this Ordinance (see L.N. 191 of 1999).

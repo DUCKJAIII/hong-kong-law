@@ -1,14 +1,16 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 3(2)] (L.N. 218 of 2008)
 
-ANNUAL LICENCE FEE FOR DOMESTIC PAY TELEVISION PROGRAMME SERVICE LICENCE*
+Annual Licence Fee for Domestic Pay Television Programme Service Licence
+
+(L.N. 218 of 2008)
 
 - 1. Interpretation In this Schedule—
 
-  - “licence” (牌照) means a domestic pay television programme service licence;
+  - licence (牌照) means a domestic pay television programme service licence;
 
-  - “specified day” (指明日期) means, in relation to a licence, the day the licence comes into force.
+  - specified day (指明日期) means, in relation to a licence, the day the licence comes into force.
 
 - (L.N. 218 of 2008)
 
@@ -39,7 +41,3 @@ ANNUAL LICENCE FEE FOR DOMESTIC PAY TELEVISION PROGRAMME SERVICE LICENCE*
     - (a) the specified day; and
 
     - (b) each anniversary of the specified day.
-
-Editorial Note:
-
-* (Amended L.N. 218 of 2008)

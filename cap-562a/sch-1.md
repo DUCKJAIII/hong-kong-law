@@ -1,22 +1,22 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3(1)]
 
-ANNUAL LICENCE FEE FOR DOMESTIC FREE TELEVISION PROGRAMME SERVICE LICENCE
+Annual Licence Fee for Domestic Free Television Programme Service Licence
 
 - 1. Interpretation In this Schedule—
 
-  - “licence” (牌照) means a domestic free television programme service licence;
+  - licence (牌照) means a domestic free television programme service licence;
 
-  - “licence year” (牌照年度) means, in relation to a licence—
+  - licence year (牌照年度) means, in relation to a licence—
 
     - (a) the period commencing on the specified day and expiring at the end of the day immediately before the first anniversary of the specified day; or
 
     - (b) the period commencing on an anniversary of the specified day and expiring at the end of the day immediately before the next anniversary of the specified day;
 
-  - “programme time” (節目時間) means, in relation to a licence, the duration of a television programme included in a television programme service broadcast under the licence;
+  - programme time (節目時間) means, in relation to a licence, the duration of a television programme included in a television programme service broadcast under the licence;
 
-  - “specified day” (指明日期) means, in relation to a licence, the day the licence comes into force.
+  - specified day (指明日期) means, in relation to a licence, the day the licence comes into force.
 
 - 2. Annual licence fee
 
@@ -52,11 +52,7 @@ ANNUAL LICENCE FEE FOR DOMESTIC FREE TELEVISION PROGRAMME SERVICE LICENCE
 
 - (17 of 2011 s. 28)
 
-- 4.
-
-- Rates of variable fee
-
-- The rates specified for the purposes of sections 2(1)(b) and 3(3) are as follows—
+- 4. Rates of variable fee The rates specified for the purposes of sections 2(1)(b) and 3(3) are as follows—
 
   - (a) for the first 17 000 hours of programme time: $13,200 for every 100 hours or any part of those 100 hours; and
 

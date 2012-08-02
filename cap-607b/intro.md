@@ -1,9 +1,7 @@
 Genetically Modified Organisms (Control of Release) (Exemption) Notice
 
-(Made by the Secretary for the Environment under section 46 of
+(Cap. 607, section 46)
 
-the Genetically Modified Organisms (Control of Release)
-
-Ordinance (Cap. 607))
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [23 June 2012]

@@ -1,12 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 7(2)]
 
-CONDITIONS
+Conditions
 
-- PART I CERTIFICATE OF EXEMPTION IN RESPECT OF NEW HOUSING OR
-
-- COMMUNITY USE, OR ISSUED UNDER SECTION 4
+- Part 1 Certificate of Exemption in respect of New Housing or Community Use, or Issued under Section 4
 
   - 1.
 
@@ -26,14 +24,12 @@ CONDITIONS
 
         - (ii) with a roofed-over area not exceeding 65.03 m2.
 
-    - (2)
+    - (2) In this Part approved plans (批准圖則) means plans prepared by the Director or plans so prepared and modified with his consent.
 
-      - In this Part “approved plans” (批准圖則) means plans prepared by the Director or plans so prepared and modified with his consent.
-
-- PART II CERTIFICATE OF EXEMPTION IN RESPECT OF AGRICULTURAL USE
+- Part 2 Certificate of Exemption in respect of Agricultural Use
 
   - 2. The building when constructed will be of a single storey and a height of not more than 4.57 m.
 
-- PART III CERTIFICATE OF EXEMPTION IN RESPECT OF REPLACEMENT HOUSING
+- Part 3 Certificate of Exemption in respect of Replacement Housing
 
   - 3. The building when constructed will have a roofed-over area of not more than 37.16 m2 and be of a height of not more than 5.18 m.

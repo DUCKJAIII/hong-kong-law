@@ -1,9 +1,9 @@
-REVENUE (VARIATION AND REDUCTION OF FEES AND CHARGES) ORDER 2002
+Revenue (Variation and Reduction of Fees and Charges) Order 2002
 
-(Made under section 39A(a) of the Public Finance
+(Cap. 2, section 39A(a))
 
-Ordinance (Cap. 2) after consultation
-
-with the Executive Council)
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [1 April 2002]
+
+(Format changes—E.R. 2 of 2012)

@@ -20,4 +20,6 @@
 
 - 6. The costs of setting up the Communications Authority and the Office of the Communications Authority are to be paid out of the trading fund.
 
-- 7. To avoid doubt, the provisions of the Ordinance continue to apply to the trading fund and this Schedule as if this Schedule were added by a resolution made under the Ordinance. (Schedule 3 added 17 of 2011 s. 25)
+- 7. To avoid doubt, the provisions of the Ordinance continue to apply to the trading fund and this Schedule as if this Schedule were added by a resolution made under the Ordinance.
+
+(Schedule 3 added 17 of 2011 s. 25)

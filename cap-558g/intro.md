@@ -1,9 +1,7 @@
 International Organizations (Privileges and Immunities) (Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction) Order
 
-(Made by the Chief Executive in Council under section 3 of the
+(Cap. 558, section 3)
 
-International Organizations (Privileges and Immunities)
-
-Ordinance (Cap. 558))
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [8 June 2012]

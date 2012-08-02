@@ -1,7 +1,9 @@
-TELECOMMUNICATIONS (EXAMINATION, CERTIFICATION AND AUTHORIZATION OF RADIOCOMMUNICATIONS PERSONNEL) ORDER
+Telecommunications (Examination, Certification and Authorization of Radiocommunications Personnel) Order
 
-(Made under section 32K of the Telecommunications
+(Cap. 106, section 32K)
 
-Ordinance (Cap. 106))
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [1 April 2001]
+
+(Format changes—E.R. 2 of 2012)

@@ -1,7 +1,9 @@
-BROADCASTING (LICENCE FEES) REGULATION
+Broadcasting (Licence Fees) Regulation
 
-(Made by the Chief Executive in Council under section 42
+(Cap. 562, section 42)
 
-of the Broadcasting Ordinance (48 of 2000))
+(Enacting provision omitted—E.R. 2 of 2012)
 
 [23 February 2001]
+
+(Format changes—E.R. 2 of 2012)

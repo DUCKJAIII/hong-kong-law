@@ -1,5 +1,5 @@
 United Nations Sanctions (Côte d’Ivoire) (No. 2) Regulation 2011
 
-(Cap. 537, section 3)
+(Omitted as expired—E.R. 2 of 2012)
 
-[30 June 2011]
+(This Regulation expired at midnight on 30 April 2012.)
