@@ -1,5 +1,3 @@
-LIFTS AND ESCALATORS (SAFETY) (FEES) REGULATIONS
+Lifts and Escalators (Safety) (Fees) Regulations
 
-(Cap. 327 section 49(1)(e))
-
-[1 November 1987] L.N. 364 of 1987
+(Repealed 26 of 2012 s. 72(2))
