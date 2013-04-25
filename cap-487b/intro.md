@@ -1,9 +1,9 @@
-DISABILITY DISCRIMINATION (INVESTIGATION AND CONCILIATION) RULES
+Disability Discrimination (Investigation and Conciliation) Rules
 
-(Made by the Equal Opportunities Commission under
+(Cap. 487, section 85)
 
-section 85 of the Disability Discrimination
-
-Ordinance (Cap. 487))
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [20 December 1996]
+
+(Format changes—E.R. 1 of 2013)

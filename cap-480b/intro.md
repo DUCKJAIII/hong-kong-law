@@ -1,9 +1,9 @@
-SEX DISCRIMINATION (INVESTIGATION AND CONCILIATION) RULES
+Sex Discrimination (Investigation and Conciliation) Rules
 
-(Made by the Equal Opportunities Commission under
+(Cap. 480, section 88)
 
-section 88 of the Sex Discrimination
-
-Ordinance (Cap. 480))
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [20 December 1996]
+
+(Format changes—E.R. 1 of 2013)

@@ -1,9 +1,9 @@
-FAMILY STATUS DISCRIMINATION (INVESTIGATION AND CONCILIATION) RULES
+Family Status Discrimination (Investigation and Conciliation) Rules
 
-(Made by the Equal Opportunities Commission under
+(Cap. 527, section 66)
 
-section 66 of the Family Status Discrimination
-
-Ordinance (91 of 1997))
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [21 November 1997]
+
+(Format changes—E.R. 1 of 2013)

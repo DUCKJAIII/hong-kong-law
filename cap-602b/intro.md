@@ -1,7 +1,9 @@
-RACE DISCRIMINATION (INVESTIGATION AND CONCILIATION) RULES
+Race Discrimination (Investigation and Conciliation) Rules
 
-(Made by the Equal Opportunities Commission under section 82 of
+(Cap. 602, section 82)
 
-the Race Discrimination Ordinance (29 of 2008))
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [10 July 2009] L.N. 166 of 2009
+
+(Format changes—E.R. 1 of 2013)

@@ -1,7 +1,9 @@
-FISHERIES PROTECTION (SPECIFICATION OF APPARATUS) NOTICE
+Fisheries Protection (Specification of Apparatus) Notice
 
-(Made under regulation 4A of the Fisheries Protection
+(Cap. 171 sub. leg. A, regulation 4A)
 
-Regulations (Cap. 171 sub. leg.))
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [31 December 1999]
+
+(Format changes—E.R. 1 of 2013)

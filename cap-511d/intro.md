@@ -1,9 +1,9 @@
-ESTATE AGENTS (DETERMINATION OF COMMISSION DISPUTES) REGULATION
+Estate Agents (Determination of Commission Disputes) Regulation
 
-(Made by the Estate Agents Authority, with the approval
+(Cap. 511, section 49(3))
 
-of the Secretary for Housing, under section 49(3)
-
-of the Estate Agents Ordinance (Cap. 511))
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [1 November 1999] L.N. 219 of 1999
+
+(Format changes—E.R. 1 of 2013)

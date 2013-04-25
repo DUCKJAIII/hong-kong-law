@@ -1,4 +1,4 @@
-# FIRST SCHEDULE
+# Schedule 1
 
 [s. 4(1)] (78 of 1999 s. 7)
 

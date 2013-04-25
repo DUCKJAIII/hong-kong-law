@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 3]
 
-STANDARDS OF NOISE TO BE COMPLIED WITH BY AIRCRAFT
+Standards of Noise to be Complied with by Aircraft
 
 Item | Aircraft | Standards of noise
 

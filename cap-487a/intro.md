@@ -1,9 +1,9 @@
-DISABILITY DISCRIMINATION (FORMAL INVESTIGATIONS) RULES
+Disability Discrimination (Formal Investigations) Rules
 
-(Made by the Equal Opportunities Commission under
+(Cap. 487, section 85)
 
-section 85 of the Disability Discrimination
+(Enacting provision omitted—E.R. 1 of 2013)
 
-Ordinance (Cap. 487)
+[20 December 1996]
 
-(20 December 1996)
+(Format changes—E.R. 1 of 2013)

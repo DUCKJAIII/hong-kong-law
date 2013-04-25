@@ -1,11 +1,9 @@
-MANDATORY PROVIDENT FUND SCHEMES RULES
+Mandatory Provident Fund Schemes Rules
 
-(Made by the Mandatory Provident Fund Schemes Authority
+(Cap. 485, section 47)
 
-under section 47 of the Mandatory Provident Fund
-
-Schemes Ordinance (Cap. 485) subject to the
-
-approval of the Legislative Council)
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [1 December 2000]
+
+(Format changes—E.R. 1 of 2013)

@@ -1,9 +1,9 @@
-DISABILITY DISCRIMINATION (PROCEEDINGS BY EQUAL OPPORTUNITIES COMMISSION) REGULATION
+Disability Discrimination (Proceedings by Equal Opportunities Commission) Regulation
 
-(Made under section 86 of the Disability Discrimination
+(Cap. 487, section 86)
 
-Ordinance (Cap. 487) subject to the approval of the
-
-Provisional Legislative Council)
+(Enacting provision omitted—E.R. 1 of 2013)
 
 [12 December 1997]
+
+(Format changes—E.R. 1 of 2013)
