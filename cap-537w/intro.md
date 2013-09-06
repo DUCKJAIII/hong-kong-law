@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (SUDAN) REGULATION
+United Nations Sanctions (Sudan) Regulation
 
-(Cap. 537, section 3)
-
-[1 April 2005]
+(Repealed L.N. 146 of 2013)
