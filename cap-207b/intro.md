@@ -1,5 +1,3 @@
-DECLARATION OF QUARANTINE AREA
+Declaration of Quarantine Area
 
-(Cap. 207 section 14)
-
-[1 May 1976]
+(Repealed L.N. 200 of 2013)
