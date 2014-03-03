@@ -1,5 +1,3 @@
-COMPANIES (SPECIFICATION OF NAMES) ORDER
+Companies (Specification of Names) Order
 
-(Cap. 32, section 22B(1))
-
-[22 February 1991]
+(Repealed 28 of 2012 ss. 912 & 920)

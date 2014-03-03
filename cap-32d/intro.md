@@ -1,5 +1,3 @@
-COMPANIES (EXEMPTION FROM STATEMENT OF TURNOVER) ORDER
+Companies (Exemption from Statement of Turnover) Order
 
-(Cap. 32, Tenth Schedule Part I, para. 16(2))
-
-[3 September 1976]
+(Repealed 28 of 2012 ss. 912 & 920)

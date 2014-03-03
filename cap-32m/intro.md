@@ -1,5 +1,3 @@
-COMPANIES (SUMMARY FINANCIAL REPORTS OF LISTED COMPANIES) REGULATION
+Companies (Summary Financial Reports of Listed Companies) Regulation
 
-(Cap. 32, section 359A(2))
-
-[4 January 2002] L.N. 300 of 2001
+(Repealed 28 of 2012 ss. 912 & 920)

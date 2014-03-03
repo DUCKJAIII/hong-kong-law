@@ -1,5 +1,3 @@
-COMPANIES (REVISION OF ACCOUNTS AND REPORTS) REGULATION
+Companies (Revision of Accounts and Reports) Regulation
 
-(Cap. 32, section 359A)
-
-[20 April 2007]
+(Repealed 28 of 2012 ss. 912 & 920)
