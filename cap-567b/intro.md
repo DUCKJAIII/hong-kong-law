@@ -1,7 +1,9 @@
-REHABILITATION CENTRES (APPOINTMENT) ORDER
+Rehabilitation Centres (Appointment) Order
 
-(Made under section 3 of the Rehabilitation Centres
+(Cap. 567, section 3)
 
-Ordinance (Cap. 567))
+(Enacting provision omitted—E.R. 2 of 2014)
 
 [11 July 2002]
+
+(Format changes—E.R. 2 of 2014)

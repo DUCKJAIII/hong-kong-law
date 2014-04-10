@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-FEES
+Fees
 
 Item | Applications in respect of which a fee is payable | Fee $
 

@@ -2,7 +2,7 @@
 
 [s. 2(1)]
 
-REHABILITATION CENTRE UNDER SECTION 3(a) OF THE ORDINANCE
+Rehabilitation Centre Under Section 3(a) of the Ordinance
 
 - 1. (Repealed L.N. 55 of 2009)
 

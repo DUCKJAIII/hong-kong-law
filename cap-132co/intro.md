@@ -1,7 +1,7 @@
 Public Health and Municipal Services (Fees and Charges) (Places of Amusement Licences) Regulation
 
-(Made by the Secretary for Home Affairs under section 124L of the
+(Cap. 132, section 124L)
 
-Public Health and Municipal Services Ordinance (Cap. 132))
+(Enacting provision omitted—E.R. 2 of 2014)
 
 [19 July 2013]

@@ -1,9 +1,9 @@
-INLAND REVENUE (DISCLOSURE OF INFORMATION) RULES
+Inland Revenue (Disclosure of Information) Rules
 
-(Made by the Chief Executive in Council under section 49 of the
+(Cap. 112, section 49)
 
-Inland Revenue Ordinance (Cap. 112) subject to
-
-the approval of the Legislative Council)
+(Enacting provision omitted—E.R. 2 of 2014)
 
 [12 March 2010] L.N. 28 of 2010
+
+(Format changes—E.R. 2 of 2014)

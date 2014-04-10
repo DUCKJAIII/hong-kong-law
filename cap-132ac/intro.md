@@ -1,8 +1,10 @@
-FROZEN CONFECTIONS REGULATION
+Frozen Confections Regulation
 
 (Cap. 132, section 56)
 
 [11 November 1960] G.N.A. 132 of 1960
+
+(Format changes—E.R. 2 of 2014)
 
 Editorial Note:
 

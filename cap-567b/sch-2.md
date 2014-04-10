@@ -2,7 +2,7 @@
 
 [s. 2(2)]
 
-REHABILITATION CENTRE UNDER SECTION 3(b) OF THE ORDINANCE
+Rehabilitation Centre Under Section 3(b) of the Ordinance
 
 - 1. Lai Hang Rehabilitation Centre (part of the building situated at 3 Lung Yan Road, Tai Wo Ping, Kowloon that is until 10 July 2002 known as the 4th Floor of Phoenix House)
 

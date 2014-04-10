@@ -1,7 +1,7 @@
 Places of Public Entertainment (Licences) (Fees) Regulation
 
-(Made by the Secretary for Home Affairs under section 7 of the Places
+(Cap. 172, section 7)
 
-of Public Entertainment Ordinance (Cap. 172))
+(Enacting provision omitted—E.R. 2 of 2014)
 
 [19 July 2013]

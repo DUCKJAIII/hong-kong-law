@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-OFFICES REFERRED TO IN SECTION 2
+Offices Referred to in Section 2
 
 - 1. An office in the Hong Kong Police Force. (Amended L.N. 362 of 1997)
 

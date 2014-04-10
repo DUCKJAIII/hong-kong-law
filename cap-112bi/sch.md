@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-PARTICULARS TO BE CONTAINED IN DISCLOSURE REQUEST
+Particulars to be Contained in Disclosure Request
 
-- 1. The identity of the person or authority that makes the disclosure request (“competent authority”).
+- 1. The identity of the person or authority that makes the disclosure request (competent authority).
 
 - 2. The purpose of the disclosure request and the tax type concerned.
 

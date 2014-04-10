@@ -1,16 +1,16 @@
-# SCHEDULE
+# Schedule
 
 [s. 6] (Amended 28 of 2012 ss. 912 & 920)
 
-MEMORANDUM OF ASSOCIATION
+Memorandum of Association
 
-OF
+of
 
-THE HONG KONG AND CHINA GAS COMPANY LIMITED
+The Hong Kong and China Gas Company Limited
 
 (香港中華煤氣有限公司)
 
-- 1. The name of the Company is “The Hong Kong and China Gas Company Limited (香港中華煤氣有限公司) “.
+- 1. The name of the Company is “The Hong Kong and China Gas Company Limited (香港中華煤氣有限公司)”.
 
 - 2. The registered office of the Company will be situate in Hong Kong.
 
@@ -42,7 +42,7 @@ THE HONG KONG AND CHINA GAS COMPANY LIMITED
 
   - (M) To enter into any arrangements with any government or authority or person and to obtain from any such government or authority or person any legislation, orders, rights, privileges, franchises and concessions and to carry out, exercise and comply with the same.
 
-  - (N) To borrow and raise money and accept money on deposit (but not carry on the business of banking as defined under the Banking Ordinance, Cap. 155)) and to secure or discharge any debt or obligation in any manner and in particular (without prejudice to the generality of the foregoing) by mortgages of or charges upon all or any part of the undertaking, property and assets (present and future) and uncalled capital of the Company or by the creation and issue of securities.
+  - (N) To borrow and raise money and accept money on deposit (but not carry on the business of banking as defined under the Banking Ordinance (Cap. 155)) and to secure or discharge any debt or obligation in any manner and in particular (without prejudice to the generality of the foregoing) by mortgages of or charges upon all or any part of the undertaking, property and assets (present and future) and uncalled capital of the Company or by the creation and issue of securities.
 
   - (O) To enter into any guarantee, contract of indemnity or suretyship (other than fire, life and marine insurance) and in particular (without prejudice to the generality of the foregoing) to guarantee, support or secure, with or without consideration, whether by personal obligation or mortgaging or charging all or any part of the undertaking, property and assets (present and future) and uncalled capital of the Company or by both such methods or in any other manner, the performance of any obligations or commitments of, and the repayment or payment of the principal amounts of and any premiums, interest, dividends and other moneys payable on or in respect of any securities or liabilities of, any person, including (without prejudice to the generality of the foregoing) any company which is for the time being a subsidiary or a holding company of the Company or another subsidiary of a holding company of the Company or otherwise associated with the Company.
 
@@ -74,7 +74,7 @@ THE HONG KONG AND CHINA GAS COMPANY LIMITED
 
   - To do all such other things as in the opinion of the Company are or may be incidental or conducive to the attainment of the above objects or any of them.
 
-    - And it is hereby declared that “company” (公司) in this clause, except where used in reference to the Company, shall include any partnership or other body of persons, whether incorporated or not incorporated, and whether formed, incorporated, domiciled or resident in Hong Kong or elsewhere, “person” (人、人士) shall include any company as well as any other legal or natural person, “securities” (證券) shall include any fully, partly or nil paid share, stock, unit, debenture, debenture or loan stock, deposit receipt, bill, note, warrant, coupon, right to subscribe or convert, or similar right or obligation, “and” (和、及、以及、並) and “or” (或) shall mean “and/or” (和、及、以及、並/或) where the context so permits, “other” (其他) and “otherwise” (其他方式、其他方面、其他身分、其他人) shall not be construed ejusdem generis where a wider construction is possible, and the objects specified in the different paragraphs of this clause shall not, except where the context expressly so requires, be in any way limited or restricted by reference to or inference from the terms of any other paragraph or the name of the Company, but may be carried out in as full and ample a manner and shall be construed in as wide a sense as if each of the said paragraphs defined the objects of a separate, distinct and independent company.
+- And it is hereby declared that “company” (公司) in this clause, except where used in reference to the Company, shall include any partnership or other body of persons, whether incorporated or not incorporated, and whether formed, incorporated, domiciled or resident in Hong Kong or elsewhere, “person” (人、人士) shall include any company as well as any other legal or natural person, “securities” (證券) shall include any fully, partly or nil paid share, stock, unit, debenture, debenture or loan stock, deposit receipt, bill, note, warrant, coupon, right to subscribe or convert, or similar right or obligation, “and” (和、及、以及、並) and “or” (或) shall mean “and/or” (和、及、以及、並／或) where the context so permits, “other” (其他) and “otherwise” (其他方式、其他方面、其他身分、其他人) shall not be construed ejusdem generis where a wider construction is possible, and the objects specified in the different paragraphs of this clause shall not, except where the context expressly so requires, be in any way limited or restricted by reference to or inference from the terms of any other paragraph or the name of the Company, but may be carried out in as full and ample a manner and shall be construed in as wide a sense as if each of the said paragraphs defined the objects of a separate, distinct and independent company.
 
 - 4. The liability of the Members of the Company is limited.
 
