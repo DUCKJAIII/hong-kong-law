@@ -2,9 +2,7 @@
 
 [s. 1] (L.N. 118 of 2013)
 
-Scale of Amounts of Contributions to be made in
-
-respect of Casual Employees
+Scale of Amounts of Contributions to be made in respect of Casual Employees
 
 (L.N. 118 of 2013)
 
@@ -24,14 +22,22 @@ $550 or more but less than $650 | $30 | $30
 
 $650 or more but less than $750 | $35 | $35
 
-$750 or more | $40 | $40
+$750 or more but less than $850 | $40 | $40
 
-(L.N. 118 of 2013) (Format changes—E.R. 1 of 2012)
+$850 or more but less than $950 | $45 | $45
+
+$950 or more | $50 | $50
+
+(29 of 2002 s. 14; L.N. 118 of 2011; L.N. 171 of 2011; L.N. 118 of 2013; L.N. 119 of 2013)
 
 Editorial Note:
 
-- * 1. This Schedule was amended by the Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) Order 2011 (L.N. 118 of 2011) . The application provision contained in section 4 of that Amendment Order reads as follows — “4. Application of Schedule as amended The Schedule to the Mandatory Provident Fund Schemes (Contributions for Casual Employees) Order (Cap. 485 sub. leg. E) as amended by section 3 applies in relation to a contribution period that begins on or after the commencement date# of that section.”. # Commencement date: 1 November 2011.
+The Schedule was amended by—
 
-- 2. This Schedule was amended by the Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) (No. 2) Order 2011 (L.N. 171 of 2011) . The application provision contained in section 4 of that Amendment Order reads as follows — “4. Application of Schedule as amended The Schedule to the Mandatory Provident Fund Schemes (Contributions for Casual Employees) Order (Cap. 485 sub. leg. E) as amended by section 3 applies in relation to a contribution period that begins on or after the commencement date+ of that section.”. + Commencement date: 1 June 2012.
+- (a) Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) Order 2011 (L.N. 118 of 2011) (Commencement date: 1 November 2011)—see section 4 of the Amendment Order for the application provision.
 
-- 3. This Schedule was amended by the Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) Order 2013 (L.N. 118 of 2013) . The application provision contained in section 7 of that Amendment Order reads as follows — “7. Application of Mandatory Provident Fund Schemes (Contributions for Casual Employees) Order as amended The Mandatory Provident Fund Schemes (Contributions for Casual Employees) Order (Cap. 485 sub. leg. E) as amended by this Order applies in relation to a contribution period that begins on or after the commencement date@ of this Order.”. @ Commencement date: 1 November 2013.
+- (b) Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) (No. 2) Order 2011 (L.N. 171 of 2011) (Commencement date: 1 June 2012)—see section 4 of the Amendment Order for the application provision.
+
+- (c) Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) Order 2013 (L.N. 118 of 2013) (Commencement date: 1 November 2013)—see section 7 of the Amendment Order for the application provision
+
+- (d) Mandatory Provident Fund Schemes (Contributions for Casual Employees) (Amendment) (No. 2) Order 2013 (L.N. 119 of 2013) (Commencement date: 1 June 2014)—see section 4 of the Amendment Order for the application provision.
