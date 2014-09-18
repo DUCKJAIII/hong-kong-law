@@ -1,7 +1,7 @@
 Telecommunications (Method for Determining Spectrum Utilization Fee) (Administratively Assigned Spectrum in the 1.9–2.2 GHz Band) Regulation
 
-(Made by the Secretary for Commerce and Economic Development
+(Cap. 106, section 32I)
 
-under section 32I of the Telecommunications Ordinance (Cap. 106))
+(Enacting provision omitted—E.R. 3 of 2014)
 
 [11 July 2014]
