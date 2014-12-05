@@ -1,5 +1,3 @@
-REGISTRATION OF PERSONS (INVALIDATION OF IDENTITY CARDS) (CONSOLIDATION) ORDER
+Registration of Persons (Invalidation of Identity Cards) (Consolidation) Order
 
-(Cap. 177, section 7C)
-
-[21 October 1983]
+(Repealed 18 of 2014 s. 161)
