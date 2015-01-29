@@ -1,5 +1,3 @@
-MAXIMUM SCALE OF ELECTION EXPENSES (LEGISLATIVE COUNCIL) ORDER 1995
+Maximun Scale of Election Expenses (Legislative Council) Order 1995
 
-(Cap. 288 section 13(1))
-
-(26 May 1995)
+(Omitted as spent—E.R. 1 of 2015)
