@@ -1,5 +1,3 @@
-POISONS LIST REGULATIONS
+Poisons List Regulations
 
-(Cap. 138, section 29)
-
-[1 July 1978] L.N. 146 of 1978
+(Repealed 2 of 2015 s. 72)
