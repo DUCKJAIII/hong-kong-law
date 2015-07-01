@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (PREVENTION OF POLLUTION BY GARBAGE) REGULATION
+Merchant Shipping (Prevention of Pollution by Garbage) Regulation
 
-(Cap. 413, section 3)
-
-[22 December 1995]
+(Repealed L.N. 75 of 2015)
