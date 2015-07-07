@@ -1,7 +1,7 @@
 Competition (Turnover) Regulation
 
-(Made by the Secretary for Commerce and Economic Development
+(Cap. 619, section 163)
 
-under section 163 of the Competition Ordinance (Cap. 619))
+(Enacting provision omitted—E.R. 2 of 2015)
 
 [17 April 2015]

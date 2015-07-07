@@ -1,7 +1,7 @@
 Competition (Disapplication of Provisions) Regulation
 
-(Made by the Chief Executive in Council under section 5(1)(b) of the
+(Cap. 619, section 5(1)(b))
 
-Competition Ordinance (Cap. 619))
+(Enacting provision omitted—E.R. 2 of 2015)
 
 [17 April 2015] L.N. 39 of 2015
