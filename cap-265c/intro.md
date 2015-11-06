@@ -1,5 +1,3 @@
-GRANT OF RIGHT TO RUN AND OPERATE TRAMWAY NOTICE
+Grant of Right to Run and Operate Tramway Notice
 
-(Cap. 265 section 2A(2))
-
-[2 September 1988]
+(Repealed 16 of 2015 s. 27 )
