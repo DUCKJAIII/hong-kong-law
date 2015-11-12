@@ -4,7 +4,9 @@
 
 - Part 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the United Arab Emirates for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-- Article 1 Persons Covered This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
+- Article 1 Persons Covered
+
+- This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
 - Article 2 Taxes Covered
 
@@ -328,7 +330,9 @@
 
   - 3. Notwithstanding the preceding provisions of this Article, remuneration derived in respect of an employment exercised aboard a ship or aircraft operated in international traffic by an enterprise of a Contracting Party shall be taxable only in that Party.
 
-- Article 15 Directors’ Fees Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
+- Article 15 Directors’ Fees
+
+- Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
 
 - Article 16 Artistes and Sportsmen
 
@@ -368,7 +372,9 @@
 
   - 3. The provisions of Articles 14, 15, 16, and 17 shall apply to salaries, wages, pensions (including a lump sum payment), and other similar remuneration in respect of services rendered in connection with a business carried on by the Government of a Contracting Party or local governments thereof.
 
-- Article 19 Students Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
+- Article 19 Students
+
+- Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
 
 - Article 20 Other Income
 
@@ -422,7 +428,9 @@
 
   - 5. In no case shall the provisions of paragraph 3 be construed to permit a Contracting Party to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
 
-- Article 25 Members of Government Missions Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+- Article 25 Members of Government Missions
+
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
 
 - Article 26 Miscellaneous Rules
 
@@ -448,15 +456,19 @@
 
       - (ii) with regard to other taxes, in respect of taxable periods beginning on or after the first day of January of the calendar year next following that in which this Agreement enters into force.
 
-- Article 28 Termination This Agreement shall remain in force indefinitely, but either of the Contracting Parties may give the other Contracting Party written notice of termination on or before 30 June in any calendar year beginning after the expiration of a period of five years from the date of its entry into force. In such event, this Agreement shall cease to have effect:
+- Article 28 Termination
 
-  - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
+- This Agreement shall remain in force indefinitely, but either of the Contracting Parties may give the other Contracting Party written notice of termination on or before 30 June in any calendar year beginning after the expiration of a period of five years from the date of its entry into force. In such event, this Agreement shall cease to have effect:
 
-  - (b) in the United Arab Emirates,
+    - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
 
-    - (i) with regard to taxes withheld at source, for amounts paid or credited on or after the first day of January of the calendar year next following that in which the notice is given; and
+    - (b) in the United Arab Emirates,
 
-    - (ii) with regard to other taxes, in respect of taxable periods beginning on or after the first day of January of the calendar year next following that in which the notice is given. (Chinese Translation) 第一條 所涵蓋的人
+      - (i) with regard to taxes withheld at source, for amounts paid or credited on or after the first day of January of the calendar year next following that in which the notice is given; and
+
+      - (ii) with regard to other taxes, in respect of taxable periods beginning on or after the first day of January of the calendar year next following that in which the notice is given.
+
+- (Chinese Translation) 第一條 所涵蓋的人
 
 - 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
 
@@ -470,15 +482,25 @@
 
     - (a) 就香港特別行政區而言，
 
-      - (i) 利得稅； (ii)薪俸稅；及 (iii)物業稅； 不論是否按個人入息課稅徵收；
+      - (i) 利得稅；
+
+      - (ii) 薪俸稅；及
+
+      - (iii) 物業稅；
+
+    - 不論是否按個人入息課稅徵收；
 
     - (b) 就阿拉伯聯合酋長國而言，
 
-      - (i) 所得稅；及 (ii)公司稅。
+      - (i) 所得稅；及
+
+      - (ii) 公司稅。
 
   - 4. 本協定亦適用於在本協定的簽訂日期後，在現有稅項以外課徵或為取代現有稅項而課徵的任何與現有稅項相同或實質上類似的稅項，以及適用於締約方日後課徵而又屬本條第1款及第2款所指的任何其他稅項。締約雙方的主管當局須將其稅務法律的任何重大改變，通知對方的主管當局。
 
-  - 5. 現有稅項連同在本協定簽訂後可課徵的稅項，以下稱為“香港特別行政區稅項”或“阿聯酋稅項”，按文意所需而定。 第三條 一般定義
+  - 5. 現有稅項連同在本協定簽訂後可課徵的稅項，以下稱為“香港特別行政區稅項”或“阿聯酋稅項”，按文意所需而定。
+
+- 第三條 一般定義
 
   - 1. 就本協定而言，除文意另有所指外：
 
@@ -518,7 +540,9 @@
 
   - 2. 在本協定中，“香港特別行政區稅項”及“阿聯酋稅項”兩詞不包括根據任何締約方的有關法律所課徵的任何罰款或利息(就香港特別行政區而言，包括因拖欠香港特別行政區稅項而加收並連同欠款一併追討的款項，以及《稅務條例》第82A條所指的“補加稅”)。有關法律，是指關乎本協定(屬憑藉第二條而適用)的稅項的法律。
 
-  - 3. 在締約方於任何時候施行本協定時，凡有任何詞語在本協定中並無界定，則除文意另有所指外，該詞語須具有它當其時根據該方就本協定適用的稅項而施行的法律所具有的涵義，而在根據該方適用的稅務法律給予該詞語的涵義與根據該方的其他法律給予該詞語的涵義兩者中，以前者為準。 第四條 居民
+  - 3. 在締約方於任何時候施行本協定時，凡有任何詞語在本協定中並無界定，則除文意另有所指外，該詞語須具有它當其時根據該方就本協定適用的稅項而施行的法律所具有的涵義，而在根據該方適用的稅務法律給予該詞語的涵義與根據該方的其他法律給予該詞語的涵義兩者中，以前者為準。
+
+- 第四條 居民
 
   - 1. 就本協定而言，“締約方的居民”一詞：
 
@@ -548,7 +572,7 @@
 
     - (a)
 
-      - 如該人在其中一方有可供其使用的永久性住所，則該人須當作只是該方的居民；如該人在雙方均有可供其使用的永久性住所，則該人須當作只是與其個人及經濟關係較為密切的一方(重要利益中心)的居民；
+      - 如該人在其中一方有可供其使用的永久性住所，則該人須當作只是該方的居民；如該人在雙方均有可供其使用的永久性住所，則該人須當作只是與其個人及經濟關係較為密切的一方(“重要利益中心”)的居民；
 
     - (b) 如無法斷定該人在哪一方有重要利益中心，或該人在任何一方均沒有可供其使用的永久性住所，則該人須當作只是其慣常居所所在的一方的居民；
 
@@ -556,7 +580,9 @@
 
     - (d) 如無法根據(a)項至(c)項的規定斷定該人的身分，則締約雙方的主管當局須共同協商解決該問題。
 
-  - 3. 如並非個人的人因第1款的規定而同時屬締約雙方的居民，則該人須當作只是其實際管理工作地點所處的一方的居民。 第五條 常設機構
+  - 3. 如並非個人的人因第1款的規定而同時屬締約雙方的居民，則該人須當作只是其實際管理工作地點所處的一方的居民。
+
+- 第五條 常設機構
 
   - 1. 就本協定而言，“常設機構”一詞在企業透過某固定營業場所經營全部或部分業務的情況下，指該固定營業場所。
 
@@ -602,9 +628,11 @@
 
     - (b) 該人並沒有上述權限，但慣常在首述一方維持貨物或商品的存貨，並經常代表該企業，利用該等存貨交付貨物或商品。
 
-  - 6. 凡某企業透過經紀、一般佣金代理人或任何其他具獨立地位的代理人在締約一方經營業務，則只要該等人士是在其業務的通常運作中行事的，該企業不得僅因它如此經營業務而被 當作在該方設有常設機構。然而，如該代理人的活動全部或幾乎全部屬代表該企業而進行，而該企業與該代理人之間在商業及財務關係上訂立或施加的條件，是有別於互相獨立的企業之間所訂立的條件的，則該代理人不會被視為本款所指的具獨立地位的代理人。
+  - 6. 凡某企業透過經紀、一般佣金代理人或任何其他具獨立地位的代理人在締約一方經營業務，則只要該等人士是在其業務的通常運作中行事的，該企業不得僅因它如此經營業務而被當作在該方設有常設機構。然而，如該代理人的活動全部或幾乎全部屬代表該企業而進行，而該企業與該代理人之間在商業及財務關係上訂立或施加的條件，是有別於互相獨立的企業之間所訂立的條件的，則該代理人不會被視為本款所指的具獨立地位的代理人。
 
-  - 7. 即使屬締約一方的居民的某公司，控制屬另一締約方的居民的其他公司或在該另一締約方(不論是透過常設機構或以其他方式)經營業務的其他公司，或受上述其他公司所控制，此項事實本身並不會令上述其中一間公司成為另一間公司的常設機構。 第六條 來自不動產的收入
+  - 7. 即使屬締約一方的居民的某公司，控制屬另一締約方的居民的其他公司或在該另一締約方(不論是透過常設機構或以其他方式)經營業務的其他公司，或受上述其他公司所控制，此項事實本身並不會令上述其中一間公司成為另一間公司的常設機構。
+
+- 第六條 來自不動產的收入
 
   - 1. 締約一方的居民自位於另一締約方的不動產取得的收入(包括自農業或林業取得的收入)，可在該另一方徵稅。
 
@@ -614,7 +642,9 @@
 
   - 4. 第1款的規定適用於自直接使用、出租或以任何其他形式使用不動產而取得的收入。
 
-  - 5. 第1款及第4款的規定亦適用於來自企業的不動產的收入。 第七條 營業利潤
+  - 5. 第1款及第4款的規定亦適用於來自企業的不動產的收入。
+
+- 第七條 營業利潤
 
   - 1. 締約一方的企業的利潤僅在該方徵稅，但如該企業透過位於另一締約方的常設機構在該另一方經營業務則除外。如該企業如前述般經營業務，其利潤可在該另一方徵稅，但以該等利潤中可歸因於該常設機構的部分為限。
 
@@ -628,7 +658,9 @@
 
   - 6. 就上述各款而言，除非有良好而充分的理由需要改變方法，否則每年須採用相同的方法斷定須歸因於有關常設機構的利潤。
 
-  - 7. 如利潤包括在本協定其他各條另有規定的收入項目，該等條文的規定不受本條的規定影響。 第八條 航運和空運
+  - 7. 如利潤包括在本協定其他各條另有規定的收入項目，該等條文的規定不受本條的規定影響。
+
+- 第八條 航運和空運
 
   - 1. 締約一方的企業自營運船舶或航空器從事國際運輸所得的利潤，僅在該方徵稅。
 
@@ -644,7 +676,9 @@
 
     - (b) 與營運船舶或航空器從事國際運輸有直接關連並存放於金融機構的存款、債券、股份、證券及其他債權證的資金所孳生的利息和收入；
 
-    - (c) 來自有關企業出租集裝箱的利潤，但該等出租須屬附帶於營運船舶或航空器從事國際運輸的。 第九條 相聯企業
+    - (c) 來自有關企業出租集裝箱的利潤，但該等出租須屬附帶於營運船舶或航空器從事國際運輸的。
+
+- 第九條 相聯企業
 
   - 1. 凡：
 
@@ -654,7 +688,9 @@
 
   - 而在上述任何一種情況下，該兩間企業之間在商業或財務關係上訂立或施加的條件，是有別於互相獨立的企業之間所訂立的條件的，則若非因該等條件便本應會產生而歸於其中一間企業、但因該等條件而未有產生而歸於該企業的利潤，可計算在該企業的利潤之內，並據此徵稅。
 
-  - 2. 凡締約一方將某些利潤計算在該方的某企業的利潤之內，並據此徵稅，而另一締約方的某企業已在該另一方就該等被計算在內的利潤課稅，如假設上述兩間企業之間訂立的條件正如互相獨立的企業之間所訂立的條件一樣，該等被計算在內的利潤是會產生而歸於首述一方的該企業的，則該另一方須適當地調整其對該等利潤徵收的稅額。在釐定上述調整時，須充分顧及本協定的其他規定，而為此目的，締約雙方的主管當局在有必要的情況下須與對方磋商。 第十條 股息
+  - 2. 凡締約一方將某些利潤計算在該方的某企業的利潤之內，並據此徵稅，而另一締約方的某企業已在該另一方就該等被計算在內的利潤課稅，如假設上述兩間企業之間訂立的條件正如互相獨立的企業之間所訂立的條件一樣，該等被計算在內的利潤是會產生而歸於首述一方的該企業的，則該另一方須適當地調整其對該等利潤徵收的稅額。在釐定上述調整時，須充分顧及本協定的其他規定，而為此目的，締約雙方的主管當局在有必要的情況下須與對方磋商。
+
+- 第十條 股息
 
   - 1. 由屬締約一方的居民的公司支付予另一締約方的居民的股息，可在該另一方徵稅。
 
@@ -670,7 +706,9 @@
 
   - 4. 凡就某股份支付的股息的實益擁有人是締約一方的居民，而支付該股息的公司則是另一締約方的居民，如該擁有人在該另一締約方內透過位於該另一方的常設機構經營業務，且持有該股份是與該常設機構有實際關連的，則第1款及第2款的規定並不適用。在此情況下，第七條的規定適用。
 
-  - 5. 如某公司是締約一方的居民，並自另一締約方取得利潤或收入，則該另一方不得對該公司就某股份支付的股息徵稅(但在有關股息是支付予該另一方的居民的範圍內，或在持有該股份是與位於該另一方的常設機構有實際關連的範圍內，則屬例外)，而即使支付的股息或未分派利潤的全部或部分，是在該另一方產生的利潤或收入，該另一方亦不得對該公司的未分派利潤徵收未分派利潤的稅項。 第十一條 利息
+  - 5. 如某公司是締約一方的居民，並自另一締約方取得利潤或收入，則該另一方不得對該公司就某股份支付的股息徵稅(但在有關股息是支付予該另一方的居民的範圍內，或在持有該股份是與位於該另一方的常設機構有實際關連的範圍內，則屬例外)，而即使支付的股息或未分派利潤的全部或部分，是在該另一方產生的利潤或收入，該另一方亦不得對該公司的未分派利潤徵收未分派利潤的稅項。
+
+- 第十一條 利息
 
   - 1. 產生於締約一方而支付予另一締約方的居民的利息，可在該另一方徵稅。
 
@@ -706,11 +744,13 @@
 
   - 4. “利息”一詞用於本條中時，指來自任何類別的債權的收入，不論該債權是否以按揭作抵押，亦不論該債權是否附有分享債務人的利潤的權利，並尤其指來自政府證券和來自債券或債權證的收入，包括該等證券、債券或債權證所附帶的溢價及獎賞。就本條而言，逾期付款的罰款不被視作利息。
 
-  - 5. 凡就某項債權支付的利息的實益擁有人是締約一方的居民， 並在該利息產生所在的另一締約方內，透過位於該另一方的常設機構經營業務，而該債權是與該常設機構有實際關連的，則第1款、第2款及第3款的規定並不適用。在此情況下，第七條的規定適用。
+  - 5. 凡就某項債權支付的利息的實益擁有人是締約一方的居民，並在該利息產生所在的另一締約方內，透過位於該另一方的常設機構經營業務，而該債權是與該常設機構有實際關連的，則第1款、第2款及第3款的規定並不適用。在此情況下，第七條的規定適用。
 
   - 6. 凡就某項債務支付利息的人是締約一方的居民，則該等利息須當作是在該方產生。然而，如支付利息的人在締約一方設有常設機構(不論該人是否締約一方的居民)，而該債務是在與該常設機構有關連的情況下招致的，且該等利息是由該常設機構負擔的，則該等利息須當作是在該常設機構所在的一方產生。
 
-  - 7. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致就有關債權所支付的利息的款額，不論因何理由，屬超出支付人與實益擁有人在沒有上述關係時會議定的款額，則本條的規定只適用於該議定的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。 第十二條 特許權使用費
+  - 7. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致就有關債權所支付的利息的款額，不論因何理由，屬超出支付人與實益擁有人在沒有上述關係時會議定的款額，則本條的規定只適用於該議定的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。
+
+- 第十二條 特許權使用費
 
   - 1. 產生於締約一方而支付予另一締約方的居民的特許權使用費，可在該另一方徵稅。
 
@@ -722,7 +762,9 @@
 
   - 5. 凡支付特許權使用費的人是締約一方的居民，則該等特許權使用費須當作是在該方產生。然而，如支付特許權使用費的人在締約一方設有常設機構(不論該人是否締約一方的居民)，而支付該等特許權使用費的法律責任，是在與該常設機構有關連的情況下招致的，且該等特許權使用費是由該常設機構負擔的，則該等特許權使用費須當作是在該常設機構所在的一方產生。
 
-  - 6. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致所支付的特許權使用費的款額，不論因何理由，屬超出支付人與實益擁有人在沒有上述關係時會議定的款額，則本條的規定只適用於該議定的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。 第十三條 資本收益
+  - 6. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致所支付的特許權使用費的款額，不論因何理由，屬超出支付人與實益擁有人在沒有上述關係時會議定的款額，則本條的規定只適用於該議定的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。
+
+- 第十三條 資本收益
 
   - 1. 締約一方的居民自轉讓位於另一締約方並屬第六條所述的不動產所得的收益，可在該另一方徵稅。
 
@@ -738,7 +780,9 @@
 
     - (c) 符合以下說明的公司的股份：該公司超過百分之五十的資產值，是來自其經營業務所在的不動產。
 
-  - 5. 凡有關轉讓人是締約一方的居民，自轉讓第1款、第2款、第3款及第4款所述的財產以外的任何財產所得的收益，只可在該方徵稅。 第十四條 來自受僱工作的入息
+  - 5. 凡有關轉讓人是締約一方的居民，自轉讓第1款、第2款、第3款及第4款所述的財產以外的任何財產所得的收益，只可在該方徵稅。
+
+- 第十四條 來自受僱工作的入息
 
   - 1. 除第十五條、第十七條及第十八條另有規定外，締約一方的居民自受僱工作取得的薪金、工資及其他類似報酬，只可在該方徵稅，但如受僱工作是在另一締約方進行則除外。如受僱工作是在另一締約方進行，則自該受僱工作取得的報酬可在該另一方徵稅。
 
@@ -750,11 +794,19 @@
 
     - (c) 該報酬並非由該僱主在該另一方所設的常設機構所負擔。
 
-  - 3. 儘管有本條上述規定，自於締約一方的企業所營運從事國際運輸的船舶或航空器上進行受僱工作而取得的報酬，只可在該方徵稅。 第十五條 董事酬金 締約一方的居民以其作為屬另一締約方的居民的公司的董事會的成員身分所取得的董事酬金及其他同類付款，可在該另一方徵稅。 第十六條 藝人及運動員
+  - 3. 儘管有本條上述規定，自於締約一方的企業所營運從事國際運輸的船舶或航空器上進行受僱工作而取得的報酬，只可在該方徵稅。
+
+- 第十五條 董事酬金
+
+- 締約一方的居民以其作為屬另一締約方的居民的公司的董事會的成員身分所取得的董事酬金及其他同類付款，可在該另一方徵稅。
+
+- 第十六條 藝人及運動員
 
   - 1. 儘管有第七條及第十四條的規定，締約一方的居民作為演藝人員(例如戲劇、電影、電台或電視藝人，或樂師)或作為運動員在另一締約方以上述身分進行其個人活動所取得的收入，可在該另一方徵稅。
 
-  - 2. 演藝人員或運動員以其演藝人員或運動員的身分在締約一方進行個人活動所取得的收入，如並非歸於該演藝人員或運動員本人，而是歸於另一人，則儘管有第七條及第十四條的規定，該收入可在該締約方徵稅。 第十七條 退休金
+  - 2. 演藝人員或運動員以其演藝人員或運動員的身分在締約一方進行個人活動所取得的收入，如並非歸於該演藝人員或運動員本人，而是歸於另一人，則儘管有第七條及第十四條的規定，該收入可在該締約方徵稅。
+
+- 第十七條 退休金
 
   - 1. 除第十八條第2款另有規定外，因過往的受僱工作或過往的自僱工作而支付予締約一方的居民的退休金及其他類似報酬(包括整筆付款)，只可在該方徵稅。
 
@@ -766,7 +818,7 @@
 
   - 則該等退休金及報酬只可在該締約方徵稅。
 
-  - 第十八條 政府服務
+- 第十八條 政府服務
 
   - 1.
 
@@ -786,15 +838,25 @@
 
     - (b) 然而，如該提供服務的個人是另一締約方的居民，而個案情況符合本條第1款(b)項的描述，則相應的退休金(不論是整筆支付或以分期支付)只可在該另一締約方徵稅。
 
-  - 3. 第十四條、第十五條、第十六條及第十七條的規定，適用於就在與締約一方的政府或其地方政府所經營的業務有關連的情況下提供的服務而取得的薪金、工資、退休金(包括整筆付款)及其他類似報酬。 第十九條 學生 凡某學生是、或在緊接前往締約一方之前曾是另一締約方的居民，而該學生逗留在首述一方，純粹是為了接受教育，則該學生為了維持其生活或教育的目的而收取的款項，如是在該方以外的來源產生，則不得在該方徵稅。 第二十條 其他收入
+  - 3. 第十四條、第十五條、第十六條及第十七條的規定，適用於就在與締約一方的政府或其地方政府所經營的業務有關連的情況下提供的服務而取得的薪金、工資、退休金(包括整筆付款)及其他類似報酬。
+
+- 第十九條 學生
+
+- 凡某學生是、或在緊接前往締約一方之前曾是另一締約方的居民，而該學生逗留在首述一方，純粹是為了接受教育，則該學生為了維持其生活或教育的目的而收取的款項，如是在該方以外的來源產生，則不得在該方徵稅。
+
+- 第二十條 其他收入
 
   - 1. 締約一方的居民的各項收入無論在何處產生，如在本協定以上各條未有規定，均只可在該方徵稅。
 
-  - 2. 凡就某權利或財產支付的收入(來自第六條第2款所界定的不動產的收入除外)的收款人是締約一方的居民，並在另一締約方內透過位於該另一方的常設機構經營業務，且該權利或財產是與該常設機構有實際關連的，則第1款的規定不適用於該收入。在此情況下，第七條的規定適用。 第二十一條 消除雙重課稅的方法
+  - 2. 凡就某權利或財產支付的收入(來自第六條第2款所界定的不動產的收入除外)的收款人是締約一方的居民，並在另一締約方內透過位於該另一方的常設機構經營業務，且該權利或財產是與該常設機構有實際關連的，則第1款的規定不適用於該收入。在此情況下，第七條的規定適用。
+
+- 第二十一條 消除雙重課稅的方法
 
   - 1. 在不抵觸香港特別行政區的法律中關乎容許在香港特別行政區以外的司法管轄區繳付的稅項用作抵免香港特別行政區稅項的規定(該等規定不得影響本條的一般性原則)的情況下，如已根據阿拉伯聯合酋長國的法律和按照本協定，就屬香港特別行政區居民的人自阿拉伯聯合酋長國的來源取得的收入繳付阿聯酋稅項，則不論是直接繳付或以扣除的方式繳付，所繳付的阿聯酋稅項須容許用作抵免就該收入而須繳付的香港特別行政區稅項，但如此獲容許抵免的款額，不得超過按照香港特別行政區的稅務法律就該收入計算所得的香港特別行政區稅項的款額。
 
-  - 2. 就阿拉伯聯合酋長國而言，凡阿拉伯聯合酋長國居民取得的收入或利潤按照本協定的規定是可在香港特別行政區徵稅的，阿拉伯聯合酋長國須容許在就該人的收入或利潤徵收的稅項中，扣除相等於已在香港特別行政區就收入或利潤所繳付的稅款。但該項扣除不得超過在給予扣除前在阿拉伯聯合酋長國計算的稅款中、可歸因於可在香港特別行政區徵稅的收入或利潤的部分。 第二十二條 無差別待遇
+  - 2. 就阿拉伯聯合酋長國而言，凡阿拉伯聯合酋長國居民取得的收入或利潤按照本協定的規定是可在香港特別行政區徵稅的，阿拉伯聯合酋長國須容許在就該人的收入或利潤徵收的稅項中，扣除相等於已在香港特別行政區就收入或利潤所繳付的稅款。但該項扣除不得超過在給予扣除前在阿拉伯聯合酋長國計算的稅款中、可歸因於可在香港特別行政區徵稅的收入或利潤的部分。
+
+- 第二十二條 無差別待遇
 
   - 1. 任何人如擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成，或屬阿拉伯聯合酋長國的國民，則該人在另一締約方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅或規定是有別於(如該另一方是香港特別行政區)擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成的人，或有別於(如該另一方是阿拉伯聯合酋長國)阿拉伯聯合酋長國的國民，在相同情況下(尤其是在居民身分方面)須受或可受的課稅及與之有關連的規定，或較之為嚴苛。儘管有第一條的規定，本規定亦適用於非締約一方或雙方的居民的人。
 
@@ -804,7 +866,9 @@
 
   - 4. 如締約一方的企業的資本的全部或部分，是由另一締約方的一名或多於一名居民直接或間接擁有或控制，則該企業在首述一方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅或規定是有別於首述一方的其他類似企業須受或可受的課稅及與之有關連的規定，或較之為嚴苛。
 
-  - 5. 凡締約一方因關稅同盟、經濟聯盟、特別協定、自由貿易區的建立、或因其本身作為任何全部或主要與資本流動及/或課稅相關的區域或次區域安排的一方，而授予任何其他國家或其居民的待遇、優惠或特權，則本條的規定不得解釋為向該締約方施加法律義務，要求該締約方將該等待遇、優惠或特權亦授予另一締約方的居民。 第二十三條 相互協商程序
+  - 5. 凡締約一方因關稅同盟、經濟聯盟、特別協定、自由貿易區的建立、或因其本身作為任何全部或主要與資本流動及/或課稅相關的區域或次區域安排的一方，而授予任何其他國家或其居民的待遇、優惠或特權，則本條的規定不得解釋為向該締約方施加法律義務，要求該締約方將該等待遇、優惠或特權亦授予另一締約方的居民。
+
+- 第二十三條 相互協商程序
 
   - 1. 如任何人認為任何締約方或締約雙方的行動導致或將導致對該人作出不符合本協定規定的課稅，則無論該等締約方的本土法律的補救辦法如何，該人如屬締約一方的居民，可將其個案呈交該締約方的主管當局；如其個案屬第二十二條第1款的情況，則可將其個案呈交有關締約方的主管當局。有關締約方就擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成的人而言，是指香港特別行政區；就阿拉伯聯合酋長國的國民而言，則指阿拉伯聯合酋長國。該個案須於就導致不符合本協定規定課稅的行動發出首次通知之時起計的三年內呈交。
 
@@ -812,7 +876,9 @@
 
   - 3. 締約雙方的主管當局須致力共同協商，解決就本協定的解釋或適用而產生的任何困難或疑問。締約雙方的主管當局亦可共同磋商，以消除在本協定沒有對之作出規定的雙重課稅。
 
-  - 4. 締約雙方的主管當局可為達成以上各款所述的協議而直接(包括透過由雙方的主管當局或其代表組成的聯合委員會)與對方聯絡。 第二十四條 資料交換
+  - 4. 締約雙方的主管當局可為達成以上各款所述的協議而直接(包括透過由雙方的主管當局或其代表組成的聯合委員會)與對方聯絡。
+
+- 第二十四條 資料交換
 
   - 1. 締約雙方的主管當局須交換可預見攸關實施本協定的規定或施行或強制執行締約雙方關乎本協定所涵蓋的稅項的本土法律的資料，但以根據該等法律作出的課稅不違反本協定為限。該項資料交換不受第一條所限制。
 
@@ -828,7 +894,13 @@
 
   - 4. 如締約一方按照本條請求提供資料，則即使另一締約方未必為其本身的稅務目的而需要該等資料，該另一方仍須以其收集資料措施取得所請求的資料。前句所載的義務須受第3款的限制所規限，但在任何情況下，該等限制不得解釋為容許締約一方純粹因資料對其本土利益無關而拒絕提供該等資料。
 
-  - 5. 在任何情況下，第3款的規定不得解釋為容許締約一方純粹因資料是由銀行、其他金融機構、代名人或以代理人或受信人身分行事的人所持有，或純粹因資料關乎某人的擁有權權益，而拒絕提供該等資料。 第二十五條 政府使團成員 本協定並不影響政府使團(包括領館)成員根據國際法的一般規則或特別協定規定享有的財政特權。 第二十六條 雜項規則
+  - 5. 在任何情況下，第3款的規定不得解釋為容許締約一方純粹因資料是由銀行、其他金融機構、代名人或以代理人或受信人身分行事的人所持有，或純粹因資料關乎某人的擁有權權益，而拒絕提供該等資料。
+
+- 第二十五條 政府使團成員
+
+- 本協定並不影響政府使團(包括領館)成員根據國際法的一般規則或特別協定規定享有的財政特權。
+
+- 第二十六條 雜項規則
 
   - 1. 本協定並不損害每一締約方施行其關於規避繳稅(不論其稱謂是否如此) 的本土法律及措施的權利。
 
@@ -836,7 +908,9 @@
 
     - (a) 在斷定締約一方所徵收的稅項的過程中，由該締約方的法律所給予的任何排除、豁免、扣除、抵免或其他免稅額；
 
-    - (b) 由關乎締約雙方的投資的任何其他特別課稅安排所給予的任何排除、豁免、扣除、抵免或其他免稅額。 第二十七條 生效
+    - (b) 由關乎締約雙方的投資的任何其他特別課稅安排所給予的任何排除、豁免、扣除、抵免或其他免稅額。
+
+- 第二十七條 生效
 
   - 1. 締約雙方均須以書面通知另一締約方已完成其法律規定的使本協定生效的程序。本協定自較後一份通知的日期起生效。
 
@@ -848,9 +922,11 @@
 
       - (i) 就在來源預扣的稅項而言，對於本協定生效的公曆年的翌年1月1日或之後支付或存入貸方帳户的款項具有效力；及
 
-      - (ii) 就其他稅項而言，就始於本協定生效的公曆年的翌年1月1日或之後的課稅期間具有效力。 第二十八條 終止
+      - (ii) 就其他稅項而言，就始於本協定生效的公曆年的翌年1月1日或之後的課稅期間具有效力。
 
-  - 本協定長期有效，但任何締約方均可在本協定生效日期起滿五年之後開始的任何公曆年的6月30日或之前向另一締約方發出書面終止通知。在此情況下，本協定：
+- 第二十八條 終止
+
+- 本協定長期有效，但任何締約方均可在本協定生效日期起滿五年之後開始的任何公曆年的6月30日或之前向另一締約方發出書面終止通知。在此情況下，本協定：
 
     - (a) 在香港特別行政區， 就香港特別行政區稅項而言，不再就始於有關通知發出的公曆年的翌年4月1日或之後的任何課稅年度具有效力；
 
@@ -860,8 +936,28 @@
 
       - (ii) 就其他稅項而言，不再就始於有關通知發出的公曆年的翌年1月1日或之後的課稅期間具有效力。
 
-- Part 2 Paragraphs I to V of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the United Arab Emirates for the Avoidance of Double Taxation and the Prevention of
+  - (E.R. 3 of 2015)
 
-- Fiscal Evasion with respect to Taxes on Income
+- Part 2 Paragraphs I to V of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the United Arab Emirates for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-- I General Nothing in the Agreement shall affect the right of any local governments or local authorities of the United Arab Emirates to apply its domestic laws and regulations related to the taxation of income and profits derived from hydrocarbons and associated activities such as the ownership, management, production, exploration, extraction, exploitation, transportation, and distribution of natural resources and hydrocarbons, including oil and gas and condensates, derivates and primary by-products thereof. II Ad Article 8 With respect to Article 8, capital and assets of an enterprise of a Contracting Party relating to the operation of an aircraft in international traffic shall be exempt from tax of any kind of description on capital and assets imposed in the territory of the other Contracting Party. III Ad Article 10 It is understood that under the current law of the respective Contracting Parties there is no tax chargeable on dividends in addition to the tax chargeable on the profits or income of a company. IV Ad Article 13 For the purpose of Article 13 paragraph 5, gains shall include capital gains from the alienation of shares or comparable interests in a company or securities or debentures derived by a resident of a Contracting Party. V Ad Article 24 It is understood that Article 24 does not oblige the Contracting Parties to exchange information on a spontaneous or automatic basis. (Chinese Translation) I 一般而言 本協定並不影響阿拉伯聯合酋長國的任何地方政府或地方當局，施行該國關乎來自以下項目的收入及利潤的稅收的本土法律及規章的權利︰碳氫化合物及相關活動，例如自然資源及碳氫化合物(包括石油和天然氣及其凝結物、衍生物及主要副產品)的擁有、管理、生產、勘探、開採、開發、運輸及分配。 II 就第八條而言 就第八條而言，締約一方的企業的關乎營運航空器從事國際運輸的資本和資產，獲豁免徵收在另一締約方的地區內對資本和資產徵收的任何種類的名目的稅項。 III 就第十條而言 按締約雙方理解，根據締約雙方的現行法律，除對公司的利潤或收入可徵收的稅項外，對股息並無可徵收稅項。 IV 就第十三條而言 就第十三條第5款而言，收益須包括締約一方的居民自轉讓公司的股份或相當於股份的權益、證券或債權證所取得的資本收益。 V 就第二十四條而言 按締約雙方理解，第二十四條並不規定締約雙方自發或自動交換資料。
+  - I General Nothing in the Agreement shall affect the right of any local governments or local authorities of the United Arab Emirates to apply its domestic laws and regulations related to the taxation of income and profits derived from hydrocarbons and associated activities such as the ownership, management, production, exploration, extraction, exploitation, transportation, and distribution of natural resources and hydrocarbons, including oil and gas and condensates, derivates and primary by-products thereof.
+
+  - II Ad Article 8 With respect to Article 8, capital and assets of an enterprise of a Contracting Party relating to the operation of an aircraft in international traffic shall be exempt from tax of any kind of description on capital and assets imposed in the territory of the other Contracting Party.
+
+  - III Ad Article 10 It is understood that under the current law of the respective Contracting Parties there is no tax chargeable on dividends in addition to the tax chargeable on the profits or income of a company.
+
+  - IV Ad Article 13 For the purpose of Article 13 paragraph 5, gains shall include capital gains from the alienation of shares or comparable interests in a company or securities or debentures derived by a resident of a Contracting Party.
+
+  - V Ad Article 24 It is understood that Article 24 does not oblige the Contracting Parties to exchange information on a spontaneous or automatic basis.
+
+- (Chinese Translation)
+
+  - I 一般而言 本協定並不影響阿拉伯聯合酋長國的任何地方政府或地方當局，施行該國關乎來自以下項目的收入及利潤的稅收的本土法律及規章的權利︰碳氫化合物及相關活動，例如自然資源及碳氫化合物(包括石油和天然氣及其凝結物、衍生物及主要副產品)的擁有、管理、生產、勘探、開採、開發、運輸及分配。
+
+  - II 就第八條而言 就第八條而言，締約一方的企業的關乎營運航空器從事國際運輸的資本和資產，獲豁免徵收在另一締約方的地區內對資本和資產徵收的任何種類的名目的稅項。
+
+  - III 就第十條而言 按締約雙方理解，根據締約雙方的現行法律，除對公司的利潤或收入可徵收的稅項外，對股息並無可徵收稅項。
+
+  - IV 就第十三條而言 就第十三條第5款而言，收益須包括締約一方的居民自轉讓公司的股份或相當於股份的權益、證券或債權證所取得的資本收益。
+
+  - V 就第二十四條而言 按締約雙方理解，第二十四條並不規定締約雙方自發或自動交換資料。

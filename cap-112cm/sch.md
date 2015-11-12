@@ -2,9 +2,11 @@
 
 [s. 3]
 
-- Part 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of South Africa for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income Article 1 Persons Covered
+- Part 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of South Africa for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-  - This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
+- Article 1 Persons Covered
+
+- This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
 - Article 2 Taxes Covered
 
@@ -306,7 +308,7 @@
 
 - Article 15 Directors’ Fees
 
-  - Directors’ fees and other similar payments derived by a resident of a Contracting Party in that person’s capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
+- Directors’ fees and other similar payments derived by a resident of a Contracting Party in that person’s capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
 
 - Article 16 Entertainers and Sportspersons
 
@@ -316,7 +318,7 @@
 
 - Article 17 Pensions
 
-  - Subject to the provisions of paragraph 2 of Article 18, pensions and other similar remuneration (including a lump sum payment) arising in a Contracting Party and paid to a resident of the other Contracting Party in consideration of past employment and social security pensions shall be taxable only in the first-mentioned Party.
+- Subject to the provisions of paragraph 2 of Article 18, pensions and other similar remuneration (including a lump sum payment) arising in a Contracting Party and paid to a resident of the other Contracting Party in consideration of past employment and social security pensions shall be taxable only in the first-mentioned Party.
 
 - Article 18 Government Service
 
@@ -340,7 +342,7 @@
 
 - Article 19 Students
 
-  - A student who is present in a Contracting Party solely for the purpose of the student’s education and who is, or immediately before being so present was, a resident of the other Contracting Party, shall be exempt from tax in the first-mentioned Party on payments received from outside that first-mentioned Party for the purposes of the student’s maintenance or education.
+- A student who is present in a Contracting Party solely for the purpose of the student’s education and who is, or immediately before being so present was, a resident of the other Contracting Party, shall be exempt from tax in the first-mentioned Party on payments received from outside that first-mentioned Party for the purposes of the student’s maintenance or education.
 
 - Article 20 Other Income
 
@@ -396,11 +398,11 @@
 
 - Article 25 Members of Government Missions
 
-  - Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
 
 - Article 26 Miscellaneous Rules
 
-  - Nothing in this Agreement shall prejudice the right of each Contracting Party to apply its domestic laws and measures concerning tax avoidance, whether or not described as such.
+- Nothing in this Agreement shall prejudice the right of each Contracting Party to apply its domestic laws and measures concerning tax avoidance, whether or not described as such.
 
 - Article 27 Entry into Force
 
@@ -432,7 +434,7 @@
 
 - (Chinese Translation) 第一條 所涵蓋的人
 
-  - 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
+- 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
 
 - 第二條 所涵蓋的稅項
 
@@ -632,7 +634,7 @@
 
   - 而在上述任何一種情況下，該兩間企業之間在商業或財務關係上訂立或施加的條件，是有別於互相獨立的企業之間所訂立的條件的，則若非因該等條件便本應會產生而歸於其中一間企業、但因該等條件而未有產生而歸於該企業的利潤，可計算在該企業的利潤之內，並據此徵稅。
 
-  - 2. 凡締約一方將某些利潤計算在該方的某企業的利潤之內，並據此徵稅，而另一締約方的某企業已在該另一方就該等被計算在內的利潤課稅，如假設上述兩間企業之間訂立的條件正如互相獨立的企業之間所訂立的條件一樣，該等被計算在內的利潤是會產生而歸於首述一方的該企業的，則該另一方須適當地調整其對該等利潤徵收的稅額。在釐定上述調整時， 須充分顧及本協定的其他規定，而締約雙方的主管當局在有必要的情況下須與對方磋商。
+  - 2. 凡締約一方將某些利潤計算在該方的某企業的利潤之內，並據此徵稅，而另一締約方的某企業已在該另一方就該等被計算在內的利潤課稅，如假設上述兩間企業之間訂立的條件正如互相獨立的企業之間所訂立的條件一樣，該等被計算在內的利潤是會產生而歸於首述一方的該企業的，則該另一方須適當地調整其對該等利潤徵收的稅額。在釐定上述調整時，須充分顧及本協定的其他規定，而締約雙方的主管當局在有必要的情況下須與對方磋商。
 
 - 第十條 股息
 
@@ -736,7 +738,7 @@
 
 - 第十五條 董事酬金
 
-  - 締約一方的居民以其作為屬另一締約方的居民的公司的董事會的成員身分所取得的董事酬金及其他同類付款，可在該另一方徵稅。
+- 締約一方的居民以其作為屬另一締約方的居民的公司的董事會的成員身分所取得的董事酬金及其他同類付款，可在該另一方徵稅。
 
 - 第十六條 演藝人員及運動員
 
@@ -746,7 +748,7 @@
 
 - 第十七條 退休金
 
-  - 除第十八條第2款另有規定外，在締約一方產生的、作為過往的受僱工作的代價而支付予另一締約方的居民的退休金及其他類似報酬(包括整筆付款)，以及社會保障退休金，只可在首述一方徵稅。
+- 除第十八條第2款另有規定外，在締約一方產生的、作為過往的受僱工作的代價而支付予另一締約方的居民的退休金及其他類似報酬(包括整筆付款)，以及社會保障退休金，只可在首述一方徵稅。
 
 - 第十八條 政府服務
 
@@ -772,7 +774,7 @@
 
 - 第十九條 學生
 
-  - 如學生純粹為了接受教育而逗留在締約一方，而該學生是另一締約方的居民，或在緊接該逗留之前是另一締約方的居民，則該學生為了維持其生活或教育的目的而從首述一方以外收取的款項，須在首述一方獲豁免徵稅。
+- 如學生純粹為了接受教育而逗留在締約一方，而該學生是另一締約方的居民，或在緊接該逗留之前是另一締約方的居民，則該學生為了維持其生活或教育的目的而從首述一方以外收取的款項，須在首述一方獲豁免徵稅。
 
 - 第二十條 其他收入
 
@@ -790,7 +792,7 @@
 
 - 第二十二條 無差別待遇
 
-  - 1. 任何人如擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成，或屬南非的國民，則該人在另一締約方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅或規定是有別於(如該另一方是香港特別行政區)擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成的人，或有別於(如該另一方是南非)南非的國民， 在相同情況下(尤其是在居民身分方面)須受或可受的課稅及與之有關連的規定，或較之為嚴苛。儘管有第一條的規定，本規定亦適用於並非締約一方或雙方的居民的人。
+  - 1. 任何人如擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成，或屬南非的國民，則該人在另一締約方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅或規定是有別於(如該另一方是香港特別行政區)擁有香港特別行政區的居留權或在該處成立為法團或以其他方式組成的人，或有別於(如該另一方是南非)南非的國民，在相同情況下(尤其是在居民身分方面)須受或可受的課稅及與之有關連的規定，或較之為嚴苛。儘管有第一條的規定，本規定亦適用於並非締約一方或雙方的居民的人。
 
   - 2. 締約一方的企業設於另一締約方的常設機構在該另一方的課稅待遇，不得遜於進行相同活動的該另一方的企業的課稅待遇。凡締約一方以民事地位或家庭責任的理由，而為課稅的目的授予其本身的居民任何個人免稅額、稅務寬免及扣減，本規定不得解釋為該締約方也須將該免稅額、稅務寬免及扣減授予另一締約方的居民。
 
@@ -828,11 +830,11 @@
 
 - 第二十五條 政府使團成員
 
-  - 本協定並不影響政府使團(包括領館)成員根據國際法的一般規則或特別協定規定享有的財政特權。
+- 本協定並不影響政府使團(包括領館)成員根據國際法的一般規則或特別協定規定享有的財政特權。
 
 - 第二十六條 雜項規則
 
-  - 本協定並不損害每一締約方施行其關於規避繳稅(不論其稱謂是否如此)的本土法律及措施的權利。
+- 本協定並不損害每一締約方施行其關於規避繳稅(不論其稱謂是否如此)的本土法律及措施的權利。
 
 - 第二十七條 生效
 
@@ -861,6 +863,8 @@
       - (i) 就在來源預扣的稅項而言，本協定不再適用於在有關通知發出的公曆年完結後支付或存入貸方帳户的款項；及
 
       - (ii) 就其他稅項而言，本協定不再適用於在有關通知發出的公曆年完結後開始的課稅年度。
+
+- (E.R. 3 of 2015)
 
 - Part 2 Paragraphs 1 and 2 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of South Africa for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 

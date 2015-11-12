@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 3]
 
-FEES PAYABLE UNDER SECTION 15 OF THE ORDINANCE FOR PERMITTING THE USE AND OPERATION OF AMUSEMENT RIDE TO BE RESUMED
+Fees Payable under section 15 of the Ordinance for Permitting the Use and Operation of Amusement Ride to be Resumed
 
 For permission under section 15 of the Ordinance of an amusement ride in— | Fee $
 

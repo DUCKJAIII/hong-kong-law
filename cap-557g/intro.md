@@ -1,7 +1,7 @@
 Consular Relations (Additional Privileges and Immunities) (Japan) Order
 
-(Made by the Chief Executive in Council under section 4(1) of the
+(Cap. 557, section 4(1))
 
-Consular Relations Ordinance (Cap. 557))
+(Enacting provision omitted—E.R. 3 of 2015)
 
 [17 July 2015]
