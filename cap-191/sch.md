@@ -28,4 +28,12 @@ Name of State | Title of agreement or arrangement | Date of agreement or arrange
 
 (Added L.N. 80 of 2009)
 
+7. | Kingdom of Cambodia | Consular Convention between the People’s Republic of China and the Kingdom of Cambodia | 25.2.2010 | Article 17.6
+
+(Added L.N. 178 of 2015)
+
+8. | Republic of the Philippines | Consular Agreement between the People’s Republic of China and the Republic of the Philippines | 29.10.2009 | Article 17.6
+
+(Added L.N. 181 of 2015)
+
 (Schedule replaced 81 of 1999 s. 3)
