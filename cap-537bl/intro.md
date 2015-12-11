@@ -1,7 +1,3 @@
 United Nations Sanctions (Liberia) Regulation 2015
 
-(Cap. 537, section 3)
-
-(Enacting provision omitted—E.R. 3 of 2015)
-
-[27 March 2015]
+(Repealed L.N. 240 of 2015)
