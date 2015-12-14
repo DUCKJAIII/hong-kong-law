@@ -1,3 +1,7 @@
 Competition Tribunal Rules
 
-(These Rules have not yet come into operation. To see the contents, please refer to L.N. 109 of 2015 in the Government of the Hong Kong SAR Gazette.)
+(Cap. 619, section 158)
+
+(Enacting provision omitted—E.R. 3 of 2015)
+
+[14 December 2015] L.N. 157 of 2015
