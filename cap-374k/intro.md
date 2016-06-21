@@ -1,5 +1,3 @@
-PUBLIC LIGHT BUSES (LIMITATION ON NUMBER) NOTICE
+Public Light Buses (Limitation on Number) Notice
 
-(Cap. 374 section 23)
-
-[20 June 1986]
+(Repealed L.N. 101 of 2016)
