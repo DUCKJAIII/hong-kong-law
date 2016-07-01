@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (PREVENTION OF AIR POLLUTION) REGULATION
+Merchant Shipping (Prevention of Air Pollution) Regulation
 
-(Cap. 413, section 3(2))
-
-[1 June 2008] L.N. 94 of 2008
+(Repealed L.N. 21 of 2016)
