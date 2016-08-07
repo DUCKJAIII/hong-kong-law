@@ -1,5 +1,3 @@
-EASTERN HARBOUR CROSSING (START OF CONSTRUCTION) NOTICE
+Eastern Harbour Crossing (Start of Construction) Notice
 
-(Cap. 215 section 16(2))
-
-[1 August 1986]
+(Repealed 7 of 2016 s. 19)

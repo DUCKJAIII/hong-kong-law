@@ -1,5 +1,3 @@
-EASTERN HARBOUR CROSSING (ASSIGNMENT OF RAIL FRANCHISE) NOTICE
+Eastern Harbour Crossing (Assignment of Rail Franchise) Notice
 
-(Cap. 215 section 7(3))
-
-[1 August 1986]
+(Repealed 7 of 2016 s. 19)

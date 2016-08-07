@@ -1,5 +1,3 @@
-EASTERN HARBOUR CROSSING (DESIGNATION OF AGREEMENTS) NOTICE
+Eastern Harbour Crossing (Designation of Agreements) Notice
 
-(Cap. 215 section 2(1))
-
-[1 August 1986]
+(Repealed 7 of 2016 s. 19)

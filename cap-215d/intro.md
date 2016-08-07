@@ -1,5 +1,3 @@
-EASTERN HARBOUR CROSSING ROAD TUNNEL REGULATIONS
+Eastern Harbour Crossing Road Tunnel Regulations
 
-(Cap. 215 section 43)
-
-[5 May 1989]
+(Repealed 7 of 2016 s. 19)
