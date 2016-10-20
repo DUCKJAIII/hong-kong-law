@@ -1,3 +1,7 @@
 Securities and Futures (OTC Derivative Transactions Reporting Obligation—Fees) Rules
 
-(Made by the Chief Executive in Council under section 101M of the Securities and Futures Ordinance (Cap. 571) after consultation with the Monetary Authority)
+(Cap. 571, section 101M)
+
+(Enacting provision omitted—E.R. 1 of 2016)
+
+[1 May 2016]
