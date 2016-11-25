@@ -1,5 +1,3 @@
-UNITED NATIONS SANCTIONS (IRAN) REGULATION
+United Nations Sanctions (Iran) Regulation
 
-(Cap. 537, section 3)
-
-[28 September 2007]
+(Repealed L.N. 177 of 2016)
