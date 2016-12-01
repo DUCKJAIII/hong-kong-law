@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (AUTOMATIC PILOT AND TESTING OF STEERING GEAR) REGULATIONS
+Merchant Shipping (Safety) (Automatic Pilot and Testing of Steering Gear) Regulations
 
-(Cap. 369 section 107)
-
-[19 May 1989]
+(Repealed L.N. 124 of 2016)
