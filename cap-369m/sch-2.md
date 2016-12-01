@@ -1,5 +1,3 @@
-# Schedule 2
+# SCHEDULE 2
 
-[reg. 2]
-
-Hydrographer of the Navy
+(Repealed L.N. 125 of 2016)

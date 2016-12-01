@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (CARRIAGE OF NAUTICAL PUBLICATIONS) REGULATIONS
+Merchant Shipping (Safety) (Carriage of Nautical Publications) Regulations
 
-(Cap. 369 section 108)
-
-[19 May 1989]
+(Repealed L.N. 125 of 2016)
