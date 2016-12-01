@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (NAVIGATIONAL EQUIPMENT) REGULATIONS
+Merchant Shipping (Safety) (Navigational Equipment) Regulations
 
-(Cap. 369 section 98 and 107)
-
-[2 August 1991]
+(Repealed L.N. 126 of 2016)
