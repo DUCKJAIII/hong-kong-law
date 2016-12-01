@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SEAFARERS) (PASSENGER SHIPS OTHER THAN RO-RO PASSENGER SHIPS—TRAINING) REGULATION
+Merchant Shipping (Seafarers) (Passenger Ships Other Than Ro-Ro Passenger Ships—Training) Regulation
 
-(Cap. 478, sections 72, 73, 96 and 134)
-
-[13 July 2001]
+(Repealed L.N. 149 of 2016)
