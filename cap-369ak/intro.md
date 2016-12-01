@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (NAVIGATIONAL WARNINGS) REGULATIONS
+Merchant Shipping (Safety) (Navigational Warnings) Regulations
 
-(Cap. 369 sections 100 and 112)
-
-[2 August 1991]
+(Repealed L.N. 127 of 2016)
