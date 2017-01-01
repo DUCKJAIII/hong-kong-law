@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SEAFARERS) (SAFETY TRAINING) REGULATION
+Merchant Shipping (Seafarers) (Safety Training) Regulation
 
-(Cap. 478, sections 72, 73, 96 and 134)
-
-[20 February 1998]
+(Repealed L.N. 147 of 2016)
