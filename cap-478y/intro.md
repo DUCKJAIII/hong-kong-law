@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SEAFARERS) (CERTIFICATES OF COMPETENCY AS A.B.) RULES
+Merchant Shipping (Seafarers) (Certificates of Competency as A.B.) Rules
 
-(Cap. 478 section 74(2))
-
-[2 September 1996]
+(Repealed L.N. 146 of 2016)
