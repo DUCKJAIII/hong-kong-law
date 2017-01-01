@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SEAFARERS) (CERTIFICATES OF PROFICIENCY IN SURVIVAL CRAFT, RESCUE BOATS AND FAST RESCUE BOATS) RULES
+Merchant Shipping (Seafarers) (Certificates of Proficiency in Survival Craft, Rescue Boats and Fast Rescue Boats) Rules
 
-(Cap. 478 section 74(2))
-
-[2 September 1996] L.N. 342 of 1996
+(Repealed L.N. 148 of 2016)
