@@ -1,12 +1,12 @@
-FINANCIAL SECRETARY INCORPORATED SUSPENSE ACCOUNT
+Financial Secretary Incorporated Suspense Account
 
-(Adaptation amendments retroactively made - see 68 of 1999 s. 3)
+Resolution of the Legislative Council
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under Dependent Territories Regulation 228 on 21 July 1971.
 
-RESOLVED that this Council approves the establishment of a suspense account, to be known as “The Financial Secretary Incorporated Suspense Account”, which shall be employed to enable the Financial Secretary Incorporated to deal with the regrant or renewal of Government Leases and manage the properties comprised therein and such account shall not at any time be in debt to an amount exceeding $20,000,000.00.
+Resolved that this Council approves the establishment of a suspense account, to be known as “The Financial Secretary Incorporated Suspense Account”, which shall be employed to enable the Financial Secretary Incorporated to deal with the regrant or renewal of Government Leases and manage the properties comprised therein and such account shall not at any time be in debt to an amount exceeding $20,000,000.00.
 
 (68 of 1999 s. 3)
 

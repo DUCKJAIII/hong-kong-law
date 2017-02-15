@@ -1,10 +1,12 @@
-WATER SUPPLIES DEPARTMENT SUSPENSE ACCOUNT
+Water Supplies Department Suspense Account
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 30(1) of the Public Finance Ordinance (Cap. 2) on 30 October 1996.
 
-RESOLVED that with effect from 1 November 1996—
+Resolved that with effect from 1 November 1996—
 
 (a) this Council approves the establishment of a special suspense account to be known as the Water Supplies Department Suspense Account (“the Account”);
 

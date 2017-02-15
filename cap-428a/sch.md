@@ -1,10 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-FEES
+Fees
 
-Item | Particular | Fee $
+Item | Particular | Fee
+
+$
 
 1. | Application for registration under section 10 of the Ordinance | 4,030
 

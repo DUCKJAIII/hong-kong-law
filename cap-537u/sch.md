@@ -1,3 +1,3 @@
 # Schedule
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

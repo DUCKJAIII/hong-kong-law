@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (LIBERIA) REGULATION 2003
+United Nations Sanctions (Liberia) Regulation 2003
 
-(Ceased to have effect)
+(Omitted as expired—E.R. 1 of 2017)

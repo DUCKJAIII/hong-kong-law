@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (CÔTE D’IVOIRE) REGULATION
+United Nations Sanctions (Côte d’Ivoire) Regulation
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

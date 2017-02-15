@@ -1,10 +1,12 @@
-CIVIL SERVICE PENSION RESERVE FUND
+Civil Service Pension Reserve Fund
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 29 of the Public Finance Ordinance (Cap. 2) on 25 January 1995.
 
-RESOLVED that—
+Resolved that—
 
 (a) there shall be established a fund to be called the Civil Service Pension Reserve Fund;
 

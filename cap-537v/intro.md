@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (DEMOCRATIC REPUBLIC OF THE CONGO) REGULATION
+United Nations Sanctions (Democratic Republic of the Congo) Regulation
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

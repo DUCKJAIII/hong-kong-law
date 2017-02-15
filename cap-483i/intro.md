@@ -1,8 +1,10 @@
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 23(6) of the Airport Authority Ordinance (Cap. 483) on 16 June 2004.
 
-RESOLVED that—
+Resolved that—
 
 (a) the authorized share capital of the Airport Authority referred to in section 23(1) of the Airport Authority Ordinance (Cap. 483) be reduced by an amount of $6,000 million to $30,648 million;
 

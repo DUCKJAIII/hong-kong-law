@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (SIERRA LEONE) (PROHIBITION AGAINST IMPORTATION OF DIAMONDS) REGULATION 2002
+United Nations Sanctions (Sierra Leone) (Prohibition against Importation of Diamonds) Regulation 2002
 
-(Ceased to have effect)
+(Omitted as expired—E.R. 1 of 2017)

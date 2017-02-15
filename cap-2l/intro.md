@@ -1,12 +1,12 @@
-DISASTER RELIEF FUND
+Disaster Relief Fund
 
-(Adaptation amendments retroactively made — see 68 of 1999 s. 3)
+Resolution of the Legislative Council
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 29 of the Public Finance Ordinance (Cap. 2) on 1 December 1993.
 
-RESOLVED that, with effect from 1 December 1993, the Disaster Relief Fund is established to provide aid in relief of disasters that occur outside Hong Kong on the following terms—
+Resolved that, with effect from 1 December 1993, the Disaster Relief Fund is established to provide aid in relief of disasters that occur outside Hong Kong on the following terms—
 
 (a) the Financial Secretary is the administrator of the Fund and he may delegate his power of administration to other public officers;
 

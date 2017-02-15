@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (AFGHANISTAN) (ARMS EMBARGOES) REGULATION
+United Nations Sanctions (Afghanistan) (Arms Embargoes) Regulation
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

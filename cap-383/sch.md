@@ -1,17 +1,17 @@
-# SCHEDULE
+# Schedule
 
 [s. 14]
 
-PROVISIONS TO WHICH SECTION 14(1) AND (2) APPLIES
+Provisions to which Section 14(1) and (2) Applies
 
-Immigration Ordinance (Cap. 115)
+- Immigration Ordinance (Cap. 115)
 
-Societies Ordinance (Cap. 151)
+- Societies Ordinance (Cap. 151)
 
-Crimes Ordinance (Cap. 200)
+- Crimes Ordinance (Cap. 200)
 
-Prevention of Bribery Ordinance (Cap. 201)
+- Prevention of Bribery Ordinance (Cap. 201)
 
-Independent Commission Against Corruption Ordinance (Cap. 204)
+- Independent Commission Against Corruption Ordinance (Cap. 204)
 
-Police Force Ordinance (Cap. 232)
+- Police Force Ordinance (Cap. 232)

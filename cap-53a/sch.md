@@ -1,22 +1,24 @@
-# SCHEDULE
+# Schedule
 
-FORM I | [reg. 2(1)]
+Form I
+
+[reg. 2(1)]
 
 Application No. .
 
-ANTIQUITIES AND MONUMENTS ORDINANCE
+Antiquities and Monuments Ordinance
 
 (Chapter 53, section 13)
 
 APPLICATION TO OBTAIN A LICENCE TO EXCAVATE AND SEARCH FOR ANTIQUITIES Note:
 
-- 1. This form is to be completed in triplicate and accompanied by—
+1. | This form is to be completed in triplicate and accompanied by—
 
-  - (a) a plan in triplicate on a scale not smaller than 1:1200 showing the location, boundaries and general features of the area in respect of which the licence is sought and the particular site, if any, of the proposed excavation; and
+(a) | a plan in triplicate on a scale not smaller than 1:1200 showing the location, boundaries and general features of the area in respect of which the licence is sought and the particular site, if any, of the proposed excavation; and
 
-  - (b) such photograph or photographs each not smaller than 25 centimetres by 20 centimetres sufficient to identify and describe the area under application, to the satisfaction of the Authority.
+(b) | such photograph or photographs each not smaller than 25 centimetres by 20 centimetres sufficient to identify and describe the area under application, to the satisfaction of the Authority.
 
-- 2. The application should be forwarded to the Authority not later than 2 months before the proposed date of commencement of the excavation.
+2. | The application should be forwarded to the Authority not later than 2 months before the proposed date of commencement of the excavation.
 
 To the Authority:
 
@@ -78,6 +80,8 @@ If yes, give details
 
 10. | (1) | Proposed date of commencement of excavation
 
+.
+
 (2) | Estimated duration in 8 man-hour days: . days
 
 (3) | Method of excavation
@@ -86,17 +90,23 @@ If yes, give details
 
 (4) | Number of persons to be engaged in excavation
 
+.
+
 (5) | Names and addresses of such persons—
 
 Name | Address
 
 (Continue on separate sheet if necessary)
 
-10A. | Do you intend to have any metal detector with you on the intended excavation and search? Yes/No If yes, state
+10A. | Do you intend to have any metal detector with you on the intended excavation and search?
 
-how many and give particulars of the metal detector/s and the purpose for which it is/they are required
+Yes/No
+
+If yes, state how many and give particulars of the metal detector/s and the purpose for which it is/they are required
 
 11. | (1) | Estimates of cost and proposed financial expenditure
+
+.
 
 (2) | Source of finance
 
@@ -114,15 +124,21 @@ Yes/No
 
 If yes, give details
 
-I . certify that to the best of my knowledge and belief the information supplied by me herein is correct. In the event that I am granted a licence I acknowledge that as licensee I will be personally in charge of the excavation and search and accept full responsibility for the manner in which the excavation and search is conducted and agree that any act or omission committed or performed by any participant in the excavation and search shall be deemed to have been committed or performed by myself as licensee. Dated at . this . day of . 19 .
+I . certify that to the best of my knowledge and belief the information supplied by me herein is correct. In the event that I am granted a licence I acknowledge that as licensee I will be personally in charge of the excavation and search and accept full responsibility for the manner in which the excavation and search is conducted and agree that any act or omission committed or performed by any participant in the excavation and search shall be deemed to have been committed or performed by myself as licensee.
 
-Signature of Applicant. (L.N. 310 of 1982; L.N. 610 of 1995)
+Dated at . this . day of . 19 .
 
-FORM II | [s. 13 & reg. 4]
+Signature of Applicant.
+
+(L.N. 310 of 1982; L.N. 610 of 1995)
+
+Form II
+
+[s. 13 & reg. 4]
 
 Licence No. .
 
-ANTIQUITIES AND MONUMENTS ORDINANCE
+Antiquities and Monuments Ordinance
 
 (Chapter 53, section 13)
 
@@ -130,13 +146,13 @@ LICENCE TO EXCAVATE AND SEARCH FOR ANTIQUITIES
 
 LICENCE is this day granted to . as licensee, to excavate and search for antiquities within the area of .
 
-.
+. .
 
-.
+as described on the attached plan and edged in red.
 
-as described on the attached plan and edged in red.THIS LICENCE is subject to the following conditions set out below.
+THIS LICENCE is subject to the following conditions set out below.
 
-CONDITIONS
+Conditions
 
 Signed | . Authority
 

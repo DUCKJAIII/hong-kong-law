@@ -1,10 +1,12 @@
-INNOVATION AND TECHNOLOGY FUND
+Innovation and Technology Fund
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 29 of the Public Finance Ordinance (Cap. 2) on 30 June 1999.
 
-RESOLVED that with effect from 30 June 1999—
+Resolved that with effect from 30 June 1999—
 
 1. there shall be established a fund to be called the Innovation and Technology Fund;
 

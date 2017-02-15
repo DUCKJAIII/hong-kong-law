@@ -1,12 +1,14 @@
-CORRECTIONAL SERVICES INDUSTRIES SUSPENSE ACCOUNT
+Correctional Services Industries Suspense Account
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 30(1) of the Public Finance Ordinance on 29 January 1986.
 
-RESOLVED with effect from 1 April 1986 that—
+Resolved with effect from 1 April 1986 that—
 
-(1) this Council approves the establishment of a special suspense account to be known as the Correctional Services Industries Suspense Account (“the Account”);
+(1) this Council approves the establishment of a special suspense account to be known as the Correctional Services Industries Suspense Account (the Account);
 
 (2) the Account shall be employed for the purchase and holding of materials for, and the provision of goods and services by, the Correctional Services Industries;
 

@@ -1,14 +1,16 @@
-UNALLOCATED STORES SUSPENSE ACCOUNT
+Unallocated Stores Suspense Account
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 30(1) of the Public Finance Ordinance on 29 January 1986.
 
-RESOLVED with effect from 1 April 1986 that—
+Resolved with effect from 1 April 1986 that—
 
-(1) this Council approves the establishment of a special suspense account to be known as the Unallocated Stores Suspense Account (“the Account”);
+(1) this Council approves the establishment of a special suspense account to be known as the Unallocated Stores Suspense Account (the Account);
 
-(2) the Account shall be employed for the purchase by the Government of stores (in this resolution called “unallocated stores”) which are to be held in stock pending subsequent sale or issue to Government departments or other bodies;
+(2) the Account shall be employed for the purchase by the Government of stores (in this resolution called unallocated stores) which are to be held in stock pending subsequent sale or issue to Government departments or other bodies;
 
 (3) the Account shall be administered by the Financial Secretary who may delegate his power of administration to other public officers;
 

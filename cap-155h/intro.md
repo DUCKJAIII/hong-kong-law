@@ -1,3 +1,3 @@
-BANKING ORDINANCE (DECLARATION UNDER SECTION 2(14)(d)) (NO. 3) NOTICE 1997
+Banking Ordinance (Declaration under section 2(14)(d)) (No. 3) Notice 1997
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

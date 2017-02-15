@@ -1,5 +1,7 @@
 Merchant Shipping (Seafarers) (Navigational Watch) Regulation
 
-(Made by the Secretary for Transport and Housing under sections 72, 73 and 134 of the Merchant Shipping (Seafarers) Ordinance (Cap. 478))
+(Cap. 478, sections 72, 73 and 134)
+
+(Enacting provision omitted—E.R. 1 of 2017)
 
 [1 December 2016]

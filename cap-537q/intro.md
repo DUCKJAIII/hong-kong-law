@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (LIBERIA) REGULATION 2002
+United Nations Sanctions (Liberia) Regulation 2002
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

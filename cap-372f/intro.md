@@ -1,3 +1,3 @@
-KOWLOON-CANTON RAILWAY (RESTRICTED AREA) NOTICE 1995
+Kowloon-Canton Railway (Restricted Area) Notice 1995
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

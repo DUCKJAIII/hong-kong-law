@@ -1,3 +1,3 @@
-CLOSED AREA (HONG KONG MINISTERIAL CONFERENCE OF WORLD TRADE ORGANIZATION) ORDER
+Closed Area (Hong Kong Ministerial Conference of World Trade Organization) Order
 
-(Omitted as spent)
+(Omitted as spent—E.R. 1 of 2017)

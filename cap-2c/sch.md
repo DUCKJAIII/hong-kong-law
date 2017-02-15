@@ -1,49 +1,53 @@
-# SCHEDULE
+# Schedule
 
-PART I | [paragraph 3(b)]
+- Part I
 
-LOANS AND ADVANCES FROM DEVELOPMENT LOAN FUND CREDITED TO THE FUND
+- [paragraph 3(b)]
 
-- 1. Loans—
+- Loans and Advances from Development Loan Fund Credited to the Fund
 
-  - (a) Hong Kong Housing Society-loan for urban development and urban improvement schemes and construction of rural public housing estates.
+  - 1. Loans—
 
-  - (b) Local government officers-loans to members of co-operative building societies and underlessees of Government-built housing schemes.
+    - (a) Hong Kong Housing Society—loan for urban development and urban improvement schemes and construction of rural public housing estates.
 
-  - (c) Hong Kong Settlers Housing Corporation Limited-housing loans.
+    - (b) Local government officers—loans to members of co-operative building societies and underlessees of Government-built housing schemes.
 
-  - (d) Housing assistance for civil servants-downpayment loans and housing loans.
+    - (c) Hong Kong Settlers Housing Corporation Limited—housing loans.
 
-  - (e) Loans to schools.
+    - (d) Housing assistance for civil servants—downpayment loans and housing loans.
 
-  - (f) Fisheries loans.
+    - (e) Loans to schools.
 
-  - (g) Kadoorie Agricultural Aid Loan Fund-Livestock Waste Control Scheme.
+    - (f) Fisheries loans.
 
-  - (h) Tai Po Industrial Estate Loan.
+    - (g) Kadoorie Agricultural Aid Loan Fund—Livestock Waste Control Scheme.
 
-  - (i) Yuen Long Industrial Estate Loan.
+    - (h) Tai Po Industrial Estate Loan.
 
-  - (j) Tai Po and Yuen Long Industrial Estate Loan.
+    - (i) Yuen Long Industrial Estate Loan.
 
-  - (k) Land Development Corporation-loan for financing the establishment of the Corporation.
+    - (j) Tai Po and Yuen Long Industrial Estate Loan.
 
-  - (l) Hong Kong Productivity Council-loan for construction of a special purpose building.
+    - (k) Land Development Corporation—loan for financing the establishment of the Corporation.
 
-  - (m) Hong Kong Cricket Club-Club house and facilities.
+    - (l) Hong Kong Productivity Council—loan for construction of a special purpose building.
 
-  - (n) Regional Council-loan for construction of Regional Council Chambers.
+    - (m) Hong Kong Cricket Club—Club house and facilities.
 
-  - (o) Regional Council-loan for construction of Regional Services Department headquarters building.
+    - (n) Regional Council—loan for construction of Regional Council Chambers.
 
-- 2. Advances— Hong Kong Productivity Council-Advance in respect of interest accrued.
+    - (o) Regional Council—loan for construction of Regional Services Department headquarters building.
 
-- PART II | [paragraphs 3(c) & 5(c)]
+  - 2. Advances— Hong Kong Productivity Council—Advance in respect of interest accrued.
 
-- LOANS FROM GENERAL REVENUE CREDITED TO THE FUND
+- Part II
 
-- 1. Interest-free loans to teachers in training.
+- [paragraphs 3(c) & 5(c)]
 
-- 2. Loan to the Tung Wah Group of Hospitals.
+- Loans and Advances from Development Loan Fund Credited to the Fund
 
-- 3. Interest-free loan to The Hong Kong Design Innovation Company Limited.
+  - 1. Interest-free loans to teachers in training.
+
+  - 2. Loan to the Tung Wah Group of Hospitals.
+
+  - 3. Interest-free loan to The Hong Kong Design Innovation Company Limited.

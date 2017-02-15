@@ -1,10 +1,12 @@
-CAPITAL INVESTMENT FUND
+Capital Investment Fund
 
-RESOLUTION OF THE LEGISLATIVE COUNCIL
+Resolution of the Legislative Council
+
+(Format changes—E.R. 1 of 2017)
 
 Resolution made and passed by the Legislative Council under section 29 of the Public Finance Ordinance on 14 March 1990.
 
-RESOLVED that with effect from 1 April 1990—
+Resolved that with effect from 1 April 1990—
 
 1. there shall be established a fund to be called the Capital Investment Fund;
 
@@ -62,4 +64,4 @@ RESOLVED that with effect from 1 April 1990—
 
 9. the Development Loan Fund and the Mass Transit Fund shall be closed.
 
-10. (Omitted as spent)
+10. (Omitted as spent—E.R. 1 of 2017)

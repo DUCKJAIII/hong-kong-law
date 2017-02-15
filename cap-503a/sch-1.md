@@ -1,10 +1,10 @@
 # Schedule 1
 
-(L.N. 38 of 2016)
-
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE KINGDOM OF THE NETHERLANDS AND THE GOVERNMENT OF HONG KONGFOR THE SURRENDER OF FUGITIVE OFFENDERS#
+(L.N. 38 of 2016)
+
+Agreement between the Government of the Kingdom of the Netherlands and the Government of Hong Kong for the Surrender of Fugitive Offenders#
 
 (L.N. 38 of 2016)
 
@@ -114,15 +114,17 @@ ARTICLE 6
 
   - (b) that he might, if returned, be prejudiced at his trial or punished, detained or restricted in his personal liberty by reason of his race, religion, nationality or political opinions.
 
-ARTICLE 7 The surrender of a fugitive offender may also be refused if the requested Party considers that:
+ARTICLE 7
 
-- (a) the offence is, having regard to all the circumstances, not sufficiently serious to warrant the surrender; or
+- The surrender of a fugitive offender may also be refused if the requested Party considers that:
 
-- (b) there has been excessive delay, for reasons which cannot be imputed to the fugitive offender, in bringing charges against him, in bringing his case to trial or in making him serve his sentence or the remainder thereof; or
+  - (a) the offence is, having regard to all the circumstances, not sufficiently serious to warrant the surrender; or
 
-- (c) the surrender of the fugitive offender may place that Party in breach of its obligations under international treaties; or
+  - (b) there has been excessive delay, for reasons which cannot be imputed to the fugitive offender, in bringing charges against him, in bringing his case to trial or in making him serve his sentence or the remainder thereof; or
 
-- (d) in the circumstances of the case, the surrender of the fugitive offender would be incompatible with humanitarian considerations in view of age, health or other personal circumstances.
+  - (c) the surrender of the fugitive offender may place that Party in breach of its obligations under international treaties; or
+
+  - (d) in the circumstances of the case, the surrender of the fugitive offender would be incompatible with humanitarian considerations in view of age, health or other personal circumstances.
 
 ARTICLE 8
 
@@ -164,11 +166,13 @@ ARTICLE 10
 
 If the surrender of a fugitive offender is requested concurrently by one of the Parties and a State or States with which the Kingdom of the Netherlands or Hong Kong, whichever is being requested, has arrangements for the surrender of fugitive offenders, the requested Party shall make its decision having regard to all the circumstances, including the relevant provisions of such arrangements, the place of commission of the offences, their relative seriousness, the respective dates of the requests, the nationality of the fugitive offender and the possibility of subsequent surrender to another State.
 
-ARTICLE 11 Documents accompanying a request for surrender shall be admitted in evidence if duly authenticated. A document is duly authenticated if it purports to be:
+ARTICLE 11
 
-- (a) signed or certified by a judge, magistrate or an official of the requesting Party; and
+- Documents accompanying a request for surrender shall be admitted in evidence if duly authenticated. A document is duly authenticated if it purports to be:
 
-- (b) sealed with the official seal of the competent authority of the requesting Party.
+  - (a) signed or certified by a judge, magistrate or an official of the requesting Party; and
+
+  - (b) sealed with the official seal of the competent authority of the requesting Party.
 
 ARTICLE 12
 

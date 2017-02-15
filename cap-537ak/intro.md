@@ -1,3 +1,3 @@
-UNITED NATIONS SANCTIONS (CÔTE D’IVOIRE) (NO. 2) REGULATION 2008
+United Nations Sanctions (Côte d’Ivoire) (No. 2) Regulation 2008
 
-(Omitted as expired)
+(Omitted as expired—E.R. 1 of 2017)

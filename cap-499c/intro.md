@@ -1,3 +1,3 @@
-ENVIRONMENTAL IMPACT ASSESSMENT (EXEMPTION OF SHENZHEN SECTION OF THE SHENZHEN BAY BRIDGE) ORDER
+Environmental Impact Assessment (Exemption of Shenzhen Section of the Shenzhen Bay Bridge) Order
 
-(Ceased to have effect)
+(Omitted as expired—E.R. 1 of 2017)

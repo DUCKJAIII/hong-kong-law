@@ -1,10 +1,8 @@
-# SCHEDULE
-
-(Adaptation amendments retroactively made - see 13 of 1999 s. 3)
+# Schedule
 
 [s. 1]
 
-PROTECTED COINS
+Protected Coins
 
 Country or territory | Name of gold coin
 

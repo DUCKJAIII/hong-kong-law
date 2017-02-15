@@ -1,8 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-Item | Signature or service | Fee$
+Item | Signature or service | Fee
+
+$
 
 1. | Fees for signatures of—
 
