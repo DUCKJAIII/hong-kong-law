@@ -1,5 +1,7 @@
 Antiquities and Monuments (Declaration of Proposed Monument) (Hung Lau) Notice
 
-(Made by the Secretary for Development under section 2A(1) of the Antiquities and Monuments Ordinance (Cap. 53) after consultation with the Antiquities Advisory Board)
+(Cap. 53, section 2A(1))
+
+(Enacting provision omitted—E.R. 2 of 2017)
 
 [13 March 2017]
