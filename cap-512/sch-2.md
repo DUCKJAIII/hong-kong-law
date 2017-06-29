@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-CUSTODY ORDERS
+Custody Orders
 
 - 1. An order made under section 10(1),11(1)(a),12(a) or 13(1)(b) of the Guardianship of Minors Ordinance (Cap. 13).
 
