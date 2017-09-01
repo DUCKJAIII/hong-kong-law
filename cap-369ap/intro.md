@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (RADIO INSTALLATIONS) REGULATIONS
+Merchant Shipping (Safety) (Radio Installations) Regulations
 
-(Cap. 369 sections 97 and 107)
-
-[2 August 1991]
+(Repealed L.N. 89 of 2017)
