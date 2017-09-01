@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (MUSTERS AND TRAINING) REGULATIONS
+Merchant Shipping (Safety) (Musters and Training) Regulations
 
-(Cap. 369 section 99)
-
-[2 August 1991]
+(Repealed L.N. 87 of 2017)
