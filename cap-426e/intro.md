@@ -1,5 +1,9 @@
-OCCUPATIONAL RETIREMENT SCHEMES (INSURANCE ARRANGEMENT) RULES
+Occupational Retirement Schemes (Insurance Arrangement) Rules
 
-(Cap. 426 section 73)
+(Cap. 426, section 73)
 
-[15 October 1993] L.N. 407 of 1993
+(Enacting provision omitted—E.R. 4 of 2017)
+
+[15 October 1993]
+
+(Format changes—E.R. 4 of 2017)

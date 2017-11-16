@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [reg. 3]
 
-FORM OF CERTIFICATE FOR ISSUE BY A REGISTRAR 供登記官員發出的證明書表格
+Form of Certificate for Issue by a Registrar 供登記官員發出的證明書表格
 
 Surname and Name
 
@@ -20,7 +20,7 @@ Place of Birth
 
 出生地點
 
-I, | A.B. | ,a registrar of births and deaths,
+I, | A.B. | , a registrar of births and deaths,
 
 本人， | A.B. | ，為生死登記官員，
 
