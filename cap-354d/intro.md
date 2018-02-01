@@ -1,8 +1,14 @@
-WASTE DISPOSAL (PERMITS, AUTHORIZATIONS AND LICENCES) (FEES) REGULATION
+Waste Disposal (Permits, Authorizations and Licences (Fees) Regulation
 
-(Cap. 354 section 33)
+(6 of 2006 s. 26; L.N. 11 of 2008)
+
+(Cap. 354, section 33)
+
+(Enacting provision omitted—E.R. 1 of 2018)
 
 [7 February 1992]
+
+(Format changes—E.R. 1 of 2018)
 
 Editorial Note:
 

@@ -2,4 +2,4 @@ An Ordinance to provide for the effect of apologies in certain proceedings and l
 
 [1 December 2017] L.N. 148 of 2017
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2018)

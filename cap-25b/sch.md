@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [rule 2]
 
-FEES
+Fees
 
 Item | Particular | Fee
 
@@ -10,7 +10,7 @@ $
 
 Filing of Claim and Subpoenas
 
-1. | Filing of claim —
+1. | Filing of claim—
 
 where the claim does not exceed $2,000 | 20
 
@@ -38,11 +38,11 @@ Copies, Certification, Searches
 
 8. | Every search in the Registry of the Tribunal for each document | 15
 
-9. | Photostatic copy of document made in the Registry of the Tribunal and certification —
+9. | Photostatic copy of document made in the Registry of the Tribunal and certification—
 
 (a) | for each page or portion of a page | 5
 
-(b) | for each page or portion of a page exceeding in size 210 mm x 297 mm | such additional fee as the registrar may fix
+(b) | for each page or portion of a page exceeding in size 210 mm × 297 mm | such additional fee as the registrar may fix
 
 10. | Translation of any foreign document and certificate, per page | in the discretion of the registrar
 

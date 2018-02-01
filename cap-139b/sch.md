@@ -1,6 +1,6 @@
 Editorial Note:
 
-Commencement date: 20 March 2017.
+*Commencement date: 20 March 2017.
 
 # Schedule
 
