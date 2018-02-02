@@ -1,5 +1,3 @@
-BANKING (SPECIFICATION OF PUBLIC SECTOR ENTITY IN HONG KONG) NOTICE
+Banking (Specification of Public Sector Entity in Hong Kong) Notice
 
-(Cap. 155, paragraph 1A of the Fourth Schedule)
-
-[1 January 2007]
+(Repealed 6 of 2018 s. 29)
