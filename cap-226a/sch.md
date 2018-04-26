@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 Place | Purpose
 

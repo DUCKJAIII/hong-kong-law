@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 - 1. Every vessel used as a school must be—
 

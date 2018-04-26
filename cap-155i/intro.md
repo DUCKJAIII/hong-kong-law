@@ -1,5 +1,9 @@
-BANKING ORDINANCE (DECLARATION UNDER SECTION 2(14)(b)) NOTICE 1998
+Banking Ordinance (Declaration under Section 2(14)(b)) Notice 1998
 
 (Cap. 155, section 2(14)(b))
 
+(Enacting provision omitted—E.R. 2 of 2018)
+
 [1 April 1998]
+
+(Format changes—E.R. 2 of 2018)

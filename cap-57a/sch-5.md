@@ -1,8 +1,8 @@
-# FIFTH SCHEDULE
+# Fifth Schedule
 
 [reg. 3]
 
-FEES
+Fees
 
 Item | Particulars | Fee $
 
