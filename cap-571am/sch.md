@@ -1,8 +1,12 @@
+(L.N. 34 of 2018)
+
 # Schedule
 
 [s. 2]
 
-Prescribed Markets
+Prescribed Markets and Clearing Houses
+
+(L.N. 34 of 2018)
 
 - Part 1 Stock Markets and Futures Markets
 
@@ -16,7 +20,7 @@ Prescribed Markets
 
   - 5. Bourse de Luxembourg operated by Société de la Bourse de Luxembourg S.A.
 
-  - 6. Budapesti (Budapest Stock Exchange) operated by Budapesti Részvénytársaság
+  - 6. Budapesti Értéktőzsde (Budapest Stock Exchange) operated by Budapesti Értéktőzsde Zártkörűen Működő Részvénytársaság
 
   - 7. Electronic Bond Market operated by Borsa Italiana S.p.A.
 
@@ -45,6 +49,8 @@ Prescribed Markets
   - 19. London Stock Exchange Derivatives Market operated by London Stock Exchange plc
 
   - 20. London Stock Exchange – Regulated Market operated by London Stock Exchange plc
+
+  - 20A. Main Securities Market operated by The Irish Stock Exchange plc (L.N. 34 of 2018)
 
   - 21. Market for Investment Vehicles (MIV) operated by Borsa Italiana S.p.A.
 
@@ -126,7 +132,11 @@ Prescribed Markets
 
     - (t) FEX Global Pty Ltd.;
 
-    - (u) GreTai Securities Market;
+    - (u) (Repealed L.N. 34 of 2018)
+
+    - (ua) Hanoi Stock Exchange; (L.N. 34 of 2018)
+
+    - (ub) Hochiminh Stock Exchange; (L.N. 34 of 2018)
 
     - (v) ICE Futures Canada, Inc.;
 
@@ -143,6 +153,8 @@ Prescribed Markets
     - (zb) Korea Exchange, Inc.;
 
     - (zc) Mercado Mexicano de Derivados, S.A. de C.V.;
+
+    - (zca) Miami International Securities Exchange, LLC; (L.N. 34 of 2018)
 
     - (zd) Minneapolis Grain Exchange, Inc.;
 
@@ -176,7 +188,11 @@ Prescribed Markets
 
     - (zs) Osaka Exchange, Inc.;
 
+    - (zsa) Pakistan Stock Exchange; (L.N. 34 of 2018)
+
     - (zt) Shanghai Futures Exchange;
+
+    - (zta) Shanghai International Energy Exchange Co., LTD; (L.N. 34 of 2018)
 
     - (zu) Shanghai Stock Exchange;
 
@@ -191,6 +207,10 @@ Prescribed Markets
     - (zz) SIX Structured Products Exchange Ltd.;
 
     - (zza) SIX Swiss Exchange Ltd.;
+
+    - (zzab) Taipei Exchange (previously GreTai Securities Market); (L.N. 34 of 2018)
+
+    - (zzac) Taiwan Stock Exchange Corporation; (L.N. 34 of 2018)
 
     - (zzb) Tel Aviv Stock Exchange Ltd.;
 
@@ -252,15 +272,19 @@ Prescribed Markets
 
   - 16. CJSC JSCB National Clearing Centre
 
+  - 16A. Clearstream Banking S.A. (L.N. 34 of 2018)
+
   - 17. Dalian Commodity Exchange
 
   - 18. Eurex Clearing AG
+
+  - 18A. Euroclear Bank S.A./N.V. (L.N. 34 of 2018)
 
   - 19. European Central Counterparty N.V.
 
   - 20. European Commodity Clearing AG
 
-  - 21. GreTai Securities Market
+  - 21. (Repealed L.N. 34 of 2018)
 
   - 22. ICE Clear Canada, Inc.
 
@@ -300,6 +324,8 @@ Prescribed Markets
 
   - 40. NASDAQ OMX Clearing AB
 
+  - 40A. National Clearing Company of Pakistan Limited (L.N. 34 of 2018)
+
   - 41. National Securities Clearing Corporation
 
   - 42. National Securities Clearing Corporation Limited
@@ -312,6 +338,8 @@ Prescribed Markets
 
   - 46. Shanghai Futures Exchange
 
+  - 46A. Shanghai International Energy Exchange Co., LTD (L.N. 34 of 2018)
+
   - 47. Singapore Exchange Derivatives Clearing Limited
 
   - 48. SIX SIS AG
@@ -319,6 +347,10 @@ Prescribed Markets
   - 49. SIX X-Clear Ltd.
 
   - 50. Sociedad de Gestión de los Sistemas de Registro, Compensación y Liquidación de Valores, S.A., Sociedad Unipersonal
+
+  - 50A. Taipei Exchange (previously GreTai Securities Market) (L.N. 34 of 2018)
+
+  - 50B. Taiwan Stock Exchange Corporation (L.N. 34 of 2018)
 
   - 51. TASE Clearing House Ltd.
 
@@ -333,5 +365,7 @@ Prescribed Markets
   - 56. The Taiwan Futures Exchange Corporation
 
   - 57. Tokyo Financial Exchange Inc.
+
+  - 57A. Vietnam Securities Depository (L.N. 34 of 2018)
 
   - 58. Zhengzhou Commodity Exchange
