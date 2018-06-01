@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) (LOAD LINES) (LENGTH OF SHIP) REGULATIONS
+Merchant Shipping (Safety) (Load Lines) (Length of Ship) Regulations
 
-(Cap. 369 section 102)
-
-[2 August 1991]
+(Repealed L.N. 49 of 2018)
