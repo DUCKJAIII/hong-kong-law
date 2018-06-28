@@ -1,8 +1,10 @@
-HIRE CAR PERMITS (LIMITATION ON NUMBERS) NOTICE
+Hire Car Permits (Limitation on Numbers) Notice
 
-*(Road Traffic (Public Service Vehicles) Regulations, regulation 19(1))
+*(Cap. 374 sub. leg. D, regulation 19(1))
 
 [10 April 1981]
+
+(Format changes—E.R. 3 of 2018)
 
 Editorial Note:
 

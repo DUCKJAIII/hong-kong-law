@@ -1,7 +1,7 @@
-SPECIFICATION OF TRAFFIC SIGNS AND ROAD MARKINGS FOR PRIVATE ROADS NOTICE
+Specification of Traffic Signs and Road Markings for Private Roads Notice
 
-(Road Traffic (Traffic Control) Regulations,
-
-regulations 3A and 8A)
+(Cap. 374 sub. leg. G, regulations 3A and 8A)
 
 [1 July 1989]
+
+(Format changes—E.R. 3 of 2018)

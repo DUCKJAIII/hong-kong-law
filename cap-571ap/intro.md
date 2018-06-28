@@ -1,5 +1,7 @@
 Securities and Futures (OTC Derivative Products) Notice
 
-(Made by the Financial Secretary under section 392 of the Securities and Futures Ordinance (Cap. 571))
+(Cap. 571, section 392)
+
+(Enacting provision omitted—E.R. 3 of 2018)
 
 [27 April 2018]
