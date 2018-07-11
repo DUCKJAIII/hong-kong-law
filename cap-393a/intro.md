@@ -1,5 +1,3 @@
-TATE’S CAIRN TUNNEL REGULATIONS
+Tate’s Cairn Tunnel Regulations
 
-(Cap. 393 section 24)
-
-[22 April 1991]
+(Repealed 9 of 2018 s. 10)

@@ -1,5 +1,3 @@
-TATE’S CAIRN TUNNEL (DESIGNATION OF AGREEMENTS) NOTICE
+Tate’s Cairn Tunnel (Designation of Agreements) Notice
 
-(Cap. 393 section 2(1))
-
-[1 July 1988]
+(Repealed 9 of 2018 s. 10)

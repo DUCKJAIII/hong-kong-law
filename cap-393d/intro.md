@@ -1,5 +1,3 @@
-TATE’S CAIRN TUNNEL (COMMENCEMENT OF CONSTRUCTION WORKS) NOTICE
+Tate’s Cairn Tunnel (Commencement of Construction Works) Notice
 
-(Cap. 393 section 13(2))
-
-[8 July 1988]
+(Repealed 9 of 2018 s. 10)
