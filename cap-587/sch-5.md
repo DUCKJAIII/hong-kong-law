@@ -4,6 +4,6 @@
 
 Levy
 
-- Part 1 Specified Amount $1,000,000.
+- Part 1 Specified Amount $3,000,000. (Amended L.N. 133 of 2018)
 
 - Part 2 Specified Rate 0.5% of the value of the construction operations concerned. (Amended L.N. 133 of 2012)
