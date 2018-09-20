@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 6]
 
-BANKS SPECIFIED FOR THE PURPOSES OF DEFINITION OF “NOTE-ISSUING BANK”
+Banks Specified for the Purposes of Definition of Note-issuing Bank
 
 - 1. Bank of China (Hong Kong) Limited. (Replaced L.N. 184 of 2001)
 

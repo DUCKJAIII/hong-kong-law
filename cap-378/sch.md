@@ -1,10 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 6(3) & 13]
 
-TYPE OF WORK
-
-(Adaptation amendments retroactively made - see 29 of 1998 s. 83)
+Type of Work
 
 - (1) Work at or for any hospital, or at or for any charitable, education, cultural, or recreational institution or organization.
 

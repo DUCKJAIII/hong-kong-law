@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 Form 1 | [rule 3(3)]
 
