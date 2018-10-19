@@ -378,6 +378,156 @@ Note: | (a) | Insert full names of those parties who agree to the settlement.
 
 _
 
+Form 10A | [s. 30A(2)]
+
+Labour Tribunal Ordinance (Cap. 25)
+
+APPLICATION MADE FOR THE PURPOSES OF SECTION 32PA OF THE EMPLOYMENT ORDINANCE (CAP. 57)
+
+[title as in Form 1]
+
+To the Labour Tribunal.
+
+This claim, made by me (a) …………………………, was heard and determined by the tribunal. The tribunal made an order for re-engagement under section 32N of the Employment Ordinance (Cap. 57) on the ................ day of ........................... 20......, for (b) ………………………… (defendant) to re-engage me by the (c) .................. day of ........................... 20...... A copy of the order accompanies this application. (d)
+
+I, (a) …………………………, apply for variation of the order under section 32PA of the Employment Ordinance (Cap. 57) to the effect that engagement of me by (e) ………………………… (alternative employer) is to be treated as re-engagement by the defendant in compliance with the order.
+
+*The agreement/A copy of the agreement in respect of the proposed variation dated the ................ day of ........................... 20...... made among myself, the defendant and the alternative employer (as mentioned in section 32PA(3) of the Employment Ordinance (Cap. 57)) accompanies this application. (f)
+
+*The terms on which the alternative employer is to engage me are the same as the terms on which the defendant is to re-engage me under the order./The terms on which the alternative employer is to engage me are not the same as the terms on which the defendant is to re-engage me under the order. The terms that are different are as follows:
+
+Dated this ................ day of ........................... 20......
+
+.........................................................
+
+(Signature of claimant)
+
+* Delete whichever is not applicable.
+
+Note: | (a) | Insert full name of the claimant making this application.
+
+(b) | Insert full name of the defendant.
+
+(c) | Insert date by which the claimant must be re-engaged.
+
+(d) | If this application is made in relation to an order for re-engagement to which any variation has previously been made under section 32PA or 32PC of the Employment Ordinance (Cap. 57), a copy of the order made for each previous variation must also accompany this application.
+
+(e) | Insert full name of the alternative employer. This application seeks to have the engagement of the claimant by the alternative employer to be treated as re-engagement by the defendant in compliance with the order for re-engagement.
+
+(f) | The agreement among the claimant, the defendant and the alternative employer in respect of the proposed variation, or a copy of the agreement, must accompany this application.
+
+(21 of 2018 s. 18)
+
+_
+
+Form 10B | [s. 30A(4)(a)]
+
+Labour Tribunal Ordinance (Cap. 25)
+
+APPLICATION MADE FOR THE PURPOSES OF SECTION 32PC OF THE EMPLOYMENT ORDINANCE (CAP. 57)
+
+[title as in Form 1]
+
+To the Labour Tribunal.
+
+In relation to the above claim in respect of a dismissal in certain circumstances mentioned in section 32A(1)(c) of the Employment Ordinance (Cap. 57), the tribunal made against *me/us (a) ………………………… in favour of (b) ………………………… (claimant) an order for *reinstatement/re-engagement under section 32N of that Ordinance on the ................ day of ........................... 20...... A copy of the order accompanies this application. (c)
+
+Under section *32N(4)(d)/32N(6)(g) of the Employment Ordinance (Cap. 57), the order specifies that, if *I/we fail to *reinstate/re-engage the claimant by the (d) ................ day of ........................... 20......, *I/we must pay to the claimant the sum of (e) $................ by the (f) ................ day of ............................ 20......
+
+*I/We apply for relief from the liability to pay that sum (state the relief sought)
+
+The grounds for *my/our application are—
+
+(state the grounds for making the application)
+
+The facts relevant to *my/our application are—
+
+(state the relevant facts)
+
+The documents relevant to *my/our application accompany the application. (g)
+
+Dated this ................ day of ........................... 20......
+
+............................................................
+
+(*Signature of defendant, if an individual/Signature on behalf of defendant, if an unincorporated or incorporated company or a partnership)
+
+If the defendant is an unincorporated or incorporated company or a partnership, please also state the name of the person or partner who signs on behalf of the defendant (in BLOCK LETTERS):
+
+* Delete whichever is not applicable.
+
+Note: | (a) | Insert full name of the defendant making this application.
+
+(b) | Insert full name of the claimant.
+
+(c) | If this application is made in relation to an order for reinstatement/re-engagement to which any variation has previously been made under section 32PA or 32PC of the Employment Ordinance (Cap. 57), a copy of the order made for each previous variation must also accompany this application.
+
+(d) | Insert date by which the claimant must be reinstated/re-engaged.
+
+(e) | Insert amount of the sum mentioned in section 32NA(1)(b) of the Employment Ordinance (Cap. 57) that must be paid if the defendant fails to reinstate/re-engage the claimant.
+
+(f) | Insert date by which the sum must be paid.
+
+(g) | This application must state the grounds for making this application and the facts relevant to this application. The documents relevant to this application must accompany this application.
+
+(21 of 2018 s. 18)
+
+_
+
+Form 10C | [s. 30A(3)(b) & (5)(b)]
+
+Labour Tribunal Ordinance (Cap. 25) NOTICE OF HEARING OF AN APPLICATION MADE FOR THE PURPOSES OF SECTION
+
+*32PA/32PC OF THE EMPLOYMENT ORDINANCE (CAP. 57)
+
+[title as in Form 1]
+
+To all Parties Interested.
+
+The tribunal made an order for *reinstatement/re-engagement under section 32N of the Employment Ordinance (Cap. 57) on the ................ day of ........................... 20...... in respect of this claim. *#A copy of the order accompanies this notice. Under the order, ………………………… (claimant) is to be *reinstated/re-engaged by ………………………… (defendant). (a)
+
+*The claimant has applied for variation of the order for re-engagement under section 32PA of the Employment Ordinance (Cap. 57) to the effect that engagement of the claimant by (b) ………………………… is to be treated as re-engagement by the defendant in compliance with the order.
+
+*#A copy of the application accompanies this notice.
+
+*The defendant has applied for relief under section 32PC of the Employment Ordinance (Cap. 57) from the liability under the order for *reinstatement/re-engagement to pay to the claimant the sum of (c) $................ (which is payable if the defendant fails to *reinstate/re-engage the claimant by the (d) ................... day of ........................... 20......).
+
+*#A copy of the application accompanies this notice.
+
+Take Notice that …………………………, Presiding Officer, will hear the application at …………… on the ................ day of ........................... 20...... at ……………
+
+Dated this ................ day of ........................... 20......
+
+.........................................................
+
+Registrar
+
+L.S.
+
+(e) This notice was served by me on …………… at …………… on the ................ day of ........................... 20......
+
+............................................................. | ......................................................
+
+(*Signature of recipient of notice/ Signature on behalf of recipient of notice) | (Signature of process server)
+
+* | Delete whichever is not applicable.
+
+\# | Neither a copy of the order for reinstatement/re-engagement, nor a copy of the application, needs to accompany this notice as served on the party making the application.
+
+Note: | (a) | If the application is made in relation to an order for reinstatement/re-engagement to which any variation has previously been made under section 32PA or 32PC of the Employment Ordinance (Cap. 57), a copy of the order made for each previous variation must also accompany this notice, except when this notice is served on the party making the application.
+
+(b) | Insert full name of the alternative employer. The application made for the purposes of section 32PA of the Employment Ordinance (Cap. 57) seeks to have the engagement of the claimant by the alternative employer to be treated as re-engagement by the defendant in compliance with the order for re-engagement.
+
+(c) | Insert amount of the sum mentioned in section 32NA(1)(b) of the Employment Ordinance (Cap. 57) that must be paid if the defendant fails to reinstate/re-engage the claimant.
+
+(d) | Insert date by which the claimant must be reinstated/re-engaged.
+
+(e) | Service to be effected in accordance with the Labour Tribunal (General) Rules (Cap. 25 sub. leg. A).
+
+(21 of 2018 s. 18)
+
+_
+
 Form 11
 
 [s. 31(2)(a)]
@@ -626,21 +776,35 @@ Note: | (a) | Service to be effected in accordance with the Labour Tribunal (Gen
 
 _
 
-Form 17
-
-[(Gen.) rule 12(1)]
+Form 17 | [(Gen.) rule 12(1)]
 
 Labour Tribunal Ordinance
 
-(Chapter 25)
+(Cap. 25)
 
 CERTIFICATE OF *AWARD/ORDER
 
 [title as in Form 1]
 
-I, . , certify that (a) . on the . day of . obtained against (b) . in the tribunal *the award of ./the order for the payment of .
+I, …………………………, certify as follows—
 
-Dated this . day of .
+1. | on the ................... day of ........................… 20…… (a) ………………………………… obtained against (b) …………………… in the tribunal—
+
+(1) | *an award of ..................................;
+
+(2) | *an order for the payment of ..................................;
+
+(3) | *an order under section 32N of the Employment Ordinance (Cap. 57) for the *reinstatement/re-engagement of the claimant with the following terms—
+
+[terms specified under *section 32N(4) and (5)/section 32N(6) and (7) of that Ordinance]
+
+2. | *the order for re-engagement was varied by an order of the tribunal made under section 32PA of the Employment Ordinance (Cap. 57) on the ................ day of ........................... 20...... to the effect as follows—
+
+[terms specified under section 32PA(7) of that Ordinance]
+
+3. | *the order for *reinstatement/re-engagement was varied by an order of the tribunal made under section 32PC of the Employment Ordinance (Cap. 57) on the ................ day of ........................... 20...... to the effect that
+
+Dated this ................ day of ........................... 20......
 
 *Registrar/Officer authorized by Presiding Officer under rule 12(4) of the Labour Tribunal (General) Rules
 
@@ -648,15 +812,19 @@ L.S.
 
 To the Registrar, District Court.
 
-The above certificate is presented by me for registration in accordance with rule 12(2) of the Labour Tribunal (General) Rules.
+The above certificate is presented by *me/us for registration in accordance with rule 12(2) of the Labour Tribunal (General) Rules (Cap. 25 sub. leg. A).
 
-Dated this . day of .
+Dated this ................ day of ........................... 20......
 
-(Signature of party presenting for registration)
+.........................................................
+
+(*Signature of party presenting the certificate for registration, if an individual/Signature on behalf of party presenting the certificate for registration, if an unincorporated or incorporated company or a partnership)
+
+If the party presenting the certificate for registration is an unincorporated or incorporated company or a partnership, please also state the name of the person or partner who signs on behalf of the party (in BLOCK LETTERS):
 
 The above certificate is registered in the District Court.
 
-Dated this . day of .
+Dated this ................ day of ........................... 20......
 
 Registrar, District Court
 
@@ -664,13 +832,11 @@ L.S.
 
 * Delete whichever is not applicable.
 
-Note: | (a) | Insert full name of party in whose favour the award or order is made.
+Note: | (a) | Insert full name of the party in whose favour the award or order is made.
 
-(b) | Insert full name of party against whom the award or order is made.
+(b) | Insert full name of the party against whom the award or order is made.
 
-(c) | (Repealed 20 of 2014 s. 19)
-
-(L.N. 126 of 1976; L.N. 280 of 1981 L.N. 125 of 1995; 20 of 2014 s. 19)
+(21 of 2018 s. 18)
 
 _
 
