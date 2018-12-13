@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-SPECIFIED JURISDICTIONS AND SPECIFIED BANK REGULATORS
+Specified Jurisdictions and Specified Bank Regulators
 
 Item | Specified jurisdiction | Specified bank regulator
 

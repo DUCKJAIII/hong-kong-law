@@ -1,12 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 6]
 
-ENFORCEMENT NOTICE
+Enforcement Notice
 
-(Issued under section 55 of the Family Status Discrimination
-
-Ordinance (Cap. 527))
+(Issued under section 55 of the Family Status Discrimination Ordinance (Cap. 527))
 
 To A.B. of [ ]
 
@@ -32,6 +30,4 @@ If compliance with the above requirement involves changes in any of your practic
 
 Dated this . day of . 19 .
 
-[Commission]
-
-[Delegate]
+[Commission] [Delegate]

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-ARRANGEMENTS TO BE REGARDED AS COLLECTIVE INVESTMENT SCHEMES
+Arrangements to be Regarded as Collective Investment Schemes
 
 Item | Description of arrangements
 

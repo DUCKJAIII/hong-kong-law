@@ -1,5 +1,7 @@
 Inland Revenue (Convention on Mutual Administrative Assistance in Tax Matters) Order
 
-(Made by the Chief Executive in Council under section 49(1A) of the Inland Revenue Ordinance (Cap. 112))
+(Cap. 112, section 49(1A))
+
+(Enacting provision omitted—E.R. 5 of 2018)
 
 [13 July 2018]

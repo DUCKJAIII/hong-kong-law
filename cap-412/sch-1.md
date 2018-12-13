@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 3, 5, 6 & 8]
 
-- PART 1
+- Part 1
 
   - 1. Deputy Director of Intellectual Property
 
@@ -14,7 +14,7 @@
 
   - 4. Solicitor (Added L.N. 272 of 1998)
 
-- PART 2
+- Part 2
 
   - 1. Principal Intellectual Property Examiner (Added L.N. 407 of 1995)
 

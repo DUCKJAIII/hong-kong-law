@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Fourth Schedule
 
 [s. 51]
 
-POWERS OF MORTGAGEE AND RECEIVER
+Powers of Mortgagee and Receiver
 
 - 1. To insure the mortgaged land or any part thereof for any sum not exceeding its full reinstatement value, and any money paid for such insurance shall be a charge on the mortgaged land in addition to the mortgage money, with the same priority, with interest at the same rate as the mortgage money; and the mortgagee shall account to the mortgagor for all money received by him on an insurance effected on the mortgaged land.
 

@@ -1,8 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 5]
 
-FEES PRESCRIBED FOR PURPOSES OF SECTION 395(1)(a)(ii) OF ORDINANCE
+Fees Prescribed for Purposes of Section 395(1)(a)(ii) of Ordinance
+
+(Format changes—E.R. 5 of 2018)
 
 Applicable value | Fee
 

@@ -1,8 +1,10 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 10 & 11 & Sch. 1]
 
-FEES PRESCRIBED FOR PURPOSES OF SECTION 395(1)(b) OF ORDINANCE
+Fees Prescribed for Purposes of Section 395(1)(b) of Ordinance
+
+(Format changes—E.R. 5 of 2018)
 
 Item | Description | Amount
 

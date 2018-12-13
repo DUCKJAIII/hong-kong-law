@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-INFORMATION TO BE SUBMITTED IN RESPECT OF ADVERTISEMENT, INVITATION OR DOCUMENT
+Information to be Submitted in respect of Advertisement, Invitation or Document
 
 Item | Information to be submitted
 

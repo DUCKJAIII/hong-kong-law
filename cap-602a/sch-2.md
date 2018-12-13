@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 6]
 
-ENFORCEMENT NOTICE
+Enforcement Notice
 
 (Under section 71 of the Race Discrimination Ordinance (Cap. 602))
 

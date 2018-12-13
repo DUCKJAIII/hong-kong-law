@@ -1,4 +1,6 @@
-SECURITIES AND FUTURES (FEES) RULES
+Securities and Futures (Fees) Rules
+
+(E.R. 5 of 2018)
 
 (Cap. 571, section 395)
 
