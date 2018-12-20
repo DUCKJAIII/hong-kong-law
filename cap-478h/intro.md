@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SEAFARERS) (SHIPS’ DOCTORS) REGULATION
+Merchant Shipping (Seafarers) (Ships’ Doctors) Regulation
 
-(Cap. 478 sections 96 and 134)
-
-[2 September 1996]
+(Repealed L.N. 81 of 2016)
