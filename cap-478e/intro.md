@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SEAFARERS) (PROVISIONS AND WATER) REGULATION
+Merchant Shipping (Seafarers) (Provisions and Water) Regulation
 
-(Cap. 478 sections 96 and 134)
-
-[2 September 1996]
+(Repealed L.N. 80 of 2016)
