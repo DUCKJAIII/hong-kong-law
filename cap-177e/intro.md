@@ -1,5 +1,3 @@
-REGISTRATION OF PERSONS (APPLICATION FOR NEW IDENTITY CARDS) ORDER
+Registration of Persons (Application for New Identity Cards) Order
 
-(Cap. 177, section 7B(1))
-
-[10 July 2003]
+(Repealed L.N. 194 of 2018)
