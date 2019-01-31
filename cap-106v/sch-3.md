@@ -140,11 +140,31 @@ Fees Payable for Carrier Licences
 
     - (b) a fee of $80,000 is payable on the anniversary of the issue of the licence in each year while the licence remains in force.
 
-- Part 6 Unified Carrier Licences
+- Part 6 Unified Carrier Licences (Part 6 added L.N. 132 of 2008)
 
   - 1. A fee of $1,000,000 shall be payable on the issue of a unified carrier licence and, in each subsequent year while the licence remains in force, on the anniversary of the issue of the licence. If the licence permits the provision of external services only, or of radiocommunications services (where moving stations are primarily for use in locations other than on land) only, or of these two types of services only, the fee is $100,000.
 
-  - 2. A fee of $700 shall be payable on the issue of a unified carrier licence and on each anniversary of the issue of the licence while the licence remains in force, for each 100 customer connections, made by telecommunications line or radiocommunications means, to the network established and maintained under the licence. For the purposes of this section, a customer connection shall be any network termination point provided by the licensee and as identified by the Authority for connection of customer equipment to the network, and a network termination point shall include any subscriber identification module used by a customer, and any other device or interface, used for connection to the network. If the licence permits the provision of external services only, or of radiocommunications services (where moving stations are primarily for use in locations other than on land) only, or of these two types of services only, no such fee is payable. (L.N. 188 of 2012)
+  - 2. A fee of $500 shall be payable on the issue of a unified carrier licence and on each anniversary of the issue of the licence while the licence remains in force, for each 100 customer connections, made by telecommunications line or radiocommunications means, to the network established and maintained under the licence. For the purposes of this section, a customer connection shall be any network termination point provided by the licensee and as identified by the Authority for connection of customer equipment to the network, and a network termination point shall include any subscriber identification module used by a customer, and any other device or interface, used for connection to the network, but does not include a Wireless Internet of Things device within the meaning of section 2A. If the licence permits the provision of external services only, or of radiocommunications services (where moving stations are primarily for use in locations other than on land) only, or of these two types of services only, no such fee is payable. (L.N. 188 of 2012; L.N. 229 of 2018)
+
+  - 2A. A fee of $200 is payable on the issue of a unified carrier licence and on each anniversary of the issue of the licence while the licence remains in force, for each 100 Wireless Internet of Things devices connected by radiocommunications means to the network established and maintained under the licence. In this section, Wireless Internet of Things device (無線物聯網裝置) means a device, interface, subscriber identification module or any other thing, that—
+
+    - (a) is provided by the licensee;
+
+    - (b) is identified by the Authority for connection to the network established and maintained under the licence;
+
+    - (c) enables automated data-only machine-to-machine type communications;
+
+    - (d) operates by radiocommunications means;
+
+    - (e) does not carry real-time voice communications; and
+
+    - (f) does not use any subscriber number within the meaning of section 3. (L.N. 229 of 2018)
+
+  - 2B. However, the fee specified in section 2A is not payable if the licence only permits the provision of either or both of the following—
+
+    - (a) external services;
+
+    - (b) radiocommunications services (where moving stations are primarily for use in locations other than on land). (L.N. 229 of 2018)
 
   - 3. A fee of $3 shall be payable on the issue of a unified carrier licence and on each anniversary of the issue of the licence while the licence remains in force, for each subscriber number allocated to the licensee that is not ported out from the licensee’s network or assigned, as authorized by the Authority, to another licensee (who has made payment of the licence fee for such number under its licence) and for each subscriber number allocated to another licensee that is ported in to the licensee’s network. For the purposes of this section, a subscriber number is a number in the numbering plan within numbering blocks allocated by the Authority to a licensee, which number may be assigned by the licensee to its customer for use of a telecommunications service.
 
@@ -203,5 +223,3 @@ Fees Payable for Carrier Licences
   - 122 | — | 123 GHz
 
   - 244 | — | 246 GHz
-
-  - (Part 6 added L.N. 132 of 2008)
