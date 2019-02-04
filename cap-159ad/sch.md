@@ -100,6 +100,8 @@ $ | $
 
 7. | Section 8(3) | 10,000 | 15,000
 
+7A. | Section 8(4) | 10,000 | 15,000
+
 8. | Section 9(1) | 10,000 | 15,000
 
 9. | Section 9(1A) | 10,000 | 15,000
@@ -107,6 +109,8 @@ $ | $
 10. | Section 9(2) | 10,000 | 15,000
 
 11. | Section 9(3) | 10,000 | 15,000
+
+(L.N. 41 of 2018)
 
 Continuing Professional Development Rules (Cap. 159 sub. leg. W)
 
