@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3]
 
-PRIVILEGES AND IMMUNITIES OF THE COMMITTEE
+Privileges and Immunities of the Committee
 
 - 1. The committee is immune from suit and legal process for things done or omitted to be done in the course of the performance of official duties.
 

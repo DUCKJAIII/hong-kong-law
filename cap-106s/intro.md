@@ -1,8 +1,12 @@
-TELECOMMUNICATIONS (APSTAR-IA) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (APSTAR-IA) (Exemption from Licensing) Order
 
 (Cap. 106, section 39)
 
+(Enacting provision omitted—E.R. 1 of 2019)
+
 [14 June 1996]
+
+(Format changes—E.R. 1 of 2019)
 
 Editorial Note:
 

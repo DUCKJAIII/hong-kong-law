@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [Sch. 2]
 
-STATUTORY POWERS AND DUTIES DESCRIBED FOR PURPOSES OF SECTION 1(d) OF SCHEDULE 2
+Statutory Powers and Duties Described for Purposes of Section 1(d) of Schedule 2
 
 - 1. A statutory power or duty conferred or imposed on—
 

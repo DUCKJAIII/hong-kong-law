@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3]
 
-SHENZHEN BAY PORT HONG KONG PORT AREA
+Shenzhen Bay Port Hong Kong Port Area
 
-- PART 1 AREA OF CLEARANCE AREA
+- Part 1 Area of Clearance Area
 
 - Section I. Setting out coordinates of Clearance Area
 
@@ -68,7 +68,7 @@ SHENZHEN BAY PORT HONG KONG PORT AREA
 
   - (b) Horizontally, the boundary of the Clearance Area is set at the edge lines of the Clearance Area as defined by the setting out coordinates listed in Section I of this Part.
 
-- PART 2 AREA OF SHENZHEN SECTION OF SHENZHEN BAY BRIDGE#
+- Part 2 Area of Shenzhen Section of Shenzhen Bay Bridge#
 
 - # The Shenzhen section of the Shenzhen Bay Bridge comprises ramp A, ramp B, ramp C, ramp D, ramp E (the ramps are collectively called “ramps A–E”) and the bridge.
 
@@ -228,4 +228,4 @@ SHENZHEN BAY PORT HONG KONG PORT AREA
 
   - (c) Horizontally, the boundary of the Shenzhen section of the Shenzhen Bay Bridge is set at 3 m from the outermost left and right edge lines of the Shenzhen section of the Shenzhen Bay Bridge as defined by the setting out coordinates listed in Section I of this Part, and includes the gap between the 2 bridge box girders of the non-navigational channel bridge.
 
-- PART 3 MAPS
+- Part 3 Maps

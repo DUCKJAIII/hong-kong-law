@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 3]
 
-PRIVILEGES AND IMMUNITIES OF A DELEGATE
+Privileges and Immunities of a Delegate
 
 - 1.
 

@@ -1,16 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-CLOSED AREA
+Closed Area
 
-- PART 1 BOUNDARIES OF CLOSED AREA
+- Part 1 Boundaries of Closed Area
 
-  - 1.
-
-  - Horizontal boundaries
-
-  - The horizontal boundaries of the Area are the outermost left and right edge lines of—
+  - 1. Horizontal boundaries The horizontal boundaries of the Area are the outermost left and right edge lines of—
 
     - (a) the Hong Kong section of the Shenzhen Bay Bridge which is described as such and shown stippled black on the map set out in Part 2; and
 
@@ -30,4 +26,4 @@ CLOSED AREA
 
       - (b) in relation to the Deep Bay Link Portion referred to in section 1(b), set at 4 m below the road surface.
 
-- PART 2 MAP OF CLOSED AREA
+- Part 2 Map of Closed Area

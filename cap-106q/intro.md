@@ -1,8 +1,12 @@
-TELECOMMUNICATIONS (APSTAR-1) (EXEMPTION FROM LICENSING) ORDER
+Telecommunications (APSTAR-1) (Exemption from Licensing) Order
 
 (Cap. 106, section 39)
 
+(Enacting provision omitted—E.R. 1 of 2019)
+
 [29 July 1994]
+
+(Format changes—E.R. 1 of 2019)
 
 Editorial Note:
 

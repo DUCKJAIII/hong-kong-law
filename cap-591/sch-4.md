@@ -1,12 +1,12 @@
-# SCHEDULE 4
+# Schedule 4
 
 [ss. 2 & 10]
 
-COURTS AND COURT ORDERS
+Courts and Court Orders
 
-- PART 1 COURTS Court of Final Appeal Court of Appeal Court of First Instance Competition Tribunal (Added 15 of 2014 s. 17) District Court Magistrates’ Court Lands Tribunal Labour Tribunal Small Claims Tribunal Obscene Articles Tribunal Coroner’s Court
+- Part 1 Courts Court of Final Appeal Court of Appeal Court of First Instance Competition Tribunal (Added 15 of 2014 s. 17) District Court Magistrates’ Court Lands Tribunal Labour Tribunal Small Claims Tribunal Obscene Articles Tribunal Coroner’s Court
 
-- PART 2 COURT ORDERS DESCRIBED FOR PURPOSES OF SECTION 10 OF THIS ORDINANCE
+- Part 2 Court Orders Described for Purposes of Section 10 of this Ordinance
 
   - 1. A court order in the form of—
 

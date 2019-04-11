@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 9 & Sch. 3]
 
-RIGHTS AND OBLIGATIONS DESCRIBED FOR PURPOSES OF SECTION 9 OF THIS ORDINANCE
+Rights and Obligations Described for Purposes of Section 9 of this Ordinance
 
 - 1. A pre-existing right or obligation that has arisen by virtue of—
 
