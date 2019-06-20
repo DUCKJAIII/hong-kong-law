@@ -2,15 +2,19 @@
 
 [s. 12A]
 
+(Schedule 2 added 21 of 2004 s. 23)
+
+(Format changes—E.R. 2 of 2019)
+
 Form
 
-NOTICE UNDER SECTION 12A OF UNITED NATIONS (ANTI-
+Notice Under Section 12A of United Nations (Anti-
 
-TERRORISM MEASURES) ORDINANCE (CAP. 575)
+Terrorism Measures) Ordinance (Cap. 575)
 
-REQUIRING ATTENDANCE TO ANSWER QUESTIONS
+Requiring Attendance to Answer Questions
 
-OR FURNISH INFORMATION
+or Furnish Information
 
 To: .
 
@@ -70,14 +74,12 @@ To: .
 
 - (other terms of the order relevant to the person) .............................................................................................................
 
-7. NOTE: 1. This Notice has important legal consequences. It is in your interest to read the provisions of the Ordinance set out with this Notice, and to seek legal advice in relation to your rights and obligations under this Notice.
+7. | NOTE: | 1. | This Notice has important legal consequences. It is in your interest to read the provisions of the Ordinance set out with this Notice, and to seek legal advice in relation to your rights and obligations under this Notice.
 
-- 2. You may be accompanied by a solicitor and a barrister when you attend to answer questions or furnish information in compliance with paragraph 5(a) of this Notice, or to produce material in compliance with paragraph 5(b) of this Notice.
+2. | You may be accompanied by a solicitor and a barrister when you attend to answer questions or furnish information in compliance with paragraph 5(a) of this Notice, or to produce material in compliance with paragraph 5(b) of this Notice.
 
-Dated this day of 20 . .
+Dated this day of 20 .
 
-for and on behalf of the Secretary
+for and on behalf of the Secretary for Justice
 
-for Justice * Delete as appropriate.
-
-(Schedule 2 added 21 of 2004 s. 23)
+* Delete as appropriate.

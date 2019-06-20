@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 5, 6, 8, 12 & 18 & Sch. 2]
 
-FEES PAYABLE UNDER BARRISTERS (QUALIFICATION FOR ADMISSION AND PUPILLAGE) RULES
+Fees Payable under Barristers (Qualification for Admission and Pupillage) Rules
 
 Item | Section | Description | Payee | Fees
 

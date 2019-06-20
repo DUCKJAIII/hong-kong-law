@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [rule 2(1)]
 
-FEES PAYABLE UNDER THE ORDINANCE
+Fees Payable under the Ordinance
 
 Item | Section | Description | Payee | Fee
 

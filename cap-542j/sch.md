@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2, 3 & 4]
 
-GEOGRAPHICAL CONSTITUENCIES
+Geographical Constituencies
 
 Item | Name of Area | Area Code | Delineation of Area | Name of Constituency | Number of Members
 

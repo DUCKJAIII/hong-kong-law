@@ -1,14 +1,14 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 6, 8, 11 & 12]
 
-FORMS
+Forms
 
-FORM 1 | [s. 6(2)]
+Form 1
 
-APPLICATION FOR CERTIFICATE OF ELIGIBILITY
+[s. 6(2)]
 
-FOR ADMISSION
+Application for Certificate of Eligibility for Admission
 
 To: The Council of the Hong Kong Bar Association
 
@@ -64,9 +64,11 @@ Note: | The fees prescribed in Schedule 1 of the Rules for a certificate of elig
 
 _
 
-FORM 2 | [s. 6(3)]
+Form 2
 
-CERTIFICATE OF ELIGIBILITY FOR ADMISSION
+[s. 6(3)]
+
+Certificate of Eligibility for Admission
 
 THIS IS TO CERTIFY THAT [full name in English and, if applicable, Chinese] of [current residential address]—
 
@@ -100,11 +102,11 @@ Notes:
 
 _
 
-FORM 3 | [s. 8(2)]
+Form 3
 
-APPLICATION FOR CERTIFICATE OF QUALIFICATION
+[s. 8(2)]
 
-FOR ADMISSION
+Application for Certificate of Qualification for Admission
 
 To: The Council of the Hong Kong Bar Association
 
@@ -222,9 +224,11 @@ Note: | The fees prescribed in Schedule 1 of the Rules for a certificate of qual
 
 _
 
-FORM 4 | [section 8(3)]
+Form 4
 
-CERTIFICATE OF QUALIFICATION FOR ADMISSION
+[s. 8(3)]
+
+Certificate of Qualification for Admission
 
 THIS IS TO CERTIFY THAT [full name in English and, if applicable, Chinese] of [current residential address]—
 
@@ -280,9 +284,11 @@ Notes:
 
 _
 
-FORM 5 | [s. 11(2)]
+Form 5
 
-APPLICATION FOR CERTIFICATE OF ELIGIBILITY FOR PUPILLAGE
+[s. 11(2)]
+
+Application for Certificate of Eligibility for Pupillage
 
 To: The Council of the Hong Kong Bar Association
 
@@ -378,9 +384,11 @@ Note: | The fees prescribed in Schedule 1 of the Rules for a certificate of elig
 
 _
 
-FORM 6 | [s. 12(1)]
+Form 6
 
-CERTIFICATE OF ELIGIBILITY FOR PUPILLAGE
+[s. 12(1)]
+
+Certificate of Eligibility for Pupillage
 
 THIS IS TO CERTIFY THAT [full name in English and, if applicable, Chinese] of [current residential address]—
 

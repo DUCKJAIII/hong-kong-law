@@ -1,5 +1,7 @@
 Merchant Shipping (Seafarers) (Ships Operating in Polar Waters) Regulation
 
-(Made by the Secretary for Transport and Housing under sections 72, 73, 96 and 134 of the Merchant Shipping (Seafarers) Ordinance (Cap. 478))
+(Cap. 478, sections 72, 73, 96 and 134)
+
+(Enacting provision omitted—E.R. 2 of 2019)
 
 [31 May 2019]

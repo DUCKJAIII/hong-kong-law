@@ -1,8 +1,12 @@
-MAXIMUM SCALE OF ELECTION EXPENSES (RURAL COMMITTEES) ORDER 1995
+Maximum Scale of Election Expenses (Rural Committees) Order 1995
 
 (Cap. 554, section 45)
 
+(Enacting provision omitted—E.R. 2 of 2019)
+
 [6 January 1995]
+
+(Format changes—E.R. 2 of 2019)
 
 Editorial Note:
 

@@ -1,8 +1,12 @@
-# SCHEDULE
+# Schedule
 
-FORM 1 | [rule 5]
+Form 1
 
-SOLICITORS’ PRACTICE RULES PARTICULARS RELATING TO SOLICITORS’ FIRMS
+[rule 5]
+
+Solicitors’ Practice Rules
+
+PARTICULARS RELATING TO SOLICITORS’ FIRMS
 
 I, .,
 
@@ -14,7 +18,9 @@ solemnly and sincerely declare as follows—
 
 2. | The name of my/our* firm is | .
 
-3. | During the period 1 January . to 31 December ., I/we* have not shared with any person not being a solicitor practising in Hong Kong my/our* profit costs in respect of any business, whether by way of paying or agreeing to pay a commission on business introduced by any such person or otherwise, except as set out in Schedule 1/where a waiver of rule 4 of the Rules was granted by the Council on . *
+3. | During the period 1 January . to 31 December ., I/we* have
+
+not shared with any person not being a solicitor practising in Hong Kong my/our* profit costs in respect of any business, whether by way of paying or agreeing to pay a commission on business introduced by any such person or otherwise, except as set out in Schedule 1/where a waiver of rule 4 of the Rules was granted by the Council on . *
 
 4. | The number of principals, assistant solicitors and consultants in my/our* firm as at 31 December ., was—
 
@@ -38,11 +44,7 @@ And I make this solemn declaration conscientiously believing the same to be true
 
 Declared at Hong Kong this . day of .
 
-_
-
 Before me,
-
-_
 
 *Delete one of the alternatives.
 
@@ -64,19 +66,17 @@ List the names of all principals, assistant solicitors or consultants of your fi
 
 SCHEDULE 3
 
-PARTICULARS OF NEW EMPLOYEES BETWEEN 1 JAN _ TO 31 DEC _
+Particulars of New Employees Between 1 Jan _ to 31 Dec _
 
-Name (English & Chinese, if applicable), as appears on the employee’s Hong Kong identity card | Name (English & Chinese, if applicable), as appears on the employee’s name card (if applicable) | ID card/passport No. | Chinese Commercial Code No. | Date of Birth | Position | Mark “X” if Authorized Clerk @ | Monthly Salary | Bonus/es or other Allowances# | Date/s of Bonus/es or other Allowances# | Date of Employment*
+Name (English & Chinese, if applicable), as appears on the employee’s Hong Kong identity card | Name (English & Chinese, if applicable), as appears on the employee’s name card (if applicable) | ID card/passport No. | Chinese Commercial Code No. | Date of Birth | Position | Mark “X” if Authorized Clerk @ | Monthly Salary | Bonus/es or other Allowances # | Date/s of Bonus/es or other Allowances # | Date of Employment *
 
-Total number of current employees in this Schedule: _
-
-(Do not include employees who have left the firm’s employment).
+Total number of current employees in this Schedule: _ (Do not include employees who have left the firm’s employment).
 
 The monthly salary shown is paid for _ months each year (see note).
 
 Please list: include | all employees (except employees who are solicitors)
 
-(a) | Trainee solicitors)
+(a) | Trainee solicitors
 
 (b) | All other non professional staff (full time & part time)
 
@@ -88,19 +88,17 @@ Please list: include | all employees (except employees who are solicitors)
 
 SCHEDULE 4
 
-PARTICULARS OF ALL OTHER EMPLOYEES BETWEEN 1 JAN _ TO 31 DEC _
+Particulars of all other Employees Between 1 Jan _ to 31 Dec _
 
-Name (English & Chinese, if applicable), as appears on the employee’s Hong Kong identity card | Name (English & Chinese, if applicable), as appears on the employee’s name card (if applicable) | ID card/passport No. | Chinese Commercial Code No. | Date of Birth | Position | Mark “X” if Authorized Clerk @ | Monthly Salary | Bonus/es or other Allowances# | Date/s of Bonus/es or other Allowances# | Date ceased Employment
+Name (English & Chinese, if applicable), as appears on the employee’s Hong Kong identity card | Name (English & Chinese, if applicable), as appears on the employee’s name card (if applicable) | ID card/passport No. | Chinese Commercial Code No. | Date of Birth | Position | Mark “X” if Authorized Clerk @ | Monthly Salary | Bonus/es or other Allowances # | Date/s of Bonus/es or other Allowances # | Date ceased Employment
 
-Total number of current employees in this Schedule: _
-
-(Do not include employees who have left the firm’s employment).
+Total number of current employees in this Schedule: _ (Do not include employees who have left the firm’s employment).
 
 The monthly salary shown is paid for _ months each year (see note).
 
 Please list: include | all employees (except employees who are solicitors)
 
-(a) | Trainee solicitors)
+(a) | Trainee solicitors
 
 (b) | All other non professional staff (full time & part time)
 
@@ -110,15 +108,15 @@ Please list: include | all employees (except employees who are solicitors)
 
 SCHEDULE 5
 
-Name of Service Company: Directors of the Company:
+Name of Service Company:
 
-Note: If your firm engages more than one service company, details of all companies must be given.
+Directors of the Company:
 
-This page and the preceding . pages are the Schedules referred to in the declaration of . made before me at Hong Kong this . day of .
+Note: | If your firm engages more than one service company, details of all companies must be given.
 
-_
+This page and the preceding . pages are the Schedules referred to in the declaration of . made before me at Hong Kong this . day of
 
-Commissioner/Solicitor.
+Commissioner/Solicitor
 
 Note:
 
@@ -128,4 +126,4 @@ Note:
 
 3. | All bonuses, allowances and other payments made to staff in addition to salary must be included in the columns relating to bonuses.
 
-(L.N. 138 of 1993; L.N. 484 of 1993; L.N. 593 of 1995; 47 of 1997 s. 10; L.N. 389 of 1998; L.N. 117 of 2000)
+(L.N. 138 of 1993; L.N. 484 of 1993; L.N. 593 of 1995; 47 of 1997 s. 10; L.N. 389 of 1998; L.N. 117 of 2000; E.R. 2 of 2019)

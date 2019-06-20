@@ -1,8 +1,10 @@
-COPYRIGHT (LIBRARIES) REGULATIONS
+Copyright (Libraries) Regulations
 
 (Cap. 528, section 46)
 
 [1 June 1973]
+
+(Format changes—E.R. 2 of 2019)
 
 Editorial Note:
 

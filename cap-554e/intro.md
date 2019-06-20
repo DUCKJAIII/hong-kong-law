@@ -1,8 +1,10 @@
-HEUNG YEE KUK ELECTION EXPENSES ORDER
+Heung Yee Kuk Election Expenses Order
 
 (Cap. 554, section 45)
 
 [18 December 1981]
+
+(Format changes—E.R. 2 of 2019)
 
 Editorial Note:
 

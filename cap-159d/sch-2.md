@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [rule 2(2)]
 
-FEES PAYABLE UNDER THE TRAINEE SOLICITORS RULES
+Fees Payable under the Trainee Solicitors Rules
 
 Item | Rule | Description | Payee | Fee
 

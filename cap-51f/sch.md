@@ -1,9 +1,9 @@
-# SCHEDULE
+# Schedule
 
 [regs. 3B & 3F]
 
-SPECIFICATION OF MARK
+Specification of Mark
 
-THIS MARK SHALL BE DISPLAYED PROMINENTLY ON THE DOMESTIC GAS APPLIANCE IN ACCORDANCE WITH THE COLOUR CODES, PROPORTION AND MINIMUM DIMENSIONS AS SPECIFIED ABOVE.
+This mark shall be displayed prominently on the domestic gas appliance in accordance with the colour codes, proportion and minimum dimensions as specified above.
 
 (Schedule added L.N. 43 of 2002)

@@ -48,7 +48,7 @@ to
 
 Date
 
-Public Analyst.
+Public Analyst
 
 * | Delete as appropriate.
 
@@ -60,4 +60,4 @@ Public Analyst.
 
 Note— | All percentages given in definitions or standards prescribed are, unless otherwise specified, percentages by weight.
 
-(L.N. 407 of 1990; 26 of 2012 s. 55)
+(L.N. 407 of 1990; 26 of 2012 s. 55; E.R. 2 of 2019)

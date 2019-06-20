@@ -1,12 +1,14 @@
-# SCHEDULE
+# Schedule
 
-FORM 1 | [rule 3]
+Form 1
+
+[rule 3]
 
 FORM OF APPLICATION AGAINST A SOLICITOR/AN EMPLOYEE
 
 OF A SOLICITOR/A TRAINEE SOLICITOR
 
-IN THE MATTER of C.D., a Solicitor (or as the case may be) of
+IN THE MATTER of C.D., a Solicitor (or as the case may be) of ...
 
 and
 
@@ -32,7 +34,9 @@ Profession, business or occupation
 
 _
 
-FORM 2 | [rule 3]
+Form 2
+
+[rule 3]
 
 FORM OF AFFIDAVIT/AFFIRMATION BY APPLICANT
 
@@ -56,7 +60,9 @@ Sworn, affirmed. etc.
 
 _
 
-FORM 3 | [rule 9]
+Form 3
+
+[rule 9]
 
 FORM OF NOTICE OF HEARING TO APPLICANT/SOCIETY BY THE
 
@@ -86,11 +92,15 @@ Dated this . day of
 
 Clerk to the Solicitors Disciplinary Tribunal
 
-(N.B.— | A print of the Solicitors Disciplinary Tribunal Proceedings Rules is sent herewith for your information and guidance).
+(N.B. — | A print of the Solicitors Disciplinary Tribunal Proceedings Rules is sent herewith for your information and guidance.)
 
-(52 of 1980 s. 2; L.N. 42 of 1981; L.N. 31 of 1992; L.N. 57 of 1993; L.N. 116 of 2000)
+(52 of 1980 s. 2; L.N. 42 of 1981; L.N. 31 of 1992; L.N. 57 of 1993; L.N. 116 of 2000; E.R. 2 of 2019)
 
-FORM 4 | [rule 9]
+_
+
+Form 4
+
+[rule 9]
 
 FORM OF NOTICE TO RESPONDENT BY THE CLERK
 
@@ -116,25 +126,29 @@ You are required by the said Rules to furnish to every other party and to the Cl
 
 Any party may inspect the documents included in the list furnished by any other, and a copy of any document mentioned in the list of any party must, on application by the party requiring it, be furnished to that party by the other within 7 days after receipt of such application.
 
+In order to reduce the costs of the hearing you are invited to inform the Clerk to the Solicitors Disciplinary Tribunal not less than 7 days before the date of hearing of any facts set out in the affidavit which are not in dispute.
+
 You are requested to acknowledge the receipt of this notice without delay.
 
 Dated this . day of
 
 Clerk to the Solicitors Disciplinary Tribunal
 
-(N.B.— | A print of the Solicitors Disciplinary Tribunal Proceedings Rules is sent herewith for your information and guidance).
+(N.B. — | A print of the Solicitors Disciplinary Tribunal Proceedings Rules is sent herewith for your information and guidance.)
 
 * Insert name and address of respondent.
 
-(L.N. 42 of 1981; L.N. 31 of 1992; L.N. 57 of 1993; L.N. 162 of 1993 L.N. 116 of 2000)
-
-FORM 5
-
-(Repealed L.N. 57 of 1993)
+(L.N. 42 of 1981; L.N. 31 of 1992; L.N. 57 of 1993; L.N. 162 of 1993; L.N. 116 of 2000; E.R. 2 of 2019)
 
 _
 
-FORM 6 | [rule 37]
+Form 5 (Repealed L.N. 57 of 1993)
+
+_
+
+Form 6
+
+[rule 37]
 
 FORM OF SUMMONS AD TESTIFICANDUM
 
@@ -160,7 +174,11 @@ in the . noon, and so from day to day until the application in the above matter 
 
 (L.N. 42 of 1981; L.N. 31 of 1992; L.N. 57 of 1993; L.N. 116 of 2000)
 
-FORM 7 | [rule 37]
+_
+
+Form 7
+
+[rule 37]
 
 FORM OF SUMMONS DUCES TECUM
 

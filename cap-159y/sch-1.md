@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 3, 4, 7 & 8]
 

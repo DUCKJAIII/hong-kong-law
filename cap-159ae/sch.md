@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [s. 18]
 
@@ -15,6 +15,8 @@ In the matter of an inquiry under section 40J(1) of the Legal Practitioners Ordi
 And in the matter of (1) | ,
 
 (2) a notary public/an employee of a notary public of (3)
+
+.
 
 TO (4): | of
 

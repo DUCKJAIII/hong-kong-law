@@ -1,8 +1,12 @@
-MAXIMUM SCALE OF ELECTION EXPENSES (MUNICIPAL COUNCILS) ORDER 1994
+Maximum Scale of Election Expenses (Municipal Councils) Order 1994
 
 (Cap. 554, section 45)
 
+(Enacting provision omitted—E.R. 2 of 2019)
+
 [11 November 1994]
+
+(Format changes—E.R. 2 of 2019)
 
 Editorial Note:
 

@@ -1,12 +1,20 @@
-# SCHEDULE
+# Schedule
 
 [rule 2]
 
-FORM 1
+Form 1
 
 [s. 6(4)]
 
-Autopsy Report This Report is Confidential. It should not be Disclosed to a Third Party (Except the Commissioner of Police) without the Coroner’s Consent
+Autopsy Report
+
+This Report is Confidential. It should
+
+not be Disclosed to a Third Party
+
+(except the Commissioner of Police)
+
+without the Coroner’s Consent
 
 Name of deceased
 
@@ -80,7 +88,7 @@ Appointment and institution
 
 _
 
-FORM 2
+Form 2
 
 [s. 10(1)]
 
@@ -94,7 +102,9 @@ is likely to be found in or on
 
 YOU ARE HEREBY AUTHORIZED, with such assistants as may be necessary, at any reasonable time to enter the said
 
-, by force if necessary, and search the said
+....................................................................................................................... ,
+
+by force if necessary, and search the said
 
 for any such thing.
 
@@ -104,7 +114,7 @@ Coroner
 
 _
 
-FORM 3
+Form 3
 
 [s. 12(1)]
 
@@ -126,7 +136,7 @@ Coroner
 
 _
 
-FORM 4
+Form 4
 
 [s. 12(2)]
 
@@ -138,7 +148,9 @@ It having been made to appear to me that
 
 ....................................................................... of
 
-was capable of giving material evidence at the inquest relevant to the cause of or the circumstances connected with the death of ....................................................................................., a summons was issued by me to the said ............................................................................., requiring him to be and appear before me at ............................................................................. in Hong Kong on ............ day, the .......... day of .................... 19 .........., at .......... a.m.*/p.m.*, to testify what he knows relevant to the cause of or the circumstances connected with the death of the said ...................................................................................... ; and proof having this day been made before me upon oath (or declaration) of such summons having been served on the said ....................................................................................... [and of a reasonable sum having been tendered to him for his costs or expenses to so appear]**; and the said ..................................................................................... having failed to appear at the place and time appointed by the said summons, and no reasonable excuse having been offered for such failure:
+was capable of giving material evidence at the inquest relevant to the cause of or the circumstances connected with the death of ....................................................................................., a summons was issued by me to the said ............................................................................., requiring him to be and appear before me at
+
+in Hong Kong on ............ day, the .......... day of .................... 19 .........., at .......... a.m.*/p.m.*, to testify what he knows relevant to the cause of or the circumstances connected with the death of the said ......................................................................................; and proof having this day been made before me upon oath (or declaration) of such summons having been served on the said ....................................................................................... [and of a reasonable sum having been tendered to him for his costs or expenses to so appear]**; and the said ..................................................................................... having failed to appear at the place and time appointed by the said summons, and no reasonable excuse having been offered for such failure:
 
 YOU ARE HEREBY COMMANDED to take the said .................................................. and to bring and have him at .................................................................................................... in Hong Kong on .......... day, the .......... day of ........................................19 .........., at .......... a.m.*/p.m.*, to testify what he knows relevant to the cause of or the circumstances connected with the death of the said
 
@@ -152,7 +164,7 @@ Coroner
 
 _
 
-FORM 5
+Form 5
 
 [s. 12(3)]
 
@@ -166,7 +178,9 @@ It having been made to appear to me on credible information that
 
 is capable of giving material evidence at the inquest relevant to the cause of or the circumstances connected with the death of .................................................................................................... and being satisfied by evidence upon oath (or declaration) that it is probable that the said .................................................. will not attend the said inquest to give evidence without being compelled to do so:
 
-YOU ARE HEREBY COMMANDED to take the said ........................................ and to bring and have him at .................................................................................................... in Hong Kong on .......... day, the .......... day of ..........19 .........., at .......... a.m.*/p.m.*, to testify what he knows relevant to the cause of or the circumstances connected with the death of the said .....................................................................................
+YOU ARE HEREBY COMMANDED to take the said ........................................ and to bring and have him at .................................................................................................... in Hong Kong on .......... day, the .......... day of ..........19 .........., at .......... a.m.*/p.m.*, to testify what he knows relevant to the cause
+
+of or the circumstances connected with the death of the said
 
 Dated this ............ day of ........................ 19 ........
 
@@ -176,15 +190,13 @@ Coroner
 
 _
 
-FORM 6
+Form 6
 
 [s. 12(4)]
 
 Warrant for Commitment of Witness Refusing to be Sworn or to Give Evidence
 
-To each and all of the police officers of Hong Kong and to the
-
-Commissioner of Correctional Services.
+To each and all of the police officers of Hong Kong and to the Commissioner of Correctional Services.
 
 It having been made to appear to me that
 
@@ -192,7 +204,7 @@ It having been made to appear to me that
 
 is capable of giving material evidence at the inquest relevant to the cause of or the circumstances connected with the death of
 
-........................................ , and the said
+........................................, and the said
 
 .............................. now appearing before me at
 
@@ -212,7 +224,7 @@ Coroner
 
 _
 
-FORM 7
+Form 7
 
 [s. 22(1)]
 
@@ -222,7 +234,11 @@ To
 
 You are hereby summoned to attend at
 
-in Hong Kong on ............... day, the .......... day of ........................................ 19 .......... at ............... a.m.*/p.m.*, and there to appear as a juror at an inquest to be held by a coroner concerning the death of ................................................................................., and there to attend until you shall be discharged.
+in Hong Kong on ............... day, the .......... day of .....................................
+
+19 .......... at ............... a.m.*/p.m.*, and there to appear as a juror at an
+
+inquest to be held by a coroner concerning the death of ................................................................................., and there to attend until you shall be discharged.
 
 Dated this ............ day of ........................ 19 ........
 
@@ -234,43 +250,43 @@ Note: | The penalty for failing to comply with this summons is a fine at level 2
 
 _
 
-FORM 8
+Form 8
 
 [s. 24]
 
 Oath for Juror
 
-I,
+I, .....................................................................................................................,
 
 (Name in full)
 
-, swear that I will diligently inquire and true presentment make of all such matters and things as shall be here given me in charge, on behalf of the people of Hong Kong, touching the death of .................................... and that I will give true findings according to the evidence. So help me God.
+swear that I will diligently inquire and true presentment make of all such matters and things as shall be here given me in charge, on behalf of the people of Hong Kong, touching the death of .................................... and that I will give true findings according to the evidence. So help me God.
 
 _
 
-FORM 9
+Form 9
 
 [s. 24]
 
 Declaration for Juror
 
-I,
+I, .....................................................................................................................,
 
 (Name in full)
 
-, do solemnly and sincerely declare that I will diligently inquire and true presentment make of all such matters and things as shall be here given me in charge, on behalf of the people of Hong Kong, touching the death of
+do solemnly and sincerely declare that I will diligently inquire and true presentment make of all such matters and things as shall be here given me in charge, on behalf of the people of Hong Kong, touching the death of
 
 ............................................................ and that I will give true findings according to the evidence.
 
 _
 
-FORM 10
+Form 10
 
 [s. 28(2)]
 
 Notice to Properly Interested Persons Informing them of their Right under Section 14(3) of the Ordinance
 
-To ................................................................................ , a properly interested person in the death of .................................................... :
+To ................................................................................, a properly interested person in the death of .................................................... :
 
 You are hereby advised that you or another person on your behalf may make representations (either in writing* or orally**) to the coroner as to whether the inquest to be held into the death of the above-named person should be held with a jury.
 
@@ -286,7 +302,7 @@ Coroner
 
 _
 
-FORM 11
+Form 11
 
 [s. 41]
 
@@ -296,7 +312,7 @@ To whom it may concern.
 
 ............................................................ (Name) of
 
-...................................................................... (Address) died on ............................................................ The precise medical cause of death was as follows*/has yet to be established*
+............................................................................ (Address) died on ................................................................. The precise medical cause of death was as follows*/has yet to be established*
 
 I am satisfied as to the evidence provided by a registered medical practitioner who has personally viewed the body of the person in respect of whose death this certificate is issued and who is satisfied that that death has occurred—
 
@@ -314,7 +330,7 @@ Coroner
 
 _
 
-FORM 12
+Form 12
 
 [s. 43]
 
@@ -332,7 +348,7 @@ The following matters are found—
 
 3. | Time, place and circumstances at or in which injury was sustained:***
 
-4. | Conclusion of the jury/coroner as to the death: +
+4. | Conclusion of the jury/coroner as to the death: †
 
 5. | Particulars for the time being required by the Births and Deaths Registration Ordinance (Cap. 174) to be registered concerning the death:
 
@@ -348,7 +364,7 @@ NOTES
 
 *** | 3. | Omit this if the cause of death is one to which Note 2 applies.
 
-+ | 4. | (a) | Where the cause of death is one to which Note 2 applies, it is suggested that one of the following forms be adopted—
+† | 4. | (a) | Where the cause of death is one to which Note 2 applies, it is suggested that one of the following forms be adopted—
 
 The deceased died from natural causes.
 
@@ -382,13 +398,19 @@ The deceased was killed unlawfully.
 
 _
 
-FORM 13
+Form 13
 
 [s. 45]
 
 Certificate of Coroner
 
-I hereby certify that on the .......... day of .............................. 19 .........., I held, under the provisions of the Coroners Ordinance (Cap. 504), an inquest into the cause of and the circumstances connected with a death in .................................................................................................... and that the following particulars were then disclosed—
+I hereby certify that on the .......... day of .............................. 19 ..........,
+
+I held, under the provisions of the Coroners Ordinance (Cap. 504), an
+
+inquest into the cause of and the circumstances connected with a death in
+
+.................................................................................................... and that the following particulars were then disclosed—
 
 1. | Name of deceased.
 
@@ -414,7 +436,7 @@ Coroner
 
 _
 
-FORM 14
+Form 14
 
 [s. 47]
 
@@ -442,7 +464,7 @@ Coroner
 
 _
 
-FORM 15
+Form 15
 
 [rule 17]
 

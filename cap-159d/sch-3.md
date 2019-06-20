@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [rule 2(3)]
 
-FEES PAYABLE UNDER THE ADMISSION AND REGISTRATION RULES
+Fees Payable under the Admission and Registration Rules
 
 Item | Rule | Description | Payee | Fee
 

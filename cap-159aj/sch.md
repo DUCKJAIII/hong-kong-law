@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 4]
 
-FEES
+Fees
 
 Item | Description | Fee $
 

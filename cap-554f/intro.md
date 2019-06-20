@@ -1,8 +1,12 @@
-MAXIMUM SCALE OF ELECTION EXPENSES (DISTRICT BOARDS) ORDER 1994
+Maximum Scale of Election Expenses (District Boards) Order 1994
 
 (Cap. 554, section 45)
 
+(Enacting provision omitted—E.R. 2 of 2019)
+
 [20 May 1994]
+
+(Format changes—E.R. 2 of 2019)
 
 Editorial Note:
 

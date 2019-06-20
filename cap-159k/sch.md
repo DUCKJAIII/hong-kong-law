@@ -4,7 +4,9 @@
 
 Forms
 
-Form 1 | [rule 2]
+Form 1
+
+[rule 2]
 
 Application by a Barrister for a Practising Certificate
 
@@ -12,7 +14,9 @@ Application by a Barrister for a Practising Certificate
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
@@ -58,7 +62,9 @@ Applicant
 
 _
 
-Form 1A | [rule 2]
+Form 1A
+
+[rule 2]
 
 Application by a Barrister for a Limited Practising Certificate
 
@@ -66,7 +72,9 @@ Application by a Barrister for a Limited Practising Certificate
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
@@ -112,7 +120,9 @@ Applicant
 
 _
 
-Form 1B | [rule 2]
+Form 1B
+
+[rule 2]
 
 Application by a Barrister Admitted for the Purpose of any Particular Case or Cases for a Practising Certificate
 
@@ -120,7 +130,9 @@ Application by a Barrister Admitted for the Purpose of any Particular Case or Ca
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
@@ -188,7 +200,9 @@ Applicant
 
 _
 
-Form 1C | [rule 2]
+Form 1C
+
+[rule 2]
 
 Application by an Employed Barrister for an Employed Barrister’s Certificate
 
@@ -196,7 +210,9 @@ Application by an Employed Barrister for an Employed Barrister’s Certificate
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
@@ -258,7 +274,9 @@ Applicant
 
 _
 
-Form 2 | [rule 3]
+Form 2
+
+[rule 3]
 
 Practising Certificate as a Barrister
 
@@ -266,7 +284,9 @@ Practising Certificate as a Barrister
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
@@ -310,7 +330,9 @@ for the Council of the Hong Kong Bar Association
 
 _
 
-Form 3 | [rule 3]
+Form 3
+
+[rule 3]
 
 Limited Practising Certificate as a Barrister
 
@@ -318,7 +340,9 @@ Limited Practising Certificate as a Barrister
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
@@ -362,7 +386,9 @@ for the Council of the Hong Kong Bar Association
 
 _
 
-Form 4 | [rule 3]
+Form 4
+
+[rule 3]
 
 Practising Certificate as a Barrister Admitted for the Purpose of any Particular Case or Cases
 
@@ -370,13 +396,15 @@ Practising Certificate as a Barrister Admitted for the Purpose of any Particular
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
 It is certified, in accordance with section 30(1) of the Legal Practitioners Ordinance (Cap. 159), that
 
-, a Barrister | ,
+, a Barrister,
 
 (name)
 
@@ -412,7 +440,7 @@ by Order of | made on
 
 and is therefore qualified to practise as a Barrister in respect of that case/those cases# for the period from the date of this certificate to 31 December 20 .*
 
-獲認許執業為大律師，因此在本證書的日期至20.年12月31日的期間，合資格就該宗案件/該等案件# 執業為大律師。*
+獲認許執業為大律師，因此在本證書的日期至20.年12月31日的期間，合資格就該宗案件/該等案件 # 執業為大律師。*
 
 Dated this . day of . 20.
 
@@ -434,7 +462,9 @@ for the Council of the Hong Kong Bar Association
 
 _
 
-Form 5 | [rule 3]
+Form 5
+
+[rule 3]
 
 Employed Barrister’s Certificate
 
@@ -442,7 +472,9 @@ Employed Barrister’s Certificate
 
 PRACTISING CERTIFICATE (BARRISTERS) RULES
 
-(Cap. 159 sub. leg. K) 《執業證書(大律師)規則》
+(Cap. 159 sub. leg. K)
+
+《執業證書(大律師)規則》
 
 (第159章，附屬法例K)
 
