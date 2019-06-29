@@ -6,9 +6,9 @@
 
 Items 1 to 17: | the geodetic datum is Hong Kong 1980 Geodetic Datum (HK80).
 
-Items 18 to 21: | the geodetic datum is WGS 84.)
+Items 18 to 22: | the geodetic datum is WGS 84.)
 
-(L.N. 172 of 2000)
+(L.N. 172 of 2000; L.N. 66 of 2019)
 
 Item | Location | Remarks
 
@@ -49,3 +49,5 @@ Item | Location | Remarks
 21. | Shek Kong Village (a) Block 20 Area | Area enclosed by following points at KK02118324:KK02168322:KK02188317: KK02168316:KK02138309:KK02108310: KK02088317:KK02118324.
 
 (b) Block 46 Area | Area enclosed by following points at KK02178315:KK02198314:KK02258306: KK02238299:KK02118303:KK02178315. (L.N. 172 of 2000)
+
+22. | Central Military Dock | Area enclosed by following points at KK07746701:KK07886696:KK07876694: KK07866694:KK07866695:KK07846695: KK07826696:KK07806697:KK07796697: KK07756699:KK07736700:KK07746700: KK07746701. (L.N. 66 of 2019)
