@@ -10,6 +10,8 @@ HONG KONG ISLAND
 
 1. | Central Barracks | Area enclosed by perimeter wall at KK07686685:KK07836680:KK07786666: KK07706670:KK07616682:KK07686685.
 
+1A. | Central Military Dock building areas | Area enclosed by perimeter wall at KK07866695:KK07876695:KK07886695: KK07886694:KK07876694:KK07866694: KK07866695; area enclosed by perimeter wall at KK07826697:KK07846696:KK07846695: KK07826696:KK07826697; area enclosed by perimeter wall at KK07796698:KK07806697:KK07796697: KK07796698; and area enclosed by perimeter wall at KK07746700:KK07756699:KK07746699: KK07736700:KK07746700.
+
 2. | Chek Chue Barracks | Area enclosed by fence and coastline at KK12545807:KK12975827:KK13335819: KK13715765:KK13235701:KK12455730: KK12545807.
 
 3. | Headquarters House | Area enclosed by perimeter wall/fence at KK07336555:KK07396557:KK07456557: KK07456554:KK07376550:KK07336555.
@@ -66,4 +68,4 @@ area enclosed by fence, river bank and boundary stones at KK06709196: KK06869203
 
 18. | Military Transportation Centre, Chek Lap Kok | Area enclosed by perimeter fence/wall at HE02026896:HE02066897:HE02076893: HE02036892:HE02026896.
 
-(L.N. 171 of 2000)
+(L.N. 171 of 2000; L.N. 68 of 2019)
