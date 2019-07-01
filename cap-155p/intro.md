@@ -1,5 +1,3 @@
-SPECIFICATION OF FACTORS (FINANCIAL EXPOSURE OF AUTHORIZED INSTITUTION) NOTICE 2007
+Specification of Factors (Financial Exposure of Authorized Institution) Notice 2007
 
-(Cap. 155, section 81(3))
-
-[13 July 2007]
+(Repealed 6 of 2018 s. 30)
