@@ -1,8 +1,10 @@
-CIVIC CENTRES REGULATION
+Civic Centres Regulation
 
 (Cap. 132, section 105O)
 
 [1 February 1980]
+
+(Format changes—E.R. 4 of 2019)
 
 Editorial Note:
 

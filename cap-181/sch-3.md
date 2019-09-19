@@ -1,16 +1,16 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 14, 18A & 42A] (Amended 23 of 2005 s. 24)
 
-CONSENT REQUIRED TO THE MARRIAGE OF A PARTY OF OR OVER 16 AND UNDER 21 YEARS OF AGE
+Consent Required to the Marriage of a Party of or over 16 and under 21 Years of Age
 
 In this Schedule—
 
-- “guardian” (監護人) has the same meaning as in section 18A(3);
+- guardian (監護人) has the same meaning as in section 18A(3);
 
-- “illegitimate person” (非婚生人士) means a person who was born illegitimate and has not been legitimated under the Legitimacy Ordinance (Cap. 184) nor recognized as legitimated by or under any law.
+- illegitimate person (非婚生人士) means a person who was born illegitimate and has not been legitimated under the Legitimacy Ordinance (Cap. 184) nor recognized as legitimated by or under any law.
 
-- PART I WHERE THE PARTY IS A LEGITIMATE PERSON
+- Part I Where the Party is a Legitimate Person
 
 Circumstances | Person or persons whose consent is required
 
@@ -28,7 +28,7 @@ Circumstances | Person or persons whose consent is required
 
 3. | Where a parent of the party is dead | (1) The other parent and any guardian having custody of the party jointly with such other parent; or (2) the other parent or the guardian, whoever is the sole guardian of the party; or (3) the other parent, if the appointment of such guardian ceases.
 
-- PART II WHERE THE PARTY IS AN ILLEGITIMATE PERSON
+- Part II Where the Party is an Illegitimate Person
 
 Circumstances | Person or persons whose consent is required
 

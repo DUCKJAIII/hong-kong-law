@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [reg. 3]
 
-PERMITTED SWEETENERS
+Permitted Sweeteners
 
 - 1. Acesulfame Potassium
 
@@ -22,4 +22,6 @@ PERMITTED SWEETENERS
 
 - 9. Neotame (L.N. 61 of 2010)
 
-- 10. Steviol Glycosides (L.N. 61 of 2010) (Schedule replaced L.N. 225 of 2003)
+- 10. Steviol Glycosides (L.N. 61 of 2010)
+
+(Schedule replaced L.N. 225 of 2003)

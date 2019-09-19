@@ -1,8 +1,10 @@
-FOOD BUSINESS REGULATION (EXEMPTION FROM SECTION 31(1)) NOTICE
+Food Business Regulation (Exemption from Section 31(1)) Notice
 
-(Food Business Regulation, s. 31(7))
+(Cap. 132X, section 31(7))
 
 [19 January 1979]
+
+(Format changes—E.R. 4 of 2019)
 
 Editorial Note:
 

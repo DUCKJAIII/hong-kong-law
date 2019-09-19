@@ -1,12 +1,14 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 23 & Sch. 2]
 
-FORMS
+Forms
 
-FORM 1 | [s. 4(3) of the Ordinance]
+Form 1
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) WARRANT OF REMAND IN CUSTODY PENDING RECEIPT OF REPORT AS TO SUITABILITY FOR A SENTENCE OF DETENTION (For Magistrate’s Court only) In the Magistrate’s Court of the Hong Kong Special Administrative
+[s. 4(3) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) WARRANT OF REMAND IN CUSTODY PENDING RECEIPT OF REPORT AS TO SUITABILITY FOR A SENTENCE OF DETENTION (For Magistrate’s Court only) In the Magistrate’s Court of the Hong Kong Special Administrative
 
 Region held at . . Case No. . of .
 
@@ -28,17 +30,19 @@ Dated this . day of . 20. .
 
 Charge sheet, summary of facts and criminal record attached.
 
-.
-
 Magistrate
 
-Note: | (1) State the substance of the offence.
+Note: | (1) | State the substance of the offence.
 
-(2) Specify the Ordinance and the relevant section.
+(2) | Specify the Ordinance and the relevant section.
 
-FORM 2 | [s. 4(3) of the Ordinance]
+_
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) WARRANT OF REMAND IN CUSTODY PENDING RECEIPT OF REPORT AS TO SUITABILITY FOR A SENTENCE OF DETENTION (For District/High Court* only) In the District Court/Court of First Instance of the High Court* of
+Form 2
+
+[s. 4(3) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) WARRANT OF REMAND IN CUSTODY PENDING RECEIPT OF REPORT AS TO SUITABILITY FOR A SENTENCE OF DETENTION (For District/High Court* only) In the District Court/Court of First Instance of the High Court* of
 
 the Hong Kong Special Administrative Region held
 
@@ -56,7 +60,9 @@ To the Commissioner of Correctional Services of the Hong Kong Special Administra
 
 The further hearing of the case being adjourned pending receipt of a report from the Commissioner as to the suitability of the defendant for a sentence of detention.
 
-YOU, the Commissioner are therefore required to receive the defendant into your custody and keep him until the . day of . 20., and on that day you, the Commissioner are required to convey him before the District Court/Court of First Instance of the High Court* sitting at Court No. . at the hour of . in the . noon to be further dealt with according to law, unless otherwise ordered in the meantime.
+YOU, the Commissioner are therefore required to receive the defendant into your custody and keep him until the . day of . 20., and on that day you, the Commissioner are required to convey him before the District Court/Court of First Instance of
+
+the High Court* sitting at Court No. . at the hour of . in the . noon to be further dealt with according to law, unless otherwise ordered in the meantime.
 
 Dated this . day of . 20. .
 
@@ -64,13 +70,19 @@ Charge sheet, summary of facts and criminal record attached.
 
 Judge/District Judge*
 
-Note: | (1) State the substance of the offence. (2) Specify the Ordinance and the relevant section.
+Note: | (1) | State the substance of the offence.
+
+(2) | Specify the Ordinance and the relevant section.
 
 * Delete where applicable.
 
-FORM 3 | [s. 4(1) of the Ordinance]
+_
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) DETENTION ORDER (For Magistrate’s Court only) In the Magistrate’s Court of the Hong Kong Special Administrative
+Form 3
+
+[s. 4(1) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) DETENTION ORDER (For Magistrate’s Court only) In the Magistrate’s Court of the Hong Kong Special Administrative
 
 Region held at . . Case No. . of .
 
@@ -92,13 +104,17 @@ Dated this . day of . 20. .
 
 Magistrate
 
-Note: | (1) State the substance of the offence.
+Note: | (1) | State the substance of the offence.
 
-(2) Specify the Ordinance and the relevant section.
+(2) | Specify the Ordinance and the relevant section.
 
-FORM 4 | [s. 4(1) of the Ordinance]
+_
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) DETENTION ORDER (For District/High Court* only) In the District Court/Court of First Instance of the High Court* of
+Form 4
+
+[s. 4(1) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) DETENTION ORDER (For District/High Court* only) In the District Court/Court of First Instance of the High Court* of
 
 the Hong Kong Special Administrative Region held
 
@@ -122,15 +138,19 @@ Dated this . day of . 20. .
 
 Judge/District Judge*
 
-Note: | (1) State the substance of the offence.
+Note: | (1) | State the substance of the offence.
 
-(2) Specify the Ordinance and the relevant section.
+(2) | Specify the Ordinance and the relevant section.
 
 * Delete where applicable.
 
-FORM 5 | [s. 6(1) of the Ordinance]
+_
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) SUPERVISION ORDER
+Form 5
+
+[s. 6(1) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) SUPERVISION ORDER
 
 To (1)
 
@@ -144,11 +164,15 @@ Dated this . day of . 20. .
 
 Commissioner of Correctional Services
 
-Note: | (1) Insert name of offender detained in rehabilitation centre.
+Note: | (1) | Insert name of offender detained in rehabilitation centre.
 
-FORM 6 | [s. 6(6) of the Ordinance]
+_
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) RECALL ORDER
+Form 6
+
+[s. 6(6) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) RECALL ORDER
 
 To | (1)
 
@@ -176,9 +200,13 @@ Note: | (1) | Insert name of offender detained in rehabilitation centre.
 
 * Delete where applicable.
 
-FORM 7 | [s. 7(1) of the Ordinance]
+_
 
-REHABILITATION CENTRES ORDINANCE (Cap. 567) RECALL ORDER
+Form 7
+
+[s. 7(1) of the Ordinance]
+
+Rehabilitation Centres Ordinance (Cap. 567) RECALL ORDER
 
 To | (1)
 
@@ -202,19 +230,23 @@ Note: | (1) | Insert name of offender detained in rehabilitation centre.
 
 (2) | Insert name(s) of officer(s) designated by the Commissioner of Correctional Services.
 
-FORM 8 | [s. 16 & Sch. 2]
+_
 
-REHABILITATION CENTRES REGULATION (Cap. 567 sub. leg.) NOTICE TO SUPPLY URINE SPECIMEN FOR TESTING
+Form 8
 
-1. | By virtue of section 16 of the Rehabilitation Centres Regulation (Cap. 567 sub. leg.), you,
+[s. 16 & Sch. 2]
+
+Rehabilitation Centres Regulation (Cap. 567 sub. leg. A) NOTICE TO SUPPLY URINE SPECIMEN FOR TESTING
+
+1. By virtue of section 16 of the Rehabilitation Centres Regulation (Cap. 567 sub. leg. A), you,
 
 (name of offender) are required to supply your urine specimen to . (name of officer) for testing upon receipt of this notice.
 
-2. | If you do not consent to supply a urine specimen for testing, you may make a written representation to the Commissioner of Correctional Services within 48 hours after receipt of this notice.
+2. If you do not consent to supply a urine specimen for testing, you may make a written representation to the Commissioner of Correctional Services within 48 hours after receipt of this notice.
 
-3. | The Commissioner of Correctional Services will decide whether you are required to act in accordance with this notice and his decision is final. You will be informed of the decision.
+3. The Commissioner of Correctional Services will decide whether you are required to act in accordance with this notice and his decision is final. You will be informed of the decision.
 
-4. | You will be in breach of a condition of the supervision order if you refuse to act in accordance with the decision of the Commissioner of Correctional Services.
+4. You will be in breach of a condition of the supervision order if you refuse to act in accordance with the decision of the Commissioner of Correctional Services.
 
 Dated this . day of . 20. .
 
@@ -226,11 +258,11 @@ ACKNOWLEDGMENT OF NOTICE TO SUPPLY
 
 URINE SPECIMEN FOR TESTING
 
-1. | I . (name of offender) acknowledge receipt of a copy of the notice requiring me to supply a urine specimen for testing and I am fully aware of my rights set out in the notice.
+1. I . (name of offender) acknowledge receipt of a copy of the notice requiring me to supply a urine specimen for testing and I am fully aware of my rights set out in the notice.
 
-2. | I consent/do not consent* to supply a urine specimen for testing.
+2. I consent/do not consent* to supply a urine specimen for testing.
 
-3. | I wish/do not wish* to make a written representation to the Commissioner of Correctional Services in this regard.
+3. I wish/do not wish* to make a written representation to the Commissioner of Correctional Services in this regard.
 
 (Signature)
 
@@ -247,3 +279,5 @@ Name:
 Date:
 
 * Delete where applicable.
+
+(E.R. 4 of 2019)

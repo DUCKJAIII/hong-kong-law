@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Schedule 4
 
 [ss. 24A & 31]
 
-SPECIFIED PROPERTY
+Specified Property
 
 (Schedule 4 added 89 of 1995 s. 29)
 

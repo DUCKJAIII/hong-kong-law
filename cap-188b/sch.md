@@ -1,12 +1,12 @@
-# SCHEDULE
+# Schedule
 
-[para. 2] (27 of 1999 s. 3)
+[para. 2]
 
-COUNTRIES AND PLACES DESIGNATED AS RECIPROCATING COUNTRIES
+Countries and Places Designated as Reciprocating Countries
 
-(Adaptation amendments retroactively made - see 27 of 1999 s. 3)
+(27 of 1999 s. 3)
 
-- PART I The United Kingdom
+- Part I The United Kingdom
 
 - Bermuda (L.N. 101 of 1979)
 
@@ -18,7 +18,7 @@ COUNTRIES AND PLACES DESIGNATED AS RECIPROCATING COUNTRIES
 
 - Isle of Man (L.N. 668 of 1994)
 
-- PART II The Commonwealth of Australia and its territories
+- Part II The Commonwealth of Australia and its territories
 
 - The State of British Columbia
 

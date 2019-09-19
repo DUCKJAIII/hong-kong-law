@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 15]
 
-CONDITIONS OF A SUPERVISION ORDER
+Conditions of a Supervision Order
 
 Conditions in a supervision order may include conditions relating to the offender’s—
 

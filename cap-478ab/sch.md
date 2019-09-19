@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [ss. 3, 5, 6, 7, 8, 10 & 14]
 
-- PART I Fees Payable in Relation to Crew Accommodation
+- Part I Fees Payable in relation to Crew Accommodation
 
-- Note : | In this Part “sister ship” (姊妹船) means a ship—
+- Note : | In this Part, sister ship (姊妹船) means a ship— (E.R. 4 of 2019)
 
 - (a) | the crew accommodation of which in respect of the overall size, location and disposition thereof and the arrangements for heating, lighting, ventilation, water services, deck sheathings and insulations corresponds with another ship which has already been inspected or which will have been inspected prior to the inspection of that ship; and
 
@@ -84,7 +84,7 @@
 
 - Note: | The fee prescribed in this item is in addition to any fee charged by the testing authority.
 
-- PART II Fees Payable for Examinations, etc.
+- Part II Fees Payable for Examinations, etc.
 
 - Note: | (1) | The fees specified in this Part include the issue of the appropriate certificate of competency or licence under the Merchant Shipping (Seafarers) (Certification of Officers) Regulation (Cap. 478 sub. leg. J).
 
@@ -112,7 +112,7 @@
 
 - (h) | If a candidate for a certificate of competency in relation to sub-item (a), (b), (c), (d), (e) or (f) is examined or re-examined in either the written or the oral part of the examination | 1/2 of the appropriate fee in sub-items (a) to (f).
 
-- (L.N. 6 of 2011; L.N. 82 of 2016)
+- (L.N. 6 of 2011)
 
 - 2. | Fees for examinations for certificates of competency as Marine Engineer Officers Class 1, Class 2 or Class 3 and Marine Engineer Officers (River Trade) Class 1, Class 2 or Class 3—
 
@@ -156,7 +156,7 @@
 
 - (g) | If a candidate for a certificate of competency in relation to sub-item (d) or (e) is examined or re-examined in either the written or oral part of the examination | 1/2 of the appropriate fee in sub-item (d) or (e).
 
-- Note: | For the purpose of this item, “endorsement” (批註) means the endorsement of an ordinary (steam) certificate to the effect that the holder is qualified to act in the capacity stated in his certificate on board a motor vessel, or vice versa.
+- Note: | For the purpose of this item, endorsement (批註) means the endorsement of an ordinary (steam) certificate to the effect that the holder is qualified to act in the capacity stated in his certificate on board a motor vessel, or vice versa.
 
 - (L.N. 6 of 2011)
 
@@ -224,9 +224,9 @@
 
 - (L.N. 142 of 2016)
 
-- 8F. | Fee for a copy of a determination made under section 7 of the Merchant Shipping (Seafarers) (Ships Using Low-flashpoint Fuels) Regulation (L.N. 19 of 2019) | 155
+- 8F. | Fee for a copy of a determination made under section 7 of the Merchant Shipping (Seafarers) (Ships Using Low-flashpoint Fuels) Regulation (Cap. 478 sub. leg. AK) (L.N. 19 of 2019; E.R. 4 of 2019) | 155
 
-- 8G. | Fee for a copy of a determination made under section 7 of the Merchant Shipping (Seafarers) (Ships Operating in Polar Waters) Regulation (L.N. 19 of 2019) | 155
+- 8G. | Fee for a copy of a determination made under section 7 of the Merchant Shipping (Seafarers) (Ships Operating in Polar Waters) Regulation (Cap. 478 sub. leg. AL) (L.N. 19 of 2019; E.R. 4 of 2019) | 155
 
 - 9-10. | (Repealed L.N. 142 of 2016)
 
@@ -234,7 +234,7 @@
 
 - 12. | Fee for issue of an exemption certificate for certificates of competency as Deck Officers, or Marine Engineer Officers, Class 1, Class 2 or Class 3 | 4,130
 
-- PART III Fees for Services Rendered by the Mercantile Marine Office
+- Part III Fees for Services Rendered by the Mercantile Marine Office
 
 - Purpose or service | Fee $
 
@@ -370,7 +370,7 @@
 
 - (L.N. 142 of 2016)
 
-- 9E. | Fees in relation to a certificate of proficiency under the Merchant Shipping (Seafarers) (Ships Using Low-flashpoint Fuels) Regulation—
+- 9E. | Fees in relation to a certificate of proficiency under the Merchant Shipping (Seafarers) (Ships Using Low-flashpoint Fuels) Regulation (Cap. 478 sub. leg. AK)— (E.R. 4 of 2019)
 
 - (a) | For issue or renewal of a certificate of proficiency under section 6 of that Regulation | Nil
 
@@ -378,7 +378,7 @@
 
 - (L.N. 19 of 2019)
 
-- 9F. | Fees in relation to a certificate of proficiency under the Merchant Shipping (Seafarers) (Ships Operating in Polar Waters) Regulation—
+- 9F. | Fees in relation to a certificate of proficiency under the Merchant Shipping (Seafarers) (Ships Operating in Polar Waters) Regulation (Cap. 478 sub. leg. AL)— (E.R. 4 of 2019)
 
 - (a) | For issue or renewal of a certificate of proficiency under section 6 of that Regulation | Nil
 
@@ -432,10 +432,12 @@
 
 - 12. | Fee for providing copy of Chinese language translation of the Code under the Merchant Shipping (Seafarers) (Code of Safe Working Practices) Regulation (Cap. 478 sub. leg. M) | 95
 
-- Part IV Fees Payable for Inspection and Issue of Certificates under Merchant Shipping (Seafarers) (Working and Living Conditions) Regulation (Part IV added L.N. 82 of 2016)
+- Part IV Fees Payable for Inspection and Issue of Certificates under Merchant Shipping (Seafarers) (Working and Living Conditions) Regulation
 
 - Service | Fee $
 
 - 1. | An inspection or intermediate inspection of a ship referred to in section 69, 72, 74, 78 or 91 of the Merchant Shipping (Seafarers) (Working and Living Conditions) Regulation (Cap. 478 sub. leg. AF) (E.R. 5 of 2018) | 3,270 for the first hour or part hour, and $1,115 for each subsequent hour or part hour during which the inspection continues.
 
 - 2. | Issue of a maritime labour certificate, or interim maritime labour certificate, under section 69, 70, 72 or 78 of the Merchant Shipping (Seafarers) (Working and Living Conditions) Regulation (Cap. 478 sub. leg. AF) (E.R. 5 of 2018) | 565
+
+- (Part IV added L.N. 82 of 2016)

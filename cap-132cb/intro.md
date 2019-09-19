@@ -1,8 +1,10 @@
-UNDERTAKERS OF BURIALS REGULATION
+Undertakers of Burials Regulation
 
 (Cap. 132, section 92B)
 
 [1 June 1982] L.N. 178 of 1982
+
+(Format changes—E.R. 4 of 2019)
 
 Editorial Note:
 

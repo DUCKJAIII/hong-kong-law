@@ -8,7 +8,11 @@
 
 - Region of the People’s Republic of China and the
 
-- Government of the French Republic for the Avoidance of Double Taxation with respect to Taxes on Income and on Capital and the Prevention of Fiscal Evasion Article 1 Persons Covered
+- Government of the French Republic for the Avoidance of
+
+- Double Taxation with respect to Taxes on Income and on
+
+- Capital and the Prevention of Fiscal Evasion Article 1 Persons Covered
 
   - This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
@@ -180,9 +184,7 @@
 
   - 1. Income from immovable property (including income from agriculture or forestry) may be taxed in the Contracting Party in which such immovable property is situated.
 
-  - 2.
-
-    - For the purposes of this Agreement, the term “immovable property” shall have the meaning which it has under the law of the Contracting Party in which the property in question is situated. The term shall in any case include property accessory to immovable property, livestock and equipment used in agriculture and forestry, rights to which the provisions of general law respecting landed property apply, usufruct of immovable property and rights to variable or fixed payments as consideration for the working of, or the right to explore for or work, mineral deposits, quarries, sources and other natural resources; ships, boats and aircraft shall not be regarded as immovable property.
+  - 2. For the purposes of this Agreement, the term “immovable property” shall have the meaning which it has under the law of the Contracting Party in which the property in question is situated. The term shall in any case include property accessory to immovable property, livestock and equipment used in agriculture and forestry, rights to which the provisions of general law respecting landed property apply, usufruct of immovable property and rights to variable or fixed payments as consideration for the working of, or the right to explore for or work, mineral deposits, quarries, sources and other natural resources; ships, boats and aircraft shall not be regarded as immovable property.
 
   - 3. The provisions of paragraph 1 shall apply to income derived from the direct use, letting, or use in any other form of immovable property.
 
@@ -976,9 +978,7 @@
 
         - 按締約雙方理解，(a)段的“在香港特別行政區支付的稅項的款額”指：某按照法國法律就有關的收入項目被徵稅的法國居民，按照本協定的規定就該收入項目實質上及最終負擔的香港特別行政區稅項的款額。
 
-  - 2. 就香港特別行政區而言，雙重課稅須按以下方式避免：
-
-    - 在不抵觸香港特別行政區不時有效的法律中關乎容許在香港特別行政區以外的管轄區繳付的稅項用作抵免香港特別行政區稅項的規定(該等規定並不影響本條的一般性原則)的情況下，如已根據法國法律和按照本協定，就屬香港特別行政區居民的人自法國的來源而取得收入、利潤或收益繳付法國稅項，則不論是直接繳付或以扣除的方式繳付，所繳付的法國稅項須容許用作抵免就該收入、利潤或收益而須繳付的香港特別行政區稅項，但如此獲容許抵免的款額，不得超過按照香港特別行政區的稅務法律就該等收入、利潤或收益計算所得的香港特別行政區稅項的款額。
+  - 2. 就香港特別行政區而言，雙重課稅須按以下方式避免： 在不抵觸香港特別行政區不時有效的法律中關乎容許在香港特別行政區以外的管轄區繳付的稅項用作抵免香港特別行政區稅項的規定(該等規定並不影響本條的一般性原則)的情況下，如已根據法國法律和按照本協定，就屬香港特別行政區居民的人自法國的來源而取得收入、利潤或收益繳付法國稅項，則不論是直接繳付或以扣除的方式繳付，所繳付的法國稅項須容許用作抵免就該收入、利潤或收益而須繳付的香港特別行政區稅項，但如此獲容許抵免的款額，不得超過按照香港特別行政區的稅務法律就該等收入、利潤或收益計算所得的香港特別行政區稅項的款額。
 
 - 第二十三條 反歧視條文
 
@@ -1184,7 +1184,7 @@
 
     - (b) 就合約而言，尤其是工業、商業或科學設備或處所或公共工程的測量、供應、安裝或建築的合約，凡企業在某締約方設有常設機構，該常設機構的利潤不得以該合約的總額為基準而斷定，而須只以該合約中實際由該常設機構在該締約方執行的部分為基準而斷定。凡企業的實際管理工作地點位於某締約方，則該合約中在該方所執行的部分所涉及的利潤，只可在該方徵稅。
 
-  - 8. 按締約雙方理解，就第十二條而言，作為技術服務(包括屬科學、地質或技術性質的研究或測量)或工程服務(包括準備籃圖)或顧問或監督服務的代價而收取的付款，並非作為關於工業、商業或科學經驗的資料的代價而收取的付款。締約雙方亦理解，作為分發電腦軟件的權利的代價而收取的付款，只要不包括複製該軟件的權利，則不屬特許權使用費。該等付款會按照第七條作為商業收入處理。
+  - 8. 按締約雙方理解，就第十二條而言，作為技術服務(包括屬科學、地質或技術性質的研究或測量)或工程服務(包括準備藍圖)或顧問或監督服務的代價而收取的付款，並非作為關於工業、商業或科學經驗的資料的代價而收取的付款。締約雙方亦理解，作為分發電腦軟件的權利的代價而收取的付款，只要不包括複製該軟件的權利，則不屬特許權使用費。該等付款會按照第七條作為商業收入處理。 (E.R. 4 of 2019)
 
   - 9. 就第十三條第1款而言：
 

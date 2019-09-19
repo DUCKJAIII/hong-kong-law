@@ -1,20 +1,20 @@
-# SCHEDULE 5
+# Schedule 5
 
 [s. 27]
 
-KINDRED AND AFFINITY
+Kindred and Affinity
 
-- PART 1
+- Part 1
 
   - 1. In this Schedule—
 
-    - “brother” (兄弟) includes a brother of the half blood;
+    - brother (兄弟) includes a brother of the half blood;
 
-    - “child” (兒童) means a person under the age of 18;
+    - child (兒童) means a person under the age of 18;
 
-    - “child of the family” (家庭子女), in relation to any person, means a child who has lived in the same household as that person and been treated by that person as a child of his family;
+    - child of the family (家庭子女), in relation to any person, means a child who has lived in the same household as that person and been treated by that person as a child of his family;
 
-    - “sister” (姊妹) includes a sister of the half blood.
+    - sister (姊妹) includes a sister of the half blood.
 
   - 2. A marriage—
 
@@ -60,64 +60,64 @@ KINDRED AND AFFINITY
 
       - (iv) in the case of a marriage between a woman and a former husband of her daughter, after the death of both her daughter and the father of her daughter.
 
-- PART 2 PROHIBITED DEGREES OF RELATIONSHIP REFERRED TO IN
+- Part 2 Prohibited Degrees of Relationship Referred to in
 
-- PARAGRAPH 2 OF PART 1
+- Paragraph 2 of Part 1
 
-For men | For women
+- For men | For women
 
-Mother | Father
+- Mother | Father
 
-Adoptive mother or former adoptive mother | Adoptive father or former adoptive father
+- Adoptive mother or former adoptive mother | Adoptive father or former adoptive father
 
-Daughter | Son
+- Daughter | Son
 
-Adoptive daughter or former adoptive daughter | Adoptive son or former adoptive son
+- Adoptive daughter or former adoptive daughter | Adoptive son or former adoptive son
 
-Father’s mother | Father’s father
+- Father’s mother | Father’s father
 
-Mother’s mother | Mother’s father
+- Mother’s mother | Mother’s father
 
-Son’s daughter | Son’s son
+- Son’s daughter | Son’s son
 
-Daughter’s daughter | Daughter’s son
+- Daughter’s daughter | Daughter’s son
 
-Sister | Brother
+- Sister | Brother
 
-Father’s sister | Father’s brother
+- Father’s sister | Father’s brother
 
-Mother’s sister | Mother’s brother
+- Mother’s sister | Mother’s brother
 
-Brother’s daughter | Brother’s son
+- Brother’s daughter | Brother’s son
 
-Sister’s daughter | Sister’s son
+- Sister’s daughter | Sister’s son
 
-- PART 3 DEGREES OF AFFINITY REFERRED TO IN
+- Part 3 Degrees of Affinity Referred to in
 
-- PARAGRAPHS 3 AND 4 OF PART 1
+- Paragraphs 3 and 4 of Part 1
 
-For men | For women
+- For men | For women
 
-Daughter of former wife | Son of former husband
+- Daughter of former wife | Son of former husband
 
-Former wife of father | Former husband of mother
+- Former wife of father | Former husband of mother
 
-Former wife of father’s father | Former husband of father’s mother
+- Former wife of father’s father | Former husband of father’s mother
 
-Former wife of mother’s father | Former husband of mother’s mother
+- Former wife of mother’s father | Former husband of mother’s mother
 
-Daughter of son of former wife | Son of son of former husband
+- Daughter of son of former wife | Son of son of former husband
 
-Daughter of daughter of former wife | Son of daughter of former husband
+- Daughter of daughter of former wife | Son of daughter of former husband
 
-- PART 4 DEGREES OF AFFINITY REFERRED TO IN
+- Part 4 Degrees of Affinity Referred to in
 
-- PARAGRAPHS 5 AND 6 OF PART 1
+- Paragraphs 5 and 6 of Part 1
 
-For men | For women
+- For men | For women
 
-Mother of former wife | Father of former husband
+- Mother of former wife | Father of former husband
 
-Former wife of son | Former husband of daughter
+- Former wife of son | Former husband of daughter
 
 (Schedule 5 added 23 of 2005 s. 63)

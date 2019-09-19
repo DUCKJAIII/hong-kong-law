@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3(3)]
 
-REGISTRATION OF BIRTHS OF LEGITIMATED PERSONS
+Registration of Births of Legitimated Persons
 
 - 1. The Registrar of Births and Deaths (hereinafter referred to as the Registrar which term shall include any deputy registrar) may, on production of such evidence as appears to him to be satisfactory, authorize at any time the re-registration of the birth of a legitimated person whose birth is already registered under the Births and Deaths Registration Ordinance (Cap. 174), and such re-registration shall be effected in such manner and at such place as the Registrar directs:
 

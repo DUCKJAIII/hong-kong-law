@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2 & 3] (Replaced 26 of 2002 s. 2)
 
-DRUG TRAFFICKING OFFENCES
+Drug Trafficking Offences
 
 Offence | Description*
 

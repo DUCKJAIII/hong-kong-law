@@ -1,18 +1,18 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 5]
 
-LABELLING OF CONTAINERS OF DRIED MILK
+Labelling of Containers of Dried Milk
 
 - 1. Every container—
 
   - (a) containing dried partly skimmed milk shall bear the following declaration—
 
-  - DRIED PARTLY SKIMMED MILK ( 部 份 脫 脂 奶 粉 ) Contains not more than (z)% milk fat. Children under one year of age should not be fed on this milk except under medical advice. (除由醫生指導外不應用以餵哺一歲以下之嬰兒)
+- DRIED PARTLY SKIMMED MILK (部 份 脫 脂 奶 粉) Contains not more than (z)% milk fat. Children under one year of age should not be fed on this milk except under medical advice. (除由醫生指導外不應用以餵哺一歲以下之嬰兒)
 
   - (b) containing dried skimmed milk shall bear the following declaration—
 
-  - DRIED SKIMMED MILK ( 脫 脂 奶 粉 ) Children under one year of age should not be fed on this milk except under medical advice. (除由醫生指導外不應用以餵哺一歲以下之嬰兒)
+- DRIED SKIMMED MILK (脫 脂 奶 粉) Children under one year of age should not be fed on this milk except under medical advice. (除由醫生指導外不應用以餵哺一歲以下之嬰兒)
 
 - Provided that if any substance has been added the appropriate declaration shall be modified in accordance with the provisions of paragraph 2.
 
@@ -32,7 +32,7 @@ LABELLING OF CONTAINERS OF DRIED MILK
 
     - (ii) the insertion shall be completed by inserting words at (x) and (y), in English lettering and Chinese characters respectively, in order to specify the substance or substances added.
 
-- 3. The declaration prescribed in paragraph 1 (a) shall be completed by inserting at (Z) the maximum milk fat content expressed as a percentage of the total weight of the dried milk.
+- 3. The declaration prescribed in paragraph 1(a) shall be completed by inserting at (z) the maximum milk fat content expressed as a percentage of the total weight of the dried milk. (E.R. 4 of 2019)
 
 - 4. Each declaration prescribed in paragraph 1 shall—
 

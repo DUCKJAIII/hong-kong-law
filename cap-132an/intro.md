@@ -1,8 +1,10 @@
-DECLARATION OF MARKETS NOTICE
+Declaration of Markets Notice
 
 (Cap. 132, section 79(1))
 
 [8 June 1979]
+
+(Format changes—E.R. 4 of 2019)
 
 Editorial Note:
 

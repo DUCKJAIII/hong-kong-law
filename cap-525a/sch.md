@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 1]
 
-FORM 1
+Form 1
 
 [s. 2]
 
@@ -26,7 +26,7 @@ NOTE: | A person who has been served with this summons and who, without reasonab
 
 _
 
-FORM 2
+Form 2
 
 [s. 4]
 
@@ -56,7 +56,7 @@ Magistrate
 
 _
 
-FORM 3
+Form 3
 
 [s. 5]
 
@@ -86,13 +86,13 @@ Magistrate
 
 _
 
-FORM 4
+Form 4
 
 [s. 7]
 
 Search Warrant under Section 12
 
-In the matter of proceedings relating to ........................................ under the Mutual Legal Assistance in Criminal Matters Ordinance (Cap. 525).
+In the matter of proceedings relating to ..................................... under the Mutual Legal Assistance in Criminal Matters Ordinance (Cap. 525).
 
 To ........................................................................... , an authorized officer.
 
@@ -106,11 +106,13 @@ WHEREAS:
 
 (b) | the Secretary for Justice has nominated you, in writing, to apply to a magistrate for the search warrant so requested;
 
-(c) | you have laid before me, a magistrate, an information on oath (or by affirmation) setting out the grounds for the belief that the thing to which that request relates will on the .......... day of ............... 19 .......... be on*/in the clothing that is worn by*/in the effective control of*/ ...................................; and*
+(c) | you have laid before me, a magistrate, an information on oath (or by affirmation) setting out the grounds for the belief that the thing to which that request relates will on the .......... day of ............... 19 .......... be on*/in the clothing that is worn by*/in the effective control of*/ ...............................; and*
 
 OR
 
-upon land*/upon*/in*/premises*/, being .....................................................................................; and*
+upon land*/upon*/in*/premises*/, being
+
+.....................................................................................; and*
 
 (d) | I am satisfied, having regard to such further information as I have required*, / that there are reasonable grounds for issuing the warrant:
 

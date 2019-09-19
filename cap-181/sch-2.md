@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2 & 36] (Amended 23 of 2005 s. 23)
 
-FEES
+Fees
 
 Item | Particular | Fee $
 

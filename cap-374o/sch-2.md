@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [reg. 11(4)]
 
-IMPOUNDING, REMOVAL AND STORAGE CHARGES
+Impounding, Removal and Storage Charges
 
 1. | For impounding a vehicle . | $320
 

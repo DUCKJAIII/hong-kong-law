@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 8(8) & 31]
 
-CERTIFICATE OF SENTENCE IN RESPECT OF TERM OF IMPRISONMENT FIXED UNDER SECTION 8 OF THE DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE (CAP. 405)
+Certificate of Sentence in respect of Term of Imprisonment Fixed under Section 8 of the Drug Trafficking (Recovery of Proceeds) Ordinance (Cap. 405)
 
 (Schedule 3 added 89 of 1995 s. 29)
 

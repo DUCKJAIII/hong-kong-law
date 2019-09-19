@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-PROVISIONS WITH RESPECT TO THE COUNCIL AND MEMBERS THEREOF
+Provisions with respect to the Council and Members thereof
 
 - 1. The Council shall have a common seal.
 
@@ -18,7 +18,7 @@ PROVISIONS WITH RESPECT TO THE COUNCIL AND MEMBERS THEREOF
 
 - 4.
 
-  - (1) Subject to sub-paragraph (3), a member of the Council shall hold and vacate his office in accordance with the terms of his appointment and shall, on ceasing to be a member, be eligible for re-appointment.
+  - (1) Subject to subparagraph (3), a member of the Council shall hold and vacate his office in accordance with the terms of his appointment and shall, on ceasing to be a member, be eligible for re-appointment.
 
   - (2) Any member other than a member appointed under section 3(2)(d) may at any time—
 
@@ -30,7 +30,7 @@ PROVISIONS WITH RESPECT TO THE COUNCIL AND MEMBERS THEREOF
 
   - (3) Where any member appointed under section 3(2)(a), (b) or (c) is precluded by temporary incapacity or other cause from exercising his functions as a member for any period, the Chief Executive may appoint another person to act in place of that member during that period.
 
-  - (4) Where any question arises under sub-paragraph (2) or (3) as to whether any incapacity or cause exists or whether any incapacity is temporary or permanent or any cause sufficient, the decision of the Chief Executive shall be final.
+  - (4) Where any question arises under subparagraph (2) or (3) as to whether any incapacity or cause exists or whether any incapacity is temporary or permanent or any cause sufficient, the decision of the Chief Executive shall be final.
 
 - (Amended 54 of 2000 s. 3)
 
@@ -60,7 +60,7 @@ PROVISIONS WITH RESPECT TO THE COUNCIL AND MEMBERS THEREOF
 
   - (2) Persons who are not members of the Council are eligible for appointment to committees.
 
-  - (3) The chairman of a committee created under sub-paragraph (1) shall be appointed by the Council and the number of members of a committee shall be determined by the Council.
+  - (3) The chairman of a committee created under subparagraph (1) shall be appointed by the Council and the number of members of a committee shall be determined by the Council.
 
   - (4) Subject to the terms of any delegation by the Council or to any directions of the Council, a committee—
 
@@ -70,11 +70,11 @@ PROVISIONS WITH RESPECT TO THE COUNCIL AND MEMBERS THEREOF
 
     - (c) may regulate its own procedure.
 
-  - (5) The proceedings of any committee created under sub-paragraph (1) shall not be invalidated by any defect in the appointment of any member thereof, the absence of any such member from the meeting at which any such proceeding occurred or any vacancy amongst such members.
+  - (5) The proceedings of any committee created under subparagraph (1) shall not be invalidated by any defect in the appointment of any member thereof, the absence of any such member from the meeting at which any such proceeding occurred or any vacancy amongst such members.
 
 - 10.
 
-  - (1) Subject to sub-paragraph (2), the Council may, with or without restrictions or conditions as it thinks fit, delegate in writing any of its powers to any committee created under paragraph 9(1).
+  - (1) Subject to subparagraph (2), the Council may, with or without restrictions or conditions as it thinks fit, delegate in writing any of its powers to any committee created under paragraph 9(1).
 
   - (2) The Council shall not delegate the power—
 

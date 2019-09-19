@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 16]
 
-PROCEDURES RELATING TO DRUG TESTS
+Procedures Relating to Drug Tests
 
 - 1. Where an offender is reasonably suspected to have abused any dangerous drugs during the period when he is subject of a supervision order, the officer who has been designated to supervise him may, after obtaining endorsement from the Superintendent, require the offender to supply a urine specimen for drug test.
 

@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Schedule 4
 
 [ss. 5A, 5B, 5D, 5E, 5H & 42A]
 
-ELIGIBILITY CRITERIA FOR CIVIL CELEBRANTS
+Eligibility Criteria for Civil Celebrants
 
 - 1. Being—
 

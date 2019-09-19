@@ -1,8 +1,10 @@
-DECLARATION OF OFFENSIVE TRADES NOTICE
+Declaration of Offensive Trades Notice
 
 (Cap. 132, section 48)
 
 [22 August 1980]
+
+(Format changes—E.R. 4 of 2019)
 
 Editorial Note:
 

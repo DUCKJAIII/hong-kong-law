@@ -1,8 +1,10 @@
-PUBLIC FUNERAL HALLS REGULATION
+Public Funeral Halls Regulation
 
 (Cap. 132, sections 123 and 123C)
 
 [31 March 1978]
+
+(Format changes—E.R. 4 of 2019)
 
 Editorial Note:
 

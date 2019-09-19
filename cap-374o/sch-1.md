@@ -1,59 +1,61 @@
-# SCHEDULE 1
+# Schedule 1
 
 [regs. 2(2) & (3), 13(1) & 16]
 
-SIGNS AND ROAD MARKINGS
+Signs and Road Markings
 
-FIGURE No. 1
+Figure No. 1
 
 PRIVATE ROAD
 
-THIS SIGN INDICATES THE ENTRY TO A PRIVATE ROAD OR SERIES OF PRIVATE ROADS WHERE THE ROAD TRAFFIC (PARKING ON PRIVATE ROADS) REGULATIONS APPLY AND WHERE VEHICLES MAY BE IMPOUNDED OR TOWED AWAY AND IMPOUNDED IF PARKED IN CONTRAVENTION OF THOSE REGULATIONS.
+This sign indicates the entry to a private road or series of private roads where the Road Traffic (Parking on Private Roads) Regulations (Cap. 374, sub. leg. O) apply and where vehicles may be impounded or towed away and impounded if parked in contravention of those regulations.
 
-FIGURE No. 2
+(E.R. 4 of 2019)
+
+Figure No. 2
 
 NO PARKING
 
-THIS SIGN INDICATES THAT ON THE SIDE OF THE PRIVATE ROAD WHERE IT IS DISPLAYED, PARKING IS PROHIBITED. IT MAY BE USED WITH THE SIGNS IN FIGURE Nos. 5 AND 6 TO INDICATE THE DIRECTION IN WHICH THE RESTRICTION APPLIES. WITH THE SIGN IN FIGURE No. 4 TO INDICATE THE PERICO FOR WHICH IT APPLIES. AND WITH THE SIGN IN FIGURE No. 7 TO INDICATE THAT A VEHICLE WHICH DISPLAYS A PERMIT MAY BE PARKED.
+This sign indicates that on the side of the private road where it is displayed, parking is prohibited. It may be used with the signs in Figure Nos. 5 and 6 to indicate the direction in which the restriction applies. With the sign in Figure No. 4 to indicate the perico for which it applies. And with the sign in Figure No. 7 to indicate that a vehicle which displays a permit may be parked.
 
-FIGURE No. 3
+Figure No. 3
 
 TEMPORARY NO PARKING SIGN
 
-THIS SIGN INDICATES THAT ON THE SIDE OF THE PRIVATE ROAD WHERE IT IS DISPLAYED, PARKING IS TEMPORARILY PROHIBITED. THE SIGN MAY BE USED WITHOUT THE ARROWS OR WITH AN ARROW POINTING IN ONLY ONE DIRECTION. THE SIGN MAY ALSO DISPLAY THE PERIOD OR PERIODS WHEN PARKING IS TEMPORARILY PROHIBITED AND MAY BE USED WITH THE SIGN IN FIGURE No. 7 TO INDICATE THAT A VEHICLE WHICH DISPLAYS A PERMIT MAY BE PARKED.
+This sign indicates that on the side of the private road where it is displayed, parking is temporarily prohibited. The sign may be used without the arrows or with an arrow pointing in only one direction. The sign may also display the period or periods when parking is temporarily prohibited and may be used with the sign in Figure No. 7 to indicate that a vehicle which displays a permit may be parked.
 
-FIGURE No. 4
+Figure No. 4
 
 TIME PLATE
 
-THIS PLATE INDICATES THE PERIOD OF TIME OR DAYS FOR WHICH PARKING IS PROHIBITED.
+This plate indicates the period of time or days for which parking is prohibited.
 
-IT MAY BE USED IN CONJUNCTION WITH FIGURE Nos. 2 AND 3 TO INDICATE THE PERIOD OF TIME OR DAYS DURING WHICH THE RESTRICTION ON PARKING APPLIES.
+It may be used in conjunction with Figure Nos. 2 and 3 to indicate the period of time or days during which the restriction on parking applies.
 
-THE WORDING MAY BE VARIED TO SPECIFY ANY PERIOD OF TIME OR ANY DAY OR DAYS.
+The wording may be varied to specify any period of time or any day or days.
 
-FIGURE No. 5
-
-ARROW PLATE
-
-THIS PLATE MAY BE USED WITH THE SIGN IN FIGURE No. 2 TO INDICATE THE DIRECTION IN WHICH THE RESTRICTION ON PARKING APPLIES.
-
-THE ARROW MAY BE REVERSED TO INDICATE A RESTRICTION IN THE OTHER DIRECTION.
-
-FIGURE No. 6
+Figure No. 5
 
 ARROW PLATE
 
-THIS PLATE MAY BE USED WITH THE SIGN IN FIGURE No. 2 TO INDICATE THE RESTRICTION ON PARKING APPLIES IN BOTH DIRECTIONS.
+This plate may be used with the sign in Figure No. 2 to indicate the direction in which the restriction on parking applies.
 
-FIGURE No. 7
+The arrow may be reversed to indicate a restriction in the other direction.
+
+Figure No. 6
+
+ARROW PLATE
+
+This plate may be used with the sign in Figure No. 2 to indicate the restriction on parking applies in both directions.
+
+Figure No. 7
 
 PARKING WITH PERMIT
 
-THIS PLATE MAY BE USED WITH THE SIGN IN FIGURE No. 2 AND FIGURE No. 3 TO INDICATE THAT A VEHICLE WHICH DISPLAYS A PERMIT MAY BE PARKED.
+This plate may be used with the sign in Figure No. 2 and Figure No. 3 to indicate that a vehicle which displays a permit may be parked.
 
-FIGURE No. 8
+Figure No. 8
 
 NO PARKING
 
-THIS ROAD MARKING IS USED TO INDICATE A SECTION OF PRIVATE ROAD, WHETHER OR NOT IT IS USED IN CONJUNCTION WITH FIGURE No. 2, WHERE THE PARKING OF VEHICLES IS PROHIBITED.
+This road marking is used to indicate a section of private road, whether or not it is used in conjunction with Figure No. 2, where the parking of vehicles is prohibited.
