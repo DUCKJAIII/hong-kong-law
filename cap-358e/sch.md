@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [para. 5]
 
-CATEGORIES OF DISCHARGE OR DEPOSIT
+Categories of Discharge or Deposit
 
 - 1. Any discharge or deposit which is wholly or in part produced in the course of the following classes of trade or industry—
 

@@ -2,13 +2,15 @@
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF NEW ZEALAND CONCERNING MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS
+Agreement between the Government of the Hong Kong Special Administrative Region of the People's Republic of China and the Government of New Zealand Concerning Mutual Legal Assistance in Criminal Matters
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”), having been duly authorised by the Central People’s Government of the People’s Republic of China, and the Government of New Zealand,
 
 Desiring to improve the effectiveness of cooperation between the Parties in the investigation, prosecution and prevention of crime and the issuing and enforcement of orders relating to property used in or derived from crime;
 
-HAVE AGREED as follows: ARTICLE I Scope of Assistance
+HAVE AGREED as follows:
+
+ARTICLE I Scope of Assistance
 
 (1) The Parties shall provide, in accordance with the provisions of this Agreement, mutual assistance in the investigation and prosecution of criminal offences and in proceedings related to criminal matters.
 
@@ -204,7 +206,7 @@ ARTICLE XIV Certification and Authentication
 
 Documents, transcripts, records, statements or other material which are to be transmitted to the Requesting Party shall be certified or authenticated if the Requesting Party so requests. The certification or authentication shall be in the manner and form required by the Requesting Party to the extent permitted by the law of the Requested Party. Material shall be certified or authenticated by consular or diplomatic officers only if the law of the Requesting Party specifically so requires.
 
-ARTICLE XV Transfer of Other Persons
+ARTICLE XV Transfer of Persons in Custody
 
 (1) A person in custody in the Requested Party whose presence is required in the Requesting Party for the purposes of giving evidence in criminal proceedings pursuant to this Agreement shall, if the Requested Party consents, be transferred from the Requested Party to the Requesting Party for that purpose. No assistance shall be given under this Article unless the person consents and the Requesting Party has agreed to comply with any conditions required by the Requested Party as to the custody or security of such person.
 

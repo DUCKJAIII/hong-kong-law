@@ -1,4 +1,4 @@
-# SCHEDULE 3 DELINEATION OF SUBZONES
+# Schedule 3 Delineation of Subzones
 
 The delineation of subzones for water quality objectives for watercourses in the Tolo Harbour and Channel Water Control Zone is under section 5(5) of the Water Pollution Control Ordinance (Cap. 358). Within Shing Mun River catchment, below the water gathering ground, there are 9 subzones, namely SM(A) to SM(I). In Tai Po area, there are 3 subzones for the Tai Po River, namely TP(A) to TP(C), and 2 subzones for the Lam Tsuen River, namely LT(C) and LT(D).
 

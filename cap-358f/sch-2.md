@@ -1,4 +1,4 @@
-# SCHEDULE 2 DEFINITION OF SUBZONES
+# Schedule 2 Definition of Subzones
 
 - 1. A watercourse is defined as a system that carries natural drainage storm water, excluding foul sewage systems. Wholly enclosed nullahs will not be included except when the condition of the water in the nullah poses a potential health risk to human beings or the environment by draining into a watercourse.
 

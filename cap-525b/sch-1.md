@@ -2,7 +2,7 @@
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF HONG KONG AND THE GOVERNMENT OF AUSTRALIA CONCERNING MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS
+Agreement between the Government of Hong Kong and the Government of Australia Concerning Mutual Legal Assistance in Criminal Matters
 
 The Government of Hong Kong, having been duly authorised by the sovereign government responsible for the foreign affairs relating to Hong Kong, and the Government of Australia, Desiring to improve the effectiveness of law enforcement of both Parties in the investigation, prosecution and prevention of crime and the confiscation of criminal proceeds,
 

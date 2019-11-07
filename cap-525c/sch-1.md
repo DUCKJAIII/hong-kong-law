@@ -2,13 +2,15 @@
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF HONG KONG AND THE GOVERNMENT OF THE REPUBLIC OF FRANCE CONCERNING MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS
+Agreement between the Government of Hong Kong and the Government of the Republic of France Concerning Mutual Legal Assistance in Criminal Matters
 
 The Government of Hong Kong, having been duly authorised by the sovereign government responsible for the foreign affairs relating to Hong Kong and the Government of the Republic of France,
 
 Desiring to improve the effectiveness of law enforcement of both Parties in the investigation, prosecution and prevention of crime and the confiscation of the proceeds and instruments of crime;
 
-Have agreed as follows: ARTICLE I Scope of Assistance
+Have agreed as follows:
+
+ARTICLE I Scope of Assistance
 
 (1) The Parties shall provide, in accordance with the provisions of this Agreement, the widest measure of mutual legal assistance in the investigation and prosecution of criminal offences falling within the jurisdiction of the Requesting Party and in proceedings related thereto.
 
@@ -99,6 +101,8 @@ ARTICLE V Requests
 - (e) any requirements for confidentiality;
 
 - (f) details of any particular procedure the Requesting Party wishes to be followed; and
+
+- (g) details of the period within which the request should be complied with.
 
 (2) The Requested Party shall use its best efforts to keep confidential a request and its contents except when otherwise authorized by the Requesting Party.
 
