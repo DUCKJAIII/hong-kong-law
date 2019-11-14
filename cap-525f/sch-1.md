@@ -2,7 +2,7 @@
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF HONG KONG AND THE GOVERNMENT OF THE UNITED STATES OF AMERICA ON MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS
+Agreement between the Government of Hong Kong and the Government of the United States of America on Mutual Legal Assistance in Criminal Matters
 
 TABLE OF CONTENTS
 

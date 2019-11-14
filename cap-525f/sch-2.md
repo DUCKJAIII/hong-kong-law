@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-MODIFICATIONS TO THE ORDINANCE
+Modifications to the Ordinance
 
 - 1. Section 5(1)(g) of the Ordinance shall be modified to read as follows—
 
@@ -14,7 +14,7 @@ MODIFICATIONS TO THE ORDINANCE
 
       - (A) which are applicable to the Government of Hong Kong and the Government of the United States of America; and
 
-      - (B) a copy of which is annexed at Schedule 1 to the Mutual Legal Assistance in Criminal Matters (United States of America) Order (L.N. 278 of 1999) .*”.
+      - (B) a copy of which is annexed at Schedule 1 to the Mutual Legal Assistance in Criminal Matters (United States of America) Order (L.N. 278 of 1999).*”.
 
 - 2. Section 17(3)(b) of the Ordinance shall be modified to read as follows—
 
@@ -34,6 +34,6 @@ MODIFICATIONS TO THE ORDINANCE
 
     - (ii) the place has not given adequate undertakings in respect of all the matters referred to in subsection (2) and the prisoner or other person has been given a copy of those undertakings, advised as to the nature of the matters in respect of which adequate undertakings have not been given and has subsequently consented to giving such assistance in that place,*”.
 
-- * | The words underlined are added. (The underlining is for ease of identifying the modification).
+* | The words underlined are added. (The underlining is for ease of identifying the modification).
 
-- ** | The words crossed out are deleted. (The crossing out is for ease of identifying the modification).
+** | The words crossed out are deleted. (The crossing out is for ease of identifying the modification).
