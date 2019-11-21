@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-Agreement Between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Swiss Federal Council Concerning Mutual Legal Assistance in Criminal Matters
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Swiss Federal Council Concerning Mutual Legal Assistance in Criminal Matters
 
 TABLE OF CONTENTS
 

@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-Agreement Between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Canada on Mutual Legal Assistance in Criminal Matters
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Canada on Mutual Legal Assistance in Criminal Matters
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China, having been duly authorised by the Central People’s Government of the People’s Republic of China, and the Government of Canada, Desiring to improve the effectiveness of both Parties in the investigation, prosecution and prevention of crime and the confiscation of criminal proceeds;
 
