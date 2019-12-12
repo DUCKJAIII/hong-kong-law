@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 40]
 
-PENALTIES
+Penalties
 
 Section | Summary of offence | Penalty
 

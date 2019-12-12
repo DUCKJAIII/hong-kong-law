@@ -1,10 +1,8 @@
-# Schedule 1
-
-(Adaptation amendments retroactively made - see 81 of 1999 s. 3)
+# First Schedule
 
 [s. 2]
 
-- PART I IMMUNITIES AND PRIVILEGES OF THE ORGANIZATION
+- Part I Immunities and Privileges of the Organization
 
   - 1. Immunity from suit and legal process.
 
@@ -18,11 +16,9 @@
 
   - 6. The right to avail itself, for telegraphic communications sent by it and containing only matter intended for publication by the press or for broadcasting (including communications addressed to or dispatched from places outside Hong Kong) of any reduced rates applicable for the corresponding service in the case of press telegrams. (Amended 81 of 1999 s. 3)
 
-- PART II IMMUNITIES AND PRIVILEGES OF REPRESENTATIVES, MEMBERS
+- Part II Immunities and Privileges of Representatives, Members
 
-- OF COMMITTEES, HIGH OFFICERS AND
-
-- PERSONS ON MISSIONS (Replaced 3 of 1951 s. 4)
+- of Committees, High Officers and Persons on Missions (Replaced 3 of 1951 s. 4)
 
   - 1. The like immunity from suit and legal process as is accorded in the People’s Republic of China to an envoy of a foreign sovereign power accredited to the Government of the People’s Republic of China. (Amended 81 of 1999 s. 3)
 
@@ -30,15 +26,17 @@
 
   - 3. The like exemption or relief from taxes as is accorded to such an envoy.
 
-- PART III IMMUNITIES AND PRIVILEGES OF OTHER OFFICERS AND SERVANTS
+- Part III Immunities and Privileges of Other
+
+- Officers and Servants
 
   - 1. Immunity from suit and legal process in respect of things done or omitted to be done in the course of the performance of official duties.
 
   - 2. Exemption from income tax in respect of emoluments received as an officer or servant of the organization.
 
-- PART IV IMMUNITIES AND PRIVILEGES OF OFFICIAL STAFFS AND OF HIGH
+- Part IV Immunities and Privileges of Official
 
-- OFFICERS’ FAMILIES (Replaced 3 of 1951 s. 4)
+- Staffs and of High Officers’ Families (Replaced 3 of 1951 s. 4)
 
   - 1. Where any person is entitled to any such immunities and privileges as are mentioned in Part II as a representative on any organ of the organization or a member of any committee of the organization or of an organ thereof, his official staff accompanying him as such a representative or member shall also be entitled to those immunities and privileges to the same extent as the retinue of an envoy of a foreign sovereign power accredited to the Government of the People’s Republic of China is entitled in the People’s Republic of China to the immunities and privileges accorded to the envoy. (Amended 3 of 1951 s. 4)
 

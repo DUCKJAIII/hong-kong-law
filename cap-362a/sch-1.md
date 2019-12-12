@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [paras. 2, 4 & 6] (L.N. 82 of 2008)
 
-STANDARDS OF FINENESS
+Standards of Fineness
 
 The standards of fineness (that is the number of parts by weight of gold in one thousand parts by weight of alloy) are—
 

@@ -1,14 +1,14 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [regs. 2 & 3(1)]
 
-STANDARDS OF FINENESS
+Standards of Fineness
 
 The standards of fineness (that is the number of parts by weight of platinum in 1 000 parts by weight of alloy) are—
 
 Standard | Fineness, not less than
 
-足白金 or 足鉑金(Chuk Pak Kam) | 990
+足白金 or 足鉑金 (Chuk Pak Kam) | 990
 
 PT 990 | 990
 

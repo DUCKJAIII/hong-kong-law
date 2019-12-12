@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [by-laws 41F,
 
 41S & 41V]
 
-PERMIT FEES
+Permit Fees
 
 (Schedule 1 added L.N. 156 of 2007)
 

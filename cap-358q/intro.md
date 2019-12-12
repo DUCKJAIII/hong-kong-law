@@ -1,5 +1,9 @@
-WATER POLLUTION CONTROL (DEEP BAY WATER CONTROL ZONE) (APPOINTED DAYS) ORDER
+Water Pollution Control (Deep Bay Water Control Zone) (Appointed Days) Order
 
-(Cap. 358, section 7(2) and (3) )
+(Cap. 358, section 7(2) and (3))
+
+(Enacting provision omitted—E.R. 6 of 2019)
 
 [30 November 1990]
+
+(Format changes—E.R. 6 of 2019)

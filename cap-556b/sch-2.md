@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [by-law 43] (L.N. 156 of 2007)
 
-PENALTIES
+Penalties
 
 By-law | Summary of offence | Maximum penalty
 
@@ -84,7 +84,7 @@ By-law | Summary of offence | Maximum penalty
 
 30 | Hawking | $5,000 fine and 6 months imprisonment
 
-31 | Loitering | $2,000 fine and
+31 | Loitering | $2,000 fine (E.R. 6 of 2019)
 
 32 | Bill posting, etc. | $5,000 fine and 3 months imprisonment
 

@@ -1,10 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 8(3)]
 
-COLOUR MARKINGS ON PLANS
+Colour Markings on Plans
 
-COLOUR | MARKING*
+Colour | Marking*
 
 Brown | B
 

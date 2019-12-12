@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [paras. 4(3) & 6(1)(f)] (L.N. 83 of 2008)
 
-EXEMPTED ARTICLES
+Exempted Articles
 
 - 1. Any coin which is, or was formerly, current coin of Hong Kong or elsewhere. (65 of 2000 s. 3)
 

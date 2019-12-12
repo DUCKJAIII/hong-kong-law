@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [reg. 3]
 
-NOTIFIABLE OCCURRENCES
+Notifiable Occurrences
 
-- PART I Occurrences directly affecting persons
+- Part I Occurrences directly affecting persons
 
   - 1. Any accident connected with the operation of the railway or with the maintenance thereof, not being an accident which is notifiable under regulation 2, as a result of which an employee of the Corporation or of a contractor with the Corporation is unable, for a period exceeding 3 days immediately after the accident, to fully carry out his normal duties.
 
@@ -22,7 +22,7 @@ NOTIFIABLE OCCURRENCES
 
     - (f) suffers injury, which is reported to the Corporation, as the result of any action of an employee of the Corporation, or of a contractor with the Corporation.
 
-- PART II Occurrences affecting railway premises, plant and equipment
+- Part II Occurrences affecting railway premises, plant and equipment
 
   - 1. Any failure of an axle, wheel or tyre on a train, including tyres unfit to run.
 

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 5]
 
-PERMITTED AIRPORT-RELATED ACTIVITIES
+Permitted Airport-related Activities
 
 - 1. To enter into an alliance, cooperative, joint venture, partnership, or similar arrangement, with another airport governing body in relation to the development, operation or maintenance of an airport outside Hong Kong.
 

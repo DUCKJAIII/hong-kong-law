@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [paras. 2, 4 & 6] (L.N. 83 of 2008)
 
-STANDARDS OF FINENESS
+Standards of Fineness
 
 The standards of fineness (that is the number of parts by weight of platinum in 1 000 parts by weight of alloy) are—
 

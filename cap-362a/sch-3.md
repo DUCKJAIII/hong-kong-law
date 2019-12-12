@@ -1,10 +1,10 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [para. 7]
 
 NOTICE | 告示
 
-Trade Descriptions Ordinance | 商品說明條例
+TRADE DESCRIPTIONS ORDINANCE | 商品說明條例
 
 (Chapter 362) | (第362章)
 

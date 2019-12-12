@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [s. 10]
 
-PROCEEDINGS ABOLISHED BY THIS ORDINANCE
+Proceedings Abolished by this Ordinance
 
 - 1.
 

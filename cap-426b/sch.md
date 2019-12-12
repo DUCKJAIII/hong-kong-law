@@ -1,16 +1,16 @@
-# SCHEDULE
+# Schedule
 
 [ss. 4, 5, 6 & 8]
 
-FORM 1 Consent Form for Constitution of Consultative Committee
+Form 1 Consent Form for Constitution of Consultative Committee
 
 Name of scheme:
 
-I, the undersigned, being a member of the above scheme, hereby support the proposing members’ proposal in their notice of . to constitute a consultative committee in respect of
+I, the undersigned, being a member of the above scheme, hereby support the proposing members’ proposal in their notice of .
 
 (date)
 
-the scheme under section 34 of the Occupational Retirement Schemes Ordinance (Cap. 426).
+to constitute a consultative committee in respect of the scheme under section 34 of the Occupational Retirement Schemes Ordinance (Cap. 426).
 
 Signature:
 
@@ -24,7 +24,7 @@ Date:
 
 _
 
-FORM 2 Proxy Form for Consultative Committee
+Form 2 Proxy Form for Consultative Committee
 
 Name of scheme:
 
@@ -48,11 +48,11 @@ NOTE: | If you do not complete paragraph 2 by deleting whichever is inapplicable
 
 _
 
-FORM 3 Nomination Form and Candidate’s Consent to Nomination
+Form 3 Nomination Form and Candidate’s Consent to Nomination
 
 For Election to Consultative Committee
 
-PART I-NOMINATION FORM
+PART I—NOMINATION FORM
 
 Name of scheme:
 
@@ -88,11 +88,11 @@ Date:
 
 PART II—CANDIDATE’S CONSENT TO NOMINATION
 
-I,
+I, .,
 
 (name of nominee (in block letters))
 
-, Hong Kong Identity Card No. ., hereby consent to my nomination as a candidate for election as a member of the consultative committee at the meeting mentioned in Part I above.
+Hong Kong Identity Card No. ., hereby consent to my nomination as a candidate for election as a member of the consultative committee at the meeting mentioned in Part I above.
 
 I hereby declare that I am a member of the above scheme.
 
@@ -102,7 +102,7 @@ Date:
 
 _
 
-FORM 4 Ballot Form Election of Consultative Committee Members
+Form 4 Ballot Form Election of Consultative Committee Members
 
 Name of scheme:
 
@@ -112,7 +112,7 @@ Name of candidate
 
 Date:
 
-NOTES: | 1. | Please tick the box opposite the name of the candidate you wish to elect.
+NOTE: | 1. | Please tick the box opposite the name of the candidate you wish to elect.
 
 2. | A ballot will be invalid if you put your name on it or sign it.
 

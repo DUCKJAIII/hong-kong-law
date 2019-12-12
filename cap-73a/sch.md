@@ -1,8 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-TABLE 1 | Multiplier to be applied to the residuary estate in respect of which the election is exercised to obtain the capital value of the life interest of a surviving male partner of a union of concubinage, when the Rate is at the rate shown
+Table 1 : | Multiplier to be applied to the residuary estate in respect of which the election is exercised to obtain the capital value of the life interest of a surviving male partner of a union of concubinage, when the Rate is at the rate shown
+
+(E.R. 6 of 2019)
 
 Age last birth- day of male partner | less than 3.5% | 3.5% or bet- ween 3.5% & 4.5% | 4.5% or bet- ween 4.5% & 5.5% | 5.5% or bet- ween 5.5% & 6.5% | 6.5% or bet- ween 6.5% & 7.5% | 7.5% or bet- ween 7.5% & 8.5% | 8.5% or bet- ween 8.5% & 9.5% | 9.5% or bet- ween 9.5% & 10.5% | 10.5% or bet- ween 10.5% & 11.5% | 11.5% or bet- ween 11.5% & 12.5% | 12.5% or bet- ween 12.5% & 13.5% | 13.5% or bet- ween 13.5% & 14.5% | 14.5% or bet- ween 14.5% & 15.5% | 15.5% or bet- ween 15.5% & 16.5% | 16.5% or bet- ween 16.5% & 17.5% | 17.5% or bet- ween 17.5% & 18.5% | 18.5% or bet- ween 18.5% & 19.5% | 19.5% or bet- ween 19.5% & 20.5% | 20.5% or more
 
@@ -174,7 +176,9 @@ Age last birth- day of male partner | less than 3.5% | 3.5% or bet- ween 3.5% & 
 
 99 & over | 0.017 | 0.022 | 0.028 | 0.033 | 0.038 | 0.043 | 0.048 | 0.053 | 0.058 | 0.063 | 0.067 | 0.072 | 0.076 | 0.081 | 0.085 | 0.089 | 0.093 | 0.097 | 0.101
 
-TABLE 2 | Multiplier to be applied to the residuary estate in respect of which the election is exercised to obtain the capital value of the life interest of a surviving tsip of a union of concubinage, when the Rate is at the rate shown
+Table 2 : | Multiplier to be applied to the residuary estate in respect of which the election is exercised to obtain the capital value of the life interest of a surviving tsip of a union of concubinage, when the Rate is at the rate shown
+
+(E.R. 6 of 2019)
 
 Age last birth- day of tsip | less than 3.5% | 3.5% or bet- ween 3.5% & 4.5% | 4.5% or bet- ween 4.5% & 5.5% | 5.5% or bet- ween 5.5% & 6.5% | 6.5% or bet- ween 6.5% & 7.5% | 7.5% or bet- ween 7.5% & 8.5% | 8.5% or bet- ween 8.5% & 9.5% | 9.5% or bet- ween 9.5% & 10.5% | 10.5% or bet- ween 10.5% & 11.5% | 11.5% or bet- ween 11.5% & 12.5% | 12.5% or bet- ween 12.5% & 13.5% | 13.5% or bet- ween 13.5% & 14.5% | 14.5% or bet- ween 14.5% & 15.5% | 15.5% or bet- ween 15.5% & 16.5% | 16.5% or bet- ween 16.5% & 17.5% | 17.5% or bet- ween 17.5% & 18.5% | 18.5% or bet- ween 18.5% & 19.5% | 19.5% or bet- ween 19.5% & 20.5% | 20.5% or more
 

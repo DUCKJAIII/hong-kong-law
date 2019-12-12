@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [reg. 9]
 
-CLASSES OF INSTRUMENTS FOR WHICH CERTIFIED COPIES MAY BE SUBMITTED FOR REGISTRATION
+Classes of Instruments for which Certified Copies may be Submitted for Registration
 
 Column 1 | Column 2
 

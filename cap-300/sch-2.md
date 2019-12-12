@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [s. 33]
 
-STATUTES NO LONGER HAVING EFFECT IN THE COLONY
+Statutes No Longer Having Effect in the Colony
 
 Session and Chapter | Title or Short title | Extent of Repeal
 
