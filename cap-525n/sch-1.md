@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-Agreement Between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Kingdom of the Netherlands Concerning Mutual Legal Assistance in Criminal Matters
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Kingdom of the Netherlands Concerning Mutual Legal Assistance in Criminal Matters
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”), having been duly authorised by the Central People’s Government of the People’s Republic of China, and the Government of the Kingdom of the Netherlands, hereinafter referred to as the Parties;
 
@@ -300,6 +300,6 @@ In witness whereof the undersigned, being duly authorised by their respective Go
 
 Done at the Hong Kong Special Administrative Region this twenty-sixth day of August Two Thousand and Two in duplicate in the Chinese, English and Dutch languages, each version being equally authentic.
 
-_
+Editorial Note:
 
 * By an exchange of notes between the Government of the HKSAR and the Government of the Kingdom of the Netherlands on 22 July 2003 and 25 July 2003, the application of this Agreement has been extended to the Netherlands Antilles and Aruba.

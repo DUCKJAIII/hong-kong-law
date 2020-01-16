@@ -1,16 +1,16 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-MODIFICATIONS TO THE ORDINANCE
+Modifications to the Ordinance
 
 - 1. Section 5(1)(e) of the Ordinance shall be modified to read as follows—
 
   - “(e) the request relates to the prosecution of a person for an external offence in a case where the person—*
 
-    - (i)* has been convicted, acquitted or pardoned by a competent court or other authority in the place, ** or Hong Kong in respect of that offence or of another external offence constituted by the same act or omission as that offence;* or
+    - (i)* has been convicted, acquitted or pardoned by a competent court or other authority in the place， ** or Hong Kong in respect of that offence or of another external offence constituted by the same act or omission as that offence;* or
 
-    - (ii)* has undergone the punishment provided by the law of that place or Hong Kong*,** in respect of that offence or of another external offence constituted by the same act or omission as that offence;”.
+    - (ii)* has undergone the punishment provided by the law of that place or Hong Kong*，** in respect of that offence or of another external offence constituted by the same act or omission as that offence;”.
 
 - 2. Section 17(1) of the Ordinance shall be modified by deleting paragraph (ii).
 

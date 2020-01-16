@@ -1,4 +1,4 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 2]
 

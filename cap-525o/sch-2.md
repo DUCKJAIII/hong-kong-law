@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-Agreement Between the Hong Kong Special Administrative Region of the People’s Republic of China and Ukraine Concerning Mutual Legal Assistance in Criminal Matters
+Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and Ukraine Concerning Mutual Legal Assistance in Criminal Matters
 
 The Hong Kong Special Administrative Region of the People’s Republic of China (“The Hong Kong Special Administrative Region”), having been duly authorised by the Central People’s Government of the People’s Republic of China, and Ukraine, hereinafter referred to as “the Parties”,
 

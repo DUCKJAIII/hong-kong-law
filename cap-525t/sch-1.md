@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-MODIFICATIONS TO THE ORDINANCE
+Modifications to the Ordinance
 
 - 1. Section 5(1)(e) of the Ordinance shall be modified to read as follows—
 
@@ -27,10 +27,6 @@ MODIFICATIONS TO THE ORDINANCE
   - (a) by adding “or” at the end of subparagraph (i);
 
   - (b) by deleting subparagraph (ii).
-
-- * The words underlined are added. (The underlining is for ease of identifying the modification).
-
-- ** The words crossed out are deleted. (The crossing out is for ease of identifying the modification).
 
 - * | The words underlined are added. (The underlining is for ease of identifying the modification).
 

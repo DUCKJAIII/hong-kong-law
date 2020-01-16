@@ -2,7 +2,7 @@
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE FEDERAL REPUBLIC OF GERMANY CONCERNING MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS#
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Federal Republic of Germany Concerning Mutual Legal Assistance in Criminal Matters#
 
 The Government of the Hong Kong Special Administrative Region of the
 
@@ -26,23 +26,23 @@ Article 1 Scope of Legal Assistance
 
 (3) Assistance shall include:
 
-1. | taking of evidence and obtaining of statements of persons;
+- 1. taking of evidence and obtaining of statements of persons;
 
-2. | provision of information, documents and other records, including extracts from judicial and official records;
+- 2. provision of information, documents and other records, including extracts from judicial and official records;
 
-3. | location of persons and objects, including their identification;
+- 3. location of persons and objects, including their identification;
 
-4. | search and seizure;
+- 4. search and seizure;
 
-5. | tracing, restraining, forfeiting and confiscating the proceeds and instrumentalities of criminal activities;
+- 5. tracing, restraining, forfeiting and confiscating the proceeds and instrumentalities of criminal activities;
 
-6. | delivery of property, including lending of exhibits;
+- 6. delivery of property, including lending of exhibits;
 
-7. | making detained persons and others available to give evidence or assist investigations;
+- 7. making detained persons and others available to give evidence or assist investigations;
 
-8. | service of documents, including documents seeking the attendance of persons; and
+- 8. service of documents, including documents seeking the attendance of persons; and
 
-9. | other assistance consistent with the objects of this Agreement, which is not inconsistent with the law of the Requested Party.
+- 9. other assistance consistent with the objects of this Agreement, which is not inconsistent with the law of the Requested Party.
 
 (4) Assistance under this Agreement shall include assistance in relation to taxation offences.
 
@@ -60,21 +60,21 @@ Article 4 Refusal or Postponement of Assistance
 
 (1) The Requested Party shall, if required by its law, refuse assistance if:
 
-1. | the execution of the request for assistance would, in the case of the Government of the Hong Kong Special Administrative Region, impair the sovereignty, security or public order of the People’s Republic of China or, in the case of the Government of the Federal Republic of Germany, impair the sovereignty, security or public order of the Federal Republic of Germany;
+- 1. the execution of the request for assistance would, in the case of the Government of the Hong Kong Special Administrative Region, impair the sovereignty, security or public order of the People’s Republic of China or, in the case of the Government of the Federal Republic of Germany, impair the sovereignty, security or public order of the Federal Republic of Germany;
 
-2. | it is of the opinion that the granting of the request would seriously impair its essential interests;
+- 2. it is of the opinion that the granting of the request would seriously impair its essential interests;
 
-3. | the request for assistance relates to an offence of a political character;
+- 3. the request for assistance relates to an offence of a political character;
 
-4. | the request for assistance relates to an offence only under military law;
+- 4. the request for assistance relates to an offence only under military law;
 
-5. | there are substantial grounds for believing that the request for assistance will result in a person being prejudiced on account of his race, religion, nationality, sex, ethnic origin or political opinions;
+- 5. there are substantial grounds for believing that the request for assistance will result in a person being prejudiced on account of his race, religion, nationality, sex, ethnic origin or political opinions;
 
-6. | the request for assistance relates to the prosecution of a person for an offence in respect of which the person has been convicted, acquitted or pardoned in the jurisdiction of the Requested Party;
+- 6. the request for assistance relates to the prosecution of a person for an offence in respect of which the person has been convicted, acquitted or pardoned in the jurisdiction of the Requested Party;
 
-7. | the main purpose of the request is the assessment or collection of tax;
+- 7. the main purpose of the request is the assessment or collection of tax;
 
-8. | the acts or omissions alleged to constitute the offence would not, if they had taken place within the jurisdiction of the Requested Party, have constituted an offence.
+- 8. the acts or omissions alleged to constitute the offence would not, if they had taken place within the jurisdiction of the Requested Party, have constituted an offence.
 
 (2) The Requested Party shall refuse assistance if the request relates to an offence which carries the death penalty in the jurisdiction of the Requesting Party and the Requesting Party shall not use evidence or information provided to it in proceedings for any such offence.
 
@@ -84,9 +84,9 @@ Article 4 Refusal or Postponement of Assistance
 
 (5) Before denying or postponing assistance pursuant to this Article, the Requested Party
 
-1. | shall promptly inform the Requesting Party of the reason for considering denial or postponement; and
+- 1. shall promptly inform the Requesting Party of the reason for considering denial or postponement; and
 
-2. | shall consult with the Requesting Party to determine whether assistance may be given subject to such terms and conditions as the Requested Party deems necessary.
+- 2. shall consult with the Requesting Party to determine whether assistance may be given subject to such terms and conditions as the Requested Party deems necessary.
 
 (6) If the Requested Party provides assistance subject to certain terms and conditions referred to in paragraph (5) number 2, the Requesting Party shall comply with those terms and conditions.
 
@@ -96,33 +96,33 @@ Article 5 Requests for Assistance
 
 (2) Requests for assistance shall include:
 
-1. | the name of the authority concerned with the criminal matter to which the request relates;
+- 1. the name of the authority concerned with the criminal matter to which the request relates;
 
-2. | a description of the purpose of the request and the nature of the assistance requested;
+- 2. a description of the purpose of the request and the nature of the assistance requested;
 
-3. | a description of the nature of the criminal matter and a summary of the relevant facts and laws;
+- 3. a description of the nature of the criminal matter and a summary of the relevant facts and laws;
 
-4. | any requirements for confidentiality;
+- 4. any requirements for confidentiality;
 
-5. | details of any particular procedure the Requesting Party wishes to be followed;
+- 5. details of any particular procedure the Requesting Party wishes to be followed;
 
-6. | details of any period within which the Requesting Party wishes the request to be complied with;
+- 6. details of any period within which the Requesting Party wishes the request to be complied with;
 
-7. | where possible, the identity and location of the person who is the subject of the investigation or criminal proceedings; and
+- 7. where possible, the identity and location of the person who is the subject of the investigation or criminal proceedings; and
 
-8. | any other information which is required to facilitate execution of the request.
+- 8. any other information which is required to facilitate execution of the request.
 
 (3) In addition, requests for assistance shall include:
 
-1. | in the case of requests for service of documents, the name and address of the person to be served;
+- 1. in the case of requests for service of documents, the name and address of the person to be served;
 
-2. | in the case of requests for delivery of property obtained, or to be obtained, by search and seizure:
+- 2. in the case of requests for delivery of property obtained, or to be obtained, by search and seizure:
 
-a) | a declaration by a competent authority of the Requesting Party that seizure of the property could be obtained by compulsory measures if it were situated in the jurisdiction of the Requesting Party; or
+  - a) a declaration by a competent authority of the Requesting Party that seizure of the property could be obtained by compulsory measures if it were situated in the jurisdiction of the Requesting Party; or
 
-b) | an order by a court in the Requesting Party authorising seizure of the property;
+  - b) an order by a court in the Requesting Party authorising seizure of the property;
 
-3. | in the case of requests to take evidence from a person, the subject matter on which the person is to be examined, including, where possible, a list of questions and details of any right of that person to decline to give evidence under the law of the Requesting Party.
+- 3. in the case of requests to take evidence from a person, the subject matter on which the person is to be examined, including, where possible, a list of questions and details of any right of that person to decline to give evidence under the law of the Requesting Party.
 
 (4) The request and, if so required by the Requested Party, all documents submitted in support of the request shall be translated into an official language of the Requested Party.
 
@@ -142,13 +142,13 @@ Article 7 Expenses
 
 (1) The Requested Party shall meet the cost of executing the request for assistance, except that the Requesting Party shall bear:
 
-1. | the expenses associated with conveying any person to or from the area of the Requested Party at the request of the Requesting Party, and any allowances or expenses payable to that person in connection with the execution of the request;
+- 1. the expenses associated with conveying any person to or from the area of the Requested Party at the request of the Requesting Party, and any allowances or expenses payable to that person in connection with the execution of the request;
 
-2. | the expenses and fees of experts in the area of either the Requested Party or the Requesting Party;
+- 2. the expenses and fees of experts in the area of either the Requested Party or the Requesting Party;
 
-3. | fees of counsel retained at the request of the Requesting Party; and
+- 3. fees of counsel retained at the request of the Requesting Party; and
 
-4. | expenses of translation carried out at the request of the Requesting Party.
+- 4. expenses of translation carried out at the request of the Requesting Party.
 
 (2) If during the execution of the request it becomes apparent that exceptional expenses, including the costs of managing property, are required to fulfil the request, the Parties shall consult to determine the terms and conditions under which the execution of the request may continue.
 
@@ -166,15 +166,15 @@ Article 9 Personal Data
 
 (3) Subject to the respective law of each Party, the following provisions shall apply to the transmission and use of personal data transmitted for the purpose of a request for assistance under this Agreement—
 
-1. | only data that relates to the request shall be transmitted;
+- 1. only data that relates to the request shall be transmitted;
 
-2. | upon request, the Party which has received the data shall identify the data received, and inform the transmitting Party of the use made of the data and the results achieved therefrom;
+- 2. upon request, the Party which has received the data shall identify the data received, and inform the transmitting Party of the use made of the data and the results achieved therefrom;
 
-3. | if it appears to the transmitting Party that incorrect data have been transmitted or that data have been transmitted that should not have been, the transmitting Party shall notify without delay the Party that has received the data; the Party that has received the data shall without delay rectify any errors or destroy the data;
+- 3. if it appears to the transmitting Party that incorrect data have been transmitted or that data have been transmitted that should not have been, the transmitting Party shall notify without delay the Party that has received the data; the Party that has received the data shall without delay rectify any errors or destroy the data;
 
-4. | the Parties shall keep records in a readily retrievable form concerning the transmission and receipt of data;
+- 4. the Parties shall keep records in a readily retrievable form concerning the transmission and receipt of data;
 
-5. | the Parties shall protect personal data against unauthorised access, unauthorised alteration and unauthorised publication.
+- 5. the Parties shall protect personal data against unauthorised access, unauthorised alteration and unauthorised publication.
 
 Article 10 Obtaining of Evidence, Documents, Articles or Records
 

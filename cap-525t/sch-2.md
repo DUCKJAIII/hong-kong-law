@@ -2,7 +2,7 @@
 
 [s. 2]
 
-Agreement between the Government of the Hong Kong Special Administrative Region of the People's Republic of China and the Government of the Republic of Poland Concerning Mutual Assistance in Criminal Matters
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Poland Concerning Mutual Assistance in Criminal Matters
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been duly authorized by the Central People’s Government of the People’s Republic of China and the Government of the Republic of Poland, hereinafter referred to as “the Contracting Parties”,
 
@@ -16,21 +16,21 @@ ARTICLE 1 SCOPE OF ASSISTANCE
 
 2. Assistance shall include:
 
-- (a) taking testimony or statements;
+(a) | taking testimony or statements;
 
-- (b) providing items, including documents, records and articles of evidence;
+(b) | providing items, including documents, records and articles of evidence;
 
-- (c) locating or identifying persons or items;
+(c) | locating or identifying persons or items;
 
-- (d) serving documents;
+(d) | serving documents;
 
-- (e) facilitating the personal appearance of persons, including persons in custody;
+(e) | facilitating the personal appearance of persons, including persons in custody;
 
-- (f) executing requests for search and seizure;
+(f) | executing requests for search and seizure;
 
-- (g) assisting in proceedings related to immobilization and confiscation or forfeiture of the proceeds or instrumentalities of offences and restitution of those proceeds or instrumentalities to the victims of crime; and
+(g) | assisting in proceedings related to immobilization and confiscation or forfeiture of the proceeds or instrumentalities of offences and restitution of those proceeds or instrumentalities to the victims of crime; and
 
-- (h) any other forms of assistance not prohibited by the laws of the Requested Party.
+(h) | any other forms of assistance not prohibited by the laws of the Requested Party.
 
 3. This Agreement is intended solely for mutual legal assistance between the Contracting Parties. The provisions of this Agreement shall not give rise to a right on the part of any private person to obtain, suppress, or exclude any evidence, or to impede the execution of the request.
 
@@ -46,25 +46,25 @@ ARTICLE 3 LIMITATIONS ON PROVIDING ASSISTANCE
 
 1. The Central Authority of the Requested Party shall refuse assistance if:
 
-- (a) the execution of the request for assistance would impair the sovereignty, security or public order of the Republic of Poland or, in the case of the Hong Kong Special Administrative Region, the People’s Republic of China;
+(a) | the execution of the request for assistance would impair the sovereignty, security or public order of the Republic of Poland or, in the case of the Hong Kong Special Administrative Region, the People’s Republic of China;
 
-- (b) the request for assistance relates to an offence of a political character;
+(b) | the request for assistance relates to an offence of a political character;
 
-- (c) the request for assistance relates to an offence under military law which would not be an offence under ordinary criminal law;
+(c) | the request for assistance relates to an offence under military law which would not be an offence under ordinary criminal law;
 
-- (d) there are substantial grounds for believing that the request for assistance was made for the purpose of prosecuting, punishing or otherwise proceeding against a person on account of his race, religion, nationality or political opinions;
+(d) | there are substantial grounds for believing that the request for assistance was made for the purpose of prosecuting, punishing or otherwise proceeding against a person on account of his race, religion, nationality or political opinions;
 
-- (e) the request for assistance relates to the prosecution of a person for an offence in respect of which the person has been convicted or acquitted in the Requested Party;
+(e) | the request for assistance relates to the prosecution of a person for an offence in respect of which the person has been convicted or acquitted in the Requested Party;
 
-- (f) it is of the opinion that the execution of the request for assistance would impair the essential interests of the Requested Party;
+(f) | it is of the opinion that the execution of the request for assistance would impair the essential interests of the Requested Party;
 
-- (g) the acts or omissions which constitute the criminal conduct in respect of which assistance is sought do not constitute an offence under the law of the Requested Party, or would not constitute an offence if committed within the Requested Party;
+(g) | the acts or omissions which constitute the criminal conduct in respect of which assistance is sought do not constitute an offence under the law of the Requested Party, or would not constitute an offence if committed within the Requested Party;
 
-- (h) the primary purpose of the request for assistance is the assessment or collection of tax;
+(h) | the primary purpose of the request for assistance is the assessment or collection of tax;
 
-- (i) the request for assistance relates to an offence which carries the death penalty under the law of the Requesting Party;
+(i) | the request for assistance relates to an offence which carries the death penalty under the law of the Requesting Party;
 
-- (j) the request for assistance is not made in conformity with this Agreement.
+(j) | the request for assistance is not made in conformity with this Agreement.
 
 2. Before refusing assistance pursuant to this Article, the Central Authorities shall consult with each other to consider whether assistance can be given subject to conditions. If the Requesting Party accepts assistance subject to these conditions, it shall comply with the conditions.
 
@@ -76,39 +76,39 @@ ARTICLE 4 FORM AND CONTENTS OF REQUESTS
 
 2. The request shall include the following:
 
-- (a) the name of the authority conducting the investigation, prosecution or proceeding to which the request relates;
+(a) | the name of the authority conducting the investigation, prosecution or proceeding to which the request relates;
 
-- (b) a description of the nature of the criminal matter and a summary of the relevant facts and laws;
+(b) | a description of the nature of the criminal matter and a summary of the relevant facts and laws;
 
-- (c) a description of the evidence, information or other assistance sought; and
+(c) | a description of the evidence, information or other assistance sought; and
 
-- (d) a statement of the purpose for which the evidence, information, or other assistance is sought.
+(d) | a statement of the purpose for which the evidence, information, or other assistance is sought.
 
 3. To the extent necessary and possible, a request shall also include:
 
-- (a) information on the identity and location of any person from whom evidence or information is sought;
+(a) | information on the identity and location of any person from whom evidence or information is sought;
 
-- (b) information on the identity and location of a person to be served, that person’s relationship to the proceedings, and the manner in which service is to be made;
+(b) | information on the identity and location of a person to be served, that person’s relationship to the proceedings, and the manner in which service is to be made;
 
-- (c) information on the identity and whereabouts of a person or an item to be located;
+(c) | information on the identity and whereabouts of a person or an item to be located;
 
-- (d) a precise description of the place or person to be searched and of the items to be seized;
+(d) | a precise description of the place or person to be searched and of the items to be seized;
 
-- (e) a description of the manner in which any testimony, evidence or statement is to be taken and recorded;
+(e) | a description of the manner in which any testimony, evidence or statement is to be taken and recorded;
 
-- (f) a list of questions to be asked of a person or a description of the subject matter about which a person is to be examined or both;
+(f) | a list of questions to be asked of a person or a description of the subject matter about which a person is to be examined or both;
 
-- (g) a description of any particular procedure to be followed in executing the request;
+(g) | a description of any particular procedure to be followed in executing the request;
 
-- (h) any requirement for persons designated in the request to be present during the execution of the request;
+(h) | any requirement for persons designated in the request to be present during the execution of the request;
 
-- (i) information as to the allowances and expenses to which a person asked to appear in the Requesting Party will be entitled;
+(i) | information as to the allowances and expenses to which a person asked to appear in the Requesting Party will be entitled;
 
-- (j) any time limits relevant to the request;
+(j) | any time limits relevant to the request;
 
-- (k) any requirements for confidentiality; and
+(k) | any requirements for confidentiality; and
 
-- (l) any other information which may be brought to the attention of the Requested Party to facilitate its execution of the request.
+(l) | any other information which may be brought to the attention of the Requested Party to facilitate its execution of the request.
 
 ARTICLE 5 EXECUTION OF REQUESTS
 
@@ -130,15 +130,15 @@ ARTICLE 6 COSTS
 
 1. The Requested Party shall pay all costs relating to the execution of the request, except for:
 
-- (a) the fees of counsel retained at the request of the Requesting Party;
+(a) | the fees of counsel retained at the request of the Requesting Party;
 
-- (b) the fees for experts;
+(b) | the fees for experts;
 
-- (c) the cost of oral and written translations;
+(c) | the cost of oral and written translations;
 
-- (d) the cost incurred for transcription by private persons of testimony or statements, or the cost incurred for the preparation by private persons of written records or video records of testimony or statements;
+(d) | the cost incurred for transcription by private persons of testimony or statements, or the cost incurred for the preparation by private persons of written records or video records of testimony or statements;
 
-- (e) the allowances and expenses related to travel of persons to a place in the Requested Party upon the request of the Requesting Party, or pursuant to Articles 10 or 11.
+(e) | the allowances and expenses related to travel of persons to a place in the Requested Party upon the request of the Requesting Party, or pursuant to Articles 10 or 11.
 
 2. If, during the execution of the request, it becomes apparent that expenses of an extraordinary nature are required to fulfil the request the Contracting Parties shall consult each other to determine the terms and conditions under which the execution of the request may continue.
 
@@ -186,13 +186,13 @@ ARTICLE 11 TRANSFER OF PERSONS IN CUSTODY
 
 3. For the purposes of this Article:
 
-- (a) the receiving Party shall have the authority and the obligation to keep the person transferred in custody unless otherwise authorised by the sending Party;
+(a) | the receiving Party shall have the authority and the obligation to keep the person transferred in custody unless otherwise authorised by the sending Party;
 
-- (b) the receiving Party shall return the person transferred to the custody of the sending Party as soon as circumstances permit or as otherwise agreed by both Central Authorities;
+(b) | the receiving Party shall return the person transferred to the custody of the sending Party as soon as circumstances permit or as otherwise agreed by both Central Authorities;
 
-- (c) the receiving Party shall not require the sending Party to initiate extradition proceedings or any other proceedings for the return of the person transferred; and
+(c) | the receiving Party shall not require the sending Party to initiate extradition proceedings or any other proceedings for the return of the person transferred; and
 
-- (d) the person transferred shall receive credit for service of the sentence imposed in the sending Party for the time served in the custody of the receiving Party.
+(d) | the person transferred shall receive credit for service of the sentence imposed in the sending Party for the time served in the custody of the receiving Party.
 
 ARTICLE 12 SAFE CONDUCT
 

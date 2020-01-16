@@ -2,7 +2,7 @@
 
 [s. 2]
 
-Agreement between the Government of the Hong Kong Special Administrative Region of the People's Republic of China and the Government of the State of Israel Concerning Mutual Legal Assistance in Criminal Matters
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the State of Israel Concerning Mutual Legal Assistance in Criminal Matters
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been duly authorized by the Central People’s Government of the People’s Republic of China and the Government of the State of Israel,
 

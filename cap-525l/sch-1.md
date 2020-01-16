@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE PORTUGUESE REPUBLIC CONCERNING MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Portuguese Republic Concerning Mutual Legal Assistance in Criminal Matters
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been duly authorised by the Central People’s Government of the People’s Republic of China and the Government of the Portuguese Republic,
 

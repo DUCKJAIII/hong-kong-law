@@ -1,5 +1,9 @@
-MUTUAL LEGAL ASSISTANCE IN CRIMINAL MATTERS (UKRAINE) ORDER
+Mutual Legal Assistance in Criminal Matters (Ukraine) Order
 
 (Cap. 525, section 4)
 
+(Enacting provision omitted—E.R. 1 of 2020)
+
 [3 July 2004] L.N. 124 of 2004
+
+(Format changes—E.R. 1 of 2020)

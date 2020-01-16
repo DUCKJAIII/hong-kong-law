@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-MODIFICATIONS TO THE ORDINANCE
+Modifications to the Ordinance
 
 - 1. Section 5(1)(e) of the Ordinance shall be modified to read as follows—
 
