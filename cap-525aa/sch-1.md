@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
@@ -160,7 +160,7 @@ Article 9
 
 - 1. The requested Party shall obtain testimony, statements or items. In obtaining testimony or items, the requested Party shall employ compulsory measures, including search and seizure, if such measures are necessary and the request includes information justifying those measures under the laws of the requested Party.
 
-- 2. The requested Party shall make its best efforts to facilitate the presence of such persons as specified in a request for obtaining testimony, statements or items during the execution of the request, and to allow such persons to question the person from whom testimony, statements or items are sought. In the event that such direct questioning is not permitted, such persons shall be allowed to submit questions to be posed to the person from whom testimony,statements or items are sought.
+- 2. The requested Party shall make its best efforts to facilitate the presence of such persons as specified in a request for obtaining testimony, statements or items during the execution of the request, and to allow such persons to question the person from whom testimony, statements or items are sought. In the event that such direct questioning is not permitted, such persons shall be allowed to submit questions to be posed to the person from whom testimony, statements or items are sought.
 
 - 3.
 
@@ -206,9 +206,7 @@ Article 15
 
 - 2.
 
-  - (1)
-
-  - The safe conduct provided in accordance with paragraph 1 to the person who consents to appear before the appropriate authority in the requesting Party under Article 13 shall cease when:
+    - (1) The safe conduct provided in accordance with paragraph 1 to the person who consents to appear before the appropriate authority in the requesting Party under Article 13 shall cease when:
 
     - (a) the person, having had an opportunity to leave, has nevertheless remained in the requesting Party for a period of fifteen (15) consecutive days after the date of notification by the appropriate authority that the appearance of that person is no longer necessary;
 
@@ -244,7 +242,7 @@ Nothing in this Agreement shall prevent either Party from requesting assistance 
 
 Article 19
 
-- 1. The Central Authorities of the Parties shall hold consultations for the purpose of facilitating speedy and effective assistance under this Agreement,and may decide on such measures as may be necessary for this purpose.
+- 1. The Central Authorities of the Parties shall hold consultations for the purpose of facilitating speedy and effective assistance under this Agreement, and may decide on such measures as may be necessary for this purpose.
 
 - 2. The Parties shall, if necessary, hold consultations on any matter that may arise in the interpretation or implementation of this Agreement and shall make every effort to reach agreement.
 
@@ -256,4 +254,6 @@ Article 20
 
 - 2. This Agreement shall apply to any request for assistance presented on or after the date upon which this Agreement enters into force, whether the acts relevant to the request were committed before, on or after that date.
 
-- 3. Either Party may terminate this Agreement at any time by giving six months’ written notice to the other Party. IN WITNESS WHEREOF, the undersigned, being duly authorized by their respective Governments, have signed this Agreement. DONE at Hong Kong, in duplicate, in the Chinese, English and Japanese languages, all texts being equally authentic, this 23rd day of May, 2008. In case of any divergence of interpretation, the English text shall prevail. _ Note:# The Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and Japan on Mutual Legal Assistance in Criminal Matters was done in the Chinese, English and Japanese languages, all texts being equally authentic. The Japanese text of the Agreement is available for inspection at the Security Bureau of the Government of the HKSAR.
+- 3. Either Party may terminate this Agreement at any time by giving six months’ written notice to the other Party. IN WITNESS WHEREOF, the undersigned, being duly authorized by their respective Governments, have signed this Agreement. DONE at Hong Kong, in duplicate, in the Chinese, English and Japanese languages, all texts being equally authentic, this 23rd day of May, 2008. In case of any divergence of interpretation, the English text shall prevail.
+
+Note: # | The Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and Japan on Mutual Legal Assistance in Criminal Matters was done in the Chinese, English and Japanese languages, all texts being equally authentic. The Japanese text of the Agreement is available for inspection at the Security Bureau of the Government of the HKSAR.

@@ -256,6 +256,4 @@ In witness whereof the undersigned, being duly authorised by their respective go
 
 Done at the Hong Kong Special Administrative Region, this sixteenth day of June Two thousand and eight in the Chinese, English and Sinhala languages, each text being equally authentic.
 
-_
-
-Note:# The Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Democratic Socialist Republic of Sri Lanka concerning Mutual Legal Assistance in Criminal Matters was done in the Chinese, English and Sinhala languages, each text being equally authentic. The Sinhala text of the Agreement is available for inspection at the Security Bureau of the Government of the HKSAR.
+Note: # | The Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Democratic Socialist Republic of Sri Lanka concerning Mutual Legal Assistance in Criminal Matters was done in the Chinese, English and Sinhala languages, each text being equally authentic. The Sinhala text of the Agreement is available for inspection at the Security Bureau of the Government of the HKSAR.
