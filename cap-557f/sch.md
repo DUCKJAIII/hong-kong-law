@@ -1,8 +1,10 @@
-# SCHEDULE
+* | This English translation text has been prepared by the Chief Secretary for Administration’s Office from the Chinese language text of the Convention. It has been vetted by the Department of Justice.
+
+# Schedule
 
 [ss. 2 & 3]
 
-PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
+Provisions of the Convention referred to in this Order
 
 - CHAPTER I DEFINITIONS Article 1 Definitions
 
@@ -180,7 +182,7 @@ PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
 
   - 3. The waiver of immunity from jurisdiction for the purposes of civil or administrative proceedings shall not be deemed to imply the waiver of immunity from the execution of judicial decision. In respect of such execution, a separate waiver of immunity in writing shall be necessary.
 
-Note:
+Editorial Note:
 
 @ Articles 18 and 19 read as follows— “Article 18 Assistance to vessels of the sending State
 

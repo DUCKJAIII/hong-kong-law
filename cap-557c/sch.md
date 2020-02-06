@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 3]
 
-PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
+Provisions of the Convention referred to in this Order
 
 - Part I Definitions Article 1 Definitions
 
@@ -54,11 +54,15 @@ PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
 
     - “Member of the family” means the spouse of a member of the consular post and their minor children who live with them in the same household;
 
-- Part III Facilities, privileges and immunities Article 12 Inviolability of the consular premises and the residences of consular officers
+- Part III Facilities, privileges and immunities Article 12 Inviolability of the consular premises and the
+
+- residences of consular officers
 
   - 1. Consular premises and the residences of consular officers shall be inviolable. The authorities of the receiving State shall not enter the consular premises and the residences of consular officers without the consent of the head of the consular post or the head of the diplomatic mission of the sending State in the receiving State or of a person designated by one of them.
 
-- Article 13 Exemption from taxation of consular premises and consular properties
+- Article 13 Exemption from taxation of consular premises
+
+- and consular properties
 
   - 1. The receiving State shall exempt the followings from all dues and taxes:
 
@@ -160,4 +164,4 @@ PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
 
 Editorial Note:
 
-* Article 27 reads as follows — “The receiving State shall exempt members of the consular post from all personal services and all public service of any kind whatsoever, as well as from the military obligations, such as those connected with military requisitioning, military contributions and billeting.”
+* Article 27 reads as follows — “The receiving State shall exempt members of the consular post from all personal services and all public service of any kind whatsoever, as well as from the military obligations, such as those connected with military requisitioning, military contributions and billeting.”.

@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 5]
 
-PROVISIONS OF ARTICLES OF AGREEMENT OF THE FUND HAVING FORCE OF LAW IN HONG KONG
+Provisions of Articles of Agreement of the Fund Having Force of Law in Hong Kong
 
 ARTICLE IX
 

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 3]
 
-PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
+Provisions of the Convention referred to in this Order
 
 - CHAPTER I DEFINITIONS Article 1 Definitions
 
@@ -50,7 +50,9 @@ PROVISIONS OF THE CONVENTION REFERRED TO IN THIS ORDER
 
     - “national of the sending State” means any natural person having the nationality of the sending State, and, when applicable, also any juridical person of the sending State;
 
-- CHAPTER IV FACILITIES, PRIVILEGES AND IMMUNITIES Article 28 Inviolability of Consular Premises and Residences of Members of the Consular Post
+- CHAPTER IV FACILITIES, PRIVILEGES AND IMMUNITIES Article 28 Inviolability of Consular Premises and Residences
+
+- of Members of the Consular Post
 
   - 1. Consular premises and the residences of members of a consular post shall be inviolable. The authorities of the receiving State may not enter the consular premises and the residences of members of a consular post without the consent of the head of the consular post or the head of the diplomatic mission of the sending State in the receiving State, or of a person designated by one of them.
 

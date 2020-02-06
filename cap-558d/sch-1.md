@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3]
 
-PROVISIONS OF HOST COUNTRY AGREEMENT HAVING FORCE OF LAW IN HONG KONG
+Provisions of Host Country Agreement Having Force of Law in Hong Kong
 
 ... Article 3 Freedom of Action of the Bank
 

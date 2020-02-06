@@ -1,10 +1,10 @@
-# SCHEDULE 5
+# Schedule 5
 
 [s. 7]
 
-PROVISIONS OF ARTICLES OF AGREEMENT OF THE BANK HAVING FORCE OF LAW IN HONG KONG
+Provision of Articles of Agreement of the Bank Having Force of Law in Hong Kong
 
-ARTICLE VII
+Article VII
 
 Status, Immunities and Privileges
 

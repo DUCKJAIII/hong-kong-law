@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 5]
 
-PART OF LETTER ISSUED BY HONG KONG MONETARY AUTHORITY HAVING FORCE OF LAW IN HONG KONG
+Part of Letter Issued by Hong Kong Monetary Authority Having Force of Law in Hong Kong
 
 ... the government of the HKSAR may, in its discretion, accord to the head of the Joint Office and senior officers and employees appointed to the Joint Office, who are not Chinese nationals or HKSAR permanent residents and who do not carry on any private gainful occupation in the HKSAR, additional exemptions from the following ...—
 

@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3]
 
-PROVISIONS OF ADMINISTRATIVE ARRANGEMENTS HAVING FORCE OF LAW IN HONG KONG
+Provisions of Administrative Arrangements Having Force of Law in Hong Kong
 
 ...
 
@@ -32,11 +32,11 @@ PROVISIONS OF ADMINISTRATIVE ARRANGEMENTS HAVING FORCE OF LAW IN HONG KONG
 
 - 10. (1) Subject to sub-paragraph (2) below, Officers and Employees and other officers and employees of the Fund on mission in the HKSAR or in transit therein, including technical assistance experts referred to in paragraphs 9(1)(b) and (c) above, enjoy the following privileges and immunities:
 
-  - (a) immunity from inspection or seizure of official baggage;
+  - (aa) immunity from inspection or seizure of official baggage;
 
-  - (b) immunity from legal process with respect to acts performed by them in their official capacity;
+  - (bb) immunity from legal process with respect to acts performed by them in their official capacity;
 
-  - (c) exemption from taxation on or in respect of salaries and emoluments paid by the Fund in accordance with Article IX, Section 9(b) of the Fund’s Articles of Agreement and Article VI, Section 19(b) of the United Nations Convention on the Privileges and Immunities of the Specialised Agencies;
+  - (cc) exemption from taxation on or in respect of salaries and emoluments paid by the Fund in accordance with Article IX, Section 9(b) of the Fund’s Articles of Agreement and Article VI, Section 19(b) of the United Nations Convention on the Privileges and Immunities of the Specialised Agencies;
 
   - (d) exemption from social contributions, except in cases where the Fund contributes to social security and welfare schemes in respect of any locally recruited Officers and Employees as provided under paragraph 6 of this Annex;
 

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-PROVISIONS OF THE AGREEMENT REFERRED TO IN THIS ORDER
+Provisions of the Agreement referred to in this Order
 
 IV.1.Exemption from taxation of consular premises
 
@@ -12,7 +12,7 @@ IV.1.Exemption from taxation of consular premises
 
 - (b) consular facilities and means of transport owned, leased or possessed by other lawful means exclusively for official purposes, as well as their acquisition, possession or maintenance.
 
-- ii. The provisions of sub-paragraph i of this paragraph shall not apply in respect of:
+- ii. The provisions of subparagraph i of this paragraph shall not apply in respect of:
 
 - (a) charges levied for specific services;
 

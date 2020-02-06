@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3]
 
-PROVISIONS OF MEMORANDUM OF UNDERSTANDING HAVING FORCE OF LAW IN HONG KONG
+Provisions of Memorandum of Understanding Having Force of Law in Hong Kong
 
 ...
 

@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 4]
 
-PROVISIONS OF MEMORANDUM OF ADMINISTRATIVE ARRANGEMENTS HAVING FORCE OF LAW IN HONG KONG
+Provisions of Memorandum of Administrative Arrangements Having Force of Law in Hong Kong
 
 ...
 

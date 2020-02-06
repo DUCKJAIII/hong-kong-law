@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 4]
 
-PROVISIONS OF 1947 CONVENTION HAVING FORCE OF LAW IN HONG KONG
+Provisions of 1947 Convention Having Force of Law in Hong Kong
 
 Article I—Definitions and Scope Section 1
 

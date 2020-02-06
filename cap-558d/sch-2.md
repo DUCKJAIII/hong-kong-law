@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 4]
 
-ARTICLE 1 OF BRUSSELS PROTOCOL HAVING FORCE OF LAW IN HONG KONG
+Article 1 of Brussels Protocol Having Force of Law in Hong Kong
 
 Article 1
 

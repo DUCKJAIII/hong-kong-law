@@ -1,10 +1,10 @@
-# SCHEDULE 6
+# Schedule 6
 
 [s. 8]
 
-PROVISIONS OF ARTICLES OF AGREEMENT OF THE CORPORATION HAVING FORCE OF LAW IN HONG KONG
+Provisions of Articles of Agreement of the Corporation Having Force of Law in Hong Kong
 
-ARTICLE VI
+Article VI
 
 Status, Immunities and Privileges
 
