@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [rules 1, 2 & 3]
 
-FEES
+Fees
 
 Item | Particular | Fee $
 

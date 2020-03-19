@@ -1,4 +1,4 @@
-PROTECTION OF CHILDREN AND JUVENILES (PLACES OF REFUGE) REGULATIONS
+Protection of Children and Juveniles (Places of Refuge) Regulations
 
 (L.N. 190 of 1993)
 
@@ -6,6 +6,4 @@ PROTECTION OF CHILDREN AND JUVENILES (PLACES OF REFUGE) REGULATIONS
 
 [5 January 1951]
 
-Editorial Note:
-
-The title of these Regulations was amended from “Protection of Women and Juveniles (Places of Refuge) Regulations” to “Protection of Children and Juveniles (Places of Refuge) Regulations” — see L.N. 190 of 1993.
+(Format changes—E.R. 2 of 2020)

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 5]
 
-PARTICULARS TO BE RECORDED IN AND CONTENTS OF EMPLOYMENT REGISTRATION BOOKS
+Particulars to be Recorded in and Contents of Employment Registration Books
 
 - 1. The name of the person to whom an employment registration book is issued (in English and (where applicable) in Chinese with commercial code number).
 

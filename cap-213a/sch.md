@@ -1,12 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [reg. 9]
 
-PROTECTION OF CHILDREN AND JUVENILES ORDINANCE
+Protection of Children and Juveniles Ordinance
 
 (Chapter 213)
 
-ORDER FOR DETENTION IN PLACE OF REFUGE
+Order for Detention in Place of Refuge
 
 HONG KONGIN THE MAGISTRATE’S COURT AT
 
