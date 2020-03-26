@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [item 1, Sch. 2]
 
-OFFICE BUILDINGS APPROPRIATED TO THE POST OFFICE TRADING FUND
+Office Buildings Appropriated to the Post Office Trading Fund
 
 Name of Post Office | Location
 
@@ -78,7 +78,7 @@ New Territories
 
 33. | Kam Tin | G/F, Kam Tin Government Offices Building, Kam Tin Main Road
 
-34. | Tai Po | G/F, Tai Po Government Offices Building, Ting Kok Road (including G/F counter of 200 m2 which was opened on 19 July 1993)
+34. | Tai Po | G/F, Tai Po Government Offices Building, Ting Kok Road (including G/F counter of 200m2 which was opened on 19 July 1993)
 
 35. | Fanling | G/F, Fanling Government Offices Building, 3 Pik Fung Road, Fanling
 

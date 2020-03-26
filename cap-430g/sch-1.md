@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [para. (b)]
 
-SERVICES TO BE PROVIDED BY THE TRADING FUND
+Services to be Provided by the Trading Fund
 
 - 1. Operation and maintenance of electrical, mechanical, electronic and building services systems and equipment at major installations, such as office buildings, hospitals, airports and civic venues.
 

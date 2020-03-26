@@ -1,10 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [para. (b)]
 
-SERVICES TO BE PROVIDED BY THE TRADING FUND
-
-(Adaptation amendments retroactively made - see 68 of 1999 s. 3)
+Services to be Provided by the Trading Fund
 
 - 1. Giving advice on matters relating to registration under the Land Registration Ordinance (Cap. 128).
 

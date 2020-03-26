@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [para. (b)]
 
-SERVICES
+Services
 
 - 1. Receiving, collecting, sending, dispatching and delivering postal articles within the meaning of the Post Office Ordinance (Cap. 98).
 

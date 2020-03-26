@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [para. (b)]
 
-SERVICES TO BE PROVIDED BY THE TRADING FUND
+Services to be Provided by the Trading Fund
 
 - 1. During the period from 11 March 1994 until the date of the introduction of a scheme of charging for sewage services, design and construction of the following capital projects forming part of the “High Priority Programme of the Sewage Strategy”—
 

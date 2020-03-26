@@ -1,7 +1,9 @@
-# SCHEDULE 2
+# Schedule 2
 
 [para. (c)]
 
-ASSETS
+Assets
 
-$6.8 billion in cash.
+$6,800,000,000 in cash.
+
+(E.R. 2 of 2020)

@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [item 1, Sch. 2]
 
-OFFICE AND DEPOT BUILDINGS APPROPRIATED TO THE TRADING FUND
+Office and Depot Buildings Appropriated to the Trading Fund
 
 Name of Office and Depot Buildings | Location
 

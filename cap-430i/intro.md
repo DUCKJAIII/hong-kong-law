@@ -1,12 +1,16 @@
-SEWAGE SERVICES TRADING FUND
+Sewage Services Trading Fund (Closure)
 
-RESOLUTION OF THE PROVISIONAL LEGISLATIVE COUNCIL
+(E.R. 2 of 2020)
+
+Resolution of the Provisional Legislative Council
+
+(Format changes—E.R. 2 of 2020)
 
 Resolution made and passed by the Provisional Legislative Council under section 12 of the Trading Funds Ordinance (Cap. 430) on 19 November 1997.
 
 Resolved that—
 
-(a) on the recommendation of the Financial Secretary, the Sewage Services Trading Fund (“the trading fund’) shall be closed at the end of the day on 31 March 1998;
+(a) on the recommendation of the Financial Secretary, the Sewage Services Trading Fund (the trading fund) shall be closed at the end of the day on 31 March 1998;
 
 (b) on the closure of the trading fund—
 
