@@ -92,7 +92,7 @@ Contributions
 
   - (E.R. 1 of 2013)
 
-  - 4. For proceedings mentioned in paragraph 4, 5, 6 or 7 of Part 1 of Schedule 3 to the Ordinance—
+  - 4. For proceedings mentioned in paragraph 4, 5, 6, 7 or 9 of Part 1 of Schedule 3 to the Ordinance— (L.N. 171 of 2019)
 
     - (a) except as otherwise provided in subparagraph (b), if the claim is settled before the date of commencement of the trial, the rate of contribution is 15%;
 
