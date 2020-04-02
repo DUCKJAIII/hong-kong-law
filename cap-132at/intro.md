@@ -1,4 +1,4 @@
-MUSEUMS REGULATION
+Museums Regulation
 
 (78 of 1999 s. 7)
 
@@ -6,6 +6,4 @@ MUSEUMS REGULATION
 
 [11 February 1983]
 
-Editorial Note:
-
-The title of this Regulation was amended from “Museums (Regional Council) By-laws” to “Museums Regulation” — see 78 of 1999 s. 7.
+(Format changes—E.R. 2 of 2020)

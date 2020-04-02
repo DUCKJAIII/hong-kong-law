@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 4(1), 5(1) & 11]
 
-- PART I REQUIRED SUBDIVISION INDEX “R”
+- Part I Required Subdivision Index “R”
 
   - 1. This Schedule is intended to provide ships with a minimum standard of subdivision.
 
@@ -18,7 +18,7 @@
 
     - where “Ro” is the value R as calculated in accordance with the formula in subparagraph (a). (L.N. 99 of 1999)
 
-- PART II ATTAINED SUBDIVISION INDEX “A”
+- Part II Attained Subdivision Index “A”
 
   - 1. The attained subdivision index “A”, calculated in accordance with this Part, shall not be less than the required subdivision index “R”, calculated in accordance with Part I.
 
@@ -48,7 +48,7 @@
 
   - 9. In the flooding calculations carried out according to this Schedule, only one breach of the hull need be assumed.
 
-- PART III CALCULATION OF FACTOR “pi”
+- Part III Calculation of Factor “pi”
 
   - 1. The factor “pi” shall be calculated according to paragraph 1.1 as appropriate, using the following notations—
 
@@ -174,7 +174,7 @@
 
   - 3.2 The factor “pi” for a group of 3 or more adjacent compartments equals zero if the nondimensional length of such a group minus the nondimensional length of the aftermost and foremost compartments in the group is greater than “Jmax”.
 
-- PART IV CALCULATION OF FACTOR “si”
+- Part IV Calculation of Factor “si”
 
   - 1. The factor “si” shall be determined for each compartment or group of compartments according to the following—
 
@@ -238,7 +238,7 @@
 
   - whichever is less.
 
-- PART V PERMEABILITY
+- Part V Permeability
 
 - For the purpose of the subdivision and damage stability calculations of this Regulation, the permeability of each space or part of a space shall be as follows—
 
