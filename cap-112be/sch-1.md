@@ -1,12 +1,8 @@
 # Schedule 1
 
-(The Schedule was renumbered as Schedule 1 - see L.N. 120 of 2014.)
-
 [s. 3] (L.N. 120 of 2014)
 
-- PART 1 Articles 1 to 29 of the Agreement Between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Socialist Republic of Vietnam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion With Respect to Taxes on Income
-
-- Article 1 Persons Covered
+- Part 1 Articles 1 to 29 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Socialist Republic of Vietnam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income Article 1 Persons Covered
 
 - This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
@@ -484,10 +480,10 @@
 
     - (ii) in respect of other taxes, in relation to income, profits or gains arising in the calendar year following the calendar year in which the notice of termination is given, and in any subsequent calendar years.
 
-- PART 2 Paragraphs 1 to 3 of the Protocol to the Agreement Between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Socialist Republic of Vietnam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion With Respect to Taxes on Income
+- Part 2 Paragraphs 1 to 3 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Socialist Republic of Vietnam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-- 1. For the purposes of Article 3 paragraph 2 and in the case of the Hong Kong Special Administrative Region, the term “penalty or interest” includes, without limitation, any sum added to Hong Kong Special Administrative Region tax by reason of default and recovered therewith, and additional tax assessed for infringement of or failure to comply with its tax laws.
+  - 1. For the purposes of Article 3 paragraph 2 and in the case of the Hong Kong Special Administrative Region, the term “penalty or interest” includes, without limitation, any sum added to Hong Kong Special Administrative Region tax by reason of default and recovered therewith, and additional tax assessed for infringement of or failure to comply with its tax laws.
 
-- 2. For the purposes of Article 7 paragraph 3, the term “banking enterprise” means, in the case of the Hong Kong Special Administrative Region, a financial institution as defined under the Inland Revenue Ordinance, Chapter 112 of the Laws of Hong Kong.
+  - 2. For the purposes of Article 7 paragraph 3, the term “banking enterprise” means, in the case of the Hong Kong Special Administrative Region, a financial institution as defined under the Inland Revenue Ordinance, Chapter 112 of the Laws of Hong Kong.
 
-- 3. For the purposes of Article 13 paragraph 4, the term “assets” shall be read as the value of the assets, and the term “mainly” shall be read as “not less than 50 per cent”.
+  - 3. For the purposes of Article 13 paragraph 4, the term “assets” shall be read as the value of the assets, and the term “mainly” shall be read as “not less than 50 per cent”.

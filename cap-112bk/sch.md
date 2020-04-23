@@ -1,10 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-- PART 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of His Majesty the Sultan and Yang Di-Pertuan of Brunei Darussalam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
-
-- Article 1 Persons Covered
+- Part 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of His Majesty the Sultan and Yang Di-Pertuan of Brunei Darussalam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income Article 1 Persons Covered
 
 - This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
@@ -122,9 +120,9 @@
 
       - (v) the Government of the Hong Kong Special Administrative Region;
 
-      - (b) in the case of Brunei Darussalam,
+    - (b) in the case of Brunei Darussalam,
 
-      - any person who, under the laws of Brunei Darussalam, is domiciled, resident or has its place of control and management in Brunei Darussalam, and shall include the Government of Brunei Darussalam, any local authority, statutory body or government agency.
+    - any person who, under the laws of Brunei Darussalam, is domiciled, resident or has its place of control and management in Brunei Darussalam, and shall include the Government of Brunei Darussalam, any local authority, statutory body or government agency.
 
   - 2. Where by reason of the provisions of paragraph 1 an individual is a resident of both Contracting Parties, then his status shall be determined as follows:
 
@@ -424,7 +422,9 @@
 
   - 3. The provisions of Articles 15, 16, 17 and 18 shall apply to salaries, wages, pensions (including a lump sum payment), and other similar remuneration in respect of services rendered in connection with a business carried on by the Government of a Contracting Party.
 
-- Article 20 Students Payments which a student or business trainee or apprentice who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Contracting Party solely for the purpose of his education or training receives for the purpose of his maintenance, education or training shall not be taxed in that Contracting Party, provided that such payments arise from sources outside that Contracting Party.
+- Article 20 Students
+
+- Payments which a student or business trainee or apprentice who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Contracting Party solely for the purpose of his education or training receives for the purpose of his maintenance, education or training shall not be taxed in that Contracting Party, provided that such payments arise from sources outside that Contracting Party.
 
 - Article 21 Other Income
 
@@ -492,7 +492,9 @@
 
   - 5. In no case shall the provisions of paragraph 3 be construed to permit a Contracting Party to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
 
-- Article 26 Members of Government Missions Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+- Article 26 Members of Government Missions
+
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
 
 - Article 27 Entry into Force
 
@@ -510,13 +512,15 @@
 
 - Article 28 Termination
 
-  - This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year beginning after the expiration of a period of five years after the date on which this Agreement entered into force. In such event, this Agreement shall cease to have effect:
+- This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year beginning after the expiration of a period of five years after the date on which this Agreement entered into force. In such event, this Agreement shall cease to have effect:
 
     - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year immediately following that in which the notice is given;
 
     - (b) in Brunei Darussalam, in respect of Brunei Darussalam tax, for any year of assessment beginning on or after 1 January in the calendar year immediately following that in which the notice is given.
 
-- PART 2 Paragraphs 1 and 2 (Including the Chapeau immediately before These Paragraphs) of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of His Majesty the Sultan and Yang Di-Pertuan of Brunei Darussalam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income With reference to Article 25 of the Agreement:
+- Part 2 Paragraphs 1 and 2 (Including the Chapeau immediately before These Paragraphs) of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of His Majesty the Sultan and Yang Di-Pertuan of Brunei Darussalam for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+
+- With reference to Article 25 of the Agreement:
 
   - 1. The Article only obliges the Contracting Parties to exchange information on request.
 

@@ -1,14 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-- PART 1 ARTICLES 1 TO 29
+- Part 1 Articles 1 to 29 of the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of Belgium for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital “CHAPTER I
 
-- of the
-
-- Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of Belgium for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital “CHAPTER I SCOPE OF THE AGREEMENT Article 1 Persons covered
-
-- This Agreement shall apply to persons who are residents in one or both of the Contracting Parties.
+- SCOPE OF THE AGREEMENT Article 1 Persons covered This Agreement shall apply to persons who are residents in one or both of the Contracting Parties.
 
 - Article 2 Taxes covered
 
@@ -44,7 +40,9 @@
 
   - 4. The Agreement shall apply also to any identical or substantially similar taxes that are imposed after the date of signature of the Agreement in addition to, or in place of, the existing taxes, as well as any other taxes falling within the provisions of paragraph 2 which a Contracting Party may impose in future. The competent authorities of the Contracting Parties shall notify each other of any substantial changes that have been made in their respective taxation laws.
 
-  - 5. The existing taxes, together with the taxes imposed after the signature of the Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” or “Belgian tax” respectively. CHAPTER II DEFINITIONS
+  - 5. The existing taxes, together with the taxes imposed after the signature of the Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” or “Belgian tax” respectively.
+
+- CHAPTER II DEFINITIONS
 
 - Article 3 General definitions
 
@@ -290,7 +288,7 @@
 
   - 5. Royalties shall be deemed to arise in a Contracting Party when the payer is a resident in that Party. Where, however, the person paying the royalties, whether or not he is a resident in a Contracting Party, has in a Contracting Party a permanent establishment in connection with which the liability to pay the royalties was incurred, and such royalties are borne by such permanent establishment, then such royalties shall be deemed to arise in the Party in which the permanent establishment is situated.
 
-  - 6 Where, by reason of a special relationship between the payer and the beneficial owner or between both of them and some other person, the amount of the royalties, for whatever reason, exceeds the amount which might have been expected to have been agreed upon by the payer and the beneficial owner in the absence of such relationship, the provisions of this Article shall apply only to the last-mentioned amount. In such case, the excess part of the payments shall remain taxable according to the laws in force in each Contracting Party, due regard being had to the other provisions of this Agreement.
+  - 6. Where, by reason of a special relationship between the payer and the beneficial owner or between both of them and some other person, the amount of the royalties, for whatever reason, exceeds the amount which might have been expected to have been agreed upon by the payer and the beneficial owner in the absence of such relationship, the provisions of this Article shall apply only to the last-mentioned amount. In such case, the excess part of the payments shall remain taxable according to the laws in force in each Contracting Party, due regard being had to the other provisions of this Agreement.
 
 - Article 13 Capital gains
 
@@ -430,9 +428,7 @@
 
     - (c) to supply information which would disclose any trade, business, industrial, commercial or professional secret or trade process, or information, the disclosure of which would be contrary to public policy (ordre public).
 
-- Article 26 Members of government missions Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements. Article 27 Miscellaneous rules Nothing in this Agreement shall prejudice the right of each Contracting Party to apply its domestic laws and measures concerning tax avoidance, whether or not described as such, insofar as they do not give rise to taxation contrary to the Agreement.
-
-- CHAPTER VII FINAL PROVISIONS Article 28 Entry into force
+- Article 26 Members of government missions Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements. Article 27 Miscellaneous rules Nothing in this Agreement shall prejudice the right of each Contracting Party to apply its domestic laws and measures concerning tax avoidance, whether or not described as such, insofar as they do not give rise to taxation contrary to the Agreement. CHAPTER VII FINAL PROVISIONS Article 28 Entry into force
 
   - 1. Each Contracting Party shall notify the other Contracting Party of the completion of the procedures required by its law for the bringing into force of this Agreement. The Agreement shall enter into force on the date of receipt of the later of these notifications.
 
@@ -464,15 +460,9 @@
 
     - — | in respect of taxes on capital charged on elements of capital existing on or after 1 January in the calendar year next following that in which the notice of termination is given.”.
 
-- PART 2 PARAGRAPHS 1 TO 8
+- Part 2 Paragraphs 1 to 8 of the Protocol to the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of Belgium for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital
 
-- of the
-
-- Protocol to the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of Belgium for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital
-
-  - “1. Ad Article 3, paragraph 2:
-
-  - In the case of the Hong Kong Special Administrative Region, “penalty or interest” includes, without limitation, any sum added to Hong Kong Special Administrative Region tax by reason of default and recovered therewith, and additional tax assessed for infringement of or failure to comply with its tax laws.
+  - “1. Ad Article 3, paragraph 2: In the case of the Hong Kong Special Administrative Region, “penalty or interest” includes, without limitation, any sum added to Hong Kong Special Administrative Region tax by reason of default and recovered therewith, and additional tax assessed for infringement of or failure to comply with its tax laws.
 
   - 2. Ad Article 4, paragraph 1:
 
@@ -488,9 +478,7 @@
 
   - The last sentence of that paragraph does not preclude a person from being treated as a resident in a Contracting Party by reason of a territorial source principle in the taxation system of that Party.
 
-  - 3. Ad Article 7 and Article 11:
-
-  - In the case of the Hong Kong Special Administrative Region, the term “banking enterprise” means a financial institution.
+  - 3. Ad Article 7 and Article 11: In the case of the Hong Kong Special Administrative Region, the term “banking enterprise” means a financial institution.
 
   - 4. Ad Article 11, paragraph 3: With respect to Belgium, the provisions of sub-paragraph (b) apply in any case to:
 
@@ -510,6 +498,4 @@
 
     - (b) Dividends paid in respect of a holding effectively connected with a permanent establishment situated in the Hong Kong Special Administrative Region through which a resident in Belgium carries on business, interest paid in respect of a debt-claim effectively connected with such permanent establishment, and royalties paid in respect of a right or property effectively connected with such permanent establishment, shall be exempted from taxation in Belgium in accordance with the provisions of paragraph 2(a) of Article 22.
 
-  - 8. Ad Article 27:
-
-  - With respect to the Hong Kong Special Administrative Region, “laws and measures concerning tax avoidance” includes sections 5B(2), 9(1A), 9A, 15(1)(j), 15(1)(k), 15(1)(l), 16(2), 16E(2A), 16E(2B), 18D(2A), 20, 21A(1)(a), 22B, 38B, 39E, 61, 61A and 61B of the Inland Revenue Ordinance, Chapter 112 of the Laws of Hong Kong.”.
+  - 8. Ad Article 27: With respect to the Hong Kong Special Administrative Region, “laws and measures concerning tax avoidance” includes sections 5B(2), 9(1A), 9A, 15(1)(j), 15(1)(k), 15(1)(l), 16(2), 16E(2A), 16E(2B), 18D(2A), 20, 21A(1)(a), 22B, 38B, 39E, 61, 61A and 61B of the Inland Revenue Ordinance, Chapter 112 of the Laws of Hong Kong.”.

@@ -1,4 +1,4 @@
-COMMERCIAL BATHHOUSES REGULATION
+Commercial Bathhouses Regulation
 
 (78 of 1999 s.7)
 
@@ -6,6 +6,4 @@ COMMERCIAL BATHHOUSES REGULATION
 
 [3 March 1961]
 
-Editorial Note:
-
-The title of this Regulation was amended from “Commercial Bathhouses (Urban Council) By-laws” to “Commercial Bathhouses Regulation” — see 78 of 1999 s. 7.
+(Format changes—E.R. 3 of 2020)

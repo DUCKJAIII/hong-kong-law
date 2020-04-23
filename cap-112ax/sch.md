@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-- PART 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Kingdom of Thailand for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+- Part 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Kingdom of Thailand for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
 - Article 1 PERSONS COVERED
 
@@ -30,7 +30,9 @@
 
   - 4. This Agreement shall apply also to any identical or substantially similar taxes that are imposed after the date of signature of this Agreement in addition to, or in place of, the existing taxes as well as any other taxes falling within paragraphs 1 and 2 of this Article which a Contracting Party may impose in future. The competent authorities of the Contracting Parties shall notify each other of significant changes that have been made in their respective taxation laws.
 
-  - 5. The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” and “Thai tax”. Article 3 GENERAL DEFINITIONS
+  - 5. The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” and “Thai tax”.
+
+- Article 3 GENERAL DEFINITIONS
 
   - 1. For the purposes of this Agreement, unless the context otherwise requires:
 
@@ -62,7 +64,9 @@
 
       - (ii) any legal person, partnership, association and any other entity deriving its status as such from the laws in force in Thailand.
 
-  - 2. As regards the application of this Agreement at any time by a Contracting Party, any term not defined therein shall, unless the context otherwise requires, have the meaning which it has at that time under the laws of that Contracting Party for the purposes of the taxes to which this Agreement applies, any meaning under the applicable tax laws of that Contracting Party prevailing over a meaning given to the term under other laws of that Contracting Party. Article 4 RESIDENT
+  - 2. As regards the application of this Agreement at any time by a Contracting Party, any term not defined therein shall, unless the context otherwise requires, have the meaning which it has at that time under the laws of that Contracting Party for the purposes of the taxes to which this Agreement applies, any meaning under the applicable tax laws of that Contracting Party prevailing over a meaning given to the term under other laws of that Contracting Party.
+
+- Article 4 RESIDENT
 
   - 1. For the purposes of this Agreement, the term “resident of a Contracting Party” means:
 
@@ -432,19 +436,19 @@
 
       - (ii) in respect of other taxes on income, on such taxes chargeable for any tax year or accounting period beginning on or after 1 January in the calendar year next following that in which the notice is given.
 
-- PART 2 Paragraphs 1 to 3 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Kingdom of Thailand for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+- Part 2 Paragraphs 1 to 3 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Kingdom of Thailand for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-- 1. The Agreement applies to the existing taxes set out in sub-paragraph (a) of paragraph 3 of Article 2, whether or not charged under personal assessment.
+  - 1. The Agreement applies to the existing taxes set out in sub-paragraph (a) of paragraph 3 of Article 2, whether or not charged under personal assessment.
 
-- 2. In the Agreement, the terms “Hong Kong Special Administrative Region tax” and “Thai tax” do not include any penalty or interest imposed under the laws of either Contracting Party relating to the taxes to which this Agreement applies by virtue of Article 2. In the case of the Hong Kong Special Administrative Region, “penalty or interest” includes, without limitation, any sum added to Hong Kong Special Administrative Region tax by reason of default and recovered therewith, and “additional tax” assessed for infringement of or failure to comply with its tax laws.
+  - 2. In the Agreement, the terms “Hong Kong Special Administrative Region tax” and “Thai tax” do not include any penalty or interest imposed under the laws of either Contracting Party relating to the taxes to which this Agreement applies by virtue of Article 2. In the case of the Hong Kong Special Administrative Region, “penalty or interest” includes, without limitation, any sum added to Hong Kong Special Administrative Region tax by reason of default and recovered therewith, and “additional tax” assessed for infringement of or failure to comply with its tax laws.
 
-- 3. For the purposes of Article 8, income and profits from the operation of ships or aircraft in international traffic shall include in particular:
+  - 3. For the purposes of Article 8, income and profits from the operation of ships or aircraft in international traffic shall include in particular:
 
     - (a) revenues and gross receipts from the operation of ships or aircraft for the transport of persons, livestock, goods, mail or merchandise in international traffic including,
 
-      - (i) income derived from the lease of ships or aircraft on a bareboat charter basis where such lease is incidental to the operation of ships or aircraft in international traffic;
+    - (i) income derived from the lease of ships or aircraft on a bareboat charter basis where such lease is incidental to the operation of ships or aircraft in international traffic;
 
-      - (ii) income derived from the sale of tickets and the provision of services connected with such transport whether for the enterprise itself or for any other enterprise, provided that in the case of provision of services, such provision is incidental to the operation of ships and aircraft in international traffic;
+    - (ii) income derived from the sale of tickets and the provision of services connected with such transport whether for the enterprise itself or for any other enterprise, provided that in the case of provision of services, such provision is incidental to the operation of ships and aircraft in international traffic;
 
     - (b) interest on funds directly connected with the operation of ships or aircraft in international traffic and deposited in savings accounts;
 
