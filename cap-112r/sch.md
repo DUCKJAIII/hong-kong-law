@@ -1,10 +1,14 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-ARTICLE 14 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND CONCERNING AIR SERVICES Done, in duplicate, at Hong Kong on the 25th day of July 1997 in the English and Chinese languages. “ARTICLE 14 Relief from Double Taxation
+Article 14 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the United Kingdom of Great Britain and Northern Ireland Concerning Air Services
 
-(1)The existing taxes to which this Article shall apply are in particular:
+Done, in duplicate, at Hong Kong on the 25th day of July 1997 in the English and Chinese languages.
+
+“ARTICLE 14 Relief from Double Taxation
+
+(1) The existing taxes to which this Article shall apply are in particular:
 
 - (a) in the case of the Hong Kong Special Administrative Region, the profits tax (hereinafter referred to as “Hong Kong tax”);
 
@@ -16,11 +20,11 @@ ARTICLE 14 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMI
 
 - (hereinafter referred to as “United Kingdom tax”).
 
-(2)This Article shall also apply to any identical or substantially similar taxes which are imposed by either Contracting Party after the signature of this Agreement in addition to, or in place of, the existing taxes. The competent authorities shall notify each other of any substantial changes which have been made in their respective taxation laws.
+(2) This Article shall also apply to any identical or substantially similar taxes which are imposed by either Contracting Party after the signature of this Agreement in addition to, or in place of, the existing taxes. The competent authorities shall notify each other of any substantial changes which have been made in their respective taxation laws.
 
-(3)Income or profits derived from the operation of aircraft in international traffic by an airline of one Contracting Party, including any income or profits attributable to its participation in a pool, joint business or international operating agency, and proportionate to its share in the pool or joint operation, which are subject to tax in the area of that Contracting Party, shall be exempt from tax imposed in the area of the other Contracting Party.
+(3) Income or profits derived from the operation of aircraft in international traffic by an airline of one Contracting Party, including any income or profits attributable to its participation in a pool, joint business or international operating agency, and proportionate to its share in the pool or joint operation, which are subject to tax in the area of that Contracting Party, shall be exempt from tax imposed in the area of the other Contracting Party.
 
-(4)For the purpose of this Article:
+(4) For the purpose of this Article:
 
 - (a) interest on funds directly connected with the operation of aircraft in international traffic shall be regarded as profits from the operation of such aircraft;
 
@@ -58,9 +62,9 @@ ARTICLE 14 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMI
 
   - the term “tax” means Hong Kong tax or United Kingdom tax as the context requires.
 
-(5)The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any disputes regarding the interpretation or application of this Article. Article 16 (Settlement of Disputes) shall not apply to any such dispute.
+(5) The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any disputes regarding the interpretation or application of this Article. Article 16 (Settlement of Disputes) shall not apply to any such dispute.
 
-(6)Notwithstanding Article 20 (Entry into Force) each Contracting Party shall notify to the other the completion of the procedures required by its law for the bringing into force of this Article and this Article shall thereupon have effect:
+(6) Notwithstanding Article 20 (Entry into Force) each Contracting Party shall notify to the other the completion of the procedures required by its law for the bringing into force of this Article and this Article shall thereupon have effect:
 
 - (a) in the Hong Kong Special Administrative Region, for any year of assessment beginning on or after 1st April in the calendar year next following that in which this Agreement is signed;
 
@@ -70,9 +74,9 @@ ARTICLE 14 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMI
 
   - (ii) in respect of corporation tax, for any financial year beginning on or after 1st April in the calendar year next following that in which this Agreement is signed.
 
-(7)Either Contracting Party may terminate this Article without terminating the remainder of this Agreement by giving notice to the other Contracting Party at least six months before the end of any calendar year.
+(7) Either Contracting Party may terminate this Article without terminating the remainder of this Agreement by giving notice to the other Contracting Party at least six months before the end of any calendar year.
 
-(8)Where notice of termination of this Agreement is given under Article 18, or notice of termination of this Article is given under paragraph (7), then, notwithstanding anything in Article 18 to the contrary, this Article shall cease to have effect:
+(8) Where notice of termination of this Agreement is given under Article 18, or notice of termination of this Article is given under paragraph (7), then, notwithstanding anything in Article 18 to the contrary, this Article shall cease to have effect:
 
 - (a) in the Hong Kong Special Administrative Region, for any year of assessment beginning on or after 1st April in the calendar year next following that in which notice is given;
 
@@ -82,4 +86,4 @@ ARTICLE 14 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMI
 
   - (ii) in respect of corporation tax, for any financial year beginning on or after 1st April in the calendar year next following that in which notice is given.
 
-(9)This Article shall not have effect so long as an Agreement for the avoidance of double taxation with respect to taxes on income or income and capital gains providing for similar exemptions has effect between the Contracting Parties.”.
+(9) This Article shall not have effect so long as an Agreement for the avoidance of double taxation with respect to taxes on income or income and capital gains providing for similar exemptions has effect between the Contracting Parties.”.
