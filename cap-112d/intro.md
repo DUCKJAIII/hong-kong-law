@@ -1,4 +1,6 @@
-PROCLAMATION NO. 1 OF 1974
+Proclamation No. 1 of 1974
+
+(Format changes—E.R. 3 of 2020)
 
 By His Excellency Sir CRAWFORD MURRAY MacLEHOSE, Knight Commander of the Most Distinguished Order of Saint Michael and Saint George, Member of the Most Excellent Order of the British Empire, Governor and Commander-in-Chief of the Colony of Hong Kong and its Dependencies.
 
@@ -6,7 +8,7 @@ In exercise of the powers conferred on me by section 5(1)(e) of the Inland Reven
 
 Given under my hand and the Public Seal of the Colony of Hong Kong this 23rd day of March 1974.
 
-Murray MacLehose, Governor.
+Murray MacLehouse, Governor.
 
 GOD SAVE THE QUEEN.
 

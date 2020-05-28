@@ -1,4 +1,6 @@
-PROCLAMATION NO. 3 OF 1975
+Proclamation No. 3 of 1975
+
+(Format changes—E.R. 3 of 2020)
 
 By His Excellency Sir CRAWFORD MURRAY MacLEHOSE, Knight Commander of the Most Distinguished Order of Saint Michael and Saint George, Knight Commander of the Royal Victorian Order, Member of the Most Excellent Order of the British Empire, Governor and Commander-in-Chief of the Colony of Hong Kong and its Dependencies.
 
@@ -6,7 +8,7 @@ In exercise of the powers conferred on me by section 5(1)(e) of the Inland Reven
 
 Given under my hand and the Public Seal of the Colony of Hong Kong this 14th day of July 1975.
 
-Murray MacLehose Governor.
+Murray MacLehose, Governor.
 
 GOD SAVE THE QUEEN.
 
