@@ -1,4 +1,6 @@
-PROCLAMATION NO. 2 OF 1977
+Proclamation No. 2 of 1977
+
+(Format changes—E.R. 3 of 2020)
 
 By His Excellency Sir DENYS EMIL TUDOR ROBERTS, Knight Commander of the Most Excellent Order of the British Empire, Queen’s Counsel, Justice of the Peace, Acting Governor and Commander-in-Chief of the Colony of Hong Kong and its Dependencies.
 

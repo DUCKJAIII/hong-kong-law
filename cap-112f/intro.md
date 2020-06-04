@@ -1,4 +1,6 @@
-PROCLAMATION NO. 3 OF 1976
+Proclamation No. 3 of 1976
+
+(Format changes—E.R. 3 of 2020)
 
 By His Excellency Sir CRAWFORD MURRAY MacLEHOSE, Knight Grand Cross of the Most Excellent Order of the British Empire, Knight Commander of the Most Distinguished Order of Saint Michael and Saint George, Knight Commander of the Royal Victorian Order, Governor and Commander-in-Chief of the Colony of Hong Kong and its Dependencies.
 
