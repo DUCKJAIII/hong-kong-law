@@ -1,4 +1,6 @@
-PROCLAMATION NO. 1 OF 1987
+Proclamation No. 1 of 1987
+
+(Format changes—E.R. 3 of 2020)
 
 By His Excellency Sir DAVID CLIVE WILSON, Knight Commander of the Most Distinguished Order of Saint Michael and Saint George, Governor and Commander-in-Chief of Hong Kong.
 
