@@ -1,10 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-- PART 1 Articles 1 to 30 of the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of the Netherlands for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+- Part 1 Articles 1 to 30 of the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of the Netherlands for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-- CHAPTER I SCOPE OF THE AGREEMENT Article 1 PERSONS COVERED
+- CHAPTER I SCOPE OF THE AGREEMENT
+
+- Article 1 PERSONS COVERED
 
 - This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
@@ -40,7 +42,9 @@
 
   - 5. The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” and “Netherlands tax” respectively.
 
-- CHAPTER II DEFINITIONS Article 3 GENERAL DEFINITIONS
+- CHAPTER II DEFINITIONS
+
+- Article 3 GENERAL DEFINITIONS
 
   - 1. For the purposes of this Agreement, unless the context otherwise requires:
 
@@ -156,7 +160,9 @@
 
   - 8. The fact that a company which is a resident of a Contracting Party controls or is controlled by a company which is a resident of the other Contracting Party, or which carries on business in that other Contracting Party (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
 
-- CHAPTER III TAXATION OF INCOME Article 6 INCOME FROM IMMOVABLE PROPERTY
+- CHAPTER III TAXATION OF INCOME
+
+- Article 6 INCOME FROM IMMOVABLE PROPERTY
 
   - 1. Income derived by a resident of a Contracting Party from immovable property (including income from agriculture or forestry) situated in the other Contracting Party may be taxed in that other Contracting Party.
 
@@ -304,7 +310,9 @@
 
   - 3. Notwithstanding the preceding provisions of this Article, remuneration derived in respect of an employment exercised aboard a ship or aircraft operated in international traffic by an enterprise of a Contracting Party, shall be taxable only in that Contracting Party.
 
-- Article 15 DIRECTORS’ FEES Directors’ fees and other similar remuneration derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Contracting Party.
+- Article 15 DIRECTORS’ FEES
+
+- Directors’ fees and other similar remuneration derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Contracting Party.
 
 - Article 16 ENTERTAINERS AND SPORTSPERSONS
 
@@ -360,7 +368,9 @@
 
   - 3. The provisions of the preceding paragraphs of this Article shall not apply to salaries, wages and other similar remuneration, or to pensions (including a lump sum payment), in respect of services rendered in connection with a business carried on by the Government of a Contracting Party or a political subdivision or a local authority thereof. In that case, the provisions of Articles 14, 15, 16 and 17, as the case may be, shall apply.
 
-- Article 19 STUDENTS Remuneration and payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Contracting Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Contracting Party, provided that such remuneration and payments arise from sources outside that Contracting Party.
+- Article 19 STUDENTS
+
+- Remuneration and payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Contracting Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Contracting Party, provided that such remuneration and payments arise from sources outside that Contracting Party.
 
 - Article 20 OTHER INCOME
 
@@ -370,7 +380,9 @@
 
   - 3. Notwithstanding the provisions of paragraphs 1 and 2, items of income not dealt with in the foregoing Articles of this Agreement derived by a resident of a Contracting Party from sources in the other Contracting Party may also be taxed in that other Contracting Party.
 
-- CHAPTER IV ELIMINATION OF DOUBLE TAXATION Article 21 METHODS FOR ELIMINATION OF DOUBLE TAXATION
+- CHAPTER IV ELIMINATION OF DOUBLE TAXATION
+
+- Article 21 METHODS FOR ELIMINATION OF DOUBLE TAXATION
 
   - 1. The Netherlands, when imposing tax on its residents, may include in the basis upon which such taxes are imposed the items of income which, according to the provisions of this Agreement, may be taxed or shall be taxable only in the Hong Kong Special Administrative Region.
 
@@ -382,17 +394,15 @@
 
   - 5. In the Hong Kong Special Administrative Region, subject to the provisions of the laws of the Hong Kong Special Administrative Region relating to the allowance of a credit against Hong Kong Special Administrative Region tax of tax paid in a jurisdiction outside the Hong Kong Special Administrative Region (which shall not affect the general principle of this Article), Netherlands tax paid under the laws of the Netherlands and in accordance with this Agreement, whether directly or by deduction, in respect of income derived by a person who is a resident of the Hong Kong Special Administrative Region from sources in the Netherlands, shall be allowed as a credit against Hong Kong Special Administrative Region tax payable in respect of that income, provided that the credit so allowed does not exceed the amount of Hong Kong Special Administrative Region tax computed in respect of that income in accordance with the tax laws of the Hong Kong Special Administrative Region.
 
-- CHAPTER V SPECIAL PROVISIONS Article 22 OFFSHORE ACTIVITIES
+- CHAPTER V SPECIAL PROVISIONS
+
+- Article 22 OFFSHORE ACTIVITIES
 
   - 1. The provisions of this Article shall apply notwithstanding any other provisions of this Agreement. However, this Article shall not apply where offshore activities of a person constitute for that person a permanent establishment under the provisions of Article 5.
 
   - 2. In this Article the term “offshore activities” means activities which are carried on offshore in connection with the exploration or exploitation of the seabed and its subsoil and their natural resources, situated in a Contracting Party.
 
-  - 3.
-
-  - An enterprise of a Contracting Party which carries on offshore activities in the other Contracting Party shall, subject to paragraph 4 of this Article, be deemed to carry on, in respect of those activities, business in that other Contracting Party through a permanent establishment situated therein, unless the offshore activities in question are carried on in the other Contracting Party for a period or periods of less than in the aggregate 30 days in any twelve month period.
-
-  - For the purposes of this paragraph:
+  - 3. An enterprise of a Contracting Party which carries on offshore activities in the other Contracting Party shall, subject to paragraph 4 of this Article, be deemed to carry on, in respect of those activities, business in that other Contracting Party through a permanent establishment situated therein, unless the offshore activities in question are carried on in the other Contracting Party for a period or periods of less than in the aggregate 30 days in any twelve month period. For the purposes of this paragraph:
 
     - (a) where an enterprise carrying on offshore activities in the other Contracting Party is associated with another enterprise and that other enterprise continues, as part of the same project, the same offshore activities that are or were being carried on by the first-mentioned enterprise, and the aforementioned activities carried on by both enterprises - when added together - constitute a period of at least 30 days, then each enterprise shall be deemed to carry on its activities for a period of at least 30 days in any twelve month period;
 
@@ -458,7 +468,9 @@
 
   - 5. In no case shall the provisions of paragraph 3 be construed to permit a Contracting Party to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
 
-- Article 26 MEMBERS OF GOVERNMENT MISSIONS Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special international agreements.
+- Article 26 MEMBERS OF GOVERNMENT MISSIONS
+
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special international agreements.
 
 - Article 27 MISCELLANEOUS RULES
 
@@ -474,7 +486,9 @@
 
   - 2. Unless otherwise agreed the termination of the Agreement shall not also terminate any extension of the Agreement to any country to which it has been extended under this Article.
 
-- CHAPTER VI FINAL PROVISIONS Article 29 ENTRY INTO FORCE
+- CHAPTER VI FINAL PROVISIONS
+
+- Article 29 ENTRY INTO FORCE
 
   - 1. This Agreement shall enter into force on the fifth day after the latter of the dates on which the respective Contracting Parties have notified each other in writing that the formalities required by its law for the bringing into force of this Agreement have been complied with.
 
@@ -486,21 +500,21 @@
 
 - Article 30 TERMINATION
 
-  - This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least 6 months before the end of any calendar year after the expiration of a period of five years from the date of its entry into force. In such event, this Agreement shall cease to have effect:
+- This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least 6 months before the end of any calendar year after the expiration of a period of five years from the date of its entry into force. In such event, this Agreement shall cease to have effect:
 
     - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
 
     - (b) in the Netherlands, in respect of Netherlands tax, for any taxable years and periods beginning on or after 1 January in the calendar year next following that in which the notice is given.
 
-- PART 2 Articles I to XI of the Protocol to the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of the Netherlands for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
-
-- I. General
+- Part 2 Articles I to XI of the Protocol to the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of the Netherlands for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income I. General
 
   - 1. It is understood that the OECD Commentary is an important guideline when interpreting the provisions of this Agreement that are the same or substantially the same as the corresponding provisions of the OECD Model Convention on income and on capital at the time of signing as well as subsequent clarifying modifications of the OECD Commentary on these provisions. The understanding in the preceding sentence shall not apply with respect to any contrary interpretation agreed to in this Protocol, to contrary interpretation agreed to by the competent authorities after the entry into force of the Agreement or to reservations or observations to the OECD Model Tax Convention or OECD Commentary by either Contracting Party.
 
   - 2. For the purposes of applying this Agreement an item of income, profit or gain derived through a person that is fiscally transparent under the laws of either Contracting Party, shall be considered to be derived by a resident of a Contracting Party to the extent that the item is treated for the purposes of the taxation law of such Contracting Party as the income, profit or gain of that resident.
 
-- II. Ad Article 2 In this Agreement, the terms “Hong Kong Special Administrative Region tax” and “Netherlands tax” do not include any penalty or interest (including, in the case of the Hong Kong Special Administrative Region, any sum added to the Hong Kong Special Administrative Region tax by reason of default and recovered therewith and “additional tax” under section 82A of the Inland Revenue Ordinance) imposed under the laws of either Contracting Party relating to the taxes to which this Agreement applies by virtue of Article 2.
+- II. Ad Article 2
+
+- In this Agreement, the terms “Hong Kong Special Administrative Region tax” and “Netherlands tax” do not include any penalty or interest (including, in the case of the Hong Kong Special Administrative Region, any sum added to the Hong Kong Special Administrative Region tax by reason of default and recovered therewith and “additional tax” under section 82A of the Inland Revenue Ordinance) imposed under the laws of either Contracting Party relating to the taxes to which this Agreement applies by virtue of Article 2.
 
 - III. Ad Article 4
 
@@ -518,7 +532,9 @@
 
     - (e) whether determining that the person is a resident of one of the Contracting Parties but not of the other Contracting Party for the purposes of the Agreement would carry the risk of an improper use of the Agreement or inappropriate application of the domestic law of either Contracting Party.
 
-- IV. Ad Articles 5, 6, 7, 13 and 22 It is understood that rights to the exploration and exploitation of natural resources shall be regarded as a permanent establishment in the Contracting Party to whose seabed and subsoil thereof these rights apply. Furthermore, it is understood that the aforementioned rights include interests in such rights.
+- IV. Ad Articles 5, 6, 7, 13 and 22
+
+- It is understood that rights to the exploration and exploitation of natural resources shall be regarded as a permanent establishment in the Contracting Party to whose seabed and subsoil thereof these rights apply. Furthermore, it is understood that the aforementioned rights include interests in such rights.
 
 - V. Ad Article 7
 
@@ -570,7 +586,9 @@
 
     - (b) a financial establishment appointed by the Government of the Hong Kong Special Administrative Region and mutually agreed upon by the competent authorities of the two Contracting Parties.
 
-- VIII. Ad Articles 10, 11 and 12 Where tax has been levied at source in excess of the amount of tax chargeable under the provisions of Articles 10, 11 or 12, applications for the refund of the excess amount of tax have to be lodged with the competent authority of the Contracting Party having levied the tax, within a period of three years after the expiration of the calendar year in which the tax has been levied.
+- VIII. Ad Articles 10, 11 and 12
+
+- Where tax has been levied at source in excess of the amount of tax chargeable under the provisions of Articles 10, 11 or 12, applications for the refund of the excess amount of tax have to be lodged with the competent authority of the Contracting Party having levied the tax, within a period of three years after the expiration of the calendar year in which the tax has been levied.
 
 - IX. Ad Articles 10 and 13
 

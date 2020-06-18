@@ -1,5 +1,9 @@
-INLAND REVENUE (DOUBLE TAXATION RELIEF AND PREVENTION OF FISCAL EVASION WITH RESPECT TO TAXES ON INCOME) (KINGDOM OF THE NETHERLANDS) ORDER
+Inland Revenue (Double Taxation Relief and Prevention of Fiscal Evasion with respect to Taxes on Income) (Kingdom of the Netherlands) Order
 
 (Cap. 112, section 49(1A))
 
+(Enacting provision omitted—E.R. 3 of 2020)
+
 [18 November 2010]
+
+(Format changes—E.R. 3 of 2020)
