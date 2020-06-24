@@ -1,10 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-- PART 1 Articles 1 to 29 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Indonesia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+- Part 1 Articles 1 to 29 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Indonesia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
-- CHAPTER I SCOPE OF THE AGREEMENT Article 1 PERSONS COVERED
+- CHAPTER I SCOPE OF THE AGREEMENT
+
+- Article 1 PERSONS COVERED
 
 - This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
@@ -34,7 +36,9 @@
 
   - 5. The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” or “Indonesian tax”, as the context requires.
 
-- CHAPTER II DEFINITIONS Article 3 GENERAL DEFINITIONS
+- CHAPTER II DEFINITIONS
+
+- Article 3 GENERAL DEFINITIONS
 
   - 1. For the purposes of this Agreement, unless the context otherwise requires:
 
@@ -154,7 +158,9 @@
 
   - 7. The fact that a company which is a resident of a Contracting Party controls or is controlled by a company which is a resident of the other Contracting Party, or which carries on business in that other Party (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
 
-- CHAPTER III TAXATION OF INCOME Article 6 INCOME FROM IMMOVABLE PROPERTY
+- CHAPTER III TAXATION OF INCOME
+
+- Article 6 INCOME FROM IMMOVABLE PROPERTY
 
   - 1. Income derived by a resident of a Contracting Party from immovable property (including income from agriculture or forestry) situated in the other Contracting Party may be taxed in that other Party.
 
@@ -394,13 +400,17 @@
 
   - 4. Notwithstanding the provisions of paragraphs 1 and 2, items of income of a resident of a Contracting Party not dealt with in the foregoing Articles of this Agreement and arising in the other Contracting Party may also be taxed in that other Party.
 
-- CHAPTER IV METHODS FOR ELIMINATION OF DOUBLE TAXATION Article 22 METHODS FOR ELIMINATION OF DOUBLE TAXATION
+- CHAPTER IV METHODS FOR ELIMINATION OF DOUBLE TAXATION
+
+- Article 22 METHODS FOR ELIMINATION OF DOUBLE TAXATION
 
   - 1. Subject to the provisions of the laws of the Hong Kong Special Administrative Region relating to the allowance of a credit against Hong Kong Special Administrative Region tax of tax paid in a jurisdiction outside the Hong Kong Special Administrative Region (which shall not affect the general principle of this Article), Indonesian tax paid under the laws of Indonesia and in accordance with this Agreement, whether directly or by deduction, in respect of income derived by a person who is a resident of the Hong Kong Special Administrative Region from sources in Indonesia, shall be allowed as a credit against Hong Kong Special Administrative Region tax payable in respect of that income, provided that the credit so allowed does not exceed the amount of Hong Kong Special Administrative Region tax computed in respect of that income in accordance with the tax laws of the Hong Kong Special Administrative Region.
 
   - 2. Where a resident of Indonesia derives income which, in accordance with the provisions of this Agreement, may be taxed in the Hong Kong Special Administrative Region, Indonesia shall allow as deduction from the tax on the income of that resident an amount equal to the income tax paid in the Hong Kong Special Administrative Region. Such deduction shall not, however, exceed the part of the income tax as computed before the deduction is given, which is attributable as the case may be, to the income which may be taxed in Indonesia.
 
-- CHAPTER V SPECIAL PROVISIONS Article 23 NON-DISCRIMINATION
+- CHAPTER V SPECIAL PROVISIONS
+
+- Article 23 NON-DISCRIMINATION
 
   - 1. Persons who, in the case of the Hong Kong Special Administrative Region, have the right of abode or are incorporated or otherwise constituted therein, and, in the case of Indonesia, are nationals of Indonesia, shall not be subjected in the other Contracting Party to any taxation or any requirement connected therewith, which is other or more burdensome than the taxation and connected requirements to which persons who have the right of abode or are incorporated or otherwise constituted in that other Party (where that other Party is the Hong Kong Special Administrative Region) or nationals of that other Party (where that other Party is Indonesia) in the same circumstances, in particular with respect to residence, are or may be subjected. This provision shall, notwithstanding the provisions of Article 1, also apply to persons who are not residents of one or both of the Contracting Parties.
 
@@ -450,7 +460,9 @@
 
 - Nothing in this Agreement shall prejudice the right of each Contracting Party to apply its domestic laws and measures concerning tax avoidance, whether or not described as such.
 
-- CHAPTER VI FINAL PROVISIONS Article 28 ENTRY INTO FORCE
+- CHAPTER VI FINAL PROVISIONS
+
+- Article 28 ENTRY INTO FORCE
 
   - 1. Each of the Contracting Parties shall notify the other in writing of the completion of the procedures required by its law for the entry into force of this Agreement. This Agreement shall enter into force on the date of the later of these notifications.
 
@@ -478,7 +490,7 @@
 
       - (ii) in respect of other taxes: for any tax year commencing on or after 1 January in the calendar year next following the date on which the notice is given.
 
-- PART 2 Paragraphs 1 to 5 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Indonesia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
+- Part 2 Paragraphs 1 to 5 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Indonesia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
   - 1. With reference to Article 2, paragraph 3(b): The term “income tax” means taxes as defined in the Indonesian Income Tax Law.
 
