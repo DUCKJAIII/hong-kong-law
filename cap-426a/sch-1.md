@@ -16,9 +16,15 @@ Documents to be Authenticated
 
 - Part 2
 
-  - 1. The auditor’s statement described in paragraph 2 of Part 1 or paragraph 3 of Part 2 of Schedule 1 to the Ordinance as required under section 15(e) of the Ordinance.
+  - 1. The auditor’s statements described in—
 
-  - 2. The applicant’s statement described in paragraph 3 of Part 1 of Schedule 1 to the Ordinance as required under section 15(e) of the Ordinance.
+    - (a) paragraph 1A of Part 1, or paragraph 2A of Part 2, of Schedule 1 to the Ordinance; and
+
+    - (b) paragraph 2 of Part 1, or paragraph 3 of Part 2, of Schedule 1 to the Ordinance,
+
+  - as required under section 15(e) of the Ordinance. (9 of 2020 s. 53)
+
+  - 2. The applicant’s statements described in paragraphs 2A and 3 of Part 1, and in paragraph 3A of Part 2, of Schedule 1 to the Ordinance as required under section 15(e) of the Ordinance. (9 of 2020 s. 53)
 
   - 3. The set of audited accounts described in paragraph 4 of Part 1 or paragraph 4 of Part 2 of Schedule 1 to the Ordinance as required under section 15(e) of the Ordinance.
 
@@ -30,7 +36,7 @@ Documents to be Authenticated
 
   - 7. The actuarial certificate required under section 31(1) of the Ordinance.
 
-  - 8. The auditor’s report and the audited financial statements required under section 30(b)(ii) of the Ordinance.
+  - 8. The auditor’s report and the audited financial statements required under section 30(1)(b)(ii) of the Ordinance. (9 of 2020 s. 53)
 
   - 9. The auditor’s report required in a notice issued under section 32(2)(a) of the Ordinance.
 
