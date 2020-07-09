@@ -1,16 +1,12 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [ss. 6 & 25]
 
-FORMS
+Forms
 
-FORM 1
+Form 1
 
-PLANT (IMPORTATION AND PEST CONTROL) ORDINANCE
-
-(Chapter 207)
-
-PLANT IMPORT LICENCE
+PLANT (IMPORTATION AND PEST CONTROL) ORDINANCE (Chapter 207) PLANT IMPORT LICENCE
 
 Permission is hereby given to
 
@@ -34,15 +30,15 @@ Other conditions:
 
 .
 
-Director of Agriculture, Fisheries and Conservation.
+Director of Agriculture, Fisheries and Conservation
 
 Date
 
-(Amended L.N. 331 of 1999)
+(Amended L.N. 331 of 1999; E.R. 4 of 2020)
 
 _
 
-FORM 2
+Form 2
 
 [ss. 6 & 25]
 
@@ -52,7 +48,15 @@ PLANT PROTECTION SERVICE | No.
 
 OF:
 
-This is to certify— that the plants or plant products described below or representative samples of them were thoroughly examined on (date) . by (name) . an authorized officer of the (service) . . and were found to the best of his knowledge to be substantially free from injurious diseases and pests; and that the consignment is believed to conform with the current phytosanitary regulations of the importing country both as stated in the additional declaration hereon and otherwise.
+This is to certify—
+
+that the plants or plant products described below or representative samples of them were thoroughly examined on (date)
+
+by (name) | an
+
+authorized officer of the (service)
+
+. and were found to the best of his knowledge to be substantially free from injurious diseases and pests; and that the consignment is believed to conform with the current phytosanitary regulations of the importing country both as stated in the additional declaration hereon and otherwise.
 
 Identity and Description of Consignment.
 

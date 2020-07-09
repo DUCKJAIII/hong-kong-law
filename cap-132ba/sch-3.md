@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 22(b)]
 
-NOTICE TO BE DISPLAYED AT THE ENTRANCE OF A BILLIARD ESTABLISHMENT
+Notice to be Displayed at the Entrance of a Billiard Establishment
 
 Form ENTRY RESTRICTIONS
 

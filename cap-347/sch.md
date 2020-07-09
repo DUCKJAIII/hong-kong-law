@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 39]
 
-CESSATION OF APPLICATION OF ENACTMENTS
+Cessation of Application of Enactments
 
 Imperial enactments | Extent of cessation of application
 

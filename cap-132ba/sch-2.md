@@ -1,6 +1,6 @@
-# SCHEDULE 2
+# Schedule 2
 
-FORM 1 | [s. 21]
+Form 1 | [s. 21]
 
 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE (Chapter 132) PLACES OF AMUSEMENT REGULATION
 
@@ -22,7 +22,7 @@ subject to the provisions of the Public Health and Municipal Services Ordinance 
 
 This licence shall expire on the . day of
 
-19. .
+19 .
 
 Dated this . day of . 19 .
 
@@ -34,7 +34,7 @@ Director of Leisure and Cultural Services
 
 _
 
-FORM 2 | [s. 23]
+Form 2 | [s. 23]
 
 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE (Chapter 132) PLACES OF AMUSEMENT REGULATION
 
@@ -54,7 +54,7 @@ subject to the provisions of the Public Health and Municipal Services Ordinance 
 
 This licence shall expire on the . day of
 
-19. .
+19 .
 
 Dated this . day of . 19 .
 
@@ -66,7 +66,7 @@ Director of Leisure and Cultural Services
 
 _
 
-FORM 3 | [s. 25]
+Form 3 | [s. 25]
 
 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE (Chapter 132) PLACES OF AMUSEMENT REGULATION
 
@@ -86,7 +86,7 @@ subject to the provisions of the Public Health and Municipal Services Ordinance 
 
 This licence shall expire on the . day of
 
-19. .
+19 .
 
 Dated this . day of . 19 .
 
@@ -98,6 +98,6 @@ Director of Leisure and Cultural Services
 
 _
 
-FORM 4
+Form 4
 
 (Repealed 78 of 1999 s. 7)

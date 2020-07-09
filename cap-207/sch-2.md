@@ -1,16 +1,16 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [ss. 5 & 25]
 
-PLANTS REQUIRING NO PLANT IMPORT LICENCE
+Plants Requiring no Plant Import Licence
 
-- PART I
+- Part I
 
   - 1. Cut Flowers.
 
   - 2. Fruit for consumption:
 
-    - (a) fresh, or
+    - (a) fresh; or (Amended E.R. 4 of 2020)
 
     - (b) preserved, dried or canned.
 
@@ -24,6 +24,6 @@ PLANTS REQUIRING NO PLANT IMPORT LICENCE
 
   - 7. Plants produced in and imported from any place in China outside Hong Kong. (Amended 65 of 1999 s. 3)
 
-- PART II
+- Part II
 
   - 1. Seeds other than grains, pulses, seeds and spices for human or animal consumption or for industrial use.

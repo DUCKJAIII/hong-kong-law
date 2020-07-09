@@ -1,4 +1,4 @@
-PLACES OF AMUSEMENT REGULATION
+Places of Amusement Regulation
 
 (78 of 1999 s. 7)
 
@@ -6,6 +6,4 @@ PLACES OF AMUSEMENT REGULATION
 
 [16 July 1976]
 
-Editorial Note:
-
-The title of this Regulation was amended from “Places of Amusement (Urban Council) Bylaws” to “Places of Amusement Regulation” — see 78 of 1999 s. 7.
+(Format changes—E.R. 4 of 2020)

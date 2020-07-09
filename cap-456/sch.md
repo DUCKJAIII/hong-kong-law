@@ -1,29 +1,29 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
 The following are not consumer goods within the meaning ascribed by section 2 of this Ordinance—
 
-- (a) food and water;
+  - (a) food and water;
 
-- (b) pleasure craft and similar vessels;
+  - (b) pleasure craft and similar vessels;
 
-- (c) aircraft (other than hang-gliders);
+  - (c) aircraft (other than hang-gliders);
 
-- (d) motor vehicles;
+  - (d) motor vehicles;
 
-- (e) gas, liquefied petroleum gas containers, gas appliances, gas fittings and flexible gas tubing, as defined under the Gas Safety Ordinance (Cap. 51);
+  - (e) gas, liquefied petroleum gas containers, gas appliances, gas fittings and flexible gas tubing, as defined under the Gas Safety Ordinance (Cap. 51);
 
-- (f) electrical products;
+  - (f) electrical products;
 
-- (g) pesticides;
+  - (g) pesticides;
 
-- (h) tobacco and tobacco products;
+  - (h) tobacco and tobacco products;
 
-- (i) pharmaceutical products, poisons and antibiotics;
+  - (i) pharmaceutical products, poisons and antibiotics;
 
-- (j) traditional Chinese medicines;
+  - (j) traditional Chinese medicines;
 
-- (k) toys and children’s products within the meaning of the Toys and Children’s Products Safety Ordinance (Cap. 424);
+  - (k) toys and children’s products within the meaning of the Toys and Children’s Products Safety Ordinance (Cap. 424);
 
-- (l) any other goods the safety of which is controlled by specific legislation.
+  - (l) any other goods the safety of which is controlled by specific legislation.
