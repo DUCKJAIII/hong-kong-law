@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 3 & 7]
 
-FORM 1
+Form 1
 
 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
 
@@ -26,17 +26,19 @@ Telephone No. of Appellant:
 
 Dated this . day of . 20.
 
-(Signature of Appellant)
+Signature of Appellant
 
-Note: You are required to attach to this notice copies of all documents, if any, on which you intend to rely in support of your appeal.
+Note: | You are required to attach to this notice copies of all documents, if any, on which you intend to rely in support of your appeal.
+
+(E.R. 4 of 2020)
 
 _
 
-FORM 2 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+Form 2 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
 
 (Chapter 132)
 
-(Section 7 of the Licensing Appeals Board Rules (Cap. 132 sub. leg. CI)) NOTICE OF DATE, TIME AND PLACE FIXED
+(Section 7 of the Licensing Appeals Board Rules (Cap. 132 sub. leg.)) NOTICE OF DATE, TIME AND PLACE FIXED
 
 FOR HEARING OF AN APPEAL
 

@@ -2,19 +2,9 @@
 
 [s. 3]
 
-- Part 1 Articles 1 to 28 of the Agreement between the
+- Part 1 Articles 1 to 28 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Austria for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital Article 1 Persons Covered
 
-- Government of the Hong Kong Special Administrative
-
-- Region of the People’s Republic of China and the
-
-- Government of the Republic of Austria for the Avoidance
-
-- of Double Taxation and the Prevention of Fiscal Evasion
-
-- with respect to Taxes on Income and on Capital
-
-- Article 1 Persons Covered This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
+- This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
 - Article 2 Taxes Covered
 
@@ -124,19 +114,21 @@
 
   - 1.
 
-    - For the purposes of this Agreement, the term “resident of a Contracting Party” means: (a) in the case of the Hong Kong Special Administrative Region:
+    - For the purposes of this Agreement, the term “resident of a Contracting Party” means:
 
-      - (i) any individual who ordinarily resides in the Hong Kong Special Administrative Region;
+      - (a) in the case of the Hong Kong Special Administrative Region:
 
-      - (ii) any individual who stays in the Hong Kong Special Administrative Region for more than 180 days during a year of assessment or for more than 300 days in two consecutive years of assessment one of which is the relevant year of assessment;
+        - (i) any individual who ordinarily resides in the Hong Kong Special Administrative Region;
 
-      - (iii) a company incorporated in the Hong Kong Special Administrative Region or, if incorporated outside the Hong Kong Special Administrative Region, being normally managed or controlled in the Hong Kong Special Administrative Region;
+        - (ii) any individual who stays in the Hong Kong Special Administrative Region for more than 180 days during a year of assessment or for more than 300 days in two consecutive years of assessment one of which is the relevant year of assessment;
 
-      - (iv) any other person constituted under the laws of the Hong Kong Special Administrative Region or, if constituted outside the Hong Kong Special Administrative Region, being normally managed or controlled in the Hong Kong Special Administrative Region;
+        - (iii) a company incorporated in the Hong Kong Special Administrative Region or, if incorporated outside the Hong Kong Special Administrative Region, being normally managed or controlled in the Hong Kong Special Administrative Region;
 
-        - (b) in the case of Austria, any person who, under the laws of Austria, is liable to tax therein by reason of his domicile, residence, place of management or any other criterion of a similar nature, and also includes Austria and any political subdivision or local authority thereof. This term, however, does not include any person who is liable to tax in Austria in respect only of income from sources in Austria or capital situated therein;
+        - (iv) any other person constituted under the laws of the Hong Kong Special Administrative Region or, if constituted outside the Hong Kong Special Administrative Region, being normally managed or controlled in the Hong Kong Special Administrative Region;
 
-        - (c) in the case of either Contracting Party, the Government of that Party.
+      - (b) in the case of Austria, any person who, under the laws of Austria, is liable to tax therein by reason of his domicile, residence, place of management or any other criterion of a similar nature, and also includes Austria and any political subdivision or local authority thereof. This term, however, does not include any person who is liable to tax in Austria in respect only of income from sources in Austria or capital situated therein;
+
+      - (c) in the case of either Contracting Party, the Government of that Party.
 
   - 2. Where by reason of the provisions of paragraph 1, an individual is a resident of both Contracting Parties, then his status shall be determined as follows:
 
@@ -342,7 +334,9 @@
 
   - 3. Notwithstanding the preceding provisions of this Article, remuneration derived in respect of an employment exercised aboard a ship or aircraft operated in international traffic by an enterprise of a Contracting Party shall be taxable only in that Party.
 
-- Article 15 Directors’ Fees Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
+- Article 15 Directors’ Fees
+
+- Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
 
 - Article 16 Artistes and Sportsmen
 
@@ -380,7 +374,9 @@
 
   - 4. The provisions of Articles 14, 15, 16 and 17 shall apply to salaries, wages and other similar remuneration, and to pensions (including a lump sum payment) in respect of services rendered in connection with a business carried on by a Contracting Party or the Government of a Contracting Party or a political subdivision or a local authority thereof.
 
-- Article 19 Students Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education or training receives for the purpose of his maintenance, education or training shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
+- Article 19 Students
+
+- Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education or training receives for the purpose of his maintenance, education or training shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
 
 - Article 20 Other Income
 
@@ -458,7 +454,9 @@
 
   - 5. In no case shall the provisions of paragraph 3 be construed to permit a Contracting Party to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
 
-- Article 26 Members of Government Missions Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+- Article 26 Members of Government Missions
+
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
 
 - Article 27 Entry into Force
 
@@ -470,11 +468,15 @@
 
     - (b) in Austria: in respect of Austrian tax, for any fiscal year beginning on or after 1 January in the calendar year next following that in which this Agreement enters into force.
 
-- Article 28 Termination This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year after the fifth year from the date of entry into force of the Agreement. In such event, this Agreement shall cease to have effect:
+- Article 28 Termination
 
-  - (a) in the Hong Kong Special Administrative Region: in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
+  - This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year after the fifth year from the date of entry into force of the Agreement. In such event, this Agreement shall cease to have effect:
 
-  - (b) in Austria: in respect of Austrian tax, for any fiscal year beginning on or after 1 January in the calendar year next following that in which the notice is given. (Chinese Translation) 第一條 所涵蓋的人
+    - (a) in the Hong Kong Special Administrative Region: in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
+
+    - (b) in Austria: in respect of Austrian tax, for any fiscal year beginning on or after 1 January in the calendar year next following that in which the notice is given.
+
+- (Chinese Translation) 第一條 所涵蓋的人
 
 - 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
 
@@ -582,19 +584,21 @@
 
   - 1.
 
-    - 就本協定而言，“締約方的居民”一詞︰ (a) 就香港特別行政區而言，指︰
+    - 就本協定而言，“締約方的居民”一詞︰
 
-      - (i) 通常居住於香港特別行政區的任何個人；
+      - (a) 就香港特別行政區而言，指︰
 
-      - (ii) 在某課稅年度內在香港特別行政區逗留超過180天或在連續兩個課稅年度(其中一個是有關的課稅年度)內在香港特別行政區逗留超過300天的任何個人；
+        - (i) 通常居住於香港特別行政區的任何個人；
 
-      - (iii) 在香港特別行政區成立為法團的公司，或在香港特別行政區以外成立為法團而通常在香港特別行政區內受管理或控制的公司；
+        - (ii) 在某課稅年度內在香港特別行政區逗留超過180天或在連續兩個課稅年度(其中一個是有關的課稅年度)內在香港特別行政區逗留超過300天的任何個人；
 
-      - (iv) 根據香港特別行政區的法律組成的任何其他人，或在香港特別行政區以外組成而通常在香港特別行政區內受管理或控制的任何其他人；
+        - (iii) 在香港特別行政區成立為法團的公司，或在香港特別行政區以外成立為法團而通常在香港特別行政區內受管理或控制的公司；
 
-        - (b) 就奧地利而言，指根據奧地利的法律，因其居籍、居所、管理工作地點，或任何性質類似的其他準則而有在奧地利繳稅的法律責任的人；亦包括奧地利及其任何政治分部或地區主管當局。然而，該詞並不包括僅就以奧地利為來源的收入或處於奧地利的資本而有在該方繳稅的法律責任的任何人；
+        - (iv) 根據香港特別行政區的法律組成的任何其他人，或在香港特別行政區以外組成而通常在香港特別行政區內受管理或控制的任何其他人；
 
-        - (c) 就任何締約方而言，指該方政府。
+      - (b) 就奧地利而言，指根據奧地利的法律，因其居籍、居所、管理工作地點，或任何性質類似的其他準則而有在奧地利繳稅的法律責任的人；亦包括奧地利及其任何政治分部或地區主管當局。然而，該詞並不包括僅就以奧地利為來源的收入或處於奧地利的資本而有在該方繳稅的法律責任的任何人；
+
+      - (c) 就任何締約方而言，指該方政府。
 
   - 2. 如任何個人因第1款的規定而同時屬締約雙方的居民，則該人的身分須按照以下規定斷定：
 
@@ -716,7 +720,9 @@
 
     - (a) 然而，如支付股息的公司屬某締約方的居民，上述股息亦可在該締約方按照該方的法律徵稅，但如該等股息的實益擁有人是另一締約方的居民，則如此徵收的稅款不得超過該等股息總額的百分之十。
 
-    - (b) 如有關實益擁有人是一間公司(合夥除外)，而且直接持有支付股息的公司的股本至少百分之十，則如該等股息的實益擁有人屬某締約方的居民，該等股息僅在該締約方徵稅。 如某公司從利潤中支付股息，本款並不影響就該等利潤對該公司徵稅。
+    - (b) 如有關實益擁有人是一間公司(合夥除外)，而且直接持有支付股息的公司的股本至少百分之十，則如該等股息的實益擁有人屬某締約方的居民，該等股息僅在該締約方徵稅。
+
+    - 如某公司從利潤中支付股息，本款並不影響就該等利潤對該公司徵稅。
 
   - 3.
 
@@ -890,19 +896,7 @@
 
     - (b) 在奧地利︰ 就奧地利稅項而言，於有關通知發出的公曆年的翌年1月1日或之後開始的任何財政年度。
 
-- Part 2 Paragraphs I to IV of the Protocol to the Agreement
-
-- between the Government of the Hong Kong Special
-
-- Administrative Region of the People’s Republic of China
-
-- and the Government of the Republic of Austria for the
-
-- Avoidance of Double Taxation and the Prevention of
-
-- Fiscal Evasion with respect to Taxes on
-
-- Income and on Capital
+- Part 2 Paragraphs I to IV of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Republic of Austria for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital
 
   - I. With reference to Article 3
 
@@ -994,4 +988,6 @@
 
     - (b) 本議定書所載的任何相反詮釋；
 
-    - (c) 主管當局在本協定生效後議定的任何相反詮釋。 經不時修訂的《經合組織稅收協定範本》或《聯合國稅收協定範本》的註釋構成《1969年維也納條約法公約》所指的詮釋方法。
+    - (c) 主管當局在本協定生效後議定的任何相反詮釋。
+
+    - 經不時修訂的《經合組織稅收協定範本》或《聯合國稅收協定範本》的註釋構成《1969年維也納條約法公約》所指的詮釋方法。

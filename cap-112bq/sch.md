@@ -12,11 +12,11 @@
 
 - Taxation and the Prevention of Fiscal Evasion with
 
-- respect to Taxes on Income
+- respect to Taxes on Income ARTICLE 1 PERSONS COVERED
 
-- Article 1 PERSONS COVERED This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
+- This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
-- Article 2 TAXES COVERED
+- ARTICLE 2 TAXES COVERED
 
   - 1. This Agreement shall apply to taxes on income imposed by each Contracting Party, irrespective of the manner in which they are levied.
 
@@ -32,7 +32,7 @@
 
       - (iii) property tax;
 
-  - whether or not charged under personal assessment;
+    - whether or not charged under personal assessment;
 
     - (b) in the case of Ireland,
 
@@ -50,7 +50,7 @@
 
     - The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” or “Irish tax” , as the context requires.
 
-- Article 3 GENERAL DEFINITIONS
+- ARTICLE 3 GENERAL DEFINITIONS
 
   - 1. For the purposes of this Agreement, unless the context otherwise requires:
 
@@ -118,7 +118,7 @@
 
   - 3. As regards the application of this Agreement at any time by a Contracting Party, any term not defined therein shall, unless the context otherwise requires, have the meaning that it has at that time under the law of that Party for the purposes of the taxes to which this Agreement applies, any meaning under the applicable tax laws of that Party prevailing over a meaning given to the term under other laws of that Party.
 
-- Article 4 RESIDENT
+- ARTICLE 4 RESIDENT
 
   - 1.
 
@@ -150,7 +150,7 @@
 
   - 3. Where by reason of the provisions of paragraph 1, a person other than an individual is a resident of both Contracting Parties, then it shall be deemed to be a resident only of the Party in which its place of effective management is situated.
 
-- Article 5 PERMANENT ESTABLISHMENT
+- ARTICLE 5 PERMANENT ESTABLISHMENT
 
   - 1.
 
@@ -202,7 +202,7 @@
 
   - 7. The fact that a company which is a resident of a Contracting Party controls or is controlled by a company which is a resident of the other Contracting Party, or which carries on business in that other Party (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
 
-- Article 6 INCOME FROM IMMOVABLE PROPERTY
+- ARTICLE 6 INCOME FROM IMMOVABLE PROPERTY
 
   - 1. Income derived by a resident of a Contracting Party from immovable property (including income from agriculture or forestry) situated in the other Contracting Party may be taxed in that other Party.
 
@@ -216,7 +216,7 @@
 
   - 5. The provisions of paragraphs 1 and 4 shall also apply to the income from immovable property of an enterprise.
 
-- Article 7 BUSINESS PROFITS
+- ARTICLE 7 BUSINESS PROFITS
 
   - 1. The profits of an enterprise of a Contracting Party shall be taxable only in that Party unless the enterprise carries on business in the other Contracting Party through a permanent establishment situated therein. If the enterprise carries on business as aforesaid, the profits of the enterprise may be taxed in the other Party, but only so much of them as is attributable to that permanent establishment.
 
@@ -232,7 +232,7 @@
 
   - 7. Where profits include items of income which are dealt with separately in other Articles of this Agreement, then the provisions of those Articles shall not be affected by the provisions of this Article.
 
-- Article 8 SHIPPING AND AIR TRANSPORT
+- ARTICLE 8 SHIPPING AND AIR TRANSPORT
 
   - 1. Profits of an enterprise of a Contracting Party from the operation of ships or aircraft in international traffic shall be taxable only in that Party.
 
@@ -250,17 +250,19 @@
 
     - (c) profits from the lease of containers by the enterprise, when such lease is incidental to the operation of ships or aircraft in international traffic.
 
-- Article 9 ASSOCIATED ENTERPRISES
+- ARTICLE 9 ASSOCIATED ENTERPRISES
 
   - 1. Where
 
     - (a) an enterprise of a Contracting Party participates directly or indirectly in the management, control or capital of an enterprise of the other Contracting Party, or
 
-    - (b) the same persons participate directly or indirectly in the management, control or capital of an enterprise of a Contracting Party and an enterprise of the other Contracting Party, and in either case conditions are made or imposed between the two enterprises in their commercial or financial relations which differ from those which would be made between independent enterprises, then any profits which would, but for those conditions, have accrued to one of the enterprises, but, by reason of those conditions, have not so accrued, may be included in the profits of that enterprise and taxed accordingly.
+    - (b) the same persons participate directly or indirectly in the management, control or capital of an enterprise of a Contracting Party and an enterprise of the other Contracting Party,
+
+  - and in either case conditions are made or imposed between the two enterprises in their commercial or financial relations which differ from those which would be made between independent enterprises, then any profits which would, but for those conditions, have accrued to one of the enterprises, but, by reason of those conditions, have not so accrued, may be included in the profits of that enterprise and taxed accordingly.
 
   - 2. Where a Contracting Party includes in the profits of an enterprise of that Party - and taxes accordingly - profits on which an enterprise of the other Contracting Party has been charged to tax in that other Party and the profits so included are profits which would have accrued to the enterprise of the first-mentioned Party if the conditions made between the two enterprises had been those which would have been made between independent enterprises, then that other Party shall make an appropriate adjustment to the amount of the tax charged therein on those profits. In determining such adjustment, due regard shall be had to the other provisions of this Agreement and the competent authorities of the Contracting Parties shall if necessary consult each other.
 
-- Article 10 DIVIDENDS
+- ARTICLE 10 DIVIDENDS
 
   - 1. Dividends paid by a company which is a resident of a Contracting Party to a resident of the other Contracting Party shall be taxable only in that other Party, provided such resident is the beneficial owner of the dividends.
 
@@ -272,7 +274,7 @@
 
   - 4. Where a company which is a resident of a Contracting Party derives profits or income from the other Contracting Party, that other Party may not impose any tax on the dividends paid by the company, except insofar as such dividends are paid to a resident of that other Party or insofar as the holding in respect of which the dividends are paid is effectively connected with a permanent establishment situated in that other Party, nor subject the company’s undistributed profits to a tax on the company’s undistributed profits, even if the dividends paid or the undistributed profits consist wholly or partly of profits or income arising in such other Party.
 
-- Article 11 INTEREST
+- ARTICLE 11 INTEREST
 
   - 1. Interest arising in a Contracting Party and paid to a resident in the other Contracting Party may be taxed in that other Party.
 
@@ -314,7 +316,7 @@
 
   - 7. Where, by reason of a special relationship between the payer and the beneficial owner or between both of them and some other person, the amount of the interest exceeds, for whatever reason, the amount which would have been agreed upon by the payer and the beneficial owner in the absence of such relationship, the provisions of this Article shall apply only to the last-mentioned amount. In such case, the excess part of the payments shall remain taxable according to the laws of each Contracting Party, due regard being had to the other provisions of this Agreement.
 
-- Article 12 ROYALTIES
+- ARTICLE 12 ROYALTIES
 
   - 1. Royalties arising in a Contracting Party and paid to a resident of the other Contracting Party may be taxed in that other Party.
 
@@ -330,7 +332,7 @@
 
   - 6. Where, by reason of a special relationship between the payer and the beneficial owner or between both of them and some other person, the amount of the royalties exceeds, for whatever reason, the amount which would have been agreed upon by the payer and the beneficial owner in the absence of such relationship, the provisions of this Article shall apply only to the last-mentioned amount. In such case, the excess part of the payments shall remain taxable according to the laws of each Contracting Party, due regard being had to the other provisions of this Agreement.
 
-- Article 13 CAPITAL GAINS
+- ARTICLE 13 CAPITAL GAINS
 
   - 1. Gains derived by a resident of a Contracting Party from the alienation of immovable property referred to in Article 6 and situated in the other Contracting Party may be taxed in that other Party.
 
@@ -342,7 +344,7 @@
 
   - 5. Gains from the alienation of any property, other than that referred to in paragraphs 1, 2, 3 and 4, shall be taxable only in the Contracting Party of which the alienator is a resident.
 
-- Article 14 INCOME FROM EMPLOYMENT
+- ARTICLE 14 INCOME FROM EMPLOYMENT
 
   - 1. Subject to the provisions of Articles 15, 17 and 18, salaries, wages and other similar remuneration derived by a resident of a Contracting Party in respect of an employment shall be taxable only in that Party unless the employment is exercised in the other Contracting Party. If the employment is so exercised, such remuneration as is derived therefrom may be taxed in that other Party.
 
@@ -356,15 +358,17 @@
 
   - 3. Notwithstanding the preceding provisions of this Article, remuneration derived in respect of an employment exercised aboard a ship or aircraft operated in international traffic by an enterprise of a Contracting Party shall be taxable only in that Party.
 
-- Article 15 DIRECTORS’ FEES Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
+- ARTICLE 15 DIRECTORS’ FEES
 
-- Article 16 ARTISTES AND SPORTSMEN
+- Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
+
+- ARTICLE 16 ARTISTES AND SPORTSMEN
 
   - 1. Notwithstanding the provisions of Articles 7 and 14, income derived by a resident of a Contracting Party as an entertainer, such as a theatre, motion picture, radio or television artiste, or a musician, or as a sportsman, from his personal activities as such exercised in the other Contracting Party, may be taxed in that other Party.
 
   - 2. Where income in respect of personal activities exercised by an entertainer or a sportsman in his capacity as such accrues not to the entertainer or sportsman himself but to another person, that income may, notwithstanding the provisions of Articles 7 and 14, be taxed in the Contracting Party in which the activities of the entertainer or sportsman are exercised.
 
-- Article 17 PENSIONS
+- ARTICLE 17 PENSIONS
 
   - 1. Pensions and other similar remuneration (including a lump sum payment) paid to a resident of a Contracting Party in consideration of past employment or self-employment under a pension or retirement scheme or fund which is:
 
@@ -378,7 +382,7 @@
 
   - 3. This Article is subject to the provisions of paragraph 2 of Article 18.
 
-- Article 18 GOVERNMENT SERVICE
+- ARTICLE 18 GOVERNMENT SERVICE
 
   - 1.
 
@@ -398,9 +402,11 @@
 
   - 3. The provisions of Articles 14, 15, 16 and 17 shall apply to salaries, wages, pensions and other similar remuneration (including a lump sum payment) in respect of services rendered in connection with a business carried on by the Government of a Contracting Party.
 
-- Article 19 STUDENTS Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
+- ARTICLE 19 STUDENTS
 
-- Article 20 OTHER INCOME
+- Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
+
+- ARTICLE 20 OTHER INCOME
 
   - 1. Items of income of a resident of a Contracting Party, wherever arising, not dealt with in the foregoing Articles of this Agreement shall be taxable only in that Party.
 
@@ -408,7 +414,7 @@
 
   - 3. Notwithstanding the provisions of paragraph 1, alimony or other maintenance payment paid by a resident of a Contracting Party to a resident of the other Contracting Party shall, to the extent it is not allowable as a deduction to the payer in the first-mentioned Party, be taxable only in that Party.
 
-- Article 21 METHODS FOR ELIMINATION OF DOUBLE TAXATION
+- ARTICLE 21 METHODS FOR ELIMINATION OF DOUBLE TAXATION
 
   - 1. Subject to the provisions of the laws of the Hong Kong Special Administrative Region relating to the allowance of a credit against Hong Kong Special Administrative Region tax of tax paid in a jurisdiction outside the Hong Kong Special Administrative Region (which shall not affect the general principle of this Article), Irish tax paid under the laws of Ireland and in accordance with this Agreement, whether directly or by deduction, in respect of income derived by a person who is a resident of the Hong Kong Special Administrative Region from sources in Ireland, shall be allowed as a credit against Hong Kong Special Administrative Region tax payable in respect of that income, provided that the credit so allowed does not exceed the amount of Hong Kong Special Administrative Region tax computed in respect of that income in accordance with the tax laws of the Hong Kong Special Administrative Region.
 
@@ -422,7 +428,7 @@
 
   - 4. Where in accordance with any provision of the Agreement income derived by a resident of a Contracting Party is exempt from tax in that Party, such Party may nevertheless, in calculating the amount of tax on the remaining income of such resident, take into account the exempted income.
 
-- Article 22 NON-DISCRIMINATION
+- ARTICLE 22 NON-DISCRIMINATION
 
   - 1. Persons who, in the case of the Hong Kong Special Administrative Region, have the right of abode or are incorporated or otherwise constituted therein, and, in the case of Ireland, are Irish nationals, shall not be subjected in the other Contracting Party to any taxation or any requirement connected therewith, which is other or more burdensome than the taxation and connected requirements to which persons who have the right of abode or are incorporated or otherwise constituted in that other Party (where that other Party is the Hong Kong Special Administrative Region) or nationals of that other Party (where that other Party is Ireland) in the same circumstances, in particular with respect to residence, are or may be subjected. This provision shall, notwithstanding the provisions of Article 1, also apply to persons who are not residents of one or both of the Contracting Parties.
 
@@ -432,7 +438,7 @@
 
   - 4. Enterprises of a Contracting Party, the capital of which is wholly or partly owned or controlled, directly or indirectly, by one or more residents of the other Contracting Party, shall not be subjected in the first-mentioned Party to any taxation or any requirement connected therewith which is other or more burdensome than the taxation and connected requirements to which other similar enterprises of the first-mentioned Party are or may be subjected.
 
-- Article 23 MUTUAL AGREEMENT PROCEDURE
+- ARTICLE 23 MUTUAL AGREEMENT PROCEDURE
 
   - 1. Where a person considers that the actions of one or both of the Contracting Parties result or will result for him in taxation not in accordance with the provisions of this Agreement, he may, irrespective of the remedies provided by the domestic laws of those Parties, present his case to the competent authority of the Contracting Party of which he is a resident or, if his case comes under paragraph 1 of Article 22, to that of the Contracting Party in which he has the right of abode or is incorporated or otherwise constituted (in the case of the Hong Kong Special Administrative Region) or of which he is a national (in the case of Ireland). The case must be presented within three years from the first notification of the action resulting in taxation not in accordance with the provisions of this Agreement.
 
@@ -442,7 +448,7 @@
 
   - 4. The competent authorities of the Contracting Parties may communicate with each other directly, including through a joint commission consisting of themselves or their representatives, for the purpose of reaching an agreement in the sense of the preceding paragraphs.
 
-- Article 24 EXCHANGE OF INFORMATION
+- ARTICLE 24 EXCHANGE OF INFORMATION
 
   - 1. The competent authorities of the Contracting Parties shall exchange such information as is foreseeably relevant for carrying out the provisions of this Agreement or to the administration or enforcement of the domestic laws of the Contracting Parties concerning taxes covered by this Agreement, insofar as the taxation thereunder is not contrary to the Agreement. The exchange of information is not restricted by Article 1.
 
@@ -460,17 +466,17 @@
 
   - 5. In no case shall the provisions of paragraph 3 be construed to permit a Contracting Party to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
 
-- Article 25 MEMBERS OF GOVERNMENT MISSIONS Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+- ARTICLE 25 MEMBERS OF GOVERNMENT MISSIONS
 
-- Article 26 ENTRY INTO FORCE
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+
+- ARTICLE 26 ENTRY INTO FORCE
 
   - 1. Each of the Contracting Parties shall notify the other in writing of the completion of the procedures required by its law for the bringing into force of this Agreement. This Agreement shall enter into force on the date of the later of these notifications.
 
   - 2. The provisions of this Agreement shall thereupon have effect:
 
-    - (a) in the Hong Kong Special Administrative Region:
-
-  - in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after the first day of April in the calendar year next following that in which this Agreement enters into force;
+    - (a) in the Hong Kong Special Administrative Region: in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after the first day of April in the calendar year next following that in which this Agreement enters into force;
 
     - (b) in Ireland:
 
@@ -478,21 +484,25 @@
 
       - (ii) in respect of corporation tax, for any financial year beginning on or after the first day of January in the calendar year next following that in which this Agreement enters into force.
 
-- Article 27 TERMINATION This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year. In such event, this Agreement shall cease to have effect:
+- ARTICLE 27 TERMINATION
 
-  - (a) in the Hong Kong Special Administrative Region:
+  - This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year. In such event, this Agreement shall cease to have effect:
 
-- in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after the first day of April in the calendar year next following that in which the notice is given;
+    - (a) in the Hong Kong Special Administrative Region:
 
-  - (b) in Ireland:
+      - in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after the first day of April in the calendar year next following that in which the notice is given;
 
-    - (i) in respect of income tax, income levy and capital gains tax, for any year of assessment beginning on or after the first day of January in the calendar year next following that in which the notice is given;
+    - (b) in Ireland:
 
-    - (ii) in respect of corporation tax, for any financial year beginning on or after the first day of January in the calendar year next following that in which the notice is given. (Chinese Translation) 第一條 所涵蓋的人
+      - (i) in respect of income tax, income levy and capital gains tax, for any year of assessment beginning on or after the first day of January in the calendar year next following that in which the notice is given;
 
-  - 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
+      - (ii) in respect of corporation tax, for any financial year beginning on or after the first day of January in the calendar year next following that in which the notice is given.
 
-  - 第二條 所涵蓋的稅項
+- (Chinese Translation) 第一條 所涵蓋的人
+
+- 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
+
+- 第二條 所涵蓋的稅項
 
   - 1. 本協定適用於每一締約方課徵的收入稅項，不論該等稅項以何種方式徵收。
 
@@ -524,7 +534,9 @@
 
   - 5.
 
-    - 現有稅項連同在本協定簽訂後課徵的稅項，以下稱為“香港特別行政區稅項”或“愛爾蘭稅項”，按文意所需而定。 第三條 一般定義
+    - 現有稅項連同在本協定簽訂後課徵的稅項，以下稱為“香港特別行政區稅項”或“愛爾蘭稅項”，按文意所需而定。
+
+- 第三條 一般定義
 
   - 1. 就本協定而言，除文意另有所指外：
 
@@ -534,7 +546,9 @@
 
         - “香港特別行政區”一詞指香港特別行政區的稅務法律所適用的任何地區；
 
-        - (ii) “愛爾蘭”一詞包括符合以下描述而位於愛爾蘭領海以外的地區：已經或今後可能會根據愛爾蘭關於專屬經濟區和大陸架的法律而獲指定為愛爾蘭可在其內在符合國際法下行使主權和管豁權的地區；
+      - (ii)
+
+        - “愛爾蘭”一詞包括符合以下描述而位於愛爾蘭領海以外的地區：已經或今後可能會根據愛爾蘭關於專屬經濟區和大陸架的法律而獲指定為愛爾蘭可在其內在符合國際法下行使主權和管豁權的地區；
 
     - (b)
 
@@ -588,7 +602,9 @@
 
     - 在本協定中，“香港特別行政區稅項”及“愛爾蘭稅項”兩詞不包括根據任何締約方有關法律所徵收的任何罰款或利息；而就香港特別行政區而言，有關罰款或利息包括因拖欠香港特別行政區稅項而加收並連同欠款一併追討的款項及《稅務條例》第82A條所指的“補加稅”。有關法律，是指關乎本協定適用(屬憑藉第二條而適用)的稅項的法律。
 
-  - 3. 在締約方於任何時候施行本協定時，凡有任何詞語在本協定中並無界定，則除文意另有所指外，該詞語須具有它當其時根據該方就本協定適用的稅項而施行的法律所具有的涵義，而在根據該方適用的稅務法律給予該詞語的任何涵義與根據該方的其他法律給予該詞語的涵義兩者中，以前者為準。 第四條 居民
+  - 3. 在締約方於任何時候施行本協定時，凡有任何詞語在本協定中並無界定，則除文意另有所指外，該詞語須具有它當其時根據該方就本協定適用的稅項而施行的法律所具有的涵義，而在根據該方適用的稅務法律給予該詞語的任何涵義與根據該方的其他法律給予該詞語的涵義兩者中，以前者為準。
+
+- 第四條 居民
 
   - 1.
 
@@ -618,7 +634,9 @@
 
     - (d) 如該人既擁有香港特別行政區的居留權亦屬愛爾蘭的國民，或該人既沒有香港特別行政區的居留權亦不屬愛爾蘭的國民，則締約雙方的主管當局須共同協商解決該問題。
 
-  - 3. 如並非個人的人因第1款的規定而同時屬締約雙方的居民，則該人須當作僅屬其實際管理工作地點所處的一方的居民。 第五條 常設機構
+  - 3. 如並非個人的人因第1款的規定而同時屬締約雙方的居民，則該人須當作僅屬其實際管理工作地點所處的一方的居民。
+
+- 第五條 常設機構
 
   - 1.
 
@@ -668,7 +686,9 @@
 
   - 6. 凡某企業透過經紀、一般佣金代理人或任何其他具獨立地位的代理人在某締約方經營業務，則只要該等人士是在其業務的通常運作中行事的，該企業不得僅因它如此經營業務而被當作在該方設有常設機構。
 
-  - 7. 如屬某締約方的居民的某公司，控制屬另一締約方的居民的其他公司或在該另一締約方(不論是透過常設機構或以其他方式)經營業務的其他公司，或受該其他公司所控制，此項事實本身並不會令上述其中一間公司成為另一間公司的常設機構。 第六條 來自不動產的收入
+  - 7. 如屬某締約方的居民的某公司，控制屬另一締約方的居民的其他公司或在該另一締約方(不論是透過常設機構或以其他方式)經營業務的其他公司，或受該其他公司所控制，此項事實本身並不會令上述其中一間公司成為另一間公司的常設機構。
+
+- 第六條 來自不動產的收入
 
   - 1. 某締約方的居民自位於另一締約方的不動產取得的收入(包括自農業或林業取得的收入)，可在該另一方徵稅。
 
@@ -680,7 +700,9 @@
 
   - 4. 第1款的規定適用於自直接使用、出租或以任何其他形式使用不動產而取得的收入。
 
-  - 5. 第1及4款的規定亦適用於來自企業的不動產的收入。 第七條 營業利潤
+  - 5. 第1及4款的規定亦適用於來自企業的不動產的收入。
+
+- 第七條 營業利潤
 
   - 1. 某締約方的企業的利潤僅在該方徵稅，但如該企業透過位於另一締約方的常設機構在該另一方經營業務則除外。如該企業如前述般經營業務，其利潤可在該另一方徵稅，但以該等利潤中可歸因於該常設機構的利潤為限。
 
@@ -694,7 +716,9 @@
 
   - 6. 就上述各款而言，除非有良好而充分的理由需要改變方法，否則每年須採用相同的方法斷定須歸因於有關常設機構的利潤。
 
-  - 7. 如利潤包括在本協定其他條文另有規定的收入項目，該等條文的規定不受本條的規定影響。 第八條 航運和空運
+  - 7. 如利潤包括在本協定其他條文另有規定的收入項目，該等條文的規定不受本條的規定影響。
+
+- 第八條 航運和空運
 
   - 1. 某締約方的企業自營運船舶或航空器從事國際運輸所得的利潤，僅在該方徵稅。
 
@@ -710,7 +734,9 @@
 
     - (b) 與營運船舶或航空器從事國際運輸有直接關連的資金所孳生的利息；
 
-    - (c) 來自有關企業出租貨櫃的利潤，但該等出租須屬附帶於營運船舶或航空器從事國際運輸的。 第九條 相聯企業
+    - (c) 來自有關企業出租貨櫃的利潤，但該等出租須屬附帶於營運船舶或航空器從事國際運輸的。
+
+- 第九條 相聯企業
 
   - 1. 凡
 
@@ -718,7 +744,9 @@
 
     - (b) 相同的人直接或間接參與某締約方的企業的和另一締約方的企業的管理、控制或資本， 而在上述任何一種情況下，該兩間企業之間在商業或財務關係上訂立或施加的條件，是有別於互相獨立的企業之間所訂立的條件的，則若非因該等條件便本應會產生而歸於其中一間企業、但因該等條件而未有產生而歸於該企業的利潤，可計算在該企業的利潤之內，並據此徵稅。
 
-  - 2. 凡某締約方將某些利潤計算在該方的某企業的利潤之內，並據此徵稅，而另一締約方的某企業已在該另一方就該等被計算在內的利潤課稅，如假設上述兩間企業之間訂立的條件正如互相獨立的企業之間所訂立的條件一樣，該等被計算在內的利潤是會產生而歸於首述一方的該企業的，則該另一方須就其對該等利潤徵收的稅額，作出適當的調整。在釐定上述調整時，須充分顧及本協定的其他規定，而締約雙方的主管當局在有必要的情況下須共同磋商。 第十條 股息
+  - 2. 凡某締約方將某些利潤計算在該方的某企業的利潤之內，並據此徵稅，而另一締約方的某企業已在該另一方就該等被計算在內的利潤課稅，如假設上述兩間企業之間訂立的條件正如互相獨立的企業之間所訂立的條件一樣，該等被計算在內的利潤是會產生而歸於首述一方的該企業的，則該另一方須就其對該等利潤徵收的稅額，作出適當的調整。在釐定上述調整時，須充分顧及本協定的其他規定，而締約雙方的主管當局在有必要的情況下須共同磋商。
+
+- 第十條 股息
 
   - 1. 凡屬某締約方的居民的公司向另一締約方的居民支付股息，而後者是該股息的實益擁有人，則該股息只可在該另一方徵稅。
 
@@ -728,7 +756,9 @@
 
   - 3. 凡就某股份支付的股息的實益擁有人是某締約方的居民，支付該股息的公司則是另一締約方的居民，而該擁有人在該另一締約方內透過位於該另一方的常設機構經營業務，且持有該股份是與該常設機構有實際關連的，則第1款的規定並不適用。在此情況下，第七條的規定適用。
 
-  - 4. 如某公司是某締約方的居民，並自另一締約方取得利潤或收入，則該另一方不得對該公司就某股份支付的股息徵稅(但在有關股息是支付予該另一方的居民的範圍內，或在持有該股份是與位於該另一方的常設機構有實際關連的範圍內，則屬例外)，而即使支付的股息或未派發利潤的全部或部分，是在該另一方產生的利潤或收入，該另一方亦不得對該公司的未派發利潤徵收未派發利潤的稅項。 第十一條 利息
+  - 4. 如某公司是某締約方的居民，並自另一締約方取得利潤或收入，則該另一方不得對該公司就某股份支付的股息徵稅(但在有關股息是支付予該另一方的居民的範圍內，或在持有該股份是與位於該另一方的常設機構有實際關連的範圍內，則屬例外)，而即使支付的股息或未派發利潤的全部或部分，是在該另一方產生的利潤或收入，該另一方亦不得對該公司的未派發利潤徵收未派發利潤的稅項。
+
+- 第十一條 利息
 
   - 1. 產生於某締約方而支付予另一締約方的居民的利息，可在該另一方徵稅。
 
@@ -768,7 +798,9 @@
 
   - 6. 如就某項債務支付利息的人是某締約方的居民，則該利息須當作是在該方產生。但如支付利息的人在某締約方設有常設機構(不論他是否某締約方的居民)，而該債務是在與該機構有關連的情況下招致的，且該利息是由該機構負擔的，則該利息須當作是在該機構所在的一方產生。
 
-  - 7. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致所支付的利息的款額，無論因何理由屬超出支付人與實益擁有人在沒有上述關係時會同意的款額，則本條的規定只適用於該會同意的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。 第十二條 特許權使用費
+  - 7. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致所支付的利息的款額，無論因何理由屬超出支付人與實益擁有人在沒有上述關係時會同意的款額，則本條的規定只適用於該會同意的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。
+
+- 第十二條 特許權使用費
 
   - 1. 產生於某締約方而支付予另一締約方的居民的特許權使用費，可在該另一方徵稅。
 
@@ -782,7 +814,9 @@
 
   - 5. 如支付特許權使用費的人是某締約方的居民，則該特許權使用費須當作是在該方產生。但如支付特許權使用費的人在某締約方設有常設機構(不論他是否某締約方的居民)，而支付該特許權使用費的法律責任，是在與該機構有關連的情況下招致的，且該特許權使用費是由該機構負擔的，則該特許權使用費須當作是在該機構所在的一方產生。
 
-  - 6. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致所支付的特許權使用費的款額，無論因何理由屬超出支付人與實益擁有人在沒有上述關係時會同意的款額，則本條的規定只適用於該會同意的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。 第十三條 資本收益
+  - 6. 凡因支付人與實益擁有人之間或他們兩人與某其他人之間的特殊關係，以致所支付的特許權使用費的款額，無論因何理由屬超出支付人與實益擁有人在沒有上述關係時會同意的款額，則本條的規定只適用於該會同意的款額。在此情況下，多付的部分仍須在充分顧及本協定的其他規定下，按照每一締約方的法律徵稅。
+
+- 第十三條 資本收益
 
   - 1. 某締約方的居民自轉讓位於另一締約方並屬第六條所提述的不動產所得的收益，可在該另一方徵稅。
 
@@ -792,7 +826,9 @@
 
   - 4. 如某締約方的居民自轉讓公司的股份而取得收益，而該等股份超過百分之五十的價值是直接或間接來自位於另一締約方的不動產的，則該收益可在該另一方徵稅。然而，本款不適用於來自轉讓在認可證券交易所上市的股份的收益。
 
-  - 5. 凡有關轉讓人是某締約方的居民，自轉讓第1、2、3及4款所提述的財產以外的任何財產所得的收益，只可在該方徵稅。 第十四條 來自受僱工作的入息
+  - 5. 凡有關轉讓人是某締約方的居民，自轉讓第1、2、3及4款所提述的財產以外的任何財產所得的收益，只可在該方徵稅。
+
+- 第十四條 來自受僱工作的入息
 
   - 1. 除第十五、十七及十八條另有規定外，某締約方的居民自受僱工作取得的薪金、工資及其他類似報酬，只可在該方徵稅，但如受僱工作是在另一締約方進行則除外。如受僱工作是在另一締約方進行，則自該受僱工作取得的報酬可在該另一方徵稅。
 
@@ -804,11 +840,19 @@
 
     - (c) 該報酬並非由該僱主在該另一方設有的常設機構所負擔。
 
-  - 3. 儘管有本條上述各款的規定，自於某締約方的企業所營運從事國際運輸的船舶或航空器上進行受僱工作而取得的報酬，只可在該方徵稅。 第十五條 董事酬金 某締約方的居民以其作為屬另一締約方的居民的公司的董事會的成員身分所取得的董事酬金及其他同類付款，可在該另一方徵稅。 第十六條 藝人及運動員
+  - 3. 儘管有本條上述各款的規定，自於某締約方的企業所營運從事國際運輸的船舶或航空器上進行受僱工作而取得的報酬，只可在該方徵稅。
+
+- 第十五條 董事酬金
+
+- 某締約方的居民以其作為屬另一締約方的居民的公司的董事會的成員身分所取得的董事酬金及其他同類付款，可在該另一方徵稅。
+
+- 第十六條 藝人及運動員
 
   - 1. 儘管有第七及十四條的規定，某締約方的居民作為演藝人員(例如戲劇、電影、電台或電視藝人，或樂師)或作為運動員在另一締約方以上述身分進行其個人活動所取得的收入，可在該另一方徵稅。
 
-  - 2. 演藝人員或運動員以其演藝人員或運動員的身分在某締約方進行個人活動所取得的收入，如並非歸於該演藝人員或運動員本人，而是歸於另一人，則儘管有第七及十四條的規定，該收入可在該締約方徵稅。 第十七條 退休金
+  - 2. 演藝人員或運動員以其演藝人員或運動員的身分在某締約方進行個人活動所取得的收入，如並非歸於該演藝人員或運動員本人，而是歸於另一人，則儘管有第七及十四條的規定，該收入可在該締約方徵稅。
+
+- 第十七條 退休金
 
   - 1. 凡作為過往的受僱工作或過往的自僱工作的代價而根據退休金計劃或退休計劃或基金向某締約方的居民支付退休金及其他類似報酬(包括整筆付款)，而該計劃或基金屬：
 
@@ -820,7 +864,9 @@
 
   - 2. 不屬第1款所提述者的退休金及其他類似報酬(包括整筆付款)，如是因過往的受僱工作而支付予某締約方的居民的，只可在該方徵稅。
 
-  - 3. 本條受第十八條第2款的規定所規限。 第十八條 政府服務
+  - 3. 本條受第十八條第2款的規定所規限。
+
+- 第十八條 政府服務
 
   - 1.
 
@@ -830,7 +876,9 @@
 
       - (i) 就香港特別行政區而言，擁有香港特別行政區的居留權；而就愛爾蘭而言，屬愛爾蘭的國民；或
 
-      - (ii) 不是純粹為提供該等服務而成為該另一方的居民， 則該等薪金、工資及其他類似報酬只可在該另一方徵稅。
+      - (ii) 不是純粹為提供該等服務而成為該另一方的居民，
+
+    - 則該等薪金、工資及其他類似報酬只可在該另一方徵稅。
 
   - 2.
 
@@ -838,13 +886,21 @@
 
     - (b) 然而，如提供有關服務的個人是另一締約方的居民，且有關個案屬第1款(b)段所述者，則相應的退休金及其他類似報酬(包括整筆付款)，只可在該另一締約方徵稅。
 
-  - 3. 第十四、十五、十六及十七條的規定，適用於就在與某締約方的政府所經營的業務有關連的情況下提供的服務而取得的薪金、工資、退休金及其他類似報酬(包括整筆付款)。 第十九條 學生 如學生在緊接前往某締約方之前是或曾是另一締約方的居民，而他逗留在首述一方純粹是為了接受教育，則該學生為了維持其生活或教育的目的而收取的款項，如是在首述一方以外的來源產生，則不得在該方徵稅。 第二十條 其他收入
+  - 3. 第十四、十五、十六及十七條的規定，適用於就在與某締約方的政府所經營的業務有關連的情況下提供的服務而取得的薪金、工資、退休金及其他類似報酬(包括整筆付款)。
+
+- 第十九條 學生
+
+- 如學生在緊接前往某締約方之前是或曾是另一締約方的居民，而他逗留在首述一方純粹是為了接受教育，則該學生為了維持其生活或教育的目的而收取的款項，如是在首述一方以外的來源產生，則不得在該方徵稅。
+
+- 第二十條 其他收入
 
   - 1. 某締約方的居民的各項收入無論在何處產生，如在本協定位於本條之前的各條中未有規定，均只可在該方徵稅。
 
   - 2. 就某權利或財產支付的收入如非來自第六條第2款所界定的不動產的收入，而收款人是某締約方的居民，並在另一締約方內透過位於該另一方的常設機構經營業務，且該權利或財產是與該機構有實際關連的，則第1款的規定不適用於該收入。在此情況下，第七條的規定適用。
 
-  - 3. 儘管有第1款的規定，由某締約方的居民支付予另一締約方的居民的生活費或其他贍養費，在該等款項於首述一方不容許作為付款人的稅項扣除的範圍內，只可在該方徵稅。 第二十一條 消除雙重課稅的方法
+  - 3. 儘管有第1款的規定，由某締約方的居民支付予另一締約方的居民的生活費或其他贍養費，在該等款項於首述一方不容許作為付款人的稅項扣除的範圍內，只可在該方徵稅。
+
+- 第二十一條 消除雙重課稅的方法
 
   - 1. 在不抵觸香港特別行政區的法律中關乎容許在香港特別行政區以外的管轄區繳付的稅項用作抵免香港特別行政區稅項的規定(該等規定並不影響本條的一般性原則)的情況下，如已根據愛爾蘭的法律和按照本協定，就屬香港特別行政區居民的人自愛爾蘭的來源取得的收入繳付愛爾蘭稅項，則不論是直接繳付或以扣除的方式繳付，所繳付的愛爾蘭稅項須容許用作抵免須就該收入而繳付的香港特別行政區稅項，但如此獲容許抵免的款額，不得超過按照香港特別行政區的稅務法律就該收入計算所得的香港特別行政區稅項的款額。
 
@@ -856,7 +912,9 @@
 
   - 3. 為第1及2款的目的，某締約方的居民擁有的利潤、收入和資本收益，如可按照本協定在另一締約方徵稅，須當作是自該另一締約方的來源取得的。
 
-  - 4. 凡按照本協定任何規定，某締約方居民所取得的收入獲豁免無須在該方徵稅，該方在計算該居民其餘收入的稅項的款額時，仍可將獲豁免的收入計算在內。 第二十二條 反歧視條文
+  - 4. 凡按照本協定任何規定，某締約方居民所取得的收入獲豁免無須在該方徵稅，該方在計算該居民其餘收入的稅項的款額時，仍可將獲豁免的收入計算在內。
+
+- 第二十二條 反歧視條文
 
   - 1. 任何人如就香港特別行政區而言享有該處的居留權或在該處成立為法團或以其他方式組成，而就愛爾蘭而言屬愛爾蘭國民，則該人在另一締約方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅是有別於在該另一方(如該另一方是香港特別行政區)享有該處的居留權或在該處成立為法團或以其他方式組成的人，或有別於屬該另一方(如該另一方是愛爾蘭)的國民，在相同情況下(尤其是在居住方面)須接受或可接受的課稅及與之有關連的規定，或較之為嚴苛。儘管有第一條的規定，本規定亦適用於並非締約一方或雙方的居民的人。
 
@@ -864,7 +922,9 @@
 
   - 3. 除第九條第1款、第十一條第7款或第十二條第6款的規定適用的情況外，某締約方的企業支付予另一締約方的居民的利息、特許權使用費及其他支出，為斷定該企業的須課稅利潤的目的，須根據相同的條件而可予扣除，猶如該等款項是支付予首述一方的居民一樣。
 
-  - 4. 如某締約方的企業的資本的全部或部分，是由另一締約方的一名或多於一名居民直接或間接擁有或控制，則該企業在首述一方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅是有別於首述一方的其他類似企業須接受或可接受的課稅及與之有關連的規定，或較之為嚴苛。 第二十三條 雙方協商程序
+  - 4. 如某締約方的企業的資本的全部或部分，是由另一締約方的一名或多於一名居民直接或間接擁有或控制，則該企業在首述一方不得受符合以下說明的任何課稅或與之有關連的任何規定所規限：該課稅是有別於首述一方的其他類似企業須接受或可接受的課稅及與之有關連的規定，或較之為嚴苛。
+
+- 第二十三條 雙方協商程序
 
   - 1. 如任何人認為任何締約方或締約雙方的行動導致或將導致對他作出不符合本協定規定的課稅時，則無論該等締約方的當地法律的補救辦法如何，該人如屬某締約方的居民，可將其案件呈交該締約方的主管當局；如其案件屬第二十二條第1款的情況，而他享有某締約方的居留權或在某締約方成立為法團或以其他方式組成(就香港特別行政區而言)，或他屬某締約方的國民(就愛爾蘭而言)，則他可將其案件呈交該締約方的主管當局。該案件必須於就導致不符合本協定規定課稅的行動發出首次通知之時起計的三年內呈交。
 
@@ -872,7 +932,9 @@
 
   - 3. 締約雙方的主管當局須致力共同協商，解決就本協定的詮釋或適用而產生的任何困難或疑問。締約雙方的主管當局亦可共同磋商，以消除在本協定沒有訂明的情況下的雙重課稅。
 
-  - 4. 締約雙方的主管當局可為達成以上各款條文所述的協議而直接(包括透過由締約雙方的主管當局或其代表組成的聯合委員會)與對方聯絡。 第二十四條 資料交換
+  - 4. 締約雙方的主管當局可為達成以上各款條文所述的協議而直接(包括透過由締約雙方的主管當局或其代表組成的聯合委員會)與對方聯絡。
+
+- 第二十四條 資料交換
 
   - 1. 締約雙方的主管當局須交換可預見攸關實施本協定的規定或施行或強制執行締約雙方關乎本協定所涵蓋的稅項的當地法律的規定(但以根據該等法律作出的課稅不違反本協定者為限)的資料。該項資料交換不受第一條的規定所限制。
 
@@ -888,23 +950,29 @@
 
   - 4. 如某締約方按照本條請求提供資料，則即使另一締約方未必為其本身的稅務目的而需要該等資料，該另一方仍須以其收集資料措施取得所請求的資料。前述句子所載的責任須受第3款的限制所規限，但在任何情況下，該等限制不得解釋為容許某締約方純粹因資料對其本土利益無關而拒絕提供該等資料。
 
-  - 5. 在任何情況下，第3款的規定不得解釋為容許某締約方純粹因資料是由某銀行、其他金融機構、代名人或以代理人或受信人身分行事的人所持有，或純粹因資料關乎某人的擁有權權益而拒絕提供該等資料。 第二十五條 政府代表團成員 本協定並不影響政府代表團(包括領館)成員根據國際法的一般規則或特別協定的規定享有的財政特權。 第二十六條 協定的生效
+  - 5. 在任何情況下，第3款的規定不得解釋為容許某締約方純粹因資料是由某銀行、其他金融機構、代名人或以代理人或受信人身分行事的人所持有，或純粹因資料關乎某人的擁有權權益而拒絕提供該等資料。
+
+- 第二十五條 資料交換
+
+- 本協定並不影響政府代表團(包括領館)成員根據國際法的一般規則或特別協定的規定享有的財政特權。
+
+- 第二十六條 協定的生效
 
   - 1. 每一締約方均須以書面通知另一締約方已完成其法律規定的使本協定生效的程序。本協定自上述通知的較後一份的日期起生效。
 
   - 2. 本協定的條文一旦生效，隨即就下述年度具有效力：
 
-    - (a) 在香港特別行政區︰
-
-  - 就香港特別行政區稅項而言，於本協定生效的公曆年的翌年4月1日或之後開始的任何課稅年度；
+    - (a) 在香港特別行政區︰ 就香港特別行政區稅項而言，於本協定生效的公曆年的翌年4月1日或之後開始的任何課稅年度；
 
     - (b) 在愛爾蘭︰
 
       - (i) 就所得稅、所得徵費及資產增值稅而言，於本協定生效的公曆年的翌年1月1日或之後開始的任何課稅年度；
 
-      - (ii) 就公司稅而言：於本協定生效的公曆年的翌年1月1日或之後開始的任何財政年度。 第二十七條 終止協定
+      - (ii) 就公司稅而言：於本協定生效的公曆年的翌年1月1日或之後開始的任何財政年度。
 
-    - 本協定維持有效，直至被任何締約方終止為止。任何締約方均可在任何公曆年完結的最少六個月之前，藉向另一締約方發出書面終止通知，終止本協定。凡有該情況，本協定不再就下述年度具有效力：
+- 第二十七條 終止協定
+
+  - 本協定維持有效，直至被任何締約方終止為止。任何締約方均可在任何公曆年完結的最少六個月之前，藉向另一締約方發出書面終止通知，終止本協定。凡有該情況，本協定不再就下述年度具有效力：
 
     - (a) 在香港特別行政區︰ 就香港特別行政區稅項而言，於有關通知發出的公曆年的翌年4月1日或之後開始的任何課稅年度；
 
@@ -914,17 +982,7 @@
 
       - (ii) 就公司稅而言：於有關通知發出的公曆年的翌年1月1日或之後開始的任何財政年度。
 
-- Part 2 Paragraphs 1 to 5 of the Protocol to the Agreement
-
-- between the Government of the Hong Kong Special
-
-- Administrative Region of the People’s Republic of China
-
-- and the Government of Ireland for the Avoidance of
-
-- Double Taxation and the Prevention of Fiscal
-
-- Evasion with respect to Taxes on Income
+- Part 2 Paragraphs 1 to 5 of the Protocol to the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Ireland for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income
 
   - 1. With reference to Article 3, paragraph 1(j):
 
@@ -950,7 +1008,9 @@
 
   - the provisions of paragraph 5 shall not affect the right of Ireland to tax the individual according to its law by reference to that disposal but the amount of the tax charged shall not exceed the amount of tax that would be charged on the amount of any gain arising on a deemed disposal by the individual of that property at market value on the day immediately before the first day of the year in which he ceased to be resident in Ireland as mentioned in subparagraph (a) above.
 
-  - 5. With reference to Article 24: It is understood that this Article does not require the Contracting Parties to exchange information on an automatic or spontaneous basis. (Chinese Translation)
+  - 5. With reference to Article 24: It is understood that this Article does not require the Contracting Parties to exchange information on an automatic or spontaneous basis.
+
+- (Chinese Translation)
 
   - 1. 就第三條第1(j)款而言：
 

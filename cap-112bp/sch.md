@@ -2,21 +2,9 @@
 
 [s. 3]
 
-- Part 1 Articles 1 to 27 of the Agreement between the
+- Part 1 Articles 1 to 27 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the United Kingdom of Great Britain and Northern Ireland for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital Gains Article 1 Persons Covered
 
-- Government of the Hong Kong Special Administrative
-
-- Region of the People’s Republic of China and the
-
-- Government of the United Kingdom of Great Britain and
-
-- Northern Ireland for the Avoidance of Double Taxation
-
-- and the Prevention of Fiscal Evasion with respect to
-
-- Taxes on Income and on Capital Gains
-
-- Article 1 Persons Covered This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
+- This Agreement shall apply to persons who are residents of one or both of the Contracting Parties.
 
 - Article 2 Taxes Covered
 
@@ -46,7 +34,7 @@
 
   - 4. This Agreement shall apply also to any identical or substantially similar taxes that are imposed after the date of signature of this Agreement in addition to, or in place of, the existing taxes, as well as any other taxes falling within paragraphs 1 and 2 of this Article which a Contracting Party may impose in future. The competent authorities of the Contracting Parties shall notify each other of any significant changes that have been made in their taxation laws.
 
-  - 5. The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” or “United Kingdom tax” , as the context requires.
+  - 5. The existing taxes, together with the taxes imposed after the signature of this Agreement, are hereinafter referred to as “Hong Kong Special Administrative Region tax” or “United Kingdom tax”, as the context requires.
 
 - Article 3 General Definitions
 
@@ -208,7 +196,9 @@
 
     - (a) an enterprise of a Contracting Party participates directly or indirectly in the management, control or capital of an enterprise of the other Contracting Party, or
 
-    - (b) the same persons participate directly or indirectly in the management, control or capital of an enterprise of a Contracting Party and an enterprise of the other Contracting Party, and in either case conditions are made or imposed between the two enterprises in their commercial or financial relations which differ from those which would be made between independent enterprises, then any profits which would, but for those conditions, have accrued to one of the enterprises, but, by reason of those conditions, have not so accrued, may be included in the profits of that enterprise and taxed accordingly.
+    - (b) the same persons participate directly or indirectly in the management, control or capital of an enterprise of a Contracting Party and an enterprise of the other Contracting Party,
+
+    - and in either case conditions are made or imposed between the two enterprises in their commercial or financial relations which differ from those which would be made between independent enterprises, then any profits which would, but for those conditions, have accrued to one of the enterprises, but, by reason of those conditions, have not so accrued, may be included in the profits of that enterprise and taxed accordingly.
 
   - 2. Where a Contracting Party includes in the profits of an enterprise of that Party - and taxes accordingly - profits on which an enterprise of the other Contracting Party has been charged to tax in that other Party and the profits so included are profits which would have accrued to the enterprise of the first-mentioned Party if the conditions made between the two enterprises had been those which would have been made between independent enterprises, then that other Party shall make an appropriate adjustment to the amount of the tax charged therein on those profits. In determining such adjustment, due regard shall be had to the other provisions of this Agreement and for this purpose the competent authorities of the Contracting Parties shall if necessary consult each other.
 
@@ -320,7 +310,9 @@
 
   - 3. Notwithstanding the preceding provisions of this Article, remuneration derived in respect of an employment exercised aboard a ship or aircraft operated in international traffic by an enterprise of a Contracting Party may be taxed in that Party.
 
-- Article 15 Directors’ Fees Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
+- Article 15 Directors’ Fees
+
+- Directors’ fees and other similar payments derived by a resident of a Contracting Party in his capacity as a member of the board of directors of a company which is a resident of the other Contracting Party may be taxed in that other Party.
 
 - Article 16 Artistes and Sportsmen
 
@@ -328,7 +320,9 @@
 
   - 2. Where income in respect of personal activities exercised by an entertainer or a sportsman in his capacity as such accrues not to the entertainer or sportsman himself but to another person, that income may, notwithstanding the provisions of Articles 7 and 14, be taxed in the Contracting Party in which the activities of the entertainer or sportsman are exercised.
 
-- Article 17 Pensions Pensions and other similar remuneration (including a lump sum payment) arising in a Contracting Party and paid to a resident of the other Contracting Party in consideration of past employment or self-employment and social security pensions shall be taxable only in the first-mentioned Party.
+- Article 17 Pensions
+
+- Pensions and other similar remuneration (including a lump sum payment) arising in a Contracting Party and paid to a resident of the other Contracting Party in consideration of past employment or self-employment and social security pensions shall be taxable only in the first-mentioned Party.
 
 - Article 18 Government Service
 
@@ -344,7 +338,9 @@
 
   - 2. The provisions of Articles 14, 15 and 16 shall apply to salaries, wages and other similar remuneration in respect of services rendered in connection with a business carried on by the Government of a Contracting Party or a political subdivision or a local authority of a Contracting Party.
 
-- Article 19 Students Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
+- Article 19 Students
+
+- Payments which a student who is or was immediately before visiting a Contracting Party a resident of the other Contracting Party and who is present in the first-mentioned Party solely for the purpose of his education receives for the purpose of his maintenance or education shall not be taxed in that Party, provided that such payments arise from sources outside that Party.
 
 - Article 20 Other Income
 
@@ -414,7 +410,9 @@
 
   - 5. In no case shall the provisions of paragraph 3 be construed to permit a Contracting Party to decline to supply information solely because the information is held by a bank, other financial institution, nominee or person acting in an agency or a fiduciary capacity or because it relates to ownership interests in a person.
 
-- Article 25 Members of Government Missions Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
+- Article 25 Members of Government Missions
+
+- Nothing in this Agreement shall affect the fiscal privileges of members of government missions, including consular posts, under the general rules of international law or under the provisions of special agreements.
 
 - Article 26 Entry into Force
 
@@ -434,17 +432,15 @@
 
 - Article 27 Termination This Agreement shall remain in force until terminated by a Contracting Party. Either Contracting Party may terminate this Agreement by giving the other Contracting Party written notice of termination at least six months before the end of any calendar year. In such event, this Agreement shall cease to have effect:
 
-  - (a) in the Hong Kong Special Administrative Region:
-
-- in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
+  - (a) in the Hong Kong Special Administrative Region: in respect of Hong Kong Special Administrative Region tax, for any year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
 
   - (b) in the United Kingdom:
 
     - (i) in respect of income tax and capital gains tax, for any year of assessment beginning on or after 6 April in the calendar year next following that in which the notice is given;
 
-    - (ii) in respect of corporation tax, for any financial year beginning on or after 1 April in the calendar year next following that in which the notice is given. (Chinese Translation) 第一條 所涵蓋的人
+    - (ii) in respect of corporation tax, for any financial year beginning on or after 1 April in the calendar year next following that in which the notice is given.
 
-  - 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
+  - (Chinese Translation) 第一條 所涵蓋的人 本協定適用於屬締約一方的居民或同時屬締約雙方的居民的人。
 
   - 第二條 所涵蓋的稅項
 
@@ -828,19 +824,9 @@
 
       - (ii) 就公司稅而言，於有關通知發出的公曆年的翌年4月1日或之後開始的任何財政年度。
 
-- Part 2 Paragraphs 1 to 4 of the Protocol to the Agreement
+- Part 2 Paragraphs 1 to 4 of the Protocol to the Agreement between the Government of the Hong Kong Special
 
-- between the Government of the Hong Kong Special
-
-- Administrative Region of the People’s Republic of China
-
-- and the Government of the United Kingdom of Great
-
-- Britain and Northern Ireland for the Avoidance of
-
-- Double Taxation and the Prevention of Fiscal Evasion
-
-- with respect to Taxes on Income and on Capital Gains General
+- Administrative Region of the People’s Republic of China and the Government of the United Kingdom of Great Britain and Northern Ireland for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income and on Capital Gains General
 
   - 1. For the purposes of applying this Agreement an item of income, profit or gain derived through a person that is fiscally transparent under the laws of either Contracting Party, shall be considered to be derived by a resident of a Contracting Party to the extent that the item is treated for the purposes of the taxation law of such Contracting Party as the income, profit or gain of that resident. It is understood that this paragraph shall not affect the taxation by a Contracting Party of its residents.
 
