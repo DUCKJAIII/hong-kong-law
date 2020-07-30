@@ -1,22 +1,24 @@
-APPENDIX 1
+Appendix 1
 
 [reg. 7]
 
-EXAMINATION ACCEPTED IN PLACE OF THE FIRST PART OR INTERMEDIATE EXAMINATION FOR THE CHEMIST AND DRUGGIST QUALIFYING EXAMINATION A candidate shall be deemed to have passed the Intermediate Examination of the Chemist and Druggist Qualifying Examination if he produces evidence to the registrar as having passed one of the following examinations provided that the subjects include Chemistry, Physics and Biology—
+Examination Accepted in Place of the First Part or Intermediate Examination for the Chemist and Druggist Qualifying Examination
 
-- (a) the Final or Intermediate Examination for a degree in Arts or Science of the University of Hong Kong or of any other British or Colonial or Dominion University;
+- A candidate shall be deemed to have passed the Intermediate Examination of the Chemist and Druggist Qualifying Examination if he produces evidence to the registrar as having passed one of the following examinations provided that the subjects include Chemistry, Physics and Biology—
 
-- (b) the Higher School Examination;
+  - (a) the Final or Intermediate Examination for a degree in Arts or Science of the University of Hong Kong or of any other British or Colonial or Dominion University;
 
-- (c) the First or any subsequent examination for any degree or diploma recognized by the General Medical Council;
+  - (b) the Higher School Examination;
 
-- (d) the Preliminary Scientific Examination for Chemist and Druggist of the Pharmacy and Poisons Ordinance if taken prior to the 18th of March, 1949.
+  - (c) the First or any subsequent examination for any degree or diploma recognized by the General Medical Council;
 
-APPENDIX 2
+  - (d) the Preliminary Scientific Examination for Chemist and Druggist of the Pharmacy and Poisons Ordinance if taken prior to the 18th of March, 1949.
+
+Appendix 2
 
 [reg. 14]
 
-DRAFT ARTICLES OF PUPILAGE It is agreed between . of . (hereinafter called the Employer) of the first part . of . (hereinafter called the Pupil), son or ward of . (hereinafter called the Parent or Guardian) of the third part, as follows:—
+Draft Articles of Pupilage It is agreed between . of . (hereinafter called the Employer) of the first part . of . (hereinafter called the Pupil), son or ward of . (hereinafter called the Parent or Guardian) of the third part, as follows:—
 
 - 1. The Pupil for himself and the Parent or Guardian as surety for him jointly and severally bind themselves that the Pupil shall honestly faithfully and diligently serve the Employer in his business of Dispensing Chemist for a period of . years from the . day of . Nineteen hundred and . which day is declared to be the commencement of the Pupilage of the Pupil; that the Pupil shall always keep the Employer’s secrets and shall obey his lawful commands, and shall not without authority make copies of any papers or books belonging to the Employer; that the Pupil shall not absent himself from the Employer’s service without leave, shall behave himself civilly and respectfully to the Employer and his customers, shall observe the rules appended to these Articles and shall both during and outside of business hours abstain from all illegal practices.
 
@@ -26,35 +28,31 @@ DRAFT ARTICLES OF PUPILAGE It is agreed between . of . (hereinafter called the E
 
 - 4. In Witness Whereof the parties to these Articles have set their hands and seals this . day of . Nineteen hundred and .
 
-- Signed, Sealed and Delivered by the said Employer said Employer in the presence of
+Signed, Sealed and Delivered by the said Employer said Employer in the presence of | . (Employer)
 
-- (Employer)
+(Witness)
 
-- (Witness)
+Occupation
 
-- Occupation
+Address
 
-- Address
+Signed, Sealed and Delivered by the said Pupil in the presence of | .
 
-- Signed, Sealed and Delivered by the said Pupil in the presence of
+(Witness)
 
-- (Witness)
+Occupation
 
-- Occupation
+Address
 
-- Address
+Signed, Sealed and Delivered by the said Parent or Guardian in the presence of | . (Parent or Guardian)
 
-- Signed, Sealed and Delivered by the said Parent or Guardian in the presence of
+(Witness)
 
-- (Parent or Guardian)
+Occupation
 
-- (Witness)
+Address
 
-- Occupation
-
-- Address
-
-- In the foregoing Articles words importing the singular number shall include the plural and vice versa, words importing the masculine gender shall include the feminine, the words importing persons shall include Firms and Corporations, unless there be anything in the context repugnant to such construction.
+In the foregoing Articles words importing the singular number shall include the plural and vice versa, words importing the masculine gender shall include the feminine, the words importing persons shall include Firms and Corporations, unless there be anything in the context repugnant to such construction.
 
 DISCHARGE
 
@@ -64,7 +62,7 @@ In Witness Whereof I have set my hand this . day of Nineteen hundred and .
 
 .
 
-* No receipt stamp necessary,
+* | No receipt stamp necessary,
 
 delete if not applicable.
 
