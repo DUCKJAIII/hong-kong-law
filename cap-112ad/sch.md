@@ -1,16 +1,18 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-ARTICLE 9 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE PEOPLE’S REPUBLIC OF BANGLADESH CONCERNING AIR SERVICES “ARTICLE 9 Avoidance of Double Taxation
+Article 9 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the People’s Republic of Bangladesh Concerning Air Services
 
-(1)Income or profits derived from the operation of aircraft in international traffic by an airline of one Contracting Party, including participation in a pool service, a joint air transport operation or an international operating agency, which are subject to tax in the area of that Contracting Party shall be exempt from income tax, profits tax and all other taxes on income or profits imposed in the area of the other Contracting Party.
+“ARTICLE 9 Avoidance of Double Taxation
 
-(2)Capital and assets of an airline of one Contracting Party relating to the operation of aircraft in international traffic shall be exempt from taxes of every kind and description on capital and assets imposed in the area of the other Contracting Party.
+(1) Income or profits derived from the operation of aircraft in international traffic by an airline of one Contracting Party, including participation in a pool service, a joint air transport operation or an international operating agency, which are subject to tax in the area of that Contracting Party shall be exempt from income tax, profits tax and all other taxes on income or profits imposed in the area of the other Contracting Party.
 
-(3)Gains from the alienation of aircraft operated in international traffic and movable property pertaining to the operation of such aircraft which are received by an airline of one Contracting Party shall be exempt from any tax on gains imposed in the area of the other Contracting Party.
+(2) Capital and assets of an airline of one Contracting Party relating to the operation of aircraft in international traffic shall be exempt from taxes of every kind and description on capital and assets imposed in the area of the other Contracting Party.
 
-(4)For the purposes of this Article:
+(3) Gains from the alienation of aircraft operated in international traffic and movable property pertaining to the operation of such aircraft which are received by an airline of one Contracting Party shall be exempt from any tax on gains imposed in the area of the other Contracting Party.
+
+(4) For the purposes of this Article:
 
 - (a)
 
@@ -34,18 +36,18 @@ ARTICLE 9 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMIN
 
   - the term “competent authority” means, in the case of the Hong Kong Special Administrative Region, the Commissioner of Inland Revenue or his authorised representative, or any person or body authorised to perform any functions at present exercisable by the Commissioner or similar functions, and, in the case of the People’s Republic of Bangladesh, Ministry of Finance or its authorised representative.
 
-(5)The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any disputes regarding the interpretation or application of this Article. Article 16 (Settlement of Disputes) shall not apply to any such dispute.
+(5) The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any disputes regarding the interpretation or application of this Article. Article 16 (Settlement of Disputes) shall not apply to any such dispute.
 
-(6)Notwithstanding Article 20 (Entry into Force) each Contracting Party shall notify to the other the completion of the procedures required by its law for the bringing into force of this Article and the Article shall thereupon have effect:
+(6) Notwithstanding Article 20 (Entry into Force) each Contracting Party shall notify to the other the completion of the procedures required by its law for the bringing into force of this Article and the Article shall thereupon have effect:
 
 - (a) in the Hong Kong Special Administrative Region, for any year of assessment beginning on or after 1st April in the calendar year in which this Agreement enters into force or the year in which the Contracting Parties have notified each other the completion of the above-mentioned procedures, whichever is the later;
 
 - (b) in the People’s Republic of Bangladesh, for any financial year beginning on or after 1st July in the calendar year in which this Agreement enters into force or the year in which the Contracting Parties have notified each other the completion of the above-mentioned procedures, whichever is the later.
 
-(7)Notwithstanding Article 18 (Termination) where notice of termination of this Agreement is given under that Article, this Article shall cease to have effect:
+(7) Notwithstanding Article 18 (Termination) where notice of termination of this Agreement is given under that Article, this Article shall cease to have effect:
 
 - (a) in the Hong Kong Special Administrative Region, for any year of assessment beginning on or after 1st April in the calendar year next following that in which notice is given;
 
 - (b) in the People’s Republic of Bangladesh, for any financial year beginning on or after 1st July in the calendar year next following that in which notice is given.
 
-(8)This Article shall cease to have effect in the event that an agreement for the avoidance of double taxation with respect to taxes on income, providing for similar exemptions to those in this Article, enters into force between the Contracting Parties.”.
+(8) This Article shall cease to have effect in the event that an agreement for the avoidance of double taxation with respect to taxes on income, providing for similar exemptions to those in this Article, enters into force between the Contracting Parties.”.

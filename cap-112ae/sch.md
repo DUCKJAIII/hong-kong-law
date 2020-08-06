@@ -1,18 +1,16 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-ARTICLES 1 TO 6 of the AGREEMENT BETWEEN THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND AND THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE
+Articles 1 to 6 of the Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Hong Kong Special Administrative Region of the People’s Republic of China for the Avoidance of Double Taxation on Revenues Arising from the Business of Shipping Transport
 
-PEOPLE’S REPUBLIC OF CHINA FOR THE AVOIDANCE OF
+“ARTICLE 1
 
-DOUBLE TAXATION ON REVENUES ARISING FROM
+Taxes covered
 
-THE BUSINESS OF SHIPPING TRANSPORT “ARTICLE 1 Taxes covered
+(1) This Agreement shall apply to taxes on income and on capital.
 
-- (1) This Agreement shall apply to taxes on income and on capital.
-
-- (2) The existing taxes to which this Agreement shall apply are in particular:
+(2) The existing taxes to which this Agreement shall apply are in particular:
 
 - (a) in the case of the United Kingdom:
 
@@ -26,11 +24,13 @@ THE BUSINESS OF SHIPPING TRANSPORT “ARTICLE 1 Taxes covered
 
   - profits tax.
 
-- (3) This Agreement shall also apply to any identical or substantially similar taxes which are imposed by either Contracting Party after the date of signature of this Agreement in addition to, or in place of, the existing taxes. The competent authorities of the Contracting Parties shall notify each other of any substantial changes which have been made in their respective taxation laws.
+(3) This Agreement shall also apply to any identical or substantially similar taxes which are imposed by either Contracting Party after the date of signature of this Agreement in addition to, or in place of, the existing taxes. The competent authorities of the Contracting Parties shall notify each other of any substantial changes which have been made in their respective taxation laws.
 
-ARTICLE 2 General definitions
+ARTICLE 2
 
-- (1) For the purposes of this Agreement, unless the context otherwise requires:
+General definitions
+
+(1) For the purposes of this Agreement, unless the context otherwise requires:
 
 - (a)
 
@@ -66,13 +66,15 @@ ARTICLE 2 General definitions
 
   - the term “person” includes an individual, a company and any other body of persons, but does not include a partnership.
 
-- (2) As regards the application of this Agreement at any time by a Contracting Party, any term not defined therein shall, unless the context otherwise requires, have the meaning that it has at that time under the laws of that Party for the purposes of the taxes to which this Agreement applies, any meaning under the applicable tax laws of that Party prevailing over a meaning given to the term under other laws of that Party.
+(2) As regards the application of this Agreement at any time by a Contracting Party, any term not defined therein shall, unless the context otherwise requires, have the meaning that it has at that time under the laws of that Party for the purposes of the taxes to which this Agreement applies, any meaning under the applicable tax laws of that Party prevailing over a meaning given to the term under other laws of that Party.
 
-ARTICLE 3 Shipping transport
+ARTICLE 3
 
-- (1) Profits of an enterprise of a Contracting Party from the operation of ships in international traffic shall be taxable only in the area of that Party.
+Shipping transport
 
-- (2) For the purposes of this Article, profits from the operation of ships in international traffic include:
+(1) Profits of an enterprise of a Contracting Party from the operation of ships in international traffic shall be taxable only in the area of that Party.
+
+(2) For the purposes of this Article, profits from the operation of ships in international traffic include:
 
 - (a) revenues and gross receipts from the operation of ships for the transport of persons, livestock, goods, mail or merchandise;
 
@@ -86,13 +88,21 @@ ARTICLE 3 Shipping transport
 
 - (c) interest on funds directly connected with that operation.
 
-- (3) The provisions of paragraph (1) of this Article shall also apply to profits from the participation in a pool, a joint business or an international operating agency, but only to so much of the profits so derived as is attributable to the participant in proportion to its share in the joint operation.
+(3) The provisions of paragraph (1) of this Article shall also apply to profits from the participation in a pool, a joint business or an international operating agency, but only to so much of the profits so derived as is attributable to the participant in proportion to its share in the joint operation.
 
-- (4) Gains derived by an enterprise of a Contracting Party from the alienation of ships operated in international traffic by that enterprise, or movable property pertaining to the operation of such ships, shall be taxable only in the area of that Party.
+(4) Gains derived by an enterprise of a Contracting Party from the alienation of ships operated in international traffic by that enterprise, or movable property pertaining to the operation of such ships, shall be taxable only in the area of that Party.
 
-- (5) Capital of an enterprise of a Contracting Party represented by ships operated by that enterprise in international traffic, or by movable property pertaining to the operation of such ships, shall be taxable only in the area of that Party.
+(5) Capital of an enterprise of a Contracting Party represented by ships operated by that enterprise in international traffic, or by movable property pertaining to the operation of such ships, shall be taxable only in the area of that Party.
 
-ARTICLE 4 Mutual agreement procedure The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any difficulties or doubts arising as to the interpretation or application of this Agreement. ARTICLE 5 Entry into force Each of the Contracting Parties shall notify to the other the completion of the procedures required by its law for the bringing into force of this Agreement. This Agreement shall enter into force on the date of the later of these notifications and shall thereupon have effect:
+ARTICLE 4
+
+Mutual agreement procedure
+
+The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any difficulties or doubts arising as to the interpretation or application of this Agreement.
+
+ARTICLE 5
+
+Entry into force Each of the Contracting Parties shall notify to the other the completion of the procedures required by its law for the bringing into force of this Agreement. This Agreement shall enter into force on the date of the later of these notifications and shall thereupon have effect:
 
 - (a) in the United Kingdom:
 
@@ -102,7 +112,9 @@ ARTICLE 4 Mutual agreement procedure The competent authorities of the Contractin
 
 - (b) in the Hong Kong Special Administrative Region, for any year of assessment beginning on or after 1st April in the calendar year next following that in which this Agreement enters into force.
 
-ARTICLE 6 Termination This Agreement shall remain in force until terminated by one of the Contracting Parties. Either Contracting Party may terminate this Agreement by giving written notice of termination at least six months before the end of any calendar year. In such event, this Agreement shall cease to have effect:
+ARTICLE 6
+
+Termination This Agreement shall remain in force until terminated by one of the Contracting Parties. Either Contracting Party may terminate this Agreement by giving written notice of termination at least six months before the end of any calendar year. In such event, this Agreement shall cease to have effect:
 
 - (a) in the United Kingdom:
 
