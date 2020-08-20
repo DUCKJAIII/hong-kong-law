@@ -1,10 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-ARTICLES 1 TO 7 OF THE AGREEMENT BETWEEN THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE KINGDOM OF DENMARK FOR THE AVOIDANCE OF DOUBLE TAXATION WITH RESPECT TO TAXES ON INCOME FROM SHIPPING TRANSPORT
+Articles 1 to 7 of the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Kingdom of Denmark for the Avoidance of Double Taxation with respect to Taxes on Income from Shipping Transport
 
-- ARTICLE 1 Scope of the Agreement This Agreement shall apply to enterprises of the Contracting Parties that operate ships in international traffic.
+- ARTICLE 1 Scope of the Agreement
+
+- This Agreement shall apply to enterprises of the Contracting Parties that operate ships in international traffic.
 
 - ARTICLE 2 Definitions
 
@@ -22,11 +24,11 @@ ARTICLES 1 TO 7 OF THE AGREEMENT BETWEEN THE HONG KONG SPECIAL ADMINISTRATIVE RE
 
       - the term “Denmark” means the Kingdom of Denmark, excluding the Faroe Islands and Greenland;
 
-    - d)
+    - d) the term “enterprise of a Contracting Party” means:
 
-      - the term “enterprise of a Contracting Party” means:
+        - (i) in the case of the Hong Kong Special Administrative Region, a business carried on by a person and
 
-        - (i) in the case of the Hong Kong Special Administrative Region, a business carried on by a person and —the business is normally controlled or managed in the Hong Kong Special Administrative Region, or
+        - —the business is normally controlled or managed in the Hong Kong Special Administrative Region, or
 
         - —the person is a company incorporated in the Hong Kong Special Administrative Region;
 
@@ -40,9 +42,7 @@ ARTICLES 1 TO 7 OF THE AGREEMENT BETWEEN THE HONG KONG SPECIAL ADMINISTRATIVE RE
 
       - the term “person” includes an individual, a company and any other body of persons, and, in the case of the Hong Kong Special Administrative Region, a partnership;
 
-    - g)
-
-      - the term “competent authority” means:
+    - g) the term “competent authority” means:
 
         - (i) in the Hong Kong Special Administrative Region, the Commissioner of Inland Revenue or his authorised representative or any person or body authorised to perform any function at present exercisable by the Commissioner or similar functions;
 
@@ -64,9 +64,7 @@ ARTICLES 1 TO 7 OF THE AGREEMENT BETWEEN THE HONG KONG SPECIAL ADMINISTRATIVE RE
 
       - (ii) the income tax to the municipalities (den kommunale indkomstskat);
 
-      - (iii) the income tax to the county municipalities
-
-  - (den amtskommunale indkomstskat).
+      - (iii) the income tax to the county municipalities (den amtskommunale indkomstskat).
 
   - 3. This Agreement shall apply also to any identical or substantially similar taxes that are imposed after the date of signature of this Agreement in addition to, or in place of, the existing taxes referred to in paragraph 2 of this Article, as well as any other taxes falling within the provisions of this Agreement which a Contracting Party may impose in the future. The competent authorities of the Contracting parties shall notify each other of any significant changes that have been made in their respective taxation laws and which may effect the application of the Agreement.
 
@@ -90,7 +88,9 @@ ARTICLES 1 TO 7 OF THE AGREEMENT BETWEEN THE HONG KONG SPECIAL ADMINISTRATIVE RE
 
   - 4. Gains derived by an enterprise of a Contracting Party from the alienation of ships operated in international traffic or of movable property (including containers and trailers, barges and related equipment for the transport of containers) pertaining to the operation of such ships shall be taxable only in that Contracting Party.
 
-- ARTICLE 5 Mutual Agreement Procedure The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any difficulties or doubts arising as to the interpretation or application of this Agreement.
+- ARTICLE 5 Mutual Agreement Procedure
+
+- The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any difficulties or doubts arising as to the interpretation or application of this Agreement.
 
 - ARTICLE 6 Entry into Force
 
