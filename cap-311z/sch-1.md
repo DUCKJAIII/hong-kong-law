@@ -210,11 +210,11 @@ Emission Standards
 
   - 3. Private car— (a) that is equipped with a compression-ignition engine; and (b) the design weight of which does not exceed 3 tonnes. | Sections 3(3) and 4(2) of this Part
 
-  - 4. Goods vehicle— (a) that is equipped with a positive-ignition engine of indirect-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Section 3(1), (3) or (4) of this Part
+  - 4. Goods vehicle— (a) that is equipped with a positive-ignition engine of indirect-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Section 3(2), (3) or (4) of this Part (L.N. 173 of 2018)
 
-  - 5. Goods vehicle— (a) that is equipped with a positive-ignition engine of direct-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(1), (3) or (4) and 4(1) of this Part
+  - 5. Goods vehicle— (a) that is equipped with a positive-ignition engine of direct-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(2), (3) or (4) and 4(2) of this Part (L.N. 173 of 2018)
 
-  - 6. Goods vehicle— (a) that is equipped with a compression-ignition engine; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(1) or (3) and 4(2) of this Part
+  - 6. Goods vehicle— (a) that is equipped with a compression-ignition engine; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(2) or (3) and 4(2) of this Part (L.N. 173 of 2018)
 
   - 7. Goods vehicle— (a) that is equipped with a positive-ignition engine; and (b) the design weight of which exceeds 3.5 tonnes. | Sections 3(6) or (7), 4(4) and 5 of this Part (L.N. 173 of 2018)
 
@@ -228,11 +228,11 @@ Emission Standards
 
   - 12. Bus— (a) that is equipped with a compression-ignition engine; and (b) the design weight of which exceeds 9 tonnes. | Sections 3(6) or (7), 4(3) and (4) and 5 of this Part (L.N. 173 of 2018)
 
-  - 13. Light bus— (a) that is equipped with a positive-ignition engine of indirect-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Section 3(1), (3) or (4) of this Part
+  - 13. Light bus— (a) that is equipped with a positive-ignition engine of indirect-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Section 3(2), (3) or (4) of this Part (L.N. 173 of 2018)
 
-  - 14. Light bus— (a) that is equipped with a positive-ignition engine of direct-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(1), (3) or (4) and 4(1) of this Part
+  - 14. Light bus— (a) that is equipped with a positive-ignition engine of direct-injection type; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(2), (3) or (4) and 4(2) of this Part (L.N. 173 of 2018)
 
-  - 15. Light bus— (a) that is equipped with a compression-ignition engine; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(1) or (3) and 4(2) of this Part
+  - 15. Light bus— (a) that is equipped with a compression-ignition engine; and (b) the design weight of which does not exceed 3.5 tonnes. | Sections 3(2) or (3) and 4(2) of this Part (L.N. 173 of 2018)
 
   - 16. Light bus— (a) that is equipped with a positive-ignition engine; and (b) the design weight of which exceeds 3.5 tonnes. | Section 2(5), (6) or (7) of this Part
 
@@ -330,19 +330,7 @@ Emission Standards
 
   - 3. Emission standards for certain non-road vehicles approved on or after 1 January 2019
 
-    - (1) European Union Motor Vehicle Emission Standards, comprising all of the following—
-
-      - (a) all the testing procedures, requirements and emission limits, including those for on-board diagnostic system (except Type VI test), specified in—
-
-        - (i) Regulation (EC) No. 715/2007 of the European Parliament and of the Council; and
-
-        - (ii) Commission Regulation (EC) No. 692/2008 as amended by its subsequent amendments up to and including amendments made by Commission Regulation (EU) No. 2016/646;
-
-      - (b) the emission limit values for Type I test specified in Table 2 (Euro 6 Emission Limits) of Annex I to Regulation (EC) No. 715/2007 of the European Parliament and of the Council as amended by Commission Regulation (EC) No. 692/2008 and its subsequent amendments up to and including amendments made by Commission Regulation (EU) No. 2016/646;
-
-      - (c) the emission standards and on-board diagnostic system standards specified in Row W, X, Y, ZA, ZB or ZC of Table 1 of Appendix 6 to Annex I to Commission Regulation (EC) No. 692/2008 as amended by its subsequent amendments up to and including amendments made by Commission Regulation (EU) No. 2016/646;
-
-      - (d) all the type approval requirements specified in Directive 2007/46/EC of the European Parliament and of the Council as amended by its subsequent amendments up to and including amendments made by Regulation (EU) No. 2015/758.
+    - (1) (Repealed L.N. 173 of 2018)
 
     - (2) European Union Motor Vehicle Emission Standards, comprising all of the following—
 
@@ -410,11 +398,7 @@ Emission Standards
 
   - 4. Emission standards for particulate emission from certain non-road vehicles approved on or after 1 January 2019
 
-    - (1) Number of particles emitted must not exceed 6 × 1012 per kilometre, as measured by the Type I test procedure specified in—
-
-      - (a) Regulation (EC) No. 715/2007 of the European Parliament and of the Council; and
-
-      - (b) Commission Regulation (EC) No. 692/2008 as amended by its subsequent amendments up to and including amendments made by Commission Regulation (EU) No. 2016/646.
+    - (1) (Repealed L.N. 173 of 2018)
 
     - (2) Number of particles emitted must not exceed 6 × 1011 per kilometre, as measured by the Type I test procedure specified in—
 
