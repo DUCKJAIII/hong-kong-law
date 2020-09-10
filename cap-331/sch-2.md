@@ -1,10 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-SCHEDULED OFFENCES
+Scheduled Offences
 
-- PART I
+- Part I
 
 - Column 1 | Column 2 | Column 3
 
@@ -84,7 +84,7 @@ SCHEDULED OFFENCES
 
 - (Added 14 of 2018 s. 13)
 
-- PART II
+- Part II
 
 - Column 1 | Column 2 | Column 3
 

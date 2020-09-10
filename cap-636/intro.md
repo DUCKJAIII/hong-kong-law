@@ -2,4 +2,4 @@ An Ordinance to provide for a mechanism for fire safety improvements to be made 
 
 [19 June 2020]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 5 of 2020)

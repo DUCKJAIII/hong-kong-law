@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 25, 26(1) & 27(4)]
 
-MAXIMUM CAPACITY AND MINIMUM HEIGHT
+Maximum Capacity and Minimum Height
 
 Column 1 | Column 2 | Column 3
 

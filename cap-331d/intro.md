@@ -1,5 +1,9 @@
-IMMIGRATION SERVICE (WELFARE FUND) REGULATION
+Immigration Service (Welfare Fund) Regulation
 
 (Cap. 331, section 22)
 
+(Enacting provision omitted—E.R. 5 of 2020)
+
 [19 November 1999] L.N. 289 of 1999
+
+(Format changes—E.R. 5 of 2020)

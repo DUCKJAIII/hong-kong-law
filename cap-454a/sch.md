@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [s. 1]
 
@@ -21,3 +21,17 @@ Hong Kong Twenty Cent Piece bearing on the reverse side the design shown in Figu
 Hong Kong Ten Cent Piece bearing on the reverse side the design shown in Figure 7(a) and on the obverse side the design shown in Figure 7(b) | Brass plated steel | 28.549 | 1.85 | One part in 495 parts
 
 Designs
+
+Figure 1(a) | Figure 1(b)
+
+Figure 2(a) | Figure 2(b)
+
+Figure 3(a) | Figure 3(b)
+
+Figure 4(a) | Figure 4(b)
+
+Figure 5(a) | Figure 5(b)
+
+Figure 6(a) | Figure 6(b)
+
+Figure 7(a) | Figure 7(b)
