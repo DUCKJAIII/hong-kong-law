@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-SECTION 10 OF THE AIR SERVICES ARRANGEMENT BETWEEN THE HONG KONG SPECIAL ADMINISTRATIVE REGION AND THE MACAO SPECIAL ADMINISTRATIVE REGION
+Section 10 of the Air Services Arrangement between the Hong Kong Special Administrative Region and the Macao Special Administrative Region
 
-SECTION 10 Avoidance of Double Taxation
+Section 10 Avoidance of Double Taxation
 
 - (1) For the purposes of this Section, unless the context otherwise requires:
 
@@ -46,12 +46,14 @@ SECTION 10 Avoidance of Double Taxation
 
   - (b) in Macao, for any tax year beginning on or after 1 January in the calendar year next following that in which this Arrangement is terminated.
 
-- (8) This Section will not have effect so long as an arrangement for the avoidance of double taxation with respect to taxes on income, profits, capital and gains providing for similar exemptions to those in this Section has effect between the Parties. * Note: Section 1 of the Air Services Arrangement reads in part as follows: “For the purpose of this Arrangement, unless the context otherwise requires: .
+- (8) This Section will not have effect so long as an arrangement for the avoidance of double taxation with respect to taxes on income, profits, capital and gains providing for similar exemptions to those in this Section has effect between the Parties. * Note: Section 1 of the Air Services Arrangement reads in part as follows: “For the purpose of this Arrangement, unless the context otherwise requires: ...
 
-  - (b)
+    - (b)
 
-    - the term “area”, in relation to Hong Kong, means the land and waters more particularly delineated in the map of the administrative division of the Hong Kong Special Administrative Region as promulgated in Order No. 221 of the State Council, and in relation to Macao, means the land and waters more particularly delineated in the map of the administrative division of the Macao Special Administrative Region as promulgated in Order No. 275 of the State Council; .
+      - the term “area”, in relation to Hong Kong, means the land and waters more particularly delineated in the map of the administrative division of the Hong Kong Special Administrative Region as promulgated in Order No. 221 of the State Council, and in relation to Macao, means the land and waters more particularly delineated in the map of the administrative division of the Macao Special Administrative Region as promulgated in Order No. 275 of the State Council;
 
-  - (d)
+    - ...
 
-    - the term “this Arrangement” includes the Annex hereto and any amendments to it or to this Arrangement.”.
+    - (d)
+
+      - the term “this Arrangement” includes the Annex hereto and any amendments to it or to this Arrangement.”.

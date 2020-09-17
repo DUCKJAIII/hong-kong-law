@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-ARTICLES 1 TO 6 of the Agreement Between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Federal Republic of Germany for the Avoidance of Double Taxation with Respect to Taxes on Income and on Capital of Shipping Enterprises
+Articles 1 to 6 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Federal Republic of Germany for the Avoidance of Double Taxation with respect to Taxes on Income and on Capital of Shipping Enterprises
 
 “Article 1 Taxes covered
 
