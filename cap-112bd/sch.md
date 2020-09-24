@@ -1,18 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-RESPECT TO TAXES ON INCOME FROM
-
-ARTICLES 1 TO 6 OF THE AGREEMENT BETWEEN THE HONG
-
-KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S
-
-REPUBLIC OF CHINA AND THE REPUBLIC OF FINLAND
-
-FOR THE AVOIDANCE OF DOUBLE TAXATION WITH
-
-AIRCRAFT OPERATION
+Articles 1 to 6 of the Agreement between the Hong Kong Special Administrative Region of the People’s Republic of China and the Republic of Finland for the Avoidance of Double Taxation with respect to Taxes on Income from Aircraft Operation
 
 - Article 1 Taxes covered
 
@@ -76,16 +66,18 @@ AIRCRAFT OPERATION
 
   - (3) Gains from the alienation of aircraft operated in international traffic and movable property pertaining to the operation of such aircraft which are received by an airline of one Contracting Party, the income and profits of which according to paragraph (1) are exempt from income tax, profits tax and all other taxes on income and profits imposed in the area of the other Contracting Party, shall be exempt from any tax on gains imposed in the area of the other Contracting Party.
 
-- Article 4 Mutual Agreement Procedure The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any disputes regarding the interpretation or application of this Agreement.
+- Article 4 Mutual Agreement Procedure
+
+- The competent authorities of the Contracting Parties shall, through consultation, endeavour to resolve by mutual agreement any disputes regarding the interpretation or application of this Agreement.
 
 - Article 5 Entry into Force Each Contracting Party shall in writing notify the other of the completion of the relevant procedures required by its law to bring this Agreement into force. This Agreement shall enter into force on the date on which the last notification is received and shall thereupon have effect:
 
-  - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, from the year of assessment beginning on or after 1 April 2002;
+    - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, from the year of assessment beginning on or after 1 April 2002;
 
     - (b) in Finland, in respect of Finnish tax, from the tax year beginning on or after 1 January 2002.
 
 - Article 6 Termination This Agreement shall remain in force indefinitely but either Contracting Party may terminate the Agreement by giving written notice of termination at least six months before the end of any calendar year. In such event, this Agreement shall cease to have effect:
 
-  - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, from the year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
+    - (a) in the Hong Kong Special Administrative Region, in respect of Hong Kong Special Administrative Region tax, from the year of assessment beginning on or after 1 April in the calendar year next following that in which the notice is given;
 
     - (b) in Finland, in respect of Finnish tax, from the tax year beginning on or after 1 January in the calendar year next following that in which the notice is given.

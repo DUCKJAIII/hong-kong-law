@@ -1,12 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-ARTICLE 11 OF THE AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE FEDERAL DEMOCRATIC REPUBLIC OF ETHIOPIA CONCERNING AIR SERVICES
+Article 11 of the Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Federal Democratic Republic of Ethiopia Concerning Air Services
 
-- ARTICLE 11 Avoidance of Double Taxation from Exercise of International Air
-
-- Transportation Activities
+- ARTICLE 11 Avoidance of Double Taxation from Exercise of International Air Transportation Activities
 
   - (1) Income or profits derived from the operation of aircraft in international traffic by an airline of one Contracting Party, including participation in a pool service, a joint air transport operation or an international operating agency, which are subject to tax in the area of that Contracting Party shall be exempt from income tax, profits tax and all other taxes on income or profits imposed in the area of the other Contracting Party.
 
