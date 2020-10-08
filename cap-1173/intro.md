@@ -2,13 +2,15 @@ An Ordinance to provide for the vesting in The Bank of East Asia, Limited of the
 
 [17 April 2003]
 
+(Format changes—E.R. 5 of 2020)
+
 Preamble WHEREAS—
 
-- (a) The Bank of East Asia, Limited 東亞銀行有限公司 (hereinafter called “Bank of East Asia”) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong;
+- (a) The Bank of East Asia, Limited 東亞銀行有限公司 (hereinafter called Bank of East Asia) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong;
 
-- (b) East Asia Credit Company Limited (東亞授信有限公司) (hereinafter called “EACredit”) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a deposit-taking company registered under the Banking Ordinance (Cap. 155) carrying on the business of taking deposits as a deposit-taking company in Hong Kong;
+- (b) East Asia Credit Company Limited (東亞授信有限公司) (hereinafter called EACredit) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a deposit-taking company registered under the Banking Ordinance (Cap. 155) carrying on the business of taking deposits as a deposit-taking company in Hong Kong;
 
-- (c) East Asia Finance Company, Limited (東亞財務有限公司) (hereinafter called “EAFinance”) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a restricted licence bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of taking deposits as a restricted licence bank in Hong Kong;
+- (c) East Asia Finance Company, Limited (東亞財務有限公司) (hereinafter called EAFinance) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a restricted licence bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of taking deposits as a restricted licence bank in Hong Kong;
 
 - (d) EACredit and EAFinance are wholly owned subsidiaries of Bank of East Asia;
 

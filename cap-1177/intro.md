@@ -2,13 +2,15 @@ An Ordinance to provide for the vesting in Citibank (Hong Kong) Limited (花旗�
 
 [3 June 2005]
 
+(Format changes—E.R. 5 of 2020)
+
 Preamble WHEREAS—
 
-- (a) Citibank (Hong Kong) Limited (花旗銀行(香港)有限公司) (hereinafter called “Citibank (Hong Kong)”) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a bank authorized under the Banking Ordinance (Cap. 155);
+- (a) Citibank (Hong Kong) Limited (花旗銀行(香港)有限公司) (hereinafter called Citibank (Hong Kong)) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and is a bank authorized under the Banking Ordinance (Cap. 155);
 
-- (b) Citibank, N.A. (花旗銀行) (hereinafter called “Citibank”) is a national banking association organized under the laws of the United States having its principal place of business in the State of New York and is a bank authorized under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
+- (b) Citibank, N.A. (花旗銀行) (hereinafter called Citibank) is a national banking association organized under the laws of the United States having its principal place of business in the State of New York and is a bank authorized under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
 
-- (c) Citibank operates that part of its business which constitutes the retail banking business in Hong Kong through a branch in Hong Kong (hereinafter called “Citibank, Hong Kong Branch”);
+- (c) Citibank operates that part of its business which constitutes the retail banking business in Hong Kong through a branch in Hong Kong (hereinafter called Citibank, Hong Kong Branch);
 
 - (d) Citibank (Hong Kong) is a wholly owned subsidiary of Citibank and is a member of the Citibank group of companies of which Citigroup Inc. is the ultimate holding company;
 
