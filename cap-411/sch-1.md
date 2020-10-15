@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 3(4) & 27] (Amended 6 of 2010 s. 28)
 
-PROVISIONS WITH RESPECT TO THE BOARD AND MEMBERS THEREOF
+Provisions with respect to the Board and Members thereof
 
 - 1. The Board shall have a common seal.
 

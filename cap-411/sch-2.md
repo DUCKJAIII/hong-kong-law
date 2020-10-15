@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 4, 6(3), 7(1) & 27]
 
-BODIES SPECIFIED FOR THE PURPOSES OF SECTION 7(1)
+Bodies Specified for the Purposes of Section 7(1)
 
 Item | Specified body | Proportion of the net resources of the Board to be distributed for a relevant period
 

@@ -3,3 +3,5 @@ To provide for the restriction and, where necessary, the reduction of heights of
 (Amended 11 of 1966 s. 2)
 
 [7 June 1957]
+
+(Format changes—E.R. 5 of 2020)
