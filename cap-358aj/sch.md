@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [s. 1]
 
@@ -32,7 +32,7 @@ The level of dissolved oxygen should not be less than 4 mg per litre. | Whole zo
 
 E. | pH
 
-Human activity should not cause the pH of the water to exceed the range of 6.5-8.5 units. | Whole zone
+Human activity should not cause the pH of the water to exceed the range of 6.5–8.5 units. | Whole zone
 
 F. | TEMPERATURE
 
