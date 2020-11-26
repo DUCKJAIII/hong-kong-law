@@ -1,5 +1,9 @@
-SPECIFICATION OF ARRANGEMENTS (GOVERNMENT OF CANADA CONCERNING AIR SERVICES) (DOUBLE TAXATION) ORDER
+Specification of Arrangements (Government of Canada concerning Air Services) (Double Taxation) Order
 
 (Cap. 112, section 49)
 
+(Enacting provision omitted—E.R. 6 of 2020)
+
 [27 September 1996]
+
+(Format changes—E.R. 6 of 2020)
