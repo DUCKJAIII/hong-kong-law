@@ -4,7 +4,9 @@ Editorial Note:
 
 # Schedule 1
 
-[s. 4]
+[ss. 4 & 8]
+
+(Amended 21 of 2020 s. 72)
 
 Duties of the Official Solicitor
 
@@ -28,4 +30,4 @@ Duties of the Official Solicitor
 
   - 3. To intervene in proceedings before the Court. (Amended 25 of 1998 s. 2)
 
-- Part 3 If requested by the Juvenile Court, to act for any party involved in proceedings under the Protection of Women and Juveniles Ordinance (Cap. 213) relating to the care and protection of a child or juvenile.
+- Part 3 If requested by the Juvenile Court, to act for any party involved in proceedings under the Protection of Children and Juveniles Ordinance (Cap. 213) relating to the care and protection of a child or juvenile. (Amended 21 of 2020 s. 59)

@@ -1,6 +1,10 @@
 # Schedule
 
-Vehicle Mechanic Vehicle Electrician Vehicle Panel Beater/Body Builder Vehicle Painter Construction Plant Mechanic Clothing Machine Mechanic Knitting Machine Mechanic Electrical Fitter Electrical Appliances Service Mechanic Cable Jointer (Power) Overhead Linesman Lift Electrician Lift Mechanic Refrigeration/Air-Conditioning Mechanic Radio/Television Mechanic Mould and Die Maker and Repairer Printing Machine Operator (Letterpress) Compositor Process Camera Operator Offset Litho Plate-Maker Printing Machine Operator (Offset Litho) Bookbinder
+[s. 2] (21 of 2020 s. 69)
+
+Vehicle Mechanic Vehicle Electrician Vehicle Panel Beater/Body Builder Vehicle Painter Construction Plant Mechanic Clothing Machine Mechanic Knitting Machine Mechanic Electrical Fitter Electrical Appliances Service Mechanic Cable Jointer (Power) Overhead Linesman Lift Electrician Lift Mechanic Refrigeration/Air-Conditioning Mechanic Radio/Television Mechanic Mould and Die Maker and Repairer Printing Machine Operator (Letterpress) Compositor Process Camera Operator Offset Litho Plate-Maker Printing Machine Operator (Offset Litho)
+
+Bookbinder
 
 (L.N. 165 of 1976)
 

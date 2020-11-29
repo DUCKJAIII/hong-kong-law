@@ -356,13 +356,13 @@ on the . day of . 19.to answer questions for the purpose of determining an appli
 
 and .
 
-If you fail without lawful excuse to comply with this summons, you will be guilty of an offence under section 10(2) of the Marriage Reform Ordinance (Cap. 178) and will be liable to a fine of $1,000 and to imprisonment for 6 months.
+If you fail without lawful excuse to comply with this summons, you will be guilty of an offence under section 10(2) of the Marriage Reform Ordinance (Cap. 178) and will be liable to a fine at level 1 and to imprisonment for 6 months.
 
 Dated this day of 19
 
 p. Registrar of Marriages
 
-(E.R. 2 of 2019)
+(E.R. 2 of 2019; 21 of 2020 s. 84)
 
 _
 
