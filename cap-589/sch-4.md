@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Schedule 4
 
 [ss. 33 & 67]
 
-REQUIREMENTS FOR AFFIDAVIT FOR APPLICATION FOR ISSUE OF DEVICE RETRIEVAL WARRANT
+Requirements for Affidavit for Application for Issue of Device Retrieval Warrant
 
 - An affidavit supporting an application for the issue of a device retrieval warrant for the retrieval of any of the devices authorized to be used under a prescribed authorization is to—
 

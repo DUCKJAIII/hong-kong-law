@@ -1,10 +1,10 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 8, 11, 14, 17, 20 & 67]
 
-REQUIREMENTS FOR AFFIDAVIT OR STATEMENT FOR APPLICATION FOR ISSUE OR RENEWAL OF PRESCRIBED AUTHORIZATION FOR INTERCEPTION OR COVERT SURVEILLANCE
+Requirements for Affidavit or Statement for Application for Issue or Renewal of Prescribed Authorization for Interception or Covert Surveillance
 
-- PART 1 APPLICATION FOR ISSUE OF JUDGE’S AUTHORIZATION FOR INTERCEPTION
+- Part 1 Application for Issue of Judge’s Authorization for Interception
 
   - An affidavit supporting an application for the issue of a judge’s authorization for interception is to—
 
@@ -46,7 +46,7 @@ REQUIREMENTS FOR AFFIDAVIT OR STATEMENT FOR APPLICATION FOR ISSUE OR RENEWAL OF 
 
     - (c) identify by name, rank and post the applicant and any officer of the department concerned approving the making of the application.
 
-- PART 2 APPLICATION FOR ISSUE OF JUDGE’S AUTHORIZATION FOR TYPE 1 SURVEILLANCE
+- Part 2 Application for Issue of Judge’s Authorization for Type 1 Surveillance
 
   - An affidavit supporting an application for the issue of a judge’s authorization for Type 1 surveillance is to—
 
@@ -84,7 +84,7 @@ REQUIREMENTS FOR AFFIDAVIT OR STATEMENT FOR APPLICATION FOR ISSUE OR RENEWAL OF 
 
     - (c) identify by name, rank and post the applicant and any officer of the department concerned approving the making of the application.
 
-- PART 3 APPLICATION FOR ISSUE OF EXECUTIVE AUTHORIZATION FOR TYPE 2 SURVEILLANCE
+- Part 3 Application for Issue of Executive Authorization for Type 2 Surveillance
 
   - A statement supporting an application for the issue of an executive authorization for Type 2 surveillance is to—
 
@@ -122,7 +122,7 @@ REQUIREMENTS FOR AFFIDAVIT OR STATEMENT FOR APPLICATION FOR ISSUE OR RENEWAL OF 
 
     - (c) identify by name, rank and post the applicant.
 
-- PART 4 APPLICATION FOR RENEWAL OF JUDGE’S AUTHORIZATION OR EXECUTIVE AUTHORIZATION FOR INTERCEPTION OR COVERT SURVEILLANCE
+- Part 4 Application for Renewal of Judge’s Authorization or Executive Authorization for Interception or Covert Surveillance
 
   - An affidavit or statement supporting an application for the renewal of a judge’s authorization for interception or Type 1 surveillance or an executive authorization for Type 2 surveillance is to—
 

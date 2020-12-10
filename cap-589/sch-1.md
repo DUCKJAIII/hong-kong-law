@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2 & 67]
 
-DEPARTMENTS
+Departments
 
-- PART 1 DEPARTMENTS SPECIFIED FOR INTERCEPTION, ETC.
+- Part 1 Departments Specified for Interception, etc.
 
 - 1. | Customs and Excise Department
 
@@ -12,7 +12,7 @@ DEPARTMENTS
 
 - 3. | Independent Commission Against Corruption
 
-- PART 2 DEPARTMENTS SPECIFIED FOR COVERT SURVEILLANCE, ETC.
+- Part 2 Departments Specified for Covert Surveillance, etc.
 
 - 1. | Customs and Excise Department
 

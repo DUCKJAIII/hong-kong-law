@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [reg. 2] (L.N. 135 of 1994)
 

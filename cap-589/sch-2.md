@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 6, 53 & 67]
 
-PROCEDURES OF, AND OTHER MATTERS RELATING TO, PANEL JUDGE
+Procedures of, and Others Matters relating to, Panel Judge
 
 - 1. Provisions for consideration of applications by panel judge
 
@@ -44,4 +44,4 @@ PROCEDURES OF, AND OTHER MATTERS RELATING TO, PANEL JUDGE
 
   - (6)
 
-    - In this section, “relevant written determination provision” (有關書面決定條文) means section 9(3), 12(3), 24(5) (whether with or without reference to section 28 of this Ordinance), 27(5) or 34(3) of this Ordinance.
+    - In this section, relevant written determination provision (有關書面決定條文) means section 9(3), 12(3), 24(5) (whether with or without reference to section 28 of this Ordinance), 27(5) or 34(3) of this Ordinance.
