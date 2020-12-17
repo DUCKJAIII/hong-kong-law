@@ -1,10 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [reg. 3(1) & (1A)]
 
-FIRE SERVICE (INSTALLATION CONTRACTORS) REGULATIONS (Regulation 3(1)) FORM 1 APPLICATION FOR REGISTRATION AS A FIRE SERVICE
+Fire Service (Installation Contractors) Regulations (Regulation 3(1)) Form 1 Application for Registration as a Fire Service
 
-INSTALLATION CONTRACTOR CLASS 1 AND/OR CLASS 2
+Installation Contractor Class 1 and/or Class 2
 
 To: Director of Fire Services
 
@@ -14,7 +14,7 @@ I hereby make application to be registered as a Fire Service Installation Contra
 
 2. | Registered address of company or firm
 
-3. | Name of persons holding qualifications required for registration | NAME | DATE OF BIRTH | IDENTITY CARD NO. | QUALIF- ICATION | *IN FULL TIME EMPLOYMENT WITH APPLICANT | *IN PART TIME EMPLOY- MENT WITH APPLICANT
+3. | Name of persons holding qualifications required for registration | Name | Date of Birth | Identity Card No. | Qualif- ication | *In Full Time Employment with Applicant | *In Part Time Employ- ment with Applicant
 
 *Please tick where applicable.
 
@@ -40,9 +40,11 @@ Signature of applicant
 
 Date
 
-FIRE SERVICE (INSTALLATION CONTRACTORS) REGULATIONS (Regulation 3(1A)) FORM 2 APPLICATION FOR REGISTRATION AS A FIRE SERVICE
+_
 
-INSTALLATION CONTRACTOR CLASS 3
+Fire Service (Installation Contractors) Regulations (Regulation 3(1A)) Form 2 Application for Registration as a Fire Service
+
+Installation Contractor Class 3
 
 To: Director of Fire Services
 
@@ -68,10 +70,10 @@ in maintenance, repair and inspection of fire
 
 service installations and equipment
 
-- Signature of applicant
+Signature of applicant
 
-- (will be accepted as specimen signature)
+(will be accepted as specimen signature)
 
-- Date
+Date
 
-- (L.N. 268 of 1978; L.N. 263 of 1986; L.N. 78 of 1997)
+(L.N. 268 of 1978; L.N. 263 of 1986; L.N. 78 of 1997)

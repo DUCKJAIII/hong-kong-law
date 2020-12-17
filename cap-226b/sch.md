@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
-(Adaptation amendments retroactively made - see 15 of 1999 s. 3)
+Form 1
 
-FORM 1 | [s. 7]
+[s. 7]
 
 Juvenile Offenders Ordinance (Chapter 226) Warrant of Commitment to Place of Detention/Training Centre* (Remand)
 
@@ -38,15 +38,15 @@ The hearing of the case being adjourned, you, the said police officers, are ther
 
 Dated this . day of . 19 .
 
-.
-
-Magistrate.
+Magistrate
 
 * Delete as appropriate.
 
 (15 of 1999 s. 3) _
 
-FORM 2 | [s. 9]
+Form 2
+
+[s. 9]
 
 Juvenile Offenders Ordinance (Chapter 226) Notice to Parent or Guardian to Attend
 
@@ -82,15 +82,15 @@ You are therefore required to attend before the Juvenile Court sitting at . on .
 
 Dated this . day of . 19 .
 
-.
-
-Magistrate.
+Magistrate
 
 * Delete either (a) or (b).
 
 _
 
-FORM 3 | [s. 14]
+Form 3
+
+[s. 14]
 
 Juvenile Offenders Ordinance (Chapter 226) Warrant of Commitment to Place of Detention (Committal on conviction)
 
@@ -120,13 +120,13 @@ These are therefore to command you the said police officers to take the defendan
 
 Dated this . day of . 19 .
 
-.
-
-Magistrate.
+Magistrate
 
 (15 of 1999 s. 3) _
 
-FORM 4 | [s. 14A]
+Form 4
+
+[s. 14A]
 
 Juvenile Offenders Ordinance (Chapter 226) Supervision Order
 
@@ -148,9 +148,7 @@ I HEREBY ORDER that upon your release from .
 
 Dated this . day of . 19 .
 
-.
-
-Director of Social Welfare.
+Director of Social Welfare
 
 Note: (1) Insert name of child or young person detained in a place of detention.
 
@@ -158,7 +156,9 @@ Note: (1) Insert name of child or young person detained in a place of detention.
 
 _
 
-FORM 5 | [s. 14B]
+Form 5
+
+[s. 14B]
 
 Juvenile Offenders Ordinance (Chapter 226) Recall Order
 
@@ -172,12 +172,10 @@ Being satisfied that (1) .
 
 Dated this . day of . 19 .
 
-.
-
-Director of Social Welfare.
+Director of Social Welfare
 
 Note: (1) Insert name of child or young person to be recalled.
 
 (2) Insert name of supervising organization or person.
 
-(L.N. 145 of 1977; L.N. 124 of 1995)
+(L.N. 145 of 1977; L.N. 124 of 1995; E.R. 7 of 2020)

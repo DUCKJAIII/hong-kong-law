@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [regs. 3, 4A, 4B, 4C & 7]
 
-FEES
+Fees
 
 Item | Class of registered contractor | Details | Fee $ | Fee due and payable
 
