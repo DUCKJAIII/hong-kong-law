@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND FOR THE SURRENDER OF FUGITIVE OFFENDERS
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the United Kingdom of Great Britain and Northern Ireland for the Surrender of Fugitive Offenders
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”), having been duly authorised to conclude this Agreement by the Central People’s Government of the People’s Republic of China, and the Government of the United Kingdom of Great Britain and Northern Ireland (“United Kingdom”), (hereinafter referred to as “the Parties”);
 

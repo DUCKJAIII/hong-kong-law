@@ -1,5 +1,9 @@
-FUGITIVE OFFENDERS (SINGAPORE) ORDER
+Fugitive Offenders (Singapore) Order
 
 (Cap. 503, section 3)
 
+(Enacting provision omitted—E.R. 7 of 2020)
+
 [11 June 1998] L.N. 236 of 1998
+
+(Format changes—E.R. 7 of 2020)
