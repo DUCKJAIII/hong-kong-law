@@ -1,4 +1,6 @@
-Tsing Ma Control Area (Tolls, Fees and Charges) Regulation
+Tsing Ma Control Area (Fees and Charges) Regulation
+
+(L.N. 37 of 2020)
 
 (Cap. 498, section 27(1))
 
