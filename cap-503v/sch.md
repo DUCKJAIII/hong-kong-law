@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE DEMOCRATIC SOCIALIST REPUBLIC OF SRI LANKA CONCERNING SURRENDER OF FUGITIVE OFFENDERS
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Democratic Socialist Republic of Sri Lanka concerning Surrender of Fugitive Offenders
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been duly authorised to conclude this Agreement by the Central People’s Government of the People’s Republic of China, and the Government of the Democratic Socialist Republic of Sri Lanka, (hereinafter referred to as “the Parties”),
 

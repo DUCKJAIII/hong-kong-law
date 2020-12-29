@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF THE PORTUGUESE REPUBLIC CONCERNING SURRENDER OF FUGITIVE OFFENDERS
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Portuguese Republic concerning Surrender of Fugitive Offenders
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been duly authorised to conclude this Agreement by the Central People’s Government of the People’s Republic of China and the Government of the Portuguese Republic,
 
@@ -34,9 +34,15 @@ OFFENCES
 
 - (21) | an offence against laws relating to environmental pollution or protection of public health
 
-- (22) (23) (24) | mutiny or any mutinous act committed on board a vessel at sea piracy involving ships or aircraft, according to international law unlawful seizure or exercise of control of an aircraft or other means of transportation
+- (22) | mutiny or any mutinous act committed on board a vessel at sea
 
-- (25) (26) (27) | genocide or direct and public incitement to commit genocide facilitating or permitting the escape of a person from custody an offence against the laws relating to the control of exportation or importation of goods of any type, or the international transfer of funds
+- (23) | piracy involving ships or aircraft, according to international law
+
+- (24) | unlawful seizure or exercise of control of an aircraft or other means of transportation
+
+- (25) | genocide or direct and public incitement to commit genocide
+
+- (26) (27) | facilitating or permitting the escape of a person from custody an offence against the laws relating to the control of exportation or importation of goods of any type, or the international transfer of funds
 
 - (28) | smuggling; offences against the laws relating to import and export of prohibited items, including historical and archaeological items
 
@@ -44,7 +50,13 @@ OFFENCES
 
 - (36) | offences relating to fiscal matters, taxes or duties, notwithstanding that the law of the requested Party does not impose the same kind of tax or duty or does not contain a tax duty or customs regulation of the same kind as the requesting Party
 
-- (37) (38) (39) (40) | offences relating to the unlawful escape from custody; mutiny in prison bigamy an offence relating to women and girls any offence against the law relating to false or misleading trade descriptions
+- (37) | offences relating to the unlawful escape from custody; mutiny in prison
+
+- (38) | bigamy
+
+- (39) | an offence relating to women and girls
+
+- (40) | any offence against the law relating to false or misleading trade descriptions
 
 - (41) | offences relating to the possession or laundering of proceeds obtained from the commission of any offence for which surrender may be granted under this Agreement
 
