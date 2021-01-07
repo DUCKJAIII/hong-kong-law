@@ -2,11 +2,13 @@ To provide for facilitating the vesting in Deutsche Bank Aktiengesellschaft of t
 
 [18 March 1988]
 
+(Format changes—E.R. 7 of 2020)
+
 Preamble WHEREAS—
 
-- (1) Deutsche Bank Aktiengesellschaft (hereinafter called “Deutsche Bank”) is a company organised under the law of the Federal Republic of Germany having its registered place of business at Frankfurt am Main;
+- (1) Deutsche Bank Aktiengesellschaft (hereinafter called Deutsche Bank) is a company organised under the law of the Federal Republic of Germany having its registered place of business at Frankfurt am Main;
 
-- (2) Deutsche Bank (Asia) Aktiengesellschaft (hereinafter called “DB Asia”) is a company organised under the law of the Federal Republic of Germany having its registered place of business at Hamburg and is a wholly-owned subsidiary of Deutsche Bank;
+- (2) Deutsche Bank (Asia) Aktiengesellschaft (hereinafter called DB Asia) is a company organised under the law of the Federal Republic of Germany having its registered place of business at Hamburg and is a wholly-owned subsidiary of Deutsche Bank;
 
 - (3) DB Asia is a bank licensed under the Banking Ordinance (Cap. 155) and carries on the business of banking in Hong Kong and elsewhere;
 

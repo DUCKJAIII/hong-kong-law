@@ -2,11 +2,13 @@ To provide for the vesting in The Daiwa Bank, Limited of the Hong Kong undertaki
 
 [8 July 1988]
 
+(Format changes—E.R. 7 of 2020)
+
 Preamble WHEREAS—
 
-- (1) Rainier International Bank (hereinafter called “Rainier”) is an Edge Act corporation organized under the laws of the United States of America having its home office at Los Angeles;
+- (1) Rainier International Bank (hereinafter called Rainier) is an Edge Act corporation organized under the laws of the United States of America having its home office at Los Angeles;
 
-- (2) The Daiwa Bank, Limited (hereinafter called “Daiwa”) is a company organized under the laws of Japan having its registered office at Osaka;
+- (2) The Daiwa Bank, Limited (hereinafter called Daiwa) is a company organized under the laws of Japan having its registered office at Osaka;
 
 - (3) Rainier is a bank licensed under the Banking Ordinance (Cap. 155) and carries on the business of banking in the United States of America and Hong Kong;
 

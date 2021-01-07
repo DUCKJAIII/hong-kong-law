@@ -2,11 +2,13 @@ To provide for the vesting in First Pacific Bank Limited of the undertaking of F
 
 [15 December 1989]
 
+(Format changes—E.R. 7 of 2020)
+
 Preamble WHEREAS—
 
-- (1) First Pacific Bank Limited (hereinafter called “First Pacific Bank”) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and, as a bank licensed under the Banking Ordinance (Cap. 155), carries on the business of banking in Hong Kong and elsewhere;
+- (1) First Pacific Bank Limited (hereinafter called First Pacific Bank) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and, as a bank licensed under the Banking Ordinance (Cap. 155), carries on the business of banking in Hong Kong and elsewhere;
 
-- (2) Far East Bank, Limited (hereinafter called “Far East Bank”) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and, as a bank licensed under the Banking Ordinance (Cap. 155), carries on the business of banking in Hong Kong;
+- (2) Far East Bank, Limited (hereinafter called Far East Bank) is a company incorporated under the laws of Hong Kong having its registered office in Hong Kong and, as a bank licensed under the Banking Ordinance (Cap. 155), carries on the business of banking in Hong Kong;
 
 - (3) First Pacific Bank is a wholly owned subsidiary of Far East Bank;
 
