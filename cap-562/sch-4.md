@@ -1,8 +1,8 @@
 # Schedule 4
 
-[ss 2, 8 & 43 &
+[ss 2, 8 & 43 & Schs. 5, 6, 7, 8 & 10]
 
-Schs. 5, 6, 7 & 8]
+(Amended 23 of 2020 s. 6)
 
 Domestic Free Television Programme Service Supplementary Provisions
 
@@ -16,7 +16,7 @@ Domestic Free Television Programme Service Supplementary Provisions
 
     - service (服務) means a domestic free television programme service the subject of a licence.
 
-  - 2. Application for licence A licence shall not be granted to or held by a company which is the subsidiary of a corporation.
+  - 2. (Repealed 23 of 2020 s. 6)
 
   - 3. Television programmes supplied by Government
 

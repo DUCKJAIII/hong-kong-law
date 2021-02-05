@@ -1,12 +1,8 @@
-Editorial Note:
-
-* Commencement date: 7 July 2000.
-
 # Schedule 1
 
-[ss. 2, 8, 42 & 43
+[ss. 2, 8, 42 & 43 & Schs. 4, 8 & 10]
 
-& Schs. 4 & 8]
+(Amended 23 of 2020 s. 5)
 
 Disqualification for Holding Domestic Free or Pay Television Programme Service Licences and Restriction on Voting Control of Voting Controllers
 
@@ -15,12 +11,6 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
   - 1. Interpretation
 
     - (1) In this Schedule, unless the context otherwise requires—
-
-      - advertising agency (廣告宣傳代理商) means a person who—
-
-        - (a) carries on business as an advertising agent; or
-
-        - (b) exercises control of a person who carries on business as an advertising agent;
 
       - associate (相聯者), in relation to a voting controller holding voting control (whether the controller is qualified or unqualified), means—
 
@@ -86,7 +76,7 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
         - (c) a corporation which is under the influence of the second corporation;
 
-      - disqualified person (不符合持牌資格人士) means a person who is a disqualified person under section 4, 5, 6 or 7;
+      - disqualified person (不符合持牌資格人士) means a person who is a disqualified person under section 4 or 5; (Amended 23 of 2020 s. 5)
 
       - influence (影響、影響力), in relation to a corporation, means the power of a voting controller to ensure—
 
@@ -128,7 +118,11 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
           - (v) such other person as may be prescribed;
 
-      - relative (親屬), in relation to an individual, means the spouse, parent, child, brother, sister, brother-in-law, father-in-law, mother-in-law, sister-in-law, daughter-in-law, son-in-law, aunt, cousin, uncle, niece, nephew, grandfather or grandmother of the individual, and for the purposes of this definition, an adopted child shall be regarded as a child both of the natural parents and the adoptive parents and a stepchild as the child both of the natural parents and any step parents;
+      - relative (親屬), in relation to an individual, means a spouse, parent, child, brother or sister of the individual, and for the purposes of this definition—
+
+        - (a) an adopted child is regarded as a child both of the natural parents and the adoptive parents; and
+
+        - (b) a stepchild is regarded as a child both of the natural parents and any step-parents; (Replaced 23 of 2020 s. 5)
 
       - total voting control (總計表決控制權) means the aggregate of voting control;
 
@@ -149,6 +143,8 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
         - (f) as a chargor of voting shares of a licensee unless the chargee of the voting shares or the nominee of the chargee has given notice in writing to the chargor under the charge of an intention to exercise the right to vote attaching to such voting shares;
 
       - voting controller (表決控權人) means a person who either alone or with 1 or more other persons holds voting control.
+
+    - (Amended 23 of 2020 s. 5)
 
     - (2) Where—
 
@@ -228,7 +224,7 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
       - (a) a licensee in the same category of licence;
 
-      - (b) a licensee in a different category of licence, including a non-domestic television programme service licence and an other television programme service licence (except that a non-domestic television programme service licensee is not a disqualified person in relation to a domestic pay television programme service licence);
+      - (b) a licensee in a different category of licence; (Amended 23 of 2020 s. 5)
 
       - (c) a person who exercises control in the licensee mentioned in paragraph (a) or (b);
 
@@ -250,29 +246,7 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
       - (ii) a person mentioned in paragraph (b).
 
-  - 6. Disqualification of advertising agencies The following are disqualified persons in relation to a licence—
-
-    - (a) an advertising agency;
-
-    - (b) a person who exercises control over an advertising agency; or
-
-    - (c) an associate of—
-
-      - (i) an advertising agency; or
-
-      - (ii) a person mentioned in paragraph (b).
-
-  - 7. Disqualification of local newspapers The following are disqualified persons in relation to a licence—
-
-    - (a) the proprietor of a newspaper printed or produced in Hong Kong;
-
-    - (b) a person who exercises control over a proprietor mentioned in paragraph (a); or
-
-    - (c) an associate of—
-
-      - (i) a proprietor mentioned in paragraph (a); or
-
-      - (ii) a person mentioned in paragraph (b).
+  - 6-7. (Repealed 23 of 2020 s. 5)
 
   - 8. Restriction on disqualified persons acting in association with voting controllers
 
@@ -536,9 +510,9 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
   - (Amended 17 of 2011 s. 28)
 
-  - 20. 2% to 10% control limits by unqualified voting controller subject to approval of Authority (Amended 17 of 2011 s. 28)
+  - 20. Control limits by unqualified voting controller subject to approval of Authority (Amended 17 of 2011 s. 28; 23 of 2020 s. 5)
 
-    - (1) An unqualified voting controller shall not, without the prior approval in writing of the Authority— (Amended 17 of 2011 s. 28)
+    - (1) An unqualified voting controller must not, without the prior approval in writing of the Authority— (Amended 17 of 2011 s. 28; 23 of 2020 s. 5)
 
       - (a) hold;
 
@@ -546,9 +520,15 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
       - (c) exercise or cause or permit to be exercised,
 
-    - 2% or more but less than 6%, or 6% or more but not more than 10%, or more than 10%, in the aggregate, of the total voting control of a licensee.
+    - 5% or more but less than 10%, or 10% or more but not more than 15%, or more than 15%, in the aggregate, of the total voting control of a licensee. (Amended 23 of 2020 s. 5)
 
-    - (2) If an unqualified voting controller holds more than 10%, in the aggregate, of the total voting control of a licensee in contravention of subsection (1)(a), notwithstanding anything contained in the articles of association of the licensee or any provision of the laws of Hong Kong apart from this section, he shall not exercise or cause or permit to be exercised, in relation to any question or matter arising at a general meeting of the licensee, voting rights exceeding, in the aggregate, 10% of the total voting control of the licensee. (Amended 28 of 2012 ss. 912 & 920)
+    - (2) If an unqualified voting controller holds more than 15%, in the aggregate, of the total voting control of a licensee in contravention of subsection (1), despite—
+
+      - (a) anything contained in the articles of association of the licensee; or
+
+      - (b) any provision of the laws of Hong Kong apart from this section,
+
+    - the controller must not exercise or cause or permit to be exercised, in relation to any question or matter arising at a general meeting of the licensee, voting rights exceeding, in the aggregate, 15% of the total voting control of the licensee. (Replaced 23 of 2020 s. 5)
 
     - (3) The Authority may, in respect of any unqualified voting controller who is in contravention of subsection (1), by notice in writing served on him, give such directions as appear to it to be required to effect a cesser of the contravention. (Amended 17 of 2011 s. 28)
 
@@ -598,7 +578,7 @@ Disqualification for Holding Domestic Free or Pay Television Programme Service L
 
       - (d) by reference to the document mentioned in paragraph (b), notify in writing the Authority of the total number of voting shares held by any person mentioned in section 19(1)(a) and controlled by unqualified voting controllers and by qualified voting controllers and the proportion, expressed as a percentage, that the former bears to the whole;
 
-      - (e) notify in writing the Authority of the name, address, and such further particulars as the Authority may require of all unqualified voting controllers who, by reference to the document mentioned in paragraph (b), hold 2% or more of the total voting control of the licensee; and
+      - (e) notify in writing the Authority of the name, address, and such further particulars as the Authority may require of all unqualified voting controllers who, by reference to the document mentioned in paragraph (b), hold 5% or more of the total voting control of the licensee; and (Amended 23 of 2020 s. 5)
 
       - (f) notify in writing the Authority as to the details of the conduct of any poll held at the general meeting, including particulars of any calculation of voting control under section 19(1)(b), and such further particulars as the Authority may require. (Amended 17 of 2011 s. 28)
 

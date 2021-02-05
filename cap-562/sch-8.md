@@ -126,7 +126,7 @@ Editorial Note:
 
     - (b) the licence, within the meaning of section 2(1) of the repealed Ordinance, of which the licensee referred to in paragraph (a)(i) was the holder immediately before the commencement* of this subsection is a deemed licence,
 
-  - then the person is not a disqualified person for the purposes of sections 3 and 7 of Schedule 1—
+  - then the person is not a disqualified person for the purposes of section 3 of Schedule 1— (Amended 23 of 2020 s. 8)
 
     - (i) in relation to the deemed licence and the licensee;
 
