@@ -1,9 +1,11 @@
-HIGH COURT CIVIL PROCEDURE (USE OF LANGUAGE) RULES
+High Court Civil Procedure (Use of Language) Rules
+
+(25 of 1998 s. 2)
 
 (Cap. 5, section 5)
 
+(Enacting provision omitted—E.R. 7 of 2020)
+
 [27 June 1997] L.N. 374 of 1997
 
-Editorial Note:
-
-The title of these Rules was amended from “Supreme Court Civil Procedure (Use of Language) Rules” to “High Court Civil Procedure (Use of Language) Rules” — see 25 of 1998 s. 2 (adaptation amendments retroactively made).
+(Format changes—E.R. 7 of 2020)

@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [rr. 1(1) & 4] (L.N. 16 of 2009)
 
