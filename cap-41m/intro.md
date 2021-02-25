@@ -1,5 +1,7 @@
 Registration of Orders of Insurance Appeals Tribunal Rules
 
-(Made by the Chief Justice under section 117(b) of the Insurance Ordinance (Cap. 41))
+(Cap. 41, section 117(b))
+
+(Enacting provision omitted—E.R. 1 of 2021)
 
 [14 December 2020]

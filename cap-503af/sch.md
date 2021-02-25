@@ -1,24 +1,20 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-AGREEMENT BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF IRELAND CONCERNING SURRENDER OF FUGITIVE OFFENDERS#
+Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Ireland Concerning Surrender of Fugitive Offenders#
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been duly authorised to conclude this agreement by the Central People’s Government of the People’s Republic of China and the Government of Ireland (hereinafter referred to as “the Parties”),
 
 Desiring to make provision for the reciprocal surrender of fugitive offenders;
 
-Having agreed as follows: ARTICLE 1
-
-OBLIGATION TO SURRENDER
+Having agreed as follows: ARTICLE 1 OBLIGATION TO SURRENDER
 
 (1) The Parties agree to surrender to each other, subject to the provisions laid down in this Agreement and in accordance with the law of the requested Party, any person who is found in the jurisdiction of the requested Party and who is wanted by the requesting Party for prosecution or for the imposition or enforcement of a sentence in respect of an offence described in Article 2.
 
 (2) References in this Agreement to “surrender”, “surrender of a fugitive offender” or “surrender of fugitive offenders” shall for the purposes of the law of Ireland be interpreted as “extradition” or “extradite”.
 
-ARTICLE 2
-
-OFFENCES
+ARTICLE 2 OFFENCES
 
 (1) Surrender shall be granted for an offence coming within any of the following descriptions of offences in so far as it is according to the laws of both Parties punishable by imprisonment or other form of detention for one year or more, or by a more severe penalty:
 
@@ -126,17 +122,13 @@ OFFENCES
 
 (6) Where the surrender of a fugitive offender is requested for the purpose of carrying out a sentence the requested Party may refuse to surrender him or her if it appears that the conviction was obtained in his or her absence, unless he or she has the opportunity to have his or her case retried in his or her presence, in which case he or she shall be considered as an accused person under this Agreement.
 
-ARTICLE 3
-
-SURRENDER OF NATIONALS
+ARTICLE 3 SURRENDER OF NATIONALS
 
 (1) The Government of the Hong Kong Special Administrative Region reserves the right to refuse the surrender of nationals of the People’s Republic of China. The Government of Ireland reserves the right to refuse the surrender of its nationals.
 
 (2) Where the requested Party exercises this right, the requesting Party may request that the case be submitted to the competent authorities of the requested Party in order that proceedings for prosecution of the person may be considered.
 
-ARTICLE 4
-
-BASIS FOR SURRENDER
+ARTICLE 4 BASIS FOR SURRENDER
 
 A fugitive offender shall be surrendered only if:
 
@@ -144,9 +136,7 @@ A fugitive offender shall be surrendered only if:
 
 (b) in the case of a person already convicted, there is sufficient information provided showing that the sentence is enforceable and that he or she is the person convicted.
 
-ARTICLE 5
-
-MANDATORY REFUSAL OF SURRENDER
+ARTICLE 5 MANDATORY REFUSAL OF SURRENDER
 
 (1) A fugitive offender shall not be surrendered if the requested Party has substantial grounds for believing:
 
@@ -162,9 +152,7 @@ MANDATORY REFUSAL OF SURRENDER
 
 (4) Surrender shall not be granted where the offence for which surrender is sought is punishable according to the law of the requesting Party by the death penalty.
 
-ARTICLE 6
-
-DISCRETIONARY REFUSAL OF SURRENDER
+ARTICLE 6 DISCRETIONARY REFUSAL OF SURRENDER
 
 (1) Surrender may be refused if the requested Party considers that:
 
@@ -180,15 +168,11 @@ DISCRETIONARY REFUSAL OF SURRENDER
 
 (3) Surrender may be refused where the person sought has been finally acquitted or convicted in a third country for the same offence for which surrender is requested and, if convicted, the sentence imposed has been fully enforced or is no longer enforceable.
 
-ARTICLE 7
-
-POSTPONEMENT OF SURRENDER
+ARTICLE 7 POSTPONEMENT OF SURRENDER
 
 If the person sought is being proceeded against or is under punishment in the jurisdiction of the requested Party for any offence other than that for which surrender is requested, surrender may be granted or deferred until the conclusion of the proceedings and the execution of any punishment imposed.
 
-ARTICLE 8
-
-THE REQUEST AND SUPPORTING DOCUMENTS
+ARTICLE 8 THE REQUEST AND SUPPORTING DOCUMENTS
 
 (1) A request for surrender shall be in writing. A request and any related documents may be communicated directly between the competent authorities of the Parties.
 
@@ -218,9 +202,7 @@ and these shall be deemed to be the competent authorities of the Parties for the
 
 (c) if the person was sentenced, a statement indicating that the sentence is enforceable and how much of the sentence has still to be served.
 
-ARTICLE 9
-
-AUTHENTICATION
+ARTICLE 9 AUTHENTICATION
 
 (1) Documents supporting a request for surrender shall be admitted in evidence as proof of the facts contained therein if duly authenticated. Documents are duly authenticated if they purport to be:
 
@@ -230,15 +212,11 @@ AUTHENTICATION
 
 (2) Any certified translation of documents or any certified copy thereof submitted in support of a request for surrender provided by the requesting Party shall be admitted for all purposes in proceedings for surrender.
 
-ARTICLE 10
-
-LANGUAGE OF DOCUMENTATION
+ARTICLE 10 LANGUAGE OF DOCUMENTATION
 
 All documents submitted in accordance with this Agreement shall be in, or translated into, an official language of the requested Party.
 
-ARTICLE 11
-
-ADDITIONAL INFORMATION
+ARTICLE 11 ADDITIONAL INFORMATION
 
 (1) If the information communicated by the requesting Party is found to be insufficient to allow the requested Party to make a decision in pursuance of this Agreement, the latter Party may request the necessary supplementary information and may fix a time-limit for receipt thereof.
 
@@ -246,9 +224,7 @@ ADDITIONAL INFORMATION
 
 (3) Where the person is released from custody in accordance with paragraph (2), the requested Party shall notify the requesting Party as soon as possible of that fact.
 
-ARTICLE 12
-
-PROVISIONAL ARREST
+ARTICLE 12 PROVISIONAL ARREST
 
 (1) In urgent cases the person sought may, at the discretion of the requested Party and in accordance with its law, be provisionally arrested on the application of the requesting Party.
 
@@ -258,15 +234,11 @@ PROVISIONAL ARREST
 
 (4) The provisional arrest of the person sought shall be terminated if the request for surrender and supporting documents have not been received within the time periods laid down under the law of the requested Party. The release of a person pursuant to this paragraph shall not prevent the institution or continuation of surrender proceedings if the request and the supporting documents are received subsequently.
 
-ARTICLE 13
-
-CONCURRENT REQUESTS
+ARTICLE 13 CONCURRENT REQUESTS
 
 If the surrender of a person is requested concurrently by one of the Parties and a State with whom the Hong Kong Special Administrative Region or Ireland, whichever is being requested, has agreements or arrangements for the surrender of accused and convicted persons, the requested Party shall make its decision having regard to all the circumstances including the provisions in this regard in any agreements in force between the requested Party and the requesting parties, the relative seriousness, date and place of commission of the offences, the respective dates of the requests, the nationality and ordinary place of residence of the person sought and the possibility of subsequent surrender to another state, and notify the other party of its decision in the event of surrender of the person to another jurisdiction.
 
-ARTICLE 14
-
-REPRESENTATION AND COSTS
+ARTICLE 14 REPRESENTATION AND COSTS
 
 (1) The requested Party shall make all necessary arrangements for and meet the costs of any proceedings arising out of a request for surrender and shall otherwise represent the interests of the requesting Party.
 
@@ -274,9 +246,7 @@ REPRESENTATION AND COSTS
 
 (3) The requested Party shall bear the expenses incurred in its territory arising out of the arrest and detention of the person whose surrender is sought until that person is surrendered. The requesting Party shall bear all subsequent expenses, including the expenses incurred in conveying the person from the jurisdiction of the requested Party.
 
-ARTICLE 15
-
-ARRANGEMENTS FOR SURRENDER
+ARTICLE 15 ARRANGEMENTS FOR SURRENDER
 
 (1) The requested Party shall, as soon as a decision on the request for surrender has been made, communicate that decision to the requesting Party.
 
@@ -286,9 +256,7 @@ ARRANGEMENTS FOR SURRENDER
 
 (4) If circumstances beyond its control prevent a Party from surrendering or taking over the person to be surrendered, it shall notify the other Party. In that case, the two Parties shall agree a new date for surrender and the provisions of paragraph (3) of this Article shall apply.
 
-ARTICLE 16
-
-TRANSFER OF PROPERTY
+ARTICLE 16 TRANSFER OF PROPERTY
 
 (1) To the extent permitted under the law of the requested Party, when a request for surrender of a fugitive offender is granted, the requested Party:
 
@@ -306,9 +274,7 @@ and which have been specified by the requesting Party,
 
 (3) Subject to the terms of this Article, the articles in question shall, if the requesting Party so requests, be handed over to that Party even if the surrender cannot be carried out due to the death or escape of the person sought.
 
-ARTICLE 17
-
-SPECIALTY AND RESURRENDER
+ARTICLE 17 SPECIALTY AND RESURRENDER
 
 (1) A fugitive offender who has been surrendered shall not be proceeded against, sentenced, detained or subjected to any other restriction of personal liberty by the requesting Party for any offence committed prior to his or her surrender other than:
 
@@ -328,17 +294,13 @@ unless he or she has first had an opportunity to exercise his or her right to le
 
 (3) A Party whose consent is requested under paragraphs (1)(c) or (2)(a) of this Article may require the submission of any document or statement referred to in Article 8, and any statement made by the surrendered person on the matter.
 
-ARTICLE 18
-
-SURRENDER BY CONSENT
+ARTICLE 18 SURRENDER BY CONSENT
 
 (1) If the person sought consents to surrender to the requesting Party, the requested Party may, in accordance with its law, surrender the person as expeditiously as possible without further proceedings.
 
 (2) The provisions of Article 17 shall apply to a person surrendered pursuant to this Article.
 
-ARTICLE 19
-
-TRANSIT
+ARTICLE 19 TRANSIT
 
 (1) To the extent permitted by its law, transit through the jurisdiction of a Party may be granted on a request in writing.
 
@@ -352,9 +314,7 @@ TRANSIT
 
 (6) The Party who requested transit facilities shall reimburse the other Party for any exceptional expense incurred by that other Party in connection with the transit.
 
-ARTICLE 20
-
-ENTRY INTO FORCE SUSPENSION AND TERMINATION
+ARTICLE 20 ENTRY INTO FORCE SUSPENSION AND TERMINATION
 
 (1) This Agreement shall enter into force thirty days after the date on which the Parties have notified each other in writing that their respective requirements for the entry into force of the Agreement have been complied with.
 
@@ -366,6 +326,4 @@ In witness whereof the undersigned, being duly authorised by their respective go
 
 Done in duplicate at Dublin this 5th day of October Two Thousand and Seven in the Chinese and English and Irish languages, each text being equally authentic.
 
-Editorial Note:
-
-\# | The Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Ireland Concerning Surrender of Fugitive Offenders was done in the Chinese, English and Irish languages, each text being equally authentic. The Irish text of the Agreement is available for inspection at the Security Bureau of the Government of the HKSAR.
+Note:# | The Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Ireland Concerning Surrender of Fugitive Offenders was done in the Chinese, English and Irish languages, each text being equally authentic. The Irish text of the Agreement is available for inspection at the Security Bureau of the Government of the HKSAR.

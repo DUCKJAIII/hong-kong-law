@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-UNITED NATIONS CONVENTION AGAINST CORRUPTION
+United Nations Convention against Corruption
 
 PREAMBLE
 

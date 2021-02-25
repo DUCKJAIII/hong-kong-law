@@ -1,5 +1,7 @@
 Heung Yuen Wai Boundary Control Point Closed Area (Permission to Enter) Notice
 
-(Made by the Commissioner of Police under section 38A of the Public Order Ordinance (Cap. 245))
+(Cap. 245, section 38A)
+
+(Enacting provision omitted—E.R. 1 of 2021)
 
 [26 August 2020] L.N. 155 of 2020
