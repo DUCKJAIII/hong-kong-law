@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-INTERNATIONAL CONVENTION AGAINST THE TAKING OF HOSTAGES
+International Convention against the Taking of Hostages
 
 The States Parties to this Convention,
 
@@ -182,18 +182,16 @@ The original of this Convention, of which the Arabic, Chinese, English, French, 
 
 In witness whereof, the undersigned, being duly authorized thereto by their respective Governments, have signed this Convention, opened for signature at New York on 18 December 1979.
 
-Editorial Note:
+(1) | Treaty Series No. 67 (1946), Cmd. 7015.
 
-(1) Treaty Series No. 67 (1946), Cmd. 7015.
+(2) | United Nations No. 2 (1949), Cmd. 7662.
 
-(2) United Nations No. 2 (1949), Cmd. 7662.
+(3) | Treaty Series No. 6 (1977), Cmnd. 6702, p. 22.
 
-(3) Treaty Series No. 6 (1977), Cmnd. 6702, p. 22.
+(4) | Treaty Series No. 39 (1958), Cmnd. 550.
 
-(4) Treaty Series No. 39 (1958), Cmnd. 550.
+(5) | Miscellaneous No. 19 (1977), Cmnd. 6927.
 
-(5) Miscellaneous No. 19 (1977), Cmnd. 6927.
+(6) | The Convention entered into force on 3 June 1983.
 
-(6) The Convention entered into force on 3 June 1983.
-
-(7) When the Convention has been registered with the United Nations, texts in the Arabic, Chinese, French, Russian and Spanish languages will be published in the United Nations Treaty Series, available through Agency Section, Her Majesty’s Stationery Office, PO Box 569, London SE1 9NY—Tel. 01-928 6977, Ext. 410.
+(7) | When the Convention has been registered with the United Nations, texts in the Arabic, Chinese, French, Russian and Spanish languages will be published in the United Nations Treaty Series, available through Agency Section, Her Majesty’s Stationery Office, PO Box 569, London SE1 9NY—Tel. 01-928 6977, Ext. 410.

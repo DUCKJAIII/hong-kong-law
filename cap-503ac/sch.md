@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-INTERNATIONAL CONVENTION FOR THE SUPPRESSION OF TERRORIST BOMBINGS
+International Convention for the Suppression of Terrorist Bombings
 
 The States Parties to this Convention,
 

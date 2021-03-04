@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-CONVENTION ON THE PREVENTION AND PUNISHMENT OF CRIMES AGAINST INTERNATIONALLY PROTECTED PERSONS, INCLUDING DIPLOMATIC AGENTS
+Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents
 
 The States Parties to this Convention,
 

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-REGIONAL COOPERATION AGREEMENT ON COMBATING PIRACY AND ARMED ROBBERY AGAINST SHIPS IN ASIA
+Regional Cooperation Agreement on Combating Piracy and Armed Robbery against Ships in Asia
 
 The Contracting Parties to this Agreement,
 
