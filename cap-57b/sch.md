@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [regs. 6(2)(a) & 10]
 
-PROHIBITED OCCUPATIONS
+Prohibited Occupations
 
 - 1. In any premises or place where intoxicating liquor is sold and consumed.
 

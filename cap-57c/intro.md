@@ -1,4 +1,4 @@
-EMPLOYMENT OF YOUNG PERSONS (INDUSTRY) REGULATIONS
+Employment of Young Persons (Industry) Regulations
 
 (7 of 2001 s. 13)
 
@@ -6,6 +6,4 @@ EMPLOYMENT OF YOUNG PERSONS (INDUSTRY) REGULATIONS
 
 [1 July 1980]
 
-Editorial Note:
-
-The title of these Regulations was amended from “Women and Young Persons (Industry) Regulations” to “Employment of Young Persons (Industry) Regulations” — see 7 of 2001 s. 13.
+(Format changes—E.R. 1 of 2021)

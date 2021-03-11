@@ -1,8 +1,8 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [s. 6(2A) & (3)]
 
-SPECIFIED BODIES
+Specified Bodies
 
 Item | Body | Date
 

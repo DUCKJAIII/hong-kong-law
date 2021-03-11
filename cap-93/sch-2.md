@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [s. 8]
 
-OATH OF OFFICE
+Oath of Office
 
 (Amended 34 of 1968 s. 5; 68 of 1975 s. 4)
 

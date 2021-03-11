@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [reg. 3]
 
-FEES
+Fees
 
 Item | Particular | Fee $
 
