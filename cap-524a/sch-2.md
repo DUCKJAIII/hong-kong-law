@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 3]
 
-CONDITIONS THAT MAY BE INCLUDED IN A SUPERVISION ORDER
+Conditions that may be Included in a Supervision Order
 
 A supervision order may include conditions relating to the prisoner’s—
 
