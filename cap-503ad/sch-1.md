@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-CONVENTION FOR THE SUPPRESSION OF UNLAWFUL ACTS AGAINST THE SAFETY OF MARITIME NAVIGATION
+Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation
 
 The States Parties to this Convention,
 
