@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-SUBSTANCES OTHER THAN OIL
+Substances other than Oil
 
 - 1. Noxious liquid substances, as defined in Annex II to MARPOL 73/78 as contained in the Consolidated Edition 2002, when carried in bulk, and—
 
@@ -34,4 +34,6 @@ SUBSTANCES OTHER THAN OIL
 
   - (d) under special arrangements as specified in paragraph 7.1.14.10 of the Code.
 
-- 4. Liquefied gases, identified in Chapter 19 of the 1993 IGC Code, when carried in bulk. (Schedule replaced L.N. 128 of 2004)
+- 4. Liquefied gases, identified in Chapter 19 of the 1993 IGC Code, when carried in bulk.
+
+(Schedule replaced L.N. 128 of 2004)
