@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [regs. 3, 4, 5, 6, 7, 7A & 7B] (L.N. 425 of 1991)
 
-FORM 1 | [reg. 3]
+Form 1 | [reg. 3]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
@@ -12,7 +12,13 @@ SECTION 8(2)
 
 You will be informed of the result of the application within 28 days | GW-CNP
 
-APPLICATION FOR A CONSTRUCTION NOISE PERMIT FOR THE USE OF POWERED MECHANICAL EQUIPMENT FOR THE PURPOSE OF CARRYING OUT CONSTRUCTION WORK OTHER THAN PERCUSSIVE PILING AND/OR THE CARRYING OUT OF PRESCRIBED CONSTRUCTION WORK
+APPLICATION FOR A CONSTRUCTION NOISE PERMIT FOR
+
+THE USE OF POWERED MECHANICAL EQUIPMENT FOR THE PURPOSE
+
+OF CARRYING OUT CONSTRUCTION WORK OTHER THAN PERCUSSIVE PILING
+
+AND/OR THE CARRYING OUT OF PRESCRIBED CONSTRUCTION WORK
 
 A. | DETAILS OF APPLICANT
 
@@ -30,9 +36,9 @@ Telephone No. | : | Fax No. :
 
 B. | DETAILS OF LOCATION OF WORK
 
-1. | Full address of the construction site, include lot number where appropriate :
+1. | Full address of the construction site, include lot number where appropriate:
 
-Note : | Please provide a suitably scaled site plan (preferably 1:1 000) showing the site area, the land uses and the noise sensitive receivers in the surrounding area and the actual positions of items of powered mechanical equipment and the locations of prescribed construction work (in the case of items and/or work which will remain in substantially the same position for the duration of the work).
+Note : | Please provide a suitably scaled site plan (preferably 1:1000) showing the site area, the land uses and the noise sensitive receivers in the surrounding area and the actual positions of items of powered mechanical equipment and the locations of prescribed construction work (in the case of items and/or work which will remain in substantially the same position for the duration of the work).
 
 2. | *PART/WHOLE of the site falls *WITHIN/OUTSIDE a designated area.
 
@@ -44,11 +50,11 @@ Please return the completed form and the appropriate fees to the Noise Control A
 
 C. | POWERED MECHANICAL EQUIPMENT FOR WHICH THE PERMIT IS REQUIRED
 
-Reference should be made to Table 3-Sound Power Levels for Items of Powered Mechanical Equipment, contained in the Technical Memorandum on Noise from Construction Work other than Percussive Piling, if applicable.
+Reference should be made to Table 3—Sound Power Levels for Items of Powered Mechanical Equipment, contained in the Technical Memorandum on Noise from Construction Work other than Percussive Piling, if applicable.
 
-1. | The permit is required for the use of powered mechanical equipment for the following periods of time :
+1. | The permit is required for the use of powered mechanical equipment for the following periods of time:
 
-Date | : From | to | (inclusive)
+Date : | From | to | (inclusive)
 
 date | date
 
@@ -58,27 +64,27 @@ Hours: | a. | General holiday including Sundays | □ 0700-1900 | □ 1900-2100 
 
 b. | Any day not being a general holiday | □ 1900-2100 | □ 2100-2300 | □ 2300-0700 on next day
 
-OR: | c. | State any particular hours during which construction noise permit is required :
+OR: | c. | State any particular hours during which construction noise permit is required:
 
-2. | List of powered mechanical equipment to be used on site :
+2. | List of powered mechanical equipment to be used on site:
 
 Identification code of item of powered mechanical equipment (if applicable) | Description of item of powered mechanical equipment | No. of units
 
-Note :
+Note:
 
 Two photographs of each item of equipment applied for must be submitted and, in case of equipment bearing an identification code, endorsed with that code. The photographs may be of the actual piece of equipment to be used or of one essentially the same. (Use separate sheets if necessary)
 
-3. | Other information :
+3. | Other information:
 
-Specify any particularly quiet item of powered mechanical equipment or any special noise control measures to be employed on site :
+Specify any particularly quiet item of powered mechanical equipment or any special noise control measures to be employed on site:
 
-D. | PRESCRIBED CONSTRUCTION WORK FOR WHICH THE PERMIT IS REQUIRED (IN DESIGNATED AREAS ONLY)
+D. | PRESCRIBED CONSTRUCTION WORK FOR WHICH THE PERMIT IS REQUIRED [IN DESIGNATED AREAS ONLY]
 
-Reference should be made to Annex B-Prescribed Construction Work, contained in the Technical Memorandum on Noise from Construction Work in Designated Areas.
+Reference should be made to Annex B—Prescribed Construction Work, contained in the Technical Memorandum on Noise from Construction Work in Designated Areas.
 
 1. | The permit is required for the carrying out of prescribed construction work for the following periods of time:
 
-Date | : From | to | (inclusive)
+Date : | From | to | (inclusive)
 
 date | date
 
@@ -88,9 +94,9 @@ Hours: | a. | General holiday including Sundays | □ 0700-1900 | □ 1900-2100 
 
 b. | Any day not being a general holiday | □ 1900-2100 | □ 2100-2300 | □ 2300-0700 on next day
 
-OR: | c. | State any particular hours during which construction noise permit is required :
+OR: | c. | State any particular hours during which construction noise permit is required:
 
-2. | List of prescribed construction work to be carried out on site :
+2. | List of prescribed construction work to be carried out on site:
 
 Identification code of type of prescribed construction work | Description of type of prescribed construction work | Description of special factors@
 
@@ -98,9 +104,9 @@ Identification code of type of prescribed construction work | Description of typ
 
 E. | ADDITIONAL INFORMATION (FOR PARTS C AND D)
 
-1. | Specify any unavoidable constraints on working hours or state any important social implications the construction work has :
+1. | Specify any unavoidable constraints on working hours or state any important social implications the construction work has:
 
-2. | Give any additional information which is thought to be relevant to this application :
+2. | Give any additional information which is thought to be relevant to this application:
 
 F. | CERTIFICATION
 
@@ -116,15 +122,17 @@ Signature of applicant | Date
 
 _
 
-FORM 2 | [reg. 4]
+Form 2 | [reg. 4]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
 Section 8(2)
 
-APPLICATION FOR A CONSTRUCTION NOISE PERMIT FOR THE CARRYING OUT OF PERCUSSIVE PILING
+APPLICATION FOR A CONSTRUCTION NOISE PERMIT
+
+FOR THE CARRYING OUT OF PERCUSSIVE PILING
 
 Before completing this form read the Note below
 
@@ -186,7 +194,7 @@ Duration: | (Specify days/weeks/months)
 
 Dates: From . To . (inclusive)
 
-4c. | Piling method and pile type combination for which the construction noise permit is required. If applicable, reference should be made to Table 2-Source Sound Power Levels for Percussive Piling, contained in the Technical Memorandum on Noise from Percussive Piling.
+4c. | Piling method and pile type combination for which the construction noise permit is required. If applicable, reference should be made to Table 2—Source Sound Power Levels for Percussive Piling, contained in the Technical Memorandum on Noise from Percussive Piling.
 
 Piling method and pile type | No. of units
 
@@ -200,7 +208,7 @@ Dated this . day of . 19 .
 
 Signed:
 
-Applicant.
+Applicant
 
 Please note:
 
@@ -212,31 +220,39 @@ Please note:
 
 4. | The fee payable on submission of this application will not be refunded.
 
+(L.N. 65 of 1995; E.R. 2 of 2021)
+
 _
 
-FORM 3 | [reg. 5(a)]
+Form 3 | [reg. 5(a)]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
 SECTION 8(9)
 
-CONSTRUCTION NOISE PERMIT FOR THE USE OF POWERED MECHANICAL EQUIPMENT FOR THE PURPOSE OF CARRYING OUT CONSTRUCTION WORK OTHER THAN PERCUSSIVE PILING AND / OR THE CARRYING OUT OF PRESCRIBED CONSTRUCTION WORK
+CONSTRUCTION NOISE PERMIT FOR THE USE OF POWERED
+
+MECHANICAL EQUIPMENT FOR THE PURPOSE OF CARRYING OUT
+
+CONSTRUCTION WORK OTHER THAN PERCUSSIVE PILING AND/OR
+
+THE CARRYING OUT OF PRESCRIBED CONSTRUCTION WORK
 
 CONSTRUCTION NOISE PERMIT NO.
 
-To :
+To:
 
 This construction noise permit is issued in accordance with section 8 of the Noise Control Ordinance. Permission is granted for the use of powered mechanical equipment for the purpose of carrying out construction work other than percussive piling and/or the carrying out of prescribed construction work, subject to the conditions set out below. The carrying out of construction work otherwise than in accordance with the conditions may result in the permit being cancelled and in a prosecution for an offence.
 
 CONDITIONS
 
-1. | Construction site where the powered mechanical equipment and/or prescribed construction work may be employed :
+1. | Construction site where the powered mechanical equipment and/or prescribed construction work may be employed:
 
-Full address :
+Full address:
 
-Lot No. :
+Lot No.:
 
 The site boundary, that is, the boundary of the area within which the powered mechanical equipment may be used and the prescribed construction work may be carried out is delineated on the attached plan which forms part of this construction noise permit.
 
@@ -244,43 +260,39 @@ The site boundary, that is, the boundary of the area within which the powered me
 
 3. | Powered Mechanical Equipment
 
-a. | Items of powered mechanical equipment which may be used inside the site boundary :
+a. | Items of powered mechanical equipment which may be used inside the site boundary:
 
 Identification code of item of powered mechanical equipment (if applicable) | Description of item of powered mechanical equipment | No. of units
 
-b. | Validity of the construction noise permit for the use of the powered mechanical equipment :
+b. | Validity of the construction noise permit for the use of the powered mechanical equipment:
 
-Date and time of commencement :
+Date and time of commencement:
 
-Days and hours :
+Days and hours:
 
-This part of the permit expires on :
-
-at
+This part of the permit expires on: . at
 
 c. | One photograph, endorsed by the Authority, of each item of powered mechanical equipment described in this construction noise permit is required to be kept on the construction site and made available for inspection by the Authority.
 
-d. | Other conditions imposed on the use of the powered mechanical equipment :
+d. | Other conditions imposed on the use of the powered mechanical equipment:
 
 4. | Prescribed Construction Work
 
-a. | Type of prescribed construction work which may be carried out inside the site boundary :
+a. | Type of prescribed construction work which may be carried out inside the site boundary:
 
-Identification code or type of prescribed construction work | Description of type of prescribed construction work
+Identification code of type of prescribed construction work | Description of type of prescribed construction work
 
-b. | Validity of the construction noise permit for the carrying out of the prescribed construction work :
+b. | Validity of the construction noise permit for the carrying out of the prescribed construction work:
 
-Date and time of commencement :
+Date and time of commencement:
 
-Days and hours :
+Days and hours:
 
-This part of the permit expires on :
-
-at
+This part of the permit expires on: . at
 
 c. | Site layout plan(s), endorsed by the Authority, may be attached with the permit to indicate the locations permitted for the carrying out of prescribed construction work described in this permit. The layout plan(s) is(are) required to be kept on the construction site and made available for inspection by the Authority.
 
-d. | Other conditions imposed on the carrying out of the prescribed construction work :
+d. | Other conditions imposed on the carrying out of the prescribed construction work:
 
 5. | This construction noise permit or a copy thereof must be displayed on the construction site at
 
@@ -296,15 +308,17 @@ Authority
 
 _
 
-FORM 4 | [reg. 5(b)]
+Form 4 | [reg. 5(b)]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
 Section 8(9)
 
-CONSTRUCTION NOISE PERMIT FOR THE CARRYING OUT OF PERCUSSIVE PILING
+CONSTRUCTION NOISE PERMIT FOR THE
+
+CARRYING OUT OF PERCUSSIVE PILING
 
 CONSTRUCTION NOISE PERMIT NO.
 
@@ -342,13 +356,15 @@ Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
+
+(L.N. 65 of 1995; E.R. 2 of 2021)
 
 _
 
-FORM 5 | [reg. 6]
+Form 5 | [reg. 6]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
@@ -358,7 +374,7 @@ NOISE ABATEMENT NOTICE
 
 No.
 
-To
+To:
 
 (name and address of person who may be served under section 13(1)).
 
@@ -374,11 +390,9 @@ To
 
 . (specify requirement in section 13(2)(a), (b) or (c)).
 
-2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 13(6). Upon first conviction, a court may impose a maximum fine of $100,000 and upon second or subsequent conviction, a maximum fine of $200,000 and in the case of any conviction, a fine of $20,000 for each day during which the offence continues.
+2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 13(6). Upon first conviction, a court may impose a maximum fine at level 6 and upon second or subsequent conviction, a maximum fine of $200,000 and in the case of any conviction, a fine of $20,000 for each day during which the offence continues.
 
-(L.N. 458 of 1994)
-
-3. | If you are required under this notice to notify the Authority in writing under section 13(2)(c) that any requirement has been complied with and in so notifying, you make or furnish any statement which you know is misleading or false in a material particular, you are liable to prosecution for an offence under section 13(8). Upon conviction, a court may impose a maximum fine of $50,000.
+3. | If you are required under this notice to notify the Authority in writing under section 13(2)(c) that any requirement has been complied with and in so notifying, you make or furnish any statement which you know is misleading or false in a material particular, you are liable to prosecution for an offence under section 13(8). Upon conviction, a court may impose a maximum fine at level 5.
 
 This notice shall take effect on
 
@@ -386,15 +400,17 @@ Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
 
 * | Delete as necessary
 
+(L.N. 458 of 1994; L.N. 65 of 1995; E.R. 2 of 2021)
+
 _
 
-FORM 6 | [reg. 7(a)]
+Form 6 | [reg. 7(a)]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
@@ -404,7 +420,7 @@ NOISE ABATEMENT (CANCELLATION) NOTICE
 
 No.
 
-To
+To:
 
 (name and address of person on whom a noise abatement notice has been served under section 13(1)).
 
@@ -414,13 +430,15 @@ Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
+
+(L.N. 65 of 1995; E.R. 2 of 2021)
 
 _
 
-FORM 7 | [reg. 7(b)]
+Form 7 | [reg. 7(b)]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
@@ -430,7 +448,7 @@ NOISE ABATEMENT (VARIATION) NOTICE
 
 No.
 
-To
+To:
 
 (name and address of person on whom a noise abatement notice has been served under section 13(1)).
 
@@ -440,9 +458,9 @@ does hereby vary the requirements specified therein as follows
 
 (specify requirements varied, manner of variation and further requirements, if any).
 
-2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 13(6). Upon first conviction, a court may impose a maximum fine of $100,000 and upon second or subsequent conviction, a maximum fine of $200,000 and in the case of any conviction, a fine of $20,000 for each day during which the offence continues. (L.N. 458 of 1994)
+2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 13(6). Upon first conviction, a court may impose a maximum fine at level 6 and upon second or subsequent conviction, a maximum fine of $200,000 and in the case of any conviction, a fine of $20,000 for each day during which the offence continues.
 
-3. | If you are required under this notice to notify the Authority in writing under section 13(2)(c) that any requirement has been complied with and in so notifying, you make or furnish any statement which you know is misleading or false in a material particular, you are liable to prosecution for an offence under section 13(8). Upon conviction, a court may impose a maximum fine of $50,000.
+3. | If you are required under this notice to notify the Authority in writing under section 13(2)(c) that any requirement has been complied with and in so notifying, you make or furnish any statement which you know is misleading or false in a material particular, you are liable to prosecution for an offence under section 13(8). Upon conviction, a court may impose a maximum fine at level 5.
 
 This notice shall take effect on
 
@@ -450,19 +468,23 @@ Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
+
+(L.N. 458 of 1994; L.N. 65 of 1995; E.R. 2 of 2021)
 
 _
 
-FORM 8 | [reg. 7A]
+Form 8 | [reg. 7A]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
 Section 16(1)
 
-NOTICE REQUIRING A PRODUCT TO BE MEASURED, INSPECTED OR TESTED
+NOTICE REQUIRING A PRODUCT TO BE
+
+MEASURED, INSPECTED OR TESTED
 
 No.
 
@@ -486,11 +508,9 @@ To:
 
 (specify the information required) to the Authority on or by
 
-(specify date).
+.(specify date).
 
-2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 16(5). Upon first conviction, a court may impose a maximum fine of $100,000 and upon second or subsequent conviction, a maximum fine of $200,000.
-
-(L.N. 458 of 1994)
+2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 16(5). Upon first conviction, a court may impose a maximum fine at level 6 and upon second or subsequent conviction, a maximum fine of $200,000.
 
 *3. | The product produced or made available to the Authority shall be available for collection within 72 hours.
 
@@ -498,23 +518,25 @@ Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
 
 * | Delete as necessary
 
-(L.N. 425 of 1991)
+(L.N. 425 of 1991; L.N. 458 of 1994; L.N. 65 of 1995; E.R. 2 of 2021)
 
 _
 
-FORM 9 | [reg. 7B(a)]
+Form 9 | [reg. 7B(a)]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
 Section 16(3)
 
-CANCELLATION NOTICE REQUIRING A PRODUCT TO BE MEASURED, INSPECTED OR TESTED
+CANCELLATION NOTICE REQUIRING A PRODUCT
+
+TO BE MEASURED, INSPECTED OR TESTED
 
 No.
 
@@ -528,21 +550,23 @@ Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
 
-(L.N. 425 of 1991)
+(L.N. 425 of 1991; L.N. 65 of 1995; E.R. 2 of 2021)
 
 _
 
-FORM 10 | [reg. 7B(b)]
+Form 10 | [reg. 7B(b)]
 
-NOISE CONTROL ORDINANCE
+Noise Control Ordinance
 
 (Chapter 400)
 
 Section 16(3)
 
-VARIATION OF NOTICE REQUIRING A PRODUCT TO BE MEASURED, INSPECTED OR TESTED
+VARIATION OF NOTICE REQUIRING A PRODUCT
+
+TO BE MEASURED, INSPECTED OR TESTED
 
 No.
 
@@ -554,14 +578,12 @@ To:
 
 (specify requirements varied, manner of variation and further requirements, if any).
 
-2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 16(5). Upon first conviction, a court may impose a maximum fine of $100,000 and upon second or subsequent conviction, a maximum fine of $200,000.
-
-(L.N. 458 of 1994)
+2. | If you fail to comply with any requirement of this notice, you are liable to prosecution for an offence under section 16(5). Upon first conviction, a court may impose a maximum fine at level 6 and upon second or subsequent conviction, a maximum fine of $200,000.
 
 Dated this . day of . 19 .
 
 Signed:
 
-Authority.
+Authority
 
-(L.N. 425 of 1991)
+(L.N. 425 of 1991; L.N. 458 of 1994; L.N. 65 of 1995; E.R. 2 of 2021)
