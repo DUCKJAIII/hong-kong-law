@@ -1,8 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [reg. 7]
 
-Form of Notice to be published by the Authority under section 19(3)(b) of the Water Pollution Control Ordinance
+Form of Notice to be Published by the Authority under Section 19(3)(b) of the Water Pollution Control Ordinance (Cap. 358)
+
+(E.R. 2 of 2021)
 
 _ WATER POLLUTION CONTROL ORDINANCE (Chapter 358) NOTICE UNDER SECTION 19(3)
 

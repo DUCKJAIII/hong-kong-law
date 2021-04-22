@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [regs. 2 & 17]
 
-GOVERNMENT OF HONG KONG
+Government of Hong Kong
 
 FORM A | For Official Use Code No. WPCO/ / /
 
@@ -178,6 +178,6 @@ Note: | 1. | Please use a separate sheet of paper where the space provided in th
 
 3. | The issue of a licence is subject to payment of a prescribed fee, details of which are provided in a leaflet attached to this application form. A demand note for the fee, specifying the date by which it should be paid, will be sent to the applicant. A licence will not be issued unless the fee is paid by the due date.
 
-WARNING: | Regulation 17 of the Water Pollution Control (General) Regulations makes it an offence punishable with a maximum fine of $10,000 for a person in completing the form to knowingly or recklessly make a statement or give an estimate which is incorrect in a material particular or knowingly omit a material particular.
+WARNING: | Regulation 17 of the Water Pollution Control (General) Regulations makes it an offence punishable with a maximum fine at level 3 for a person in completing the form to knowingly or recklessly make a statement or give an estimate which is incorrect in a material particular or knowingly omit a material particular.
 
-(L.N. 375 of 1990; L.N. 324 of 1994; L.N. 80 of 1997)
+(L.N. 375 of 1990; L.N. 324 of 1994; L.N. 80 of 1997; E.R. 2 of 2021)
