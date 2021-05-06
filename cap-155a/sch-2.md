@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [para. 2(b)]
 
-CONDITIONS TO WHICH EXEMPTION IS SUBJECT
+Conditions to which Exemption is Subject
 
 - 1. The beneficial owner of the company (whether directly or indirectly) shall be—
 
@@ -20,7 +20,7 @@ CONDITIONS TO WHICH EXEMPTION IS SUBJECT
 
   - (b) issue, or have in its possession for the purposes of issue, any document which to its knowledge contains such an advertisement; or
 
-  - (c) in any other manner issue or make an invitation to members of the public to do any of the acts referred to in sub-paragraph (a),
+  - (c) in any other manner issue or make an invitation to members of the public to do any of the acts referred to in subparagraph (a),
 
 - where such issue, possession or making is not in contravention of section 92 of the Ordinance, except as the Financial Secretary may approve in writing from time to time.
 

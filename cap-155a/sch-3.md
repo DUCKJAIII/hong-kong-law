@@ -1,8 +1,8 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [para. 2(c)]
 
-CONDITIONS TO WHICH EXEMPTION IS SUBJECT
+Conditions to which Exemption is Subject
 
 - 1. In carrying on any business of taking deposits Jardine Matheson & Company Limited shall not take any deposit except from—
 
