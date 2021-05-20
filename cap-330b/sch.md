@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-ADDITIONS TO LOCALLY ASSEMBLED VEHICLES
+Additions to Locally Assembled Vehicles
 
 - 1. Goods vehicle
 
