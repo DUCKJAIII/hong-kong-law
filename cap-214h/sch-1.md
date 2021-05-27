@@ -1,4 +1,4 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [paras. 5 & 6]
 

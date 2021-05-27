@@ -1,4 +1,4 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [paras. 5 & 6]
 
