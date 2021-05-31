@@ -10,7 +10,7 @@ In the Matter of the Legislative Council Ordinance (Cap. 542)
 
 and
 
-In the Matter of a Legislative Council election for the *(name of geographical constituency) Geographical Constituency/(name of functional constituency) Functional Constituency held on (date of election).
+In the Matter of a Legislative Council election for the *(name of geographical constituency) Geographical Constituency/(name of functional constituency) Functional Constituency/Election Committee Constituency held on (date of election).
 
 *1. The Petition of (name of Petitioner) states— (a) that the Petitioner was a candidate at the above election;
 
@@ -22,7 +22,7 @@ In the Matter of a Legislative Council election for the *(name of geographical c
 
 *2. The *Petitioner/Petitioners therefore *requests/request, in the case of an election which was not contested, the Court to determine—
 
-(a) whether any decision of the Returning Officer for the above-mentioned Constituency as to the validity of any nomination in the notice of nominations was correct; (b) if the Court determines that the decision of the Returning Officer was not correct, whether the *candidate/candidates declared by the Returning Officer to have been elected for the above-mentioned Constituency in that notice of nominations *was/were duly elected; and (c) any further or other relief as may be just.
+(a) whether any decision of the Candidate Eligibility Review Committee as to the validity of any nomination in the notice of nominations (as read with the definition of election in section 61(3) of the Legislative Council Ordinance (Cap. 542)) was correct; (b) if the Court determines that the decision of the Candidate Eligibility Review Committee was not correct, whether the *candidate/candidates declared by the Returning Officer to have been elected for the above-mentioned Constituency in that notice of nominations *was/were duly elected; and (c) any further or other relief as may be just.
 
 (or) *2. The Petitioner therefore requests, in the case of a contested election, the Court to determine—
 
@@ -50,4 +50,4 @@ It is proposed to serve a copy of this Petition on (name of Respondent or names 
 
 * Delete whichever is inapplicable.
 
-(25 of 2003 s. 50)
+(25 of 2003 s. 50; 14 of 2021 s. 366)
