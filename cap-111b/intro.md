@@ -1,10 +1,14 @@
-PRESCRIPTION OF FORMS UNDER SECTION 28
+Prescription of Forms under Section 28
 
-(Adaptation amendments retroactively made-see 12 of 1999 s. 3)
+(Cap. 111, section 28)
 
 [26 February 1932] 27 of 1968 s. 2(2)
 
-Pursuant to section 28 of the Estate Duty Ordinance and in conjunction with section 14(12) and section 3 of that Ordinance, the Governor in Council has prescribed the forms set out below as being respectively the Form of Certificate of Assessment and the Form of Corrective Affidavit.
+(Format changes—E.R. 2 of 2021)
+
+Pursuant to section 28 of the Estate Duty Ordinance (Cap. 111) and in conjunction with section 14(12) and section 3 of that Ordinance, the Governor in Council has prescribed the forms set out below as being respectively the Form of Certificate of Assessment and the Form of Corrective Affidavit.
+
+(E.R. 2 of 2021)
 
 I.R. Form E.D. 3
 
@@ -14,9 +18,9 @@ No. .
 
 Hong Kong, .
 
-CERTIFICATE OF ASSESSMENT
+## CERTIFICATE OF ASSESSMENT
 
-Estate Duty Ordinance, Cap. 111
+## Estate Duty Ordinance, Cap. 111
 
 GENTLEMEN,
 
@@ -24,11 +28,11 @@ GENTLEMEN,
 
 In accordance with Section 14(12) of Cap. 111, I have now assessed the value of the above estate at $ . or under $ . and shall, on payment of the sum set out below, deliver to you or your authorized representative my certificate of receipt of Estate Duty for presentation to the Probate Registrar.
 
-Deputy Commissioner of Estate Duty.
+Deputy Commissioner of Estate Duty
 
 Estate Duty. | Interest. | Remarks.
 
-Duty at .% on $ .Addition under Section 32 of Estate Duty Ordinance, Cap. 111. Total Duty . Interest at 4% on $. from. to . = . months and . days. Interest at 8% on $ . from. to . = . years and . days. | $
+Duty at .% on $ .Addition under Section 32 of Estate Duty Ordinance, Cap. 111. Total Duty . Interest at 4% on $. from . to . = . months and . days. Interest at 8% on $ . from . to . = . years and . days. | $
 
 $
 
@@ -40,25 +44,25 @@ $ $ | $ $ | Total
 
 $ $
 
-Amount paid on . Interest at 8% on $. from . to. = . years and . days. Balance due . | $ | $ | $
+Amount paid on . Interest at 8% on $. from . to . = . years and . days. Balance due . | $ | $ | $
 
 $ | $
 
 $ | $ | $
 
-NOTE:— Interest has been calculated to the date of this memorandum only, and is accruing at the rate of $ . a day, but provided payment is made within one week no recalculation will be required. After the lapse of one week the Commissioner may take such steps as may be necessary to recover duty and full accrued interest without further notice*.
+NOTE:— Interest has been calculated to the date of this memorandum only, and is accruing at the rate of $ . a day, but provided payment is made within one week no recalculation will be required. After the lapse of one week the Commissioner may take such steps as may be necessary to recover duty and full accrued interest without further notice.
 
 Cheques, Drafts and Cashier’s Orders should be made payable to “The Government of the Hong Kong Special Administrative Region” and crossed. They should not be made payable to any individual officer.
 
 MESSRS. .
 
-(12 of 1999 s. 3; 21 of 2005 s. 18)
+(12 of 1999 s. 3; 21 of 2005 s. 18; E.R. 2 of 2021)
 
 I.R. Form E.D. 11
 
-CORRECTIVE AFFIDAVIT
+## CORRECTIVE AFFIDAVIT
 
-Estate Duty Ordinance, Cap. 111, Section 3
+## Estate Duty Ordinance, Cap. 111, Section 3
 
 _
 
@@ -76,9 +80,7 @@ make oath (do solemnly and sincerely affirm) and say as follows:—
 
 1. This deceased died on
 
-2. An (3) . was delivered | (3) Affidavit for Commissioner or Account.
-
-by . on
+2. An (3) . was delivered by . on | (3) Affidavit for Commissioner or Account.
 
 3. It has now been discovered in the circumstances stated overleaf that that (3)
 
@@ -90,7 +92,7 @@ by . on
 
 6. Save as appears in and by this affidavit and the (3) . which has been already delivered no property chargeable with Estate Duty passed or is deemed to have passed, so far as . know or believe, on the death of the deceased.
 
-7. It now appears that in the circumstances stated overleaf (5) too little or too much estate duty has been paid, all of which is submitted to the Commissioner of Estate Duty in order that (5) the deficient duty, with interest thereon may be accepted (or) that the overpaid duty may be returned to . whose receipt shall be a sufficient discharge. | (5) Strike out to meet the facts.When corrections do not affect values strike out this paragraph.
+7. It now appears that in the circumstances stated overleaf (5) too little or too much estate duty has been paid, all of which is submitted to the Commissioner of Estate Duty in order that (5) the deficient duty, with interest thereon may be accepted (or) that the overpaid duty may be returned to . whose receipt shall be a sufficient discharge. | (5) Strike out to meet the facts. When corrections do not affect values strike out this paragraph.
 
 All of which is true to the best of my knowledge and belief.
 
@@ -102,7 +104,9 @@ Sworn/affirmed at
 
 this . day of . 19 ,
 
-the same having been duly interpreted to the deponent or affirmant in
+the same having been duly interpreted to the
+
+deponent or affirmant in
 
 dialect of the
 
@@ -122,7 +126,7 @@ $ | $ | $ | $
 
 .
 
-Signature of person making the affidavit.
+Signature of person making the affidavit
 
 STATEMENT OF THE CIRCUMSTANCES NECESSITATING
 
@@ -134,8 +138,10 @@ Reference Number to the Statement overleaf | Where any claim to refund is made f
 
 .
 
-Signature of person making the affidavit.
+Signature of person making the affidavit
 
 Name of Solicitor (if any)
 
 If communications are to be sent to the Solicitor, the executor should sign here.
+
+(E.R. 2 of 2021)

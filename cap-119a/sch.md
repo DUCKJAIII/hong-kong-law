@@ -1,26 +1,28 @@
-# SCHEDULE
+# Schedule
 
-FORM 1 | [s. 4(2)]
+Form 1
 
-THE CREDIT UNIONS ORDINANCE
+[s. 4(2)]
+
+The Credit Unions Ordinance
 
 (Chapter 119) MEMORANDUM OF ASSOCIATION
 
 (Section 4)
 
-1. | The undersigned hereby apply for the registration of a Credit Union under the provisions of the Credit Unions Ordinance.
+1. The undersigned hereby apply for the registration of a Credit Union under the provisions of the Credit Unions Ordinance.
 
-2. | The membership of the Credit Union shall be limited to [describe the common bond of membership]
+2. The membership of the Credit Union shall be limited to [describe the common bond of membership]
 
 3. | The corporate name of the Credit Union is to be
 
-4. | The capital of the Credit Union shall be unlimited in amount and shall be divided into shares of a value of five dollars each.
+4. The capital of the Credit Union shall be unlimited in amount and shall be divided into shares of a value of five dollars each.
 
-5. | The by-laws attached to this memorandum of association shall be the by-laws of the Credit Union.
+5. The by-laws attached to this memorandum of association shall be the by-laws of the Credit Union.
 
-6. | The provisional secretary of the Credit Union shall be
+6. The provisional secretary of the Credit Union shall be
 
-7. | The names and addresses of the undersigned, the number of shares for which each has subscribed, and the relationship of each to the common bond of membership, are as follows—
+7. The names and addresses of the undersigned, the number of shares for which each has subscribed, and the relationship of each to the common bond of membership, are as follows—
 
 Signature Name Address Common Bond (Relationship) No. of shares taken *AGE *Note: Here state the age of the first three subscribers who must be over twenty-one years of age.
 
@@ -38,15 +40,15 @@ Signature Name Address Common Bond (Relationship) No. of shares taken *AGE *Note
 
 .
 
-Registrar of Credit Unions.
-
-(L.N. 62 of 1996)
+Registrar of Credit Unions
 
 _
 
-FORM 2 | [s. 5(3)]
+Form 2
 
-THE CREDIT UNIONS ORDINANCE
+[s. 5(3)]
+
+The Credit Unions Ordinance
 
 (Chapter 119) CERTIFICATE OF REGISTRATION
 
@@ -58,6 +60,6 @@ Dated this day of 19 .
 
 .
 
-Registrar of Credit Unions.
+Registrar of Credit Unions
 
-(L.N. 62 of 1996)
+(E.R. 2 of 2021)
