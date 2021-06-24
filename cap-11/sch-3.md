@@ -14,7 +14,7 @@
 
 - Justice of Appeal (Added 26 of 1997 s. 7)
 
-- Judge of the Court of First Instance (other than a recorder of the Court of First Instance appointed under section 6A of the High Court Ordinance (Cap. 4) or a deputy judge of the Court of First Instance appointed under section 10(1) of that Ordinance). (Amended 27 of 1999 s. 3)
+- Judge of the Court of First Instance (other than a recorder of the Court of First Instance appointed under section 6A of the High Court Ordinance (Cap. 4) or a deputy judge of the Court of First Instance appointed under section 10(1) of that Ordinance) (Amended 27 of 1999 s. 3; E.R. 3 of 2021)
 
 - Recorder of the Court of First Instance
 

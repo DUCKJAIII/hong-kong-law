@@ -1,5 +1,7 @@
 Mutual Legal Assistance in Criminal Matters (Mongolia) Order
 
-(Made by the Chief Executive in Council under section 4 of the Mutual Legal Assistance in Criminal Matters Ordinance (Cap. 525) with the approval of the Legislative Council)
+(Cap. 525, section 4)
+
+(Enacting provision omitted—E.R. 3 of 2021)
 
 [3 March 2021] L.N. 17 of 2021

@@ -1,5 +1,7 @@
 Insurance (Designation and Annual Fees for Designated Insurance Holding Companies) Regulation
 
-(Made by the Chief Executive in Council under section 128(1) of the Insurance Ordinance (Cap. 41) after consultation with the Insurance Authority)
+(Cap. 41, section 128(1))
+
+(Enacting provision omitted—E.R. 3 of 2021)
 
 [29 March 2021]

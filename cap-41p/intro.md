@@ -1,5 +1,7 @@
 Insurance (Special Purpose Business) Rules
 
-(Made by the Insurance Authority under section 129A of the Insurance Ordinance (Cap. 41))
+(Cap. 41, section 129A)
+
+(Enacting provision omitted—E.R. 3 of 2021)
 
 [29 March 2021] L.N. 7 of 2021
