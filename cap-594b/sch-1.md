@@ -42,8 +42,16 @@ Category | Description of vehicles | Toll or description of tolls payable
 
 9. | Articulated vehicle | $8
 
-10. | Vehicle towing another vehicle | $16
+10. | Vehicle towing another vehicle—
 
-11. | Vehicle (other than articulated vehicle) towing a trailer | $16
+(a) if toll area is operated in booth mode | $16
+
+(b) if toll area is operated in boothless mode (20 of 2021 s. 74) | $8
+
+11. | Vehicle (other than articulated vehicle) towing a trailer—
+
+(a) if toll area is operated in booth mode | $16
+
+(b) if toll area is operated in boothless mode (20 of 2021 s. 74) | $8
 
 (Schedule 1 replaced L.N. 23 of 2008)

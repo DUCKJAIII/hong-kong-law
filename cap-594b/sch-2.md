@@ -2,7 +2,9 @@
 
 [s. 4]
 
-Surcharge
+Surcharges Applicable in so far as Toll Area is Operated in Booth Mode
+
+(20 of 2021 s. 75)
 
 Item | Particulars | Surcharge
 
