@@ -1,9 +1,7 @@
-PREVENTION OF NUISANCES AND REGULATION OF TRAVELLING RULES
+Prevention of Nuisances and Regulation of Travelling Rules
 
 (Cap. 107, section 39)
 
 [1 February 1916]
 
-Editorial Note:
-
-Originally Supp. to Gazette 31st December 1915 p. 540.
+(Format changes—E.R. 3 of 2021)

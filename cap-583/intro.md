@@ -2,6 +2,8 @@ An Ordinance to provide for the registration of construction workers; a levy to 
 
 (Amended 17 of 2012 s. 3)
 
-[18 September 2004]
+(Format changes—E.R. 3 of 2021)
+
+[18 September 2004] L.N. 147 of 2004
 
 (Enacting provision omitted—E.R. 1 of 2013)
