@@ -1,12 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [reg. 8]
 
-MINIMUM STANDARD OF LIQUID LIVESTOCK WASTE
+Minimum Standard of Liquid Livestock Waste
 
 Item | Area | Relevant Date | Standard
 
-biochemical oxygen demand :suspended solid (not exceeding the quantity in milligrams per litre of the waste as below)
+biochemical oxygen demand : suspended solid (not exceeding the quantity in milligrams per litre of the waste as below)
 
 Livestock Waste Control Areas
 
@@ -44,4 +44,4 @@ Livestock Waste Restriction Areas
 
 Note: Refer to the Second or Fifth Schedule of the Ordinance for a detailed description of the areas under the heading “Livestock Waste Control Areas” or “Livestock Waste Restriction Areas” respectively.
 
-(L.N. 310 of 1994)
+(Schedule added L.N. 310 of 1994)
