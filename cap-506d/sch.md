@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 10]
 
-REQUIREMENTS UNDER SECTION 10(1)(a)(ii)
+Requirements under Section 10(1)(a)(ii)
 
 - A decal used to indicate the date of first examination and subsequent examinations of a container shall—
 
@@ -10,7 +10,7 @@ REQUIREMENTS UNDER SECTION 10(1)(a)(ii)
 
   - (b) comply with the colour code specified in the following Table, and it shall indicate the year of examination after 2021 by the colours of the following sequence: brown, blue, yellow, red, black and green.
 
-- TABLE
+- Table
 
 - Colour | Year of Examination
 

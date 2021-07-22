@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 3, 4 & 5]
 
-FEES
+Fees
 
 Item | Particular | Fee $
 

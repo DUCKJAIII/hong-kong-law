@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 3 & 4]
 
-FORM 1 IN THE DISTRICT COURT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION D.C.E.A. No. of IN THE MATTER OF THE ESTATE AGENTS ORDINANCE (Chapter 511) NOTICE OF APPEAL
+Form 1 IN THE DISTRICT COURT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION D.C.E.A. No. of IN THE MATTER OF THE ESTATE AGENTS ORDINANCE (Chapter 511) NOTICE OF APPEAL
 
 Claim No. .
 
@@ -44,7 +44,7 @@ Note: | No appeal shall lie from a determination of the Estate Agents Authority 
 
 _
 
-FORM 2
+Form 2
 
 ESTATE AGENTS ORDINANCE (Chapter 511) CERTIFICATE OF DETERMINATION
 
@@ -87,3 +87,5 @@ Registrar L.S.
 ** | Delete if inappropriate.
 
 *** | The certificate must be presented for registration within 12 months from the date of determination (or such period as may be extended by the Registrar).
+
+(E.R. 3 of 2021)

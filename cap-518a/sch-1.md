@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 14]
 
-OFFENCES AGAINST DISCIPLINE
+Offences Against Discipline
 
 - 1. Absence from duty without good cause.
 
