@@ -2,11 +2,13 @@ An Ordinance to provide for facilitating the vesting in The Bank of Tokyo-Mitsub
 
 [23 February 1996]
 
+(Format changes—E.R. 3 of 2021)
+
 Preamble WHEREAS—
 
-- (1) The Mitsubishi Bank, Limited (hereinafter called “Mitsubishi Bank”) is a company organized under the law of Japan having its registered place of business at Tokyo;
+- (1) The Mitsubishi Bank, Limited (hereinafter called Mitsubishi Bank) is a company organized under the law of Japan having its registered place of business at Tokyo;
 
-- (2) The Bank of Tokyo, Ltd. (hereinafter called “Bank of Tokyo”) is a company organized under the law of Japan having its registered place of business at Tokyo;
+- (2) The Bank of Tokyo, Ltd. (hereinafter called Bank of Tokyo) is a company organized under the law of Japan having its registered place of business at Tokyo;
 
 - (3) both Mitsubishi Bank and Bank of Tokyo are banks licensed under the Banking Ordinance (Cap. 155) and carrying on the business of banking in Hong Kong and elsewhere;
 
@@ -19,3 +21,5 @@ Preamble WHEREAS—
 - (7) on the completion of the registration of such merger with the Commercial Registries, Bank of Tokyo will be dissolved under the provisions of the Law concerning Merger and Conversion of Financial Institutions of Japan and the Commercial Code of Japan;
 
 - (8) in view of the extent of the contractual and other legal relationships affecting the conduct of the undertaking of Bank of Tokyo, it is expedient to make provision to facilitate such merger insofar as it relates to that part of the undertaking of Bank of Tokyo which is governed by Hong Kong law or the transfer of which is governed by Hong Kong law or which is derived from the Hong Kong business of Bank of Tokyo without interference with the conduct and continuity of the respective businesses of Bank of Tokyo and Mitsubishi Bank in Hong Kong.
+
+(Enacting provision omitted—E.R. 3 of 2021)

@@ -2,11 +2,13 @@ To provide for the vesting in Lloyds Bank Plc of the undertaking of Lloyds Bank 
 
 [12 July 1985]
 
+(Format changes—E.R. 3 of 2021)
+
 Preamble WHEREAS—
 
-- (1) Lloyds Bank Plc (hereinafter called “Lloyds”) is a public company incorporated under the Companies Act 1862 (1862 c. 89 U.K.) as a company limited by shares;
+- (1) Lloyds Bank Plc (hereinafter called Lloyds) is a public company incorporated under the Companies Act 1862 (1862 c. 89 U.K.) as a company limited by shares;
 
-- (2) Lloyds Bank International Limited (hereinafter called “LBI”) is a private company incorporated under the Companies Acts 1948 to 1967 (as defined in the Companies Act 1967 (1967 c. 81 U.K.)) as a company limited by shares under the name of Lloyds & Bolsa International Bank Limited and is a wholly-owned subsidiary of Lloyds;
+- (2) Lloyds Bank International Limited (hereinafter called LBI) is a private company incorporated under the Companies Acts 1948 to 1967 (as defined in the Companies Act 1967 (1967 c. 81 U.K.)) as a company limited by shares under the name of Lloyds & Bolsa International Bank Limited and is a wholly-owned subsidiary of Lloyds;
 
 - (3) LBI is a bank licensed under the Banking Ordinance (Cap. 155) and carries on the business of banking in Hong Kong and elsewhere;
 

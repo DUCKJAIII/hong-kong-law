@@ -2,17 +2,19 @@ An Ordinance to provide for the vesting and facilitating the vesting in The Fuji
 
 [28 December 2001]
 
+(Format changes—E.R. 3 of 2021)
+
 Preamble WHEREAS—
 
-- (a) The Dai-Ichi Kangyo Bank, Limited (hereinafter called “DKB”) is a corporation organized under the laws of Japan having its registered place of business at Tokyo and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
+- (a) The Dai-Ichi Kangyo Bank, Limited (hereinafter called DKB) is a corporation organized under the laws of Japan having its registered place of business at Tokyo and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
 
-- (b) The Fuji Bank, Limited (hereinafter called “Corporate Business Bank”) is a corporation organized under the laws of Japan having its registered place of business at Tokyo and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
+- (b) The Fuji Bank, Limited (hereinafter called Corporate Business Bank) is a corporation organized under the laws of Japan having its registered place of business at Tokyo and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
 
-- (c) The Industrial Bank of Japan, Limited (hereinafter called “IBJ”) is a corporation organized under the laws of Japan having its registered place of business at Tokyo and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
+- (c) The Industrial Bank of Japan, Limited (hereinafter called IBJ) is a corporation organized under the laws of Japan having its registered place of business at Tokyo and is a bank licensed under the Banking Ordinance (Cap. 155) carrying on the business of banking in Hong Kong and elsewhere;
 
 - (d) each of DKB, Corporate Business Bank and IBJ has a branch in Hong Kong;
 
-- (e) Mizuho Holdings, Inc. (hereinafter called “Mizuho Holdings”) is a bank and long-term credit bank holding corporation organized under the laws of Japan;
+- (e) Mizuho Holdings, Inc. (hereinafter called Mizuho Holdings) is a bank and long-term credit bank holding corporation organized under the laws of Japan;
 
 - (f) Corporate Business Bank and the consolidating banks are all wholly owned subsidiaries of Mizuho Holdings and are all members of the Mizuho Financial Group;
 
@@ -24,4 +26,6 @@ Preamble WHEREAS—
 
 - (j) on the appointed day, the name of DKB will be changed to Mizuho Bank, Ltd., and DKB will cease to carry on the business of banking in Hong Kong;
 
-- (k) in view of the extent of the contractual and other legal relationships affecting the conduct of the undertakings of Corporate Business Bank Hong Kong Branch and the Hong Kong branches of the consolidating banks, it is expedient to make provision to facilitate such consolidation without interference with the conduct and continuity of the respective businesses of Corporate Business Bank Hong Kong Branch and the Hong Kong branches of the consolidating banks. (Enacting provision omitted—E.R. 2 of 2014)
+- (k) in view of the extent of the contractual and other legal relationships affecting the conduct of the undertakings of Corporate Business Bank Hong Kong Branch and the Hong Kong branches of the consolidating banks, it is expedient to make provision to facilitate such consolidation without interference with the conduct and continuity of the respective businesses of Corporate Business Bank Hong Kong Branch and the Hong Kong branches of the consolidating banks.
+
+(Enacting provision omitted—E.R. 2 of 2014)
