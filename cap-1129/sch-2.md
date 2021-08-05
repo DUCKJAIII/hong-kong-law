@@ -1,10 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2B]
 
-RED CROSS SOCIETY OF CHINA
-
-(Adaptation amendments retroactively made - see 37 of 2000 s. 3)
+Red Cross Society of China
 
 Announcement
 

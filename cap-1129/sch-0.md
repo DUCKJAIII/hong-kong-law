@@ -1,14 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 9] (Amended 37 of 2000 s. 3)
 
-PROPERTY VESTED IN THE HONG KONG RED CROSS
+Property Vested in the Hong Kong Red Cross
 
-(Replaced 55 of 1995 s. 17)
-
-(Adaptation amendments retroactively made - see 37 of 2000 s. 3)
-
-All those pieces or parcels of ground known and registered in the Land Registry as— (Amended 8 of 1993 s. 2)
+(Replaced 55 of 1995 s. 17) All those pieces or parcels of ground known and registered in the Land Registry as— (Amended 8 of 1993 s. 2)
 
 - 1. Inland Lot 7966 (Anne Black Red Cross Headquarters; Crown Lease dated 21.1.1971)
 
