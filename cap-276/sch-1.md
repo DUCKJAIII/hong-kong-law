@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [s. 18]
 
-- PART I
+- Part I
 
 - Losses for which compensation may be claimed | Basis on which compensation is to be assessed | Persons who may claim compensation for their respective losses | Period within which the claim must be served on the Director
 
@@ -12,7 +12,9 @@
 
 - (a) | of value of land caused by the creation of an easement or right in, under or over that land pursuant to section 6.
 
-- (b) | due to disturbance resulting from the creation of an easement or right under section 6. | (b) | A disturbance payment. | (b) | Same as in item 2(a). | (b) | Same as in item 2(a). (Amended 60 of 1983 s. 8)
+- (b) | due to disturbance resulting from the creation of an easement or right under section 6. | (b) | A disturbance payment. | (b) | Same as in item 2(a). | (b) | Same as in item 2(a).
+
+- (Amended 60 of 1983 s. 8)
 
 - 3. | The loss or value of land, no part of which is resumed, due to the extinction of any right or easement upon the resumption of adjacent or contiguous land. | On the basis provided for by the Lands Resumption Ordinance (Cap. 124) for the extinction of any right or easement caused by resumption under that Ordinance. (Amended 29 of 1998 s. 59) | Any person who would be entitled to claim compensation under the Lands Resumption Ordinance (Cap. 124) for the extinction of any right or easement caused by resumption under that Ordinance if the adjacent or contiguous land had been resumed thereunder. (Amended 29 of 1998 s. 59) | Before the expiration of 1 year from the date of resumption of the adjacent or contiguous land.
 
@@ -52,11 +54,11 @@
 
 - 10. | The loss sustained on account of the withdrawal of any approval or consent by the Building Authority under section 15. | The amount which might fairly and reasonably be estimated as the loss of the claimant in respect of— | The owner of the land affected by the withdrawal of approval or consent. | Before the expiration of 1 year from the date of withdrawal.
 
-- (a) | the reduction of the open market value of land;
+- (a) the reduction of the open market value of land;
 
-- (b) | materials, plant and equipment;
+- (b) materials, plant and equipment;
 
-- (c) | professional fees and expenses actually paid or legally payable,
+- (c) professional fees and expenses actually paid or legally payable,
 
 - on account of the withdrawal of approval or consent.
 
@@ -64,37 +66,37 @@
 
 - 12. | The cost of complying with a plan amended, or a condition imposed, under section 15(1)(c), in a case where the plan shows piling works, excavation works or foundation works, to avoid incompatibility of such works with works or proposed or likely works for the construction of stages 1 to 6 and stage 8 of the railway or the eastern harbour crossing. (Amended 66 of 1978 s. 7; 12 of 1981 s. 4; 6 of 1986 s. 5) | Any additional cost incurred in carrying out building works which is attributable solely to compliance with the amendment required, or condition imposed, under section 15(1)(c). | The owner of the land on which the building works are carried out. | Before the expiration of 1 year from the completion of the building.
 
-- PART II
+- Part II
 
   - 1. General effect of this Part The provisions in this Part shall, where applicable, have effect for the purpose of assessing compensation under Part I of this Schedule and shall—
 
     - (a) be in addition to such of the provisions of the Lands Resumption Ordinance (Cap. 124) as apply, by virtue of Part I, to the assessment of compensation; and (Amended 37 of 1982 s. 41; 29 of 1998 s. 59)
 
-    - (b) prevail over any provision referred to in sub-paragraph (a) which is inconsistent or in conflict with a provision in this Part.
+    - (b) prevail over any provision referred to in subparagraph (a) which is inconsistent or in conflict with a provision in this Part.
 
   - 2. Definitions applicable to Part I In Part I—
 
-    - “compensatable interest” (可獲補償權益) means the estate or interest of—
+    - compensatable interest (可獲補償權益) means the estate or interest of—
 
       - (a) a person having an unexpired term in land (including any further term which could be obtained as of right) of not less than 1 month or a tenancy or sub-tenancy terminable (whether by virtue of an Ordinance or otherwise) by either party by not less than 1 month’s notice; (Amended L.N. 587 of 1995)
 
       - (b) a mortgagee in possession;
 
-      - (c) the holder of a valid and subsisting option to purchase an interest referred to in (a) or (d);
+      - (c) the holder of a valid and subsisting option to purchase an interest referred to in subparagraph (a) or (d); (Amended E.R. 3 of 2021)
 
-      - (d) a purchaser under an agreement for sale and purchase to whom the benefit of an interest referred to in (a) or (c) has already passed;
+      - (d) a purchaser under an agreement for sale and purchase to whom the benefit of an interest referred to in subparagraph (a) or (c) has already passed; (Amended E.R. 3 of 2021)
 
-    - “date of resumption” (收回日期) means the day on which land reverts to the Government or vests in The Financial Secretary Incorporated under section 4(3); (Amended L.N. 180 of 1985; 29 of 1998 s. 59)
+    - date of resumption (收回日期) means the day on which land reverts to the Government or vests in The Financial Secretary Incorporated under section 4(3); (Amended L.N. 180 of 1985; 29 of 1998 s. 59)
 
-    - “disturbance” (騷擾) means the displacement of a person from land and the interruption of or interference with trade or business, whether such displacement, interruption or interference is temporary or permanent;
+    - disturbance (騷擾) means the displacement of a person from land and the interruption of or interference with trade or business, whether such displacement, interruption or interference is temporary or permanent;
 
-    - “disturbance payment” (騷擾補償金) means a sum equal to—
+    - disturbance payment (騷擾補償金) means a sum equal to—
 
       - (a) the financial loss naturally and reasonably resulting from the displacement of a person from land; and
 
       - (b) in the case of disturbance of a trade or business on any land, the financial loss naturally and reasonably resulting from the disturbance of that trade or business;
 
-    - “open market value” (公開市場價值) means the amount which the land if sold in the open market by a willing seller might reasonably be expected to realize.
+    - open market value (公開市場價值) means the amount which the land if sold in the open market by a willing seller might reasonably be expected to realize.
 
   - 3. No account of increase or decrease in value attributable to the railway In the assessment of compensation no account shall be taken of any increase or decrease in the value of land to which, or to the building works on which, the compensation relates which is attributable to—
 
