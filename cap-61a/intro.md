@@ -1,6 +1,6 @@
-Resolutions of the Legislative Council
+Resolutions of the Legislative Council (Consolidated)
 
-(Format changes—E.R. 1 of 2017)
+(E.R. 4 of 2021) (Format changes—E.R. 1 of 2017)
 
 1. Resolution made and passed by the Legislative Council under section 3(1) of the Loans Ordinance on the 18th June 1975.
 

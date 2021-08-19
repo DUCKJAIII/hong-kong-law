@@ -1,4 +1,8 @@
-Trading Funds Ordinance Resolution of the Legislative Council Post Office Trading Fund
+Post Office Trading Fund (23 June 2021)
+
+(E.R. 4 of 2021)
+
+Resolution of the Legislative Council
 
 Resolution made and passed by the Legislative Council under section 4 of the Trading Funds Ordinance (Cap. 430) on 23 June 2021.
 
