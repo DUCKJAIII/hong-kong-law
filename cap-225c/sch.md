@@ -1,18 +1,18 @@
-# SCHEDULE
+# Schedule
 
 [reg. 2]
 
-FORM 1
+Form 1
 
 [ss. 17 & 26]
 
-REFORMATORY SCHOOLS ORDINANCE (Chapter 225) School Order (Offence)
+Reformatory School Ordinance (Chapter 225) School Order (Offence)
 
-IN THE MAGISTRATE’S COURT AT .
+In the Magistrate’s Court at .
 
-HONG KONG.
+Hong Kong.
 
-JUVENILE COURT.
+Juvenile Court.
 
 . (hereinafter called the defendant), who appears to the Court to be a child (or a young person under the age of 16 years) having been born, as far as can be ascertained, on or about the . day of ., 19 ., has this day been convicted of an offence punishable, in the case of an adult, by fine or imprisonment for that he/she on the . day of ., 19 ., did, (state the offence) .
 
@@ -36,17 +36,17 @@ Magistrate.
 
 _
 
-FORM 2
+Form 2
 
 [s. 26]
 
-REFORMATORY SCHOOLS ORDINANCE (Chapter 225) Contribution Order Summons to Parent
+Reformatory School Ordinance (Chapter 225) Contribution Order Summons to Parent
 
-IN THE MAGISTRATE’S COURT AT .
+In the Magistrate’s Court at .
 
-HONG KONG.
+Hong Kong.
 
-JUVENILE COURT.
+Juvenile Court.
 
 To of
 
@@ -66,17 +66,17 @@ Magistrate.
 
 _
 
-FORM 3
+Form 3
 
 [ss. 17 & 26]
 
-REFORMATORY SCHOOLS ORDINANCE (Chapter 225) Contribution Order on Parent
+Reformatory School Ordinance (Chapter 225) Contribution Order on Parent
 
-IN THE MAGISTRATE’S COURT AT .
+In the Magistrate’s Court at .
 
-HONG KONG.
+Hong Kong.
 
-JUVENILE COURT.
+Juvenile Court.
 
 Complaint has been made by .. that . (hereinafter called the defendant) residing at . . is the person liable to make contributions in respect of . a child (or young person under the age of 16 years) who has been committed to . .
 
