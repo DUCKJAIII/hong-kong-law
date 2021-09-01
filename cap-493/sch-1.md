@@ -26,6 +26,6 @@ Item | Institution | Executive head
 
 10. | The Hong Kong University of Science and Technology established by The Hong Kong University of Science and Technology Ordinance (Cap. 1141) | The President of the University
 
-11. | The Open University of Hong Kong established by The Open University of Hong Kong Ordinance (Cap. 1145) | The President within the meaning of section 2 of The Open University of Hong Kong Ordinance (Cap. 1145) (Replaced 50 of 1997 s. 29)
+11. | Hong Kong Metropolitan University established by the Hong Kong Metropolitan University Ordinance (Cap. 1145) | The President within the meaning of section 2 of the Hong Kong Metropolitan University Ordinance (Cap. 1145) (Replaced 22 of 2021 s. 2)
 
 (Amended E.R. 1 of 2021)

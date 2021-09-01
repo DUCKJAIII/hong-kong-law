@@ -20,6 +20,6 @@ Self-Accrediting Operators
 
 - 7. Lingnan University
 
-- 8. The Open University of Hong Kong
+- 8. Hong Kong Metropolitan University (Amended 22 of 2021 s. 2)
 
 - 9. University of Hong Kong
