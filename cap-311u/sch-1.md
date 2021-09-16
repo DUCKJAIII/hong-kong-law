@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 3 & Sch. 2]
 
-CLASSES OF MOTOR VEHICLE TO WHICH THIS REGULATION APPLIES
+Classes of Motor Vehicle to which this Regulation Applies
 
 Class
 

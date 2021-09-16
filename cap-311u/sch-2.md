@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 6]
 
-TYPES OF EMISSION REDUCTION DEVICE
+Types of Emission Reduction Device
 
 Class of motor vehicle | Type of emission reduction device
 
