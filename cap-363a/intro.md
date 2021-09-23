@@ -1,12 +1,14 @@
-FORM OF ASSIGNMENT
+Form of Assignment
 
 (Cap. 363, section 4(1))
 
 [2 January 1981]
 
-FORM OF ASSIGNMENT (L.N. 5 of 1981)
+(Format changes—E.R. 4 of 2021)
 
-PUBLIC OFFICERS (ASSIGNMENT OF EMOLUMENTS) ORDINANCE
+Form of Assignment (L.N. 5 of 1981)
+
+Public Officers (Assignment of Emoluments) Ordinance
 
 (Chapter 363)
 
