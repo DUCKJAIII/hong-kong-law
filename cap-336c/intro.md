@@ -1,6 +1,8 @@
-District Court Civil Procedure (Fees) Rules
+District Court (Fees) Rules
 
-(Cap. 336, section 72)
+(L.N. 83 of 2021)
+
+(Cap. 336, sections 72 and 87)
 
 [25 March 1988]
 
