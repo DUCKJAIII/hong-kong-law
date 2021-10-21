@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [para. 2]
 
-WEIGHTS AND MEASURES CONVERSION TABLE
+Weights and Measures Conversion Table
 
 1. | Measurement of Length (see note 2)
 
