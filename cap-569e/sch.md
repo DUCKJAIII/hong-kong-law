@@ -12,7 +12,7 @@ IN THE COURT OF FIRST INSTANCE OF THE HIGH COURT OF HONG KONG ORIGINAL JURISDICT
 
 (or) | *1. | The Petition of (name of Petitioner) as subscribed to by (names of members of the Election Committee) states—
 
-(a) | that the Petitioner is *a person who was determined under section 17 of the Chief Executive Election Ordinance (Cap. 569) to be not validly nominated/a person the nomination of whom was not accepted by the Returning Officer/a person who was disqualified under section 20(1) of that Ordinance from being elected and that the persons who have subscribed to the Petition are members of the Election Committee;
+(a) | that the Petitioner is *a person who was determined under section 17 of the Chief Executive Election Ordinance (Cap. 569) to be not validly nominated/a person who was disqualified under section 20(1) of that Ordinance from being elected and that the persons who have subscribed to the Petition are members of the Election Committee;
 
 *(b) | [in an uncontested election] that the poll was conducted on the above day, that (name of candidate) was the only candidate nominated at the election, and on (date on which the candidate was declared elected) the Returning Officer declared (name of candidate) to be elected under section 28(1)(a) of the Chief Executive Election Ordinance (Cap. 569) and that a notice of the result of the election was published in the Gazette on (date of publication in the Gazette of the notice of the result of the election) under section 28(1)(b) of that Ordinance; and
 
@@ -44,4 +44,4 @@ The address of service is (address to be stated).
 
 It is proposed to serve a copy of this Petition on (name of Respondent or names of Respondents), the Secretary for Justice, the Secretary for Constitutional and Mainland Affairs and the Electoral Affairs Commission. *Delete whichever is inapplicable.
 
-(L.N. 211 of 2006; L.N. 130 of 2007)
+(L.N. 211 of 2006; L.N. 130 of 2007; 14 of 2021 s. 470)
