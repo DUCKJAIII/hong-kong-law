@@ -1,7 +1,5 @@
 # Schedule
 
-(See Special Remarks)
-
 [ss. 2 & 3]
 
 Appeal Notice
