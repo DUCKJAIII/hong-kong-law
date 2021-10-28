@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-CHARGE FOR DISPOSAL OF CLINICAL WASTE
+Charge for Disposal of Clinical Waste
 
 - 1. The charge is $2,715 per 1,000 kg of clinical waste.
 

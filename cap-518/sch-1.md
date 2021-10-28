@@ -1,14 +1,14 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2, 9(3) & (4) & 31]
 
-RANKS IN CIVIL AID SERVICE
+Ranks in Civil Aid Service
 
-- PART I COMMISSIONER Senior Grade VII Officer
+- Part I Commissioner Senior Grade VII Officer
 
-- PART II OFFICERS
+- Part II Officers
 
-- (OTHER THAN COMMISSIONER) Grade VII Officer
+- (other than Commissioner) Grade VII Officer
 
 - Senior Grade VI Officer
 
@@ -20,7 +20,7 @@ RANKS IN CIVIL AID SERVICE
 
 - Grade IV Officer
 
-- PART III OTHER RANKS Senior Grade III Officer
+- Part III Other Ranks Senior Grade III Officer
 
 - Grade III Officer
 

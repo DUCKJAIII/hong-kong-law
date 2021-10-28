@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 5(2) & (3)]
 
-CHARGES FOR DISPOSAL OF SPECIAL CHEMICAL WASTE
+Charges for Disposal of Special Chemical Waste
 
 Item | Disposal of chemical waste | $ per thousand kilograms of chemical waste
 
