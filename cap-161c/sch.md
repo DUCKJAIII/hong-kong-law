@@ -12,6 +12,8 @@ Item | Particular | Fee $
 
 3. | Registration in Part III of the General Register | 1,270
 
+3A. | Registration in Part V of the General Register | 3,600
+
 4. | Inclusion of name in the Specialist Register | 1,220
 
 5. | Restoration to the General or Specialist Register | 795
@@ -32,6 +34,8 @@ Item | Particular | Fee $
 
 (c) | for a medical practitioner registered with temporary registration under section 14B of the Ordinance | 300
 
+(d) | for a medical practitioner registered with special registration under section 14C of the Ordinance | 690
+
 11. | Retention fee for certificate under section 19A of the Ordinance | 370
 
 12. | Application under section 7A(1)(a) of the Ordinance | 1,590
@@ -50,4 +54,4 @@ Item | Particular | Fee $
 
 15. | Verbatim record of proceedings of an inquiry for each folio of 72 words or part thereof | 43
 
-(L.N. 313 of 2000; L.N. 83 of 2006; L.N. 133 of 2015)
+(L.N. 313 of 2000; L.N. 83 of 2006; L.N. 133 of 2015; 37 of 2021 s. 16)
