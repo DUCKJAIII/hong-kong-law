@@ -4,8 +4,6 @@
 
 Way in which Toll Tag must be Affixed
 
-(Not yet in operation)
-
 - 1. For the purposes of sections 3(2)(c) and 4(3)(c) and (6)(c), a toll tag used in connection with a motor vehicle—
 
   - (a) must be affixed to the motor vehicle in the way specified in section 2, 3 or 4 of this Schedule; and

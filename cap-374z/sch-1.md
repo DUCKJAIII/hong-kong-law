@@ -4,8 +4,6 @@
 
 Classes of Motor Vehicles
 
-(Not yet in operation)
-
 - 1. Motor cycles and motor tricycles
 
 - 2. Private cars

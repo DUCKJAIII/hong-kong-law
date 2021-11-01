@@ -4,8 +4,6 @@
 
 Prescribed Fees for Issue of Toll Tags
 
-(Not yet in operation)
-
 Column 1 | Column 2 | Column 3
 
 Item | Particulars of matter | Fee $
