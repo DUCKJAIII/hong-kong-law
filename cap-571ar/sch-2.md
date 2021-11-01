@@ -36,6 +36,8 @@ Fees Payable to Registrar for Inspecting or Obtaining Documents and Information
 
 - (a) | an incorporation form | R : $16 U : $18
 
+- (ab) | a re-domiciliation form (33 of 2021 s. 32) | R : $16 U : $18
+
 - (b) | an instrument of incorporation | R : $21 U : $23
 
 - (c) | an account made up by a liquidator in respect of an open-ended fund company, or a sub-fund, being wound up under Part 11 of the Rules | R : $21 U : $23
@@ -46,6 +48,8 @@ Fees Payable to Registrar for Inspecting or Obtaining Documents and Information
 
 - (a) | an incorporation form | O : $30
 
+- (ab) | a re-domiciliation form (33 of 2021 s. 32) | O : $30
+
 - (b) | an instrument of incorporation | O : $35
 
 - (c) | an account made up by a liquidator in respect of an open-ended fund company, or a sub-fund, being wound up under Part 11 of the Rules | O : $35
@@ -55,6 +59,8 @@ Fees Payable to Registrar for Inspecting or Obtaining Documents and Information
 - 3. | Under rule 41(2) and (3) of the Rules, for online inspection of, and obtaining, an image record of—
 
 - (a) | an incorporation form | R : $21 U : $23
+
+- (ab) | a re-domiciliation form (33 of 2021 s. 32) | R : $21 U : $23
 
 - (b) | an instrument of incorporation | R : $26 U : $29
 

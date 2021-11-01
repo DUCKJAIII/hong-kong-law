@@ -1,6 +1,6 @@
 # Schedule 1
 
-[ss. 3 & 4]
+[ss. 3, 3A & 4] (33 of 2021 s. 31)
 
 Fees Payable to Commission
 
@@ -13,6 +13,18 @@ Fees Payable to Commission
 - 1. | An application under section 112D(1) of the Ordinance to register a proposed company which could have one or more sub-funds | $10,000, plus $1,250 for each sub-fund
 
 - 2. | An application under section 112D(1) of the Ordinance to register any other proposed company | $5,000
+
+- Part 1A Fees for Non-Hong Kong Fund Corporations
+
+- Column 1 | Column 2 | Column 3
+
+- Item | Description | Fee
+
+- 1. | An application under section 112ZJB(1) of the Ordinance to register a non-Hong Kong fund corporation where the intended OFC has or could have one or more sub-funds | $10,000 plus $1,250 for each sub-fund
+
+- 2. | An application under section 112ZJB(1) of the Ordinance to register a non-Hong Kong fund corporation in any case other than that described in item 1 | $5,000
+
+- (Part 1A added 33 of 2021 s. 31)
 
 - Part 2 Fees for Open-ended Fund Companies
 

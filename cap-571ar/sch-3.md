@@ -10,7 +10,11 @@ Item | Description | Fee
 
 1. | Lodging an incorporation form and a copy of the instrument of incorporation delivered under section 112C of the Ordinance | $479
 
-2. | Incorporating an open-ended fund company under Part IVA of the Ordinance | $2,555
+2. | Incorporating an open-ended fund company under section 112C of the Ordinance (33 of 2021 s. 33) | $2,555
+
+2A. | Lodging a re-domiciliation form and a copy of the instrument of incorporation delivered under section 112ZJC of the Ordinance (33 of 2021 s. 33) | $479
+
+2B. | Issuing a certificate of re-domiciliation under section 112ZJC of the Ordinance (33 of 2021 s. 33) | $2,555
 
 3. | Lodging a notice of change of company name delivered under rule 9(4) of the Rules | $160
 

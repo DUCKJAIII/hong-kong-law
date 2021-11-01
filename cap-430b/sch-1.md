@@ -14,7 +14,7 @@ Services to be Provided by the Trading Fund
 
 - 4. Administering and enforcing the provisions of the Registered Trustees Incorporation Ordinance (Cap. 306), including maintaining the register of incorporated trustees.
 
-- 4A. Administering and enforcing the provisions of the Securities and Futures Ordinance (Cap. 571) relating to open-ended fund companies, including facilitating the incorporation of open-ended fund companies and maintaining a register of open-ended fund companies. (16 of 2016 s. 45)
+- 4A. Administering and enforcing the provisions of the Securities and Futures Ordinance (Cap. 571) relating to open-ended fund companies, including facilitating the incorporation of, and re-domiciliation in respect of, open-ended fund companies and maintaining a register of open-ended fund companies. (16 of 2016 s. 45; 33 of 2021 s. 38)
 
 - 4B. Administering and enforcing the provisions of the Limited Partnership Fund Ordinance (Cap. 637) relating to limited partnership funds, including facilitating the registration of limited partnership funds and maintaining a register of limited partnership funds. (14 of 2020 s. 120; E.R. 5 of 2020)
 
