@@ -420,9 +420,11 @@ I confirm that my most recent trainee solicitor contract was entered into on or 
 
 (8) | Intellectual property | □
 
-(9) | Property | □
+(9) | International law | □
 
-(10) | Trusts, Wills and Probate | □
+(10) | Property | □
+
+(11) | Trusts, Wills and Probate | □
 
 9. | I have accumulated the number of CPD accreditation points that is required by section 5 of the Continuing Professional Development Rules (Cap. 159 sub. leg. W) to be accumulated by the end of my period of employment as a trainee solicitor.
 
@@ -470,7 +472,7 @@ Note: | Where the Trainee Solicitor has been employed under two or more trainee 
 
 * Delete whichever is inapplicable.
 
-(L.N. 466 of 1994; L.N. 627 of 1997; L.N. 321 of 1998; L.N. 114 of 2000; L.N. 136 of 2002; L.N. 247 of 2002; L.N. 277 of 2008; L.N. 69 of 2010 ; 17 of 2018 s. 14; E.R. 2 of 2019) _
+(L.N. 466 of 1994; L.N. 627 of 1997; L.N. 321 of 1998; L.N. 114 of 2000; L.N. 136 of 2002; L.N. 247 of 2002; L.N. 277 of 2008; L.N. 69 of 2010 ; 17 of 2018 s. 14; E.R. 2 of 2019; L.N. 40 of 2021) _
 
 Form 5
 
