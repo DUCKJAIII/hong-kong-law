@@ -3,3 +3,5 @@ To consolidate and amend the law relating to quarantine and the prevention of di
 (Replaced 82 of 1990 s. 2. Amended 27 of 1994 s. 2)
 
 [1 January 1936]
+
+(Format changes—E.R. 5 of 2021)

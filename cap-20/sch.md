@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 10]
 
-FORM 1 Affidavit of renewal
+Form 1 Affidavit of renewal
 
 I, A.B., of , do swear that a bill of sale, bearing date the day of , 19 , and made between [insert names and descriptions of the parties in the original bill of sale] and which said bill of sale [or and a copy of which said bill of sale, as the case may be] was registered on the day of , 19 , is still a subsisting security.
 
@@ -10,7 +10,7 @@ Sworn, etc.
 
 _
 
-FORM 2
+Form 2
 
 [s. 15]
 
@@ -24,7 +24,7 @@ Signed and sealed by the said A.B. in the presence of me, E.F.
 
 [add witness’s name, address, and description].
 
-FORM 3
+Form 3
 
 [s. 19]
 

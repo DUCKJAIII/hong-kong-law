@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [s. 9B(3)]
 
@@ -20,10 +20,10 @@ days) to
 
 (specify steps to be taken or things to be done) to the satisfaction of the Director. (And the Director does hereby require you to cease the exhibition of such wild animal (or such wild bird) until such steps have been taken and such things have been done).
 
-2. | If you make default in complying with the requirements of this notice you will be liable on summary conviction to a fine of $5,000. Dated the day of 19 .
+2. | If you make default in complying with the requirements of this notice you will be liable on summary conviction to a fine at level 2. Dated the day of 19 .
 
 (Signed)
 
 Director of Agriculture, Fisheries and Conservation.
 
-(Added 4 of 1967 s. 9. Amended L.N. 389 of 1981; L.N. 331 of 1999)
+(Added 4 of 1967 s. 9. Amended L.N. 389 of 1981; L.N. 331 of 1999; E.R. 5 of 2021)

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 29]
 
-SPECIFIED SUBSTANCES
+Specified Substances
 
 - 1. Zopiclone
 
