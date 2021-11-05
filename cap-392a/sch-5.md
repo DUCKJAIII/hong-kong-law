@@ -16,7 +16,7 @@ Part II
 
 Part III
 
-3. | 15B(4)(b)—The issue, by the Authority, of a certificate as regards any packaging constituting the cover of a videotape or laserdisc and submitted under section 15B(1) of the Ordinance. | Not later than 4 working days after the submission to the Authority of such packaging under section 15B(1) of the Ordinance.
+3. | 15B(4)(b)—The issue, by the Authority, of a certificate as regards any packaging constituting the cover of a physical storage medium for films and submitted under section 15B(1) of the Ordinance. | Not later than 4 working days after the submission to the Authority of such packaging under section 15B(1) of the Ordinance. (42 of 2021 s. 23)
 
 Part IV
 
