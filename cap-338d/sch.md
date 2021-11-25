@@ -1,12 +1,14 @@
-# SCHEDULE
+# Schedule
 
-FORM 1 | [rule 4(2)]
+Form 1
 
-SMALL CLAIMS TRIBUNAL (SUITORS’ FUNDS) RULES
+[rule 4(2)]
+
+Small Claims Tribunal (Suitors’ Funds) Rules
 
 Receipt
 
-IN THE SMALL CLAIMS TRIBUNAL OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION
+In the Small Claims Tribunal of the Hong Kong Special Administrative Region
 
 (Title of cause or matter. No. of )
 
@@ -26,13 +28,17 @@ Payment code | Payment method | Amount received
 
 (L.N. 152 of 2015)
 
-FORM 2 | [rule 7]
+_
 
-SMALL CLAIMS TRIBUNAL (SUITORS’ FUNDS) RULES
+Form 2
+
+[rule 7]
+
+Small Claims Tribunal (Suitors’ Funds) Rules
 
 Declaration
 
-IN THE SMALL CLAIMS TRIBUNAL OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION
+In the Small Claims Tribunal of the Hong Kong Special Administrative Region
 
 (Title of cause or matter. No. of ).
 
