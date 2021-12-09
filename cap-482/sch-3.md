@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 14(2)]
 
-MERCHANT SHIPPING (LINER CONFERENCES) (CONDITIONS FOR RECOGNITION) REGULATIONS
+Merchant Shipping (Liner Conferences) (Conditions for Recognition) Regulations
 
 - 1. Citation and interpretation
 
@@ -10,15 +10,17 @@ MERCHANT SHIPPING (LINER CONFERENCES) (CONDITIONS FOR RECOGNITION) REGULATIONS
 
   - (2) In these Regulations—
 
-    - “the Code” (《守則》) has the same meaning as in section 2(1) of the Ordinance;
+    - conference (公會) has the meaning given by Chapter I of the Code;
 
-    - “conference” (公會) has the meaning given by Chapter I of the Code;
+    - representative of shippers (托運人代表) means any person who represents directly shippers as an agent in making arrangements for the shipment of goods;
 
-    - “representative of shippers” (托運人代表) means any person who represents directly shippers as an agent in making arrangements for the shipment of goods;
+    - shipper (托運人) has the meaning given by Chapter I of the Code;
 
-    - “shipper” (托運人) has the meaning given by Chapter I of the Code;
+    - shippers’ organization (托運人組織) means an association or equivalent body which promotes, represents and protects the interests of shippers; (Amended E.R. 5 of 2021)
 
-    - “shippers’ organization” (托運人組織) means an association or equivalent body which promotes, represents and protects the interests of shippers.
+    - the Code (《守則》) has the same meaning as in section 2(1) of the Ordinance. (Amended E.R. 5 of 2021)
+
+- (Amended E.R. 5 of 2021)
 
 - 2. National shipping lines incorporated in Hong Kong
 

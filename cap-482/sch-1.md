@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2(1) & 15]
 
-CONVENTION ON A CODE OF CONDUCT FOR LINER CONFERENCES
+Convention on a Code of Conduct for Liner Conferences
 
-OBJECTIVES AND PRINCIPLES
+Objectives and Principles
 
 - The Contracting Parties to the present Convention,
 
@@ -30,7 +30,7 @@ OBJECTIVES AND PRINCIPLES
 
 - HAVE AGREED as follows—
 
-PART ONE CHAPTER I: DEFINITIONS
+PART ONE Chapter I: Definitions
 
 Liner conference or conference
 
@@ -68,7 +68,7 @@ Special freight rate
 
 - A preferential freight rate, other than a promotional freight rate, which may be negotiated between the parties concerned.
 
-- CHAPTER II: RELATIONS AMONG MEMBER LINES Article 1 Membership
+- Chapter II: Relations Among Member Lines Article 1 Membership
 
   - (1) Any national shipping line shall have the right to be a full member of a conference which serves the foreign trade of its country, subject to the criteria set out in Article 1(2). Shipping lines which are not national lines in any trade of a conference shall have the right to become full members of that conference, subject to the criteria set out in Article 1(2) and (3) and to the provisions regarding the share of trade as set out in Article 2 as regards third-country shipping lines.
 
@@ -164,7 +164,7 @@ Special freight rate
 
   - All conference agreements, pooling, berthing and sailing rights agreements and amendments or other documents directly related to, and which affect, such agreements shall be made available on request to the appropriate authorities of the countries whose trade is served by the conference and of the countries whose shipping lines are members of the conference.
 
-- CHAPTER III: RELATIONS WITH SHIPPERS Article 7 Loyalty arrangements
+- Chapter III: Relations with Shippers Article 7 Loyalty arrangements
 
   - (1) The shipping lines members of a conference are entitled to institute and maintain loyalty arrangements with shippers, the form and terms of which are matters for consultation between the conference and shippers’ organizations or representatives of shippers. These loyalty arrangements shall provide safeguards making explicit the rights of shippers and conference members. These arrangements shall be based on the contract system or any other system which is also lawful.
 
@@ -244,7 +244,7 @@ Special freight rate
 
   - (6) When holding consultations, the parties shall use their best efforts to provide relevant information, to hold timely discussions and to clarify matters for the purpose of seeking solutions of the issues concerned. The parties involved shall take account of each other’s views and problems and strive to reach agreement consistent with their commercial viability.
 
-- CHAPTER IV: FREIGHT RATES Article 12 Criteria for freight-rate determination
+- Chapter IV: Freight Rates Article 12 Criteria for freight-rate determination
 
   - In arriving at a decision on questions of tariff policy in all cases mentioned in this Code, the following points shall, unless otherwise provided, be taken into account—
 
@@ -322,7 +322,7 @@ Special freight rate
 
   - (4) The provisions of Article 16(6) shall apply, adapted as necessary, to currency adjustment factors and freight-rate changes dealt with in the present Article.
 
-- CHAPTER V: OTHER MATTERS Article 18 Fighting ships
+- Chapter V: Other Matters Article 18 Fighting ships
 
   - Members of a conference shall not use fighting ships in the conference trade for the purpose of excluding, preventing or reducing competition by driving a shipping line not a member of the conference out of the said trade.
 
@@ -348,7 +348,7 @@ Special freight rate
 
   - Conference agreements, trade participation agreements and loyalty arrangements shall conform to the applicable requirements of this Code and may include such other provisions as may be agreed which are not inconsistent with this Code.
 
-- PART TWO CHAPTER VI: PROVISIONS AND MACHINERY FOR SETTLEMENT OF DISPUTES
+- PART TWO Chapter VI: Provisions and Machinery for Settlement of Disputes
 
   - A. General Provisions
 
@@ -630,7 +630,7 @@ Special freight rate
 
     - (f) the other functions prescribed for the Registrar in Article 26(1)(c) and 30(2) and (3).
 
-- CHAPTER VII: FINAL CLAUSES [Articles 47 to 53 are not reproduced] Article 54 Authentic texts—Deposit
+- Chapter VII: Final Clauses [Articles 47 to 53 are not reproduced] Article 54 Authentic texts—Deposit
 
   - The original of the present Convention, of which the Chinese, English, French, Russian and Spanish texts are equally authentic, will be deposited with the Secretary-General of the United Nations.
 

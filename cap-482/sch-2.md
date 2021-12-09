@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2(1), 3(1), 4 & 14(1)]
 
-MERCHANT SHIPPING (LINER CONFERENCES) (MANDATORY PROVISIONS) REGULATIONS
+Merchant Shipping (Liner Conferences) (Mandatory Provisions) Regulations
 
 - 1. Citation and interpretation
 
@@ -10,25 +10,27 @@ MERCHANT SHIPPING (LINER CONFERENCES) (MANDATORY PROVISIONS) REGULATIONS
 
   - (2) In these Regulations—
 
-    - “the Code” (《守則》) has the same meaning as in section 2(1) of the Ordinance;
+    - Conditions for Recognition Regulations (《承認條件規例》) means the Merchant Shipping (Liner Conferences) (Conditions for Recognition) Regulations set out in Schedule 3 to the Ordinance;
 
-    - “Conditions for Recognition Regulations” (《承認條件規例》) means the Merchant Shipping (Liner Conferences) (Conditions for Recognition) Regulations set out in Schedule 3 to the Ordinance;
+    - conference (公會) has the meaning given by Chapter I of the Code;
 
-    - “conference” (公會) has the meaning given by Chapter I of the Code;
+    - conference agreement (公會協議) means any agreement or arrangement referred to in the definition of liner conference or conference in Chapter I of the Code;
 
-    - “conference agreement” (公會協議) means any agreement or arrangement referred to in the definition of “liner conference or conference” in Chapter I of the Code;
+    - national shipping line (國家航運公司) means a shipping line recognized as a Hong Kong shipping line under the Conditions for Recognition Regulations or as a national shipping line of any other country by the appropriate authority of that country;
 
-    - “national shipping line” (國家航運公司) means a shipping line recognized as a Hong Kong shipping line under the Conditions for Recognition Regulations or as a national shipping line of any other country by the appropriate authority of that country;
+    - person (人) includes an unincorporated conference;
 
-    - “person” (人) includes an unincorporated conference;
+    - representative of shippers (托運人代表) means a representative of shippers, as defined in the Conditions for Recognition Regulations, who has been designated by the Chief Executive or any authorized person pursuant to those Regulations; (Amended 64 of 1999 s. 3)
 
-    - “representative of shippers” (托運人代表) means a representative of shippers, as defined in the Conditions for Recognition Regulations, who has been designated by the Chief Executive or any authorized person pursuant to those Regulations; (Amended 64 of 1999 s. 3)
+    - shipper (托運人) has the meaning given by Chapter I of the Code, except that in relation to the mandatory provisions contained in Articles 11, 14(2) and (9), 16(3) and 17(2) of the Code and identified in the Schedule to these Regulations, shipper (托運人) means such a shipper only if designated by the Chief Executive or any authorized person pursuant to the Conditions for Recognition Regulations; (Amended 64 of 1999 s. 3)
 
-    - “shipper” (托運人) has the meaning given by Chapter I of the Code, except that in relation to the mandatory provisions contained in Articles 11, 14(2) and (9), 16(3) and 17(2) of the Code and identified in the Schedule to these Regulations, “shipper” (托運人) means such a shipper only if designated by the Chief Executive or any authorized person pursuant to the Conditions for Recognition Regulations; (Amended 64 of 1999 s. 3)
+    - shippers’ organizations (托運人組織) means organizations recognized under the Conditions for Recognition Regulations or, as the case may be, designated by the Chief Executive or any authorized person pursuant to those Regulations; (Amended 64 of 1999 s. 3)
 
-    - “shippers’ organizations” (托運人組織) means organizations recognized under the Conditions for Recognition Regulations or, as the case may be, designated by the Chief Executive or any authorized person pursuant to those Regulations; (Amended 64 of 1999 s. 3)
+    - the Code (《守則》) has the same meaning as in section 2(1) of the Ordinance;
 
-    - “the Table” (列表) means the Table of mandatory provisions of the Code set out in the Schedule to these Regulations.
+    - the Table (列表) means the Table of mandatory provisions of the Code set out in the Schedule to these Regulations.
+
+- (Amended E.R. 5 of 2021)
 
 - 2. Application of regulations These Regulations (other than regulation 5) apply to any conference which—
 
@@ -58,9 +60,11 @@ MERCHANT SHIPPING (LINER CONFERENCES) (MANDATORY PROVISIONS) REGULATIONS
 
   - (b) at the end of Article 23(3) there were added—“Where some or all of the parties to a dispute have settled it by mutual agreement, there shall no longer be a dispute between those parties for the purposes of Articles 24 to 45.”.
 
-- SCHEDULE TO THE MERCHANT SHIPPING (LINER CONFERENCES) (MANDATORY PROVISIONS) REGULATIONS | [reg. 3]
+- Schedule to the Merchant Shipping (Liner Conferences) (Mandatory Provisions) Regulations
 
-- TABLE OF MANDATORY PROVISIONS OF THE CODE
+- [reg. 3]
+
+- Table of Mandatory Provisions of the Code
 
 - Article, paragraph or sentence of the Code* | Whether statutory duty or implied term | Description | Right given to | Right enforceable against | Contract | Relevant provision of the Annex to this Table | Supplementary duty in Code | Clarification or supplement of article, paragraph or sentence of the Code*
 
@@ -94,9 +98,7 @@ MERCHANT SHIPPING (LINER CONFERENCES) (MANDATORY PROVISIONS) REGULATIONS
 
 - 2* | SD | Annual reports | Appropriate authority | Conferences
 
-- Article 11 (1) 1* | SD | Consultation machinery | Conferences, designated shippers’ organizations, shippers’ and representative of shippers | Conferences, designated shippers’ organizations, shippers’ and representative of shippers | 11(1)2* 11(1) 11(3) 11(4) 11(5) 11(6) | In Article 11(1) 2* insert “reasonably” after “whenever”. For Article 11(5) substitute “At the request of any party, to be made within 30 days of receipt of notice of a decision or proposal, or such other time as the parties agree, or the Code provides, consultation shall begin without undue delay, and in any event, unless different periods of time are provided in the Code,
-
-- (i) within a maximum period specified in the conference agreement and agreed with shippers’ organizations; or (ii) if subparagraph (i) does not apply not later than 30 days after receipt of the proposal for consultation.”.
+- Article 11 (1) 1* | SD | Consultation machinery | Conferences, designated shippers’ organizations, shippers’ and representative of shippers | Conferences, designated shippers’ organizations, shippers’ and representative of shippers | 11(1)2* 11(1) 11(3) 11(4) 11(5) 11(6) | In Article 11(1) 2* insert “reasonably” after “whenever”. For Article 11(5) substitute “At the request of any party, to be made within 30 days of receipt of notice of a decision or proposal, or such other time as the parties agree, or the Code provides, consultation shall begin without undue delay, and in any event, unless different periods of time are provided in the Code, (i) within a maximum period specified in the conference agreement and agreed with shippers’ organizations; or (ii) if subparagraph (i) does not apply not later than 30 days after receipt of the proposal for consultation.”.
 
 - (1) 3* | SD | Consultation machinery | Appropriate authority, representative of shippers | Conferences, designated shippers’ organizations, and shippers
 
@@ -142,11 +144,11 @@ MERCHANT SHIPPING (LINER CONFERENCES) (MANDATORY PROVISIONS) REGULATIONS
 
 - (Amended 80 of 1997 s. 102)
 
-- ANNEX TO THE TABLE OF MANDATORY PROVISIONS
+- Annex to the Table of Mandatory Provisions
 
 - 1. In the case of an existing conference, shipping lines established in Hong Kong which are members thereof shall determine by commercial negotiation with another shipping line so established whether the latter may participate as a national shipping line in the said conference. If a new conference is created, the shipping lines established in Hong Kong shall determine by commercial negotiations which of them may participate as a national shipping line in the future conference.
 
-- 2. In a conference trade between Hong Kong and another Contracting Party to the Code which has made a reservation disapplying Article 2 of the Code in respect of its trade with the People’s Republic of China (hereinafter referred to as “a relevant State”), a shipping line of a relevant State wishing to participate in the redistribution provided for in paragraphs 3 to 7 of this Annex may do so subject to reciprocity defined at governmental or ship-owners’ level. (Amended 23 of 1998 s. 2; 64 of 1999 s. 3)
+- 2. In a conference trade between Hong Kong and another Contracting Party to the Code which has made a reservation disapplying Article 2 of the Code in respect of its trade with the People’s Republic of China (hereinafter referred to as a relevant State), a shipping line of a relevant State wishing to participate in the redistribution provided for in paragraphs 3 to 7 of this Annex may do so subject to reciprocity defined at governmental or ship-owners’ level. (Amended 23 of 1998 s. 2; 64 of 1999 s. 3)
 
 - 3. Where a liner conference operates a pool or a berthing, sailing and/or any other form of cargo allocation agreement in accordance with Article 2 of the Code, the volume of cargo to which the group of national shipping lines incorporated in Hong Kong and national shipping lines of all relevant States participating in that trade or the shipping lines of Hong Kong and all relevant States participating in that trade as third-country shipping lines are entitled under the Code shall be redistributed, unless a decision is taken to the contrary by all the lines which are members of the Conference and parties to the present redistribution rules. This redistribution of cargo shares shall be carried out on the basis of a unanimous decision by those shipping lines which are members of the conference and participate in the redistribution, with a view to all these lines carrying a fair share of the conference trade.
 
