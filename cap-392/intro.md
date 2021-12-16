@@ -3,3 +3,5 @@ To provide for the establishment of a Film Censorship Authority, a panel of cens
 (Amended 63 of 1993 s. 2)
 
 [10 November 1988] L.N. 249 of 1988
+
+(Format changes—E.R. 6 of 2021)

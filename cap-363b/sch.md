@@ -1,6 +1,6 @@
-# SCHEDULE OFFICES
+# Schedule Offices
 
-Chief Manager Manager Assistant Manager Office Secretary | ｝ | Civil Servants’ Finance Advisory Office
+Chief Manager Manager Assistant Manager Office Secretary | Civil Servants’ Finance Advisory Office
 
 Secretary | Water Supplies Department (G.N. 2224 of 1985)
 
