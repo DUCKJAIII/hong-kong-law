@@ -1,9 +1,7 @@
-DUPLICATE PERMITS AND LICENCES (NEW TERRITORIES) RULES
+Duplicate Permits and Licences (New Territories) Rules
 
-(Cap. 97, section 4)*
+(Cap. 97, section 4)
 
 [25 February 1931]
 
-Editorial Note:
-
-* | For power to amend, see section 149(2) of the Public Health and Municipal Services Ordinance, Cap. 132.
+(Format changes—E.R. 6 of 2021)

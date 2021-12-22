@@ -1,6 +1,4 @@
-# SCHEDULE
-
-(Adaptation amendments retroactively made - see 63 of 1999 s. 3)
+# Schedule
 
 [para. 2]
 

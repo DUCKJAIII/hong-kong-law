@@ -1,16 +1,18 @@
-LEGISLATIVE COUNCIL RESOLUTIONS
+Resolutions of the Legislative Council (Consolidated)—Grant of Ex Gratia Addition to Gratuities
 
-## Grant of ex gratia addition to Gratuities
+(E.R. 6 of 2021)
 
-(Adaptation amendments retroactively made - see 63 of 1999 s. 3)
+(Format changes—E.R. 6 of 2021)
+
+## Grant of Ex Gratia Addition to Gratuities
 
 Resolution made and passed by the Legislative Council on 14 July 1954.
 
-Resolved that, wherever a gratuity is payable under regulation 29 of the Pensions Regulations (Cap. 89 sub. leg.) to the dependants of a non-pensionable officer whose service is terminated by his death, the Chief Executive may grant whether or not such death occurred prior to the coming into force of this Resolution, an ex gratia addition to such gratuity: (G.N.A. 144 of 1954; 63 of 1999 s. 3)
+Resolved that, wherever a gratuity is payable under regulation 29 of the Pensions Regulations (Cap. 89 sub. leg. A) to the dependants of a non-pensionable officer whose service is terminated by his death, the Chief Executive may grant whether or not such death occurred prior to the coming into force of this Resolution, an ex gratia addition to such gratuity: (G.N.A. 144 of 1954; 63 of 1999 s. 3)
 
-Provided that the total amount of the gratuity paid under regulation 29 of the Pensions Regulations (Cap. 89 sub. leg.) and such ex gratia addition shall not exceed a total of 12 months’ salary and cost of living allowance.
+Provided that the total amount of the gratuity paid under regulation 29 of the Pensions Regulations (Cap. 89 sub. leg. A) and such ex gratia addition shall not exceed a total of 12 months’ salary and cost of living allowance.
 
-(G.N.A. 90 of 1954)
+(G.N.A. 90 of 1954; E.R. 6 of 2021)
 
 ## Special Police Allowance Pensionable
 
