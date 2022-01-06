@@ -1,10 +1,12 @@
-# SCHEDULE
+(E.R. 6 of 2021)
+
+# Schedule
 
 [rules 2 & 3]
 
-FORM 1
+Form 1
 
-PREVENTION OF BRIBERY ORDINANCE (Chapter 201) Notice of Appeal against Confiscation Order
+Prevention of Bribery Ordinance (Chapter 201) Notice of Appeal against Confiscation Order
 
 To the Registrar, High Court, Hong Kong.
 
@@ -26,7 +28,11 @@ Particulars of pecuniary resources/property held by appellant and included in or
 
 (Signed) Appellant
 
-(25 of 1998 s. 2) FORM 2 PREVENTION OF BRIBERY ORDINANCE (Chapter 201) Notice of Abandonment of Appeal against Confiscation Order
+(25 of 1998 s. 2)
+
+__________
+
+Form 2 Prevention of Bribery Ordinance (Chapter 201) Notice of Abandonment of Appeal against Confiscation Order
 
 To the Registrar, High Court, Hong Kong.
 
