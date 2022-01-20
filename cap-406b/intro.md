@@ -1,8 +1,10 @@
-ELECTRICITY SUPPLY (SPECIAL AREAS) REGULATIONS
+Electricity Supply (Special Areas) Regulations
 
 (Cap. 406, section 59(1))*
 
 [30 July 1976]
+
+(Format changes—E.R. 6 of 2021)
 
 Editorial Note:
 
