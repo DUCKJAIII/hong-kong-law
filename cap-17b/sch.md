@@ -14,7 +14,7 @@ Item | Description | Fee $
 
 4. | Application for order or determination other than compensation | 61
 
-5. | Application under Part II, Part IV or Part V of the Landlord and Tenant (Consolidation) Ordinance (Cap. 7) | 235
+5. | Application under Part II, Part IV, Part IVA or Part V of the Landlord and Tenant (Consolidation) Ordinance (Cap. 7) (36 of 2021 s. 13) | 235
 
 6. | Filing an appeal or Notice of Appeal | 235
 
