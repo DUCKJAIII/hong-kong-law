@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-RESTRICTED AREA
+Restricted Area
 
 Station | Area | Hours
 
