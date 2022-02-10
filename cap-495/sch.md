@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 4(2)]
 
-RATE OF REDEMPTION MONEY PAYABLE IN RESPECT OF A LAND EXCHANGE ENTITLEMENT
+Rate of Redemption Money Payable in respect of a Land Exchange Entitlement
 
 Column 1 | Column 2 | Column 3
 
@@ -76,7 +76,7 @@ On or after 1 April 1983 | $3,395.5 per square foot | $8,441.3 per square foot +
 
 (Amended 41 of 1997 s. 2) In this Schedule—
 
-- “affected land” (受影響土地), in relation to a land exchange entitlement, means—
+- affected land (受影響土地), in relation to a land exchange entitlement, means—
 
   - (a) where the land exchange entitlement is granted in consideration of the surrender of any land or interest in land to the Government, the land so surrendered;
 
@@ -86,6 +86,6 @@ On or after 1 April 1983 | $3,395.5 per square foot | $8,441.3 per square foot +
 
   - (d) where the land exchange entitlement is granted in substitution for an entitlement granted by the Government in consideration of the surrender of any right to compensation payable by reason of the resumption of any land under the Lands Resumption Ordinance (Cap. 124), the land so resumed; (Amended 29 of 1998 s. 98)
 
-- “face value” (面值), in relation to a land exchange entitlement, means the value of the affected land as specified in the relevant entitlement document;
+- face value (面值), in relation to a land exchange entitlement, means the value of the affected land as specified in the relevant entitlement document;
 
-- “operative date” (有效日期), in relation to a land exchange entitlement, means the date on which the value of the land to be granted upon and subject to the terms and conditions of the relevant entitlement document is determined for the purposes of the land exchange entitlement.
+- operative date (有效日期), in relation to a land exchange entitlement, means the date on which the value of the land to be granted upon and subject to the terms and conditions of the relevant entitlement document is determined for the purposes of the land exchange entitlement.
