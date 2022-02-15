@@ -81,5 +81,6 @@ s-058.md
 s-059.md
 s-060.md
 s-061.md
+s-061A.md
 s-062.md
 s-063.md
