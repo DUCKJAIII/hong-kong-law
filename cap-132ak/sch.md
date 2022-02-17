@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [reg. 2]
 
-PROHIBITED MEAT
+Prohibited Meat
 
 - (a) Scrap meat, that is to say, meat which consists of scraps, trimmings or other pieces (whether with or without bone) of such shape or in such condition as to afford insufficient means of identification with a definite part of a carcass.
 

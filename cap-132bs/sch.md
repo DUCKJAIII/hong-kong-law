@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 Yuen Long District
 
@@ -68,7 +68,7 @@ Tai Pei Tau Path Sitting-out Area—the area bounded by YLTL 3794 and YLTL 76, a
 
 The area bounded by YLTL 95 and YLTL 3781A, and of some 33.5 metres in length from its junction with Castle Peak Road
 
-The area bounded by YLTL 100,YLTL 114, On Lok Road and Tung Tai Street
+The area bounded by YLTL 100, YLTL 114, On Lok Road and Tung Tai Street
 
 The area bounded by YLTL 146 and YLTL 267, and of some 15 metres in length from its junction with On Ning Road
 
@@ -498,7 +498,7 @@ Unnamed road (formerly known as San Ching Road)—the section between its juncti
 
 Heung Sze Wui Road—the section between its junction with Ho Pong Street and its junction with Pui To Road
 
-Carpark of Castle Peak Beach at 19 1 2 M.S. Castle Peak Road (including pavement of Castle Peak Road)
+Carpark of Castle Peak Beach at 19 1/2 M.S. Castle Peak Road (including pavement of Castle Peak Road)
 
 Kai Man Path—bounded in the south by Yan Ching Circuit and in the north up to and including 45 Kai Man Path
 

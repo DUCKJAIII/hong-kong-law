@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 7]
 
-SUBSTITUTION OF TITLES OF SUBSIDIARY LEGISLATION
+Substitution of Titles of Subsidiary Legislation
 
 Item | Old title | New title
 

@@ -1,18 +1,18 @@
-# SCHEDULE
+# Schedule
 
 [ss. 3, 7, 12 & 15]
 
-FORMS
+Forms
 
-FORM 1
+Form 1
 
-PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+Public Health and Municipal Services Ordinance
 
 (Chapter 132) (section 3 of the Appeal Board on Closure Orders (Immediate
 
 Health Hazard) Rules (Cap. 132 sub. leg. CL)) NOTICE OF APPEAL
 
-To: The Secretary, Appeal Board on Closure Orders (Immediate Health Hazard)
+To: | The Secretary, Appeal Board on Closure Orders (Immediate Health Hazard)
 
 - 1. Full name of Appellant: . (Chinese) . (English)
 
@@ -34,46 +34,52 @@ To: The Secretary, Appeal Board on Closure Orders (Immediate Health Hazard)
 
 - Dated this . day of . 20.
 
-- .
+.
 
-- Signature of Appellant
+Signature of Appellant
 
-- Note: You are required to attach to this notice copies of all documents, if any, on which you intend to rely in support of your appeal. _ FORM 2 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+Note: | You are required to attach to this notice copies of all documents, if any, on which you intend to rely in support of your appeal.
 
-- (Chapter 132) (section 7 of the Appeal Board on Closure Orders (Immediate
+_
 
-- Health Hazard) Rules (Cap. 132 sub. leg. CL)) NOTICE OF DATE, TIME AND PLACE FIXED
+Form 2 Public Health and Municipal Services Ordinance
 
-- FOR HEARING OF AN APPEAL Appeal No. . of 20. In the matter of the appeal lodged by . (Appellant) against a closure order made under section 128C(1)/notice of refusal to issue a notice to rescind a closure order served under section 128C(7)* of the Public Health and Municipal Services Ordinance (Cap. 132) on the . day of . 20. To: . (Appellant) And to: . (Authority) TAKE NOTICE that the above appeal will be heard at .. on the . day of . 20. at . a.m. / p.m. TAKE NOTICE that if you do not attend at the date and time mentioned, either in person or by a person duly authorized to appear on your behalf, the appeal may be adjourned or be heard in your absence.
+(Chapter 132) (section 7 of the Appeal Board on Closure Orders (Immediate
 
-- Dated this . day of . 20.
+Health Hazard) Rules (Cap. 132 sub. leg. CL)) NOTICE OF DATE, TIME AND PLACE FIXED
 
-- .
+FOR HEARING OF AN APPEAL Appeal No. . of 20. In the matter of the appeal lodged by . (Appellant) against a closure order made under section 128C(1)/notice of refusal to issue a notice to rescind a closure order served under section 128C(7)* of the Public Health and Municipal Services Ordinance (Cap. 132) on the . day of . 20. To: . (Appellant) And to: . (Authority) TAKE NOTICE that the above appeal will be heard at .. on the . day of . 20. at . a.m. / p.m. TAKE NOTICE that if you do not attend at the date and time mentioned, either in person or by a person duly authorized to appear on your behalf, the appeal may be adjourned or be heard in your absence.
 
-- Secretary, Appeal Board on Closure Orders
+Dated this . day of . 20.
 
-- (Immediate Health Hazard)
+.
 
-- *Delete as appropriate. _ FORM 3 PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+Secretary, Appeal Board on Closure Orders
 
-- (Chapter 132) (section 15 of the Appeal Board on Closure Orders (Immediate
+(Immediate Health Hazard)
 
-- Health Hazard) Rules (Cap. 132 sub. leg. CL)) NOTICE OF DATE, TIME AND PLACE
+*Delete as appropriate.
 
-- CHANGED FOR HEARING OF AN APPEAL Appeal No. . of 20. In the matter of the appeal lodged by . (Appellant) against a closure order made under section 128C(1)/notice of refusal to issue a notice to rescind a closure order served under section 128C(7)* of the Public Health and Municipal Services Ordinance (Cap. 132) on the . day of . 20. To: . (Appellant) And to: . (Authority)
+_
 
-- TAKE NOTICE that the above appeal will be heard at . on the . day of . 20. at . a.m. / p.m.
+Form 3 Public Health and Municipal Services Ordinance
 
-- This notice supersedes the notice of date, time and place fixed for hearing of an appeal sent to you previously.
+(Chapter 132) (section 15 of the Appeal Board on Closure Orders (Immediate
 
-- TAKE NOTICE that if you do not attend at the date and time mentioned, either in person or by a person duly authorized to appear on your behalf, the appeal may be adjourned or be heard in your absence.
+Health Hazard) Rules (Cap. 132 sub. leg. CL)) NOTICE OF DATE, TIME AND PLACE
 
-- Dated this . day of . 20.
+CHANGED FOR HEARING OF AN APPEAL Appeal No. . of 20. In the matter of the appeal lodged by . (Appellant) against a closure order made under section 128C(1)/notice of refusal to issue a notice to rescind a closure order served under section 128C(7)* of the Public Health and Municipal Services Ordinance (Cap. 132) on the . day of . 20. To: . (Appellant) And to: . (Authority)
 
-- .
+TAKE NOTICE that the above appeal will be heard at . on the . day of . 20. at . a.m. / p.m.
 
-- Secretary, Appeal Board on Closure Orders
+This notice supersedes the notice of date, time and place fixed for hearing of an appeal sent to you previously.
 
-- (Immediate Health Hazard)
+TAKE NOTICE that if you do not attend at the date and time mentioned, either in person or by a person duly authorized to appear on your behalf, the appeal may be adjourned or be heard in your absence.
 
-- *Delete as appropriate.
+Dated this . day of . 20.
+
+Secretary, Appeal Board on Closure Orders
+
+(Immediate Health Hazard)
+
+*Delete as appropriate.

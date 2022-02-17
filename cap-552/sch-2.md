@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 7 & 10]
 
-REPEALS AND REPLACEMENT
+Repeals and Replacement
 
 Item | Enactment | Replacement
 
