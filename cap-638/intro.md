@@ -2,4 +2,4 @@ An Ordinance to provide for the use of electronic technology in relation to proc
 
 [1 October 2021] L.N. 82 of 2021
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2022)

@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [paras. 2, 3 & 4]
 
@@ -56,13 +56,15 @@ This certificate will remain in force until
 
 Date
 
-Boiler Inspector.
+Boiler Inspector
 
 *Delete if not applicable.
 
 Note: Unless an earlier examination is required in consequence of any condition endorsed on this certificate or by other requirements of the Ordinance, the period of validity of this certificate shall be in accordance with section 27(1) of the Boilers and Pressure Vessels Ordinance. WARNING You are reminded that the boiler must be re-examined before the expiry of this certificate. It is an offence to use or operate a boiler unless it has been examined and a certificate of fitness issued after that examination. If convicted, the penalty is a fine of up to $30,000 (s. 49(1) and (8) of the Boilers and Pressure Vessels Ordinance).
 
-_
+(E.R. 1 of 2022)
+
+__________
 
 Form 2 Boilers and Pressure Vessels Ordinance (Chapter 56) CERTIFICATE OF FITNESS FOR A PRESSURE VESSEL
 
@@ -104,17 +106,19 @@ This certificate will remain in force until
 
 Date
 
-*Boiler Inspector. *Air Receiver Inspector.
+*Boiler Inspector *Air Receiver Inspector
 
 *Delete if not applicable.
 
 Note: Unless an earlier examination is required in consequence of any condition endorsed on this certificate or by other requirements of the Ordinance, the period of validity of this certificate shall be in accordance with section 27(1)(b) of the Boilers and Pressure Vessels Ordinance. WARNING You are reminded that the pressure vessel must be re-examined before the expiry of this certificate. It is an offence to use or operate a pressure vessel (other than a pressurized fuel container) unless it has been examined and a certificate of fitness issued after that examination. If convicted the penalty is a fine of up to $30,000 (s. 49(1) and (8) of the Boilers and Pressure Vessels Ordinance).
 
-_
+(E.R. 1 of 2022)
+
+__________
 
 Form 3 Boilers and Pressure Vessels Ordinance (Chapter 56) APPLICATION FOR REGISTRATION
 
-To The Authority
+To: The Authority
 
 Sir,
 
@@ -148,7 +152,7 @@ This steam container *is / is not connected to the boiler described above.
 
 This steam container was constructed by
 
-*PRESSURE VESSEL, | Type | ｛ | steam receiver* air receiver*
+*PRESSURE VESSEL | Type | ｛ | steam receiver* air receiver*
 
 Identification No.
 
@@ -180,21 +184,21 @@ I declare that *I am the owner/the owner’s name and address is
 
 Date
 
-(Signature of applicant).
+(Signature of applicant)
 
-(Capacity in which applicant signs).
+(Capacity in which applicant signs)
 
 *Delete if not applicable.
 
 Note 1 | Application may be made on this form for any one or one of each of the categories of appliances required to be registered. Where more than one of any of the categories are required to be registered a separate application should be made for each unit.
 
-Note 2 | “Owner”, in relation to a boiler or pressure vessel, includes any person who is in possession of the boiler or pressure vessel under an agreement of hire purchase or under a contract between a supplier of boilers or pressure vessels, or the agent of any such supplier, and such person for the sale of the boiler or pressure vessel, notwithstanding that the property in the boiler or pressure vessel has not passed to such person, and, where the owner of a boiler or pressure vessel cannot be found or ascertained or is absent from Hong Kong or is under a disability also includes the agent of the owner.
+Note 2 | Owner, in relation to a boiler or pressure vessel, includes any person who is in possession of the boiler or pressure vessel under an agreement of hire purchase or under a contract between a supplier of boilers or pressure vessels, or the agent of any such supplier, and such person for the sale of the boiler or pressure vessel, notwithstanding that the property in the boiler or pressure vessel has not passed to such person, and, where the owner of a boiler or pressure vessel cannot be found or ascertained or is absent from Hong Kong or is under a disability also includes the agent of the owner.
 
-_
+(E.R. 1 of 2022)
 
-Form 4 | [s. 6]
+__________
 
-(Front of Cover) Boilers and Pressure Vessels Ordinance (Chapter 56) CERTIFICATE OF COMPETENCY
+Form 4 [s. 6] (Front of Cover) Boilers and Pressure Vessels Ordinance (Chapter 56) CERTIFICATE OF COMPETENCY
 
 (Inside Front Cover) Boilers and Pressure Vessels Ordinance (Chapter 56) CERTIFICATE OF COMPETENCY
 
@@ -214,7 +218,7 @@ This is to certify that
 
 who has been found duly qualified in accordance with Section 6 of the Boilers and Pressure Vessels Ordinance is competent to operate boilers and steam receivers covered by the class/es of equipment specified hereunder:—
 
-Authority.
+Authority
 
 Hong Kong . 19 .
 
@@ -222,7 +226,7 @@ Page 3 ENDORSEMENT OF CERTIFICATE
 
 In addition to the equipment specified on Page 2 the holder of this Certificate has been found duly qualified in accordance with Section 6 of the Boilers and Pressure Vessels Ordinance to operate boilers and steam receivers covered by the following class/es of equipment:—
 
-Authority.
+Authority
 
 Hong Kong . 19 .
 
@@ -254,4 +258,4 @@ Class V | Special Purpose Boilers as Specified
 
 Class VI | Steam Receivers
 
-(87 of 1988 s. 56; L.N. 73 of 1996)
+(87 of 1988 s. 56; L.N. 73 of 1996; E.R. 1 of 2022)
