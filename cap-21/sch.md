@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 14]
 
-NEWSPAPER STATEMENTS HAVING QUALIFIED PRIVILEGE
+Newspaper Statements having Qualified Privilege
 
-- PART I STATEMENTS PRIVILEGED WITHOUT EXPLANATION OR CONTRADICTION
+- Part I Statements Privileged without Explanation or Contradiction
 
   - 1. A fair and accurate report of any proceedings in public of the legislature of any part of the Commonwealth outside Hong Kong.
 
@@ -20,7 +20,7 @@ NEWSPAPER STATEMENTS HAVING QUALIFIED PRIVILEGE
 
   - 7. A notice or advertisement published by or on the authority of any court within Hong Kong or any judge or officer of such a court.
 
-- PART II STATEMENTS PRIVILEGED SUBJECT TO EXPLANATION OR CONTRADICTION
+- Part II Statements Privileged subject to Explanation or Contradiction
 
   - 8. A fair and accurate report of the findings or decision of any of the following associations, or of any committee or governing body thereof, that is to say—
 
