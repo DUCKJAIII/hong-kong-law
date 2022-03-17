@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 15]
 
-Species in Respect of which Duration of Grant is 25 Years
+Species in respect of which Duration of Grant is 25 Years
 
 1. | Any species of tree
 

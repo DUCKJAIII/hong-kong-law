@@ -1,140 +1,142 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2, 10, 11 & 12]
 
-REGULATED PRINTING INKS
+Regulated Printing Inks
 
-- PART 1 DEFINITIONS In this Schedule, unless the context otherwise requires—
+- Part 1 Definitions
 
-  - “exempt compound” (豁免化合物) means any of the following compounds—
+  - In this Schedule, unless the context otherwise requires—
 
-    - (a) acetone;
+    - exempt compound (豁免化合物) means any of the following compounds—
 
-    - (b) 1-chloro-1,1-difluoroethane (HCFC-142b);
+      - (a) acetone;
 
-    - (c) chlorodifluoromethane (HCFC-22);
+      - (b) 1-chloro-1,1-difluoroethane (HCFC-142b);
 
-    - (d) 1-chloro-1-fluoroethane (HCFC-151a);
+      - (c) chlorodifluoromethane (HCFC-22);
 
-    - (e) chlorofluoromethane (HCFC-31);
+      - (d) 1-chloro-1-fluoroethane (HCFC-151a);
 
-    - (f) chloropentafluoroethane (CFC-115);
+      - (e) chlorofluoromethane (HCFC-31);
 
-    - (g) 2-chloro-1,1,1,2-tetrafluoroethane (HCFC-124);
+      - (f) chloropentafluoroethane (CFC-115);
 
-    - (h) cyclic, branched, or linear, completely fluorinated alkanes;
+      - (g) 2-chloro-1,1,1,2-tetrafluoroethane (HCFC-124);
 
-    - (i) cyclic, branched, or linear, completely fluorinated ethers with no unsaturations;
+      - (h) cyclic, branched, or linear, completely fluorinated alkanes;
 
-    - (j) cyclic, branched, or linear, completely fluorinated tertiary amines with no unsaturations;
+      - (i) cyclic, branched, or linear, completely fluorinated ethers with no unsaturations;
 
-    - (k) cyclic, branched, or linear, completely methylated siloxanes (VMS);
+      - (j) cyclic, branched, or linear, completely fluorinated tertiary amines with no unsaturations;
 
-    - (l) 1,1,1,2,3,4,4,5,5,5-decafluoropentane (HFC-43-10mee);
+      - (k) cyclic, branched, or linear, completely methylated siloxanes (VMS);
 
-    - (m) dichlorodifluoromethane (CFC-12);
+      - (l) 1,1,1,2,3,4,4,5,5,5-decafluoropentane (HFC-43-10mee);
 
-    - (n) 1,1-dichloro-1-fluoroethane (HCFC-141b);
+      - (m) dichlorodifluoromethane (CFC-12);
 
-    - (o) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC-225ca);
+      - (n) 1,1-dichloro-1-fluoroethane (HCFC-141b);
 
-    - (p) 1,3-dichloro-1,1,2,2,3-pentafluoropropane (HCFC-225cb);
+      - (o) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC-225ca);
 
-    - (q) 1,2-dichloro-1,1,2,2-tetrafluoroethane (CFC-114);
+      - (p) 1,3-dichloro-1,1,2,2,3-pentafluoropropane (HCFC-225cb);
 
-    - (r) 2,2-dichloro-1,1,1-trifluoroethane (HCFC-123);
+      - (q) 1,2-dichloro-1,1,2,2-tetrafluoroethane (CFC-114);
 
-    - (s) 1,2-dichloro-1,1,2-trifluoroethane (HCFC-123a);
+      - (r) 2,2-dichloro-1,1,1-trifluoroethane (HCFC-123);
 
-    - (t) 1,1-difluoroethane (HFC-152a);
+      - (s) 1,2-dichloro-1,1,2-trifluoroethane (HCFC-123a);
 
-    - (u) difluoromethane (HFC-32);
+      - (t) 1,1-difluoroethane (HFC-152a);
 
-    - (v) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OCH3);
+      - (u) difluoromethane (HFC-32);
 
-    - (w) ethane;
+      - (v) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OCH3);
 
-    - (x) 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OC2H5);
+      - (w) ethane;
 
-    - (y) 1-ethoxy-1,1,2,2,3,3,4,4,4-nonafluorobutane (C4F9OC2H5);
+      - (x) 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OC2H5);
 
-    - (z) ethylfluoride (HFC-161);
+      - (y) 1-ethoxy-1,1,2,2,3,3,4,4,4-nonafluorobutane (C4F9OC2H5);
 
-    - (za) 1,1,1,2,3,3-hexafluoropropane (HFC-236ea);
+      - (z) ethylfluoride (HFC-161);
 
-    - (zb) 1,1,1,3,3,3-hexafluoropropane (HFC-236fa);
+      - (za) 1,1,1,2,3,3-hexafluoropropane (HFC-236ea);
 
-    - (zc) methyl acetate;
+      - (zb) 1,1,1,3,3,3-hexafluoropropane (HFC-236fa);
 
-    - (zd) methylene chloride (dichloromethane);
+      - (zc) methyl acetate;
 
-    - (ze) 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-butane (C4F9OCH3);
+      - (zd) methylene chloride (dichloromethane);
 
-    - (zf) parachlorobenzotrifluoride (PCBTF);
+      - (ze) 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-butane (C4F9OCH3);
 
-    - (zg) 1,1,1,3,3-pentafluorobutane (HFC-365mfc);
+      - (zf) parachlorobenzotrifluoride (PCBTF);
 
-    - (zh) pentafluoroethane (HFC-125);
+      - (zg) 1,1,1,3,3-pentafluorobutane (HFC-365mfc);
 
-    - (zi) 1,1,2,2,3-pentafluoropropane (HFC-245ca);
+      - (zh) pentafluoroethane (HFC-125);
 
-    - (zj) 1,1,2,3,3-pentafluoropropane (HFC-245ea);
+      - (zi) 1,1,2,2,3-pentafluoropropane (HFC-245ca);
 
-    - (zk) 1,1,1,2,3-pentafluoropropane (HFC-245eb);
+      - (zj) 1,1,2,3,3-pentafluoropropane (HFC-245ea);
 
-    - (zl) 1,1,1,3,3-pentafluoropropane (HFC-245fa);
+      - (zk) 1,1,1,2,3-pentafluoropropane (HFC-245eb);
 
-    - (zm) perchloroethylene (tetrachloroethylene);
+      - (zl) 1,1,1,3,3-pentafluoropropane (HFC-245fa);
 
-    - (zn) sulphur-containing perfluorocarbons with no unsaturations and with sulphur bonds only to carbon and fluorine;
+      - (zm) perchloroethylene (tetrachloroethylene);
 
-    - (zo) 1,1,2,2-tetrafluoroethane (HFC-134);
+      - (zn) sulphur-containing perfluorocarbons with no unsaturations and with sulphur bonds only to carbon and fluorine;
 
-    - (zp) 1,1,1,2-tetrafluoroethane (HFC-134a);
+      - (zo) 1,1,2,2-tetrafluoroethane (HFC-134);
 
-    - (zq) 1,1,1-trichloroethane (methyl chloroform);
+      - (zp) 1,1,1,2-tetrafluoroethane (HFC-134a);
 
-    - (zr) trichlorofluoromethane (CFC-11);
+      - (zq) 1,1,1-trichloroethane (methyl chloroform);
 
-    - (zs) 1,1,2-trichloro-1,2,2-trifluoroethane (CFC-113);
+      - (zr) trichlorofluoromethane (CFC-11);
 
-    - (zt) 1,1,1-trifluoroethane (HFC-143a);
+      - (zs) 1,1,2-trichloro-1,2,2-trifluoroethane (CFC-113);
 
-    - (zu) trifluoromethane (HFC-23);
+      - (zt) 1,1,1-trifluoroethane (HFC-143a);
 
-  - “flexographic ink” (柔性版印墨) means an ink used in flexographic printing, which is a printing method utilizing a flexible rubber or other elastomeric plate in which the image area is raised relative to the non-image area;
+      - (zu) trifluoromethane (HFC-23);
 
-  - “fluorescent ink” (螢光印墨) means an ink that emits electromagnetic radiation as a result of the absorption of energy from radiation;
+    - flexographic ink (柔性版印墨) means an ink used in flexographic printing, which is a printing method utilizing a flexible rubber or other elastomeric plate in which the image area is raised relative to the non-image area;
 
-  - “gravure ink” (凹版印墨) means an ink used in gravure printing, which is an intaglio printing process in which the ink is carried in minute etched or engraved wells on a roll or cylinder, excess ink being removed from the surface by a doctor blade;
+    - fluorescent ink (螢光印墨) means an ink that emits electromagnetic radiation as a result of the absorption of energy from radiation;
 
-  - “heatset ink” (熱固印墨) means an ink—
+    - gravure ink (凹版印墨) means an ink used in gravure printing, which is an intaglio printing process in which the ink is carried in minute etched or engraved wells on a roll or cylinder, excess ink being removed from the surface by a doctor blade;
 
-    - (a) used on continuous web-feed printing presses that are equipped with dryers or ovens; and
+    - heatset ink (熱固印墨) means an ink—
 
-    - (b) dries or sets by heat induced evaporation of the ink oils and subsequent chilling of the ink by chill rolls;
+      - (a) used on continuous web-feed printing presses that are equipped with dryers or ovens; and
 
-  - “letterpress ink” (凸版印墨) means an ink used in letterpress printing, which is a printing process in which the image area is raised relative to the non-image area and the ink is transferred to the substrate directly from the image surface;
+      - (b) dries or sets by heat induced evaporation of the ink oils and subsequent chilling of the ink by chill rolls;
 
-  - “lithographic ink” (平版印墨) means an ink used in lithographic printing, which is a planographic printing process in which the image and non-image areas are on the same plane and are chemically differentiated;
+    - letterpress ink (凸版印墨) means an ink used in letterpress printing, which is a printing process in which the image area is raised relative to the non-image area and the ink is transferred to the substrate directly from the image surface;
 
-  - “Method 24” (方法24) means Method 24, “Determination of Volatile Matter Content, Water Content, Density, Volume Solids, and Weight Solids of Surface Coatings”, as adopted by US EPA;
+    - lithographic ink (平版印墨) means an ink used in lithographic printing, which is a planographic printing process in which the image and non-image areas are on the same plane and are chemically differentiated;
 
-  - “Method 24A” (方法24A) means Method 24A, “Determination of Volatile Matter Content and Density of Publication Rotogravure Inks and Related Publication Rotogravure Coatings”, as adopted by US EPA;
+    - Method 24 (方法24) means Method 24, “Determination of Volatile Matter Content, Water Content, Density, Volume Solids, and Weight Solids of Surface Coatings”, as adopted by US EPA;
 
-  - “Method 303” (方法303) means Method 303, “Determination of Exempt Compounds”, as adopted by the South Coast Air Quality Management District of California, United States;
+    - Method 24A (方法24A) means Method 24A, “Determination of Volatile Matter Content and Density of Publication Rotogravure Inks and Related Publication Rotogravure Coatings”, as adopted by US EPA;
 
-  - “non-porous substrate” (不透氣承印物) means a substrate whose surface prevents penetration by water, including but not limited to foil, polyethylene, polypropylene, cellophane, paper or paperboard coated with a non-porous material, metalized polyester, nylon and mylar;
+    - Method 303 (方法303) means Method 303, “Determination of Exempt Compounds”, as adopted by the South Coast Air Quality Management District of California, United States;
 
-  - “porous substrate” (透氣承印物) means a substrate whose surface does not prevent the penetration by water, including but not limited to paper, paperboard and any paper product that is coated with a porous material;
+    - non-porous substrate (不透氣承印物) means a substrate whose surface prevents penetration by water, including but not limited to foil, polyethylene, polypropylene, cellophane, paper or paperboard coated with a non-porous material, metalized polyester, nylon and mylar;
 
-  - “printing ink” (印刷印墨) means a pigmented fluid or viscous material used in printing;
+    - porous substrate (透氣承印物) means a substrate whose surface does not prevent the penetration by water, including but not limited to paper, paperboard and any paper product that is coated with a porous material;
 
-  - “screen printing ink” (絲網印刷印墨) means an ink represented for application on paper substrate and used in screen printing, which is a printing process in which the ink is passed through a taut web or fabric to which a refined form of stencil has been applied; (L.N. 107 of 2009)
+    - printing ink (印刷印墨) means a pigmented fluid or viscous material used in printing;
 
-  - “volatile organic compound” (揮發性有機化合物) means any volatile compound of carbon excluding methane, carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds.
+    - screen printing ink (絲網印刷印墨) means an ink represented for application on paper substrate and used in screen printing, which is a printing process in which the ink is passed through a taut web or fabric to which a refined form of stencil has been applied; (L.N. 107 of 2009)
 
-- PART 2 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED PRINTING INKS TO WHICH SECTION 10(1) OF THIS REGULATION APPLIES The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compound per litre of printing ink and as determined under section 1 of Part 4, are specified for the following regulated printing inks when in a ready to use condition—
+    - volatile organic compound (揮發性有機化合物) means any volatile compound of carbon excluding methane, carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds.
+
+- Part 2 Maximum Limits of Volatile Organic Compound Content for Regulated Printing Inks to which Section 10(1) of this Regulation Applies The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compound per litre of printing ink and as determined under section 1 of Part 4, are specified for the following regulated printing inks when in a ready to use condition—
 
 - Item | Regulated printing inks | Maximum limits of volatile organic compound content
 
@@ -148,7 +150,7 @@ REGULATED PRINTING INKS
 
 - 5. | Lithographic ink (except heatset ink) | 300
 
-- PART 3 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED PRINTING INKS TO WHICH SECTION 10(2) OF THIS REGULATION APPLIES The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of printing ink and as determined under Part 4, are specified for the following regulated printing inks when in a ready to use condition—
+- Part 3 Maximum Limits of Volatile Organic Compound Content for Regulated Printing Inks to which Section 10(2) of this Regulation Applies The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of printing ink and as determined under Part 4, are specified for the following regulated printing inks when in a ready to use condition—
 
 - Item | Regulated printing inks | Maximum limits of volatile organic compound content
 
@@ -156,7 +158,7 @@ REGULATED PRINTING INKS
 
 - 2. | Screen printing ink | 400
 
-- PART 4 METHOD OF CALCULATING THE VOLATILE ORGANIC COMPOUND CONTENT OF REGULATED PRINTING INKS
+- Part 4 Method of Calculating the Volatile Organic Compound Content of Regulated Printing Inks
 
   - 1. With the exception of gravure inks, the volatile organic compound content of all regulated printing inks in a ready to use condition shall be calculated by the following formula—
 

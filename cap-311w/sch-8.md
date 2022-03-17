@@ -4,8 +4,6 @@
 
 Regulated Fountain Solutions and Regulated Printing Machine Cleaning Agents
 
-(Schedule 8 added L.N. 166 of 2017)
-
 - Part 1 Definitions
 
   - 1. In this Schedule—
@@ -40,9 +38,13 @@ Regulated Fountain Solutions and Regulated Printing Machine Cleaning Agents
 
       - (n) 1,1-dichloro-1-fluoroethane (HCFC-141b);
 
-      - (o) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC-225ca);
+      - (o) 3,3-dichloro-1,1,1,2,2-pentafluoropropane
 
-      - (p) 1,3-dichloro-1,1,2,2,3-pentafluoropropane (HCFC-225cb);
+      - (HCFC-225ca);
+
+      - (p) 1,3-dichloro-1,1,2,2,3-pentafluoropropane
+
+      - (HCFC-225cb);
 
       - (q) 1,2-dichloro-1,1,2,2-tetrafluoroethane (CFC-114);
 
@@ -147,3 +149,5 @@ Regulated Fountain Solutions and Regulated Printing Machine Cleaning Agents
   - Wc | represents the weight of exempt compounds in grams as determined by Method 303;
 
   - Vd | represents the volume of material in litres as determined by Method 24.
+
+- (Schedule 8 added L.N. 166 of 2017)

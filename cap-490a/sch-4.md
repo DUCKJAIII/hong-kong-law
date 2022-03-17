@@ -1,4 +1,4 @@
-# SCHEDULE 4
+# Schedule 4
 
 [s. 17(1)]
 

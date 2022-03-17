@@ -1,166 +1,168 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 2, 13, 14, 15 & 16L & Sch. 7] (L.N. 107 of 2009)
 
-REGULATED CONSUMER PRODUCTS
+Regulated Consumer Products
 
-- PART 1 DEFINITIONS In this Schedule, unless the context otherwise requires—
+- Part 1 Definitions
 
-  - “aerosol product” (噴霧產品) means a pressurized spray system that dispenses product ingredients by means of a propellant contained in a product or a product’s container, or by means of a mechanically induced force, but does not include pump spray;
+  - In this Schedule, unless the context otherwise requires—
 
-  - “agricultural use” (農業用途) means the use of any pesticide or method or device for the control of pests in connection with the commercial production, storage or processing of any animal or plant crop, but does not include the sale or use of pesticides in properly labelled packages or containers that are intended for home use, industrial use or institutional use;
+    - aerosol product (噴霧產品) means a pressurized spray system that dispenses product ingredients by means of a propellant contained in a product or a product’s container, or by means of a mechanically induced force, but does not include pump spray;
 
-  - “air freshener” (空氣清新劑) means any consumer product, including but not limited to sprays, wicks, powders and crystals designed for the purpose of masking odours, or freshening, cleaning, scenting or deodorizing the air and includes dual purpose aerosol air freshener and disinfectant products, but does not include—
+    - agricultural use (農業用途) means the use of any pesticide or method or device for the control of pests in connection with the commercial production, storage or processing of any animal or plant crop, but does not include the sale or use of pesticides in properly labelled packages or containers that are intended for home use, industrial use or institutional use;
 
-    - (a) products that are used on the human body;
+    - air freshener (空氣清新劑) means any consumer product, including but not limited to sprays, wicks, powders and crystals designed for the purpose of masking odours, or freshening, cleaning, scenting or deodorizing the air and includes dual purpose aerosol air freshener and disinfectant products, but does not include—
 
-    - (b) products that function primarily as cleaning products as indicated on a product label; or
+      - (a) products that are used on the human body;
 
-    - (c) toilet or urinal care products;
+      - (b) products that function primarily as cleaning products as indicated on a product label; or
 
-  - “chemical compound” (化學化合物) means a molecule of definite chemical formula and isomeric structure;
+      - (c) toilet or urinal care products;
 
-  - “chemical mixture” (化學混合物) means a substance comprising 2 or more chemical compounds;
+    - chemical compound (化學化合物) means a molecule of definite chemical formula and isomeric structure;
 
-  - “crawling bug insecticide” (除爬行蟲劑) means any insecticide product that is designed for use against ants, cockroaches or other household crawling arthropods, including but not limited to mites, silverfish or spiders, but does not include products that are designed to be used exclusively on humans or animals or any house dust mite product;
+    - chemical mixture (化學混合物) means a substance comprising 2 or more chemical compounds;
 
-  - “device” (器具) means any instrument that is designed for trapping, destroying, repelling, or mitigating any pest or any other form of plant or animal life, but does not include equipment that is used for the application of pesticides when sold separately from the pesticide;
+    - crawling bug insecticide (除爬行蟲劑) means any insecticide product that is designed for use against ants, cockroaches or other household crawling arthropods, including but not limited to mites, silverfish or spiders, but does not include products that are designed to be used exclusively on humans or animals or any house dust mite product;
 
-  - “double phase aerosol air freshener” (雙段式噴霧空氣清新劑) means an aerosol air freshener with the liquid contents in 2 or more distinct phases that requires the product container to be shaken before use to mix the phases producing an emulsion;
+    - device (器具) means any instrument that is designed for trapping, destroying, repelling, or mitigating any pest or any other form of plant or animal life, but does not include equipment that is used for the application of pesticides when sold separately from the pesticide;
 
-  - “dual purpose aerosol air freshener and disinfectant” (雙用途噴霧空氣清新劑及消毒劑) means an aerosol product that is represented on the product container for use as both an air freshener and a disinfectant, or is so represented on any sticker, label, packaging or literature attached to the product container;
+    - double phase aerosol air freshener (雙段式噴霧空氣清新劑) means an aerosol air freshener with the liquid contents in 2 or more distinct phases that requires the product container to be shaken before use to mix the phases producing an emulsion;
 
-  - “finish” or “finishing” (定型) means the maintaining or holding of previously styled hair for a period of time;
+    - dual purpose aerosol air freshener and disinfectant (雙用途噴霧空氣清新劑及消毒劑) means an aerosol product that is represented on the product container for use as both an air freshener and a disinfectant, or is so represented on any sticker, label, packaging or literature attached to the product container;
 
-  - “flea and tick insecticide” (除蚤虱劑) means any insecticide product that is designed for use against fleas, ticks, their larvae, or their eggs, but does not include any products that are designed to be used exclusively on humans or animals and their bedding;
+    - finish or finishing (定型) means the maintaining or holding of previously styled hair for a period of time;
 
-  - “floor wax stripper” (地蠟清除劑) means any product that is designed to remove natural or synthetic floor polishes or waxes through breakdown of the polish or wax polymers, or by dissolving or emulsifying the polish or wax, but does not include aerosol floor wax strippers or products that are designed to remove floor wax solely through abrasion;
+    - flea and tick insecticide (除蚤虱劑) means any insecticide product that is designed for use against fleas, ticks, their larvae, or their eggs, but does not include any products that are designed to be used exclusively on humans or animals and their bedding;
 
-  - “flying bug insecticide” (除飛蟲劑) means any insecticide product that is designed for use against flying insects or other flying arthropods, including but not limited to flies, mosquitoes, moths or gnats, but does not include any products that are designed to be used exclusively on humans or animals or any moth-proofing product;
+    - floor wax stripper (地蠟清除劑) means any product that is designed to remove natural or synthetic floor polishes or waxes through breakdown of the polish or wax polymers, or by dissolving or emulsifying the polish or wax, but does not include aerosol floor wax strippers or products that are designed to remove floor wax solely through abrasion;
 
-  - “fragrance” (香料) means a substance or complex mixture of aroma chemicals, natural essential oils, and other functional components with a combined vapour pressure not in excess of 2 mm of Hg at 20°C, the sole purpose of which is to impart an odour or scent or to counteract a malodour;
+    - flying bug insecticide (除飛蟲劑) means any insecticide product that is designed for use against flying insects or other flying arthropods, including but not limited to flies, mosquitoes, moths or gnats, but does not include any products that are designed to be used exclusively on humans or animals or any moth-proofing product;
 
-  - “gel” (凝膠) means a colloid in which the disperse phase has combined with the continuous phase to produce a semi-solid material, such as jelly;
+    - fragrance (香料) means a substance or complex mixture of aroma chemicals, natural essential oils, and other functional components with a combined vapour pressure not in excess of 2 mm of Hg at 20°C, the sole purpose of which is to impart an odour or scent or to counteract a malodour;
 
-  - “hairspray” (噴髮膠), in relation to a product manufactured in Hong Kong or imported into Hong Kong—
+    - gel (凝膠) means a colloid in which the disperse phase has combined with the continuous phase to produce a semi-solid material, such as jelly;
 
-    - (a) on or before 31 December 2008, means a product that—
+    - hairspray (噴髮膠), in relation to a product manufactured in Hong Kong or imported into Hong Kong—
 
-      - (i) is designed primarily for the purpose of dispensing droplets of a resin on and into a hair coiffure; and
+      - (a) on or before 31 December 2008, means a product that—
 
-      - (ii) will impart sufficient rigidity to the coiffure to establish or retain the style for a period of time; and
+        - (i) is designed primarily for the purpose of dispensing droplets of a resin on and into a hair coiffure; and
 
-    - (b) after 31 December 2008, means a product that is—
+        - (ii) will impart sufficient rigidity to the coiffure to establish or retain the style for a period of time; and
 
-      - (i) applied to styled hair; and
+      - (b) after 31 December 2008, means a product that is—
 
-      - (ii) designed or labelled to provide sufficient rigidity, and to hold, retain or finish the style of the hair for a period of time,
+        - (i) applied to styled hair; and
 
-    - and includes aerosol hairsprays, pump hairsprays, spray waxes, colour, glitter, or sparkle hairsprays that make finishing claims and products that are both styling and finishing products, but does not include spray products that are intended to aid in styling but does not provide finishing of a hairstyle;
+        - (ii) designed or labelled to provide sufficient rigidity, and to hold, retain or finish the style of the hair for a period of time,
 
-  - “home use” (家居用途) means use in a household or its immediate environment;
+      - and includes aerosol hairsprays, pump hairsprays, spray waxes, colour, glitter, or sparkle hairsprays that make finishing claims and products that are both styling and finishing products, but does not include spray products that are intended to aid in styling but does not provide finishing of a hairstyle;
 
-  - “house dust mite” (家居塵蟎) means mites that feed primarily on skin cells shed in the home by humans and pets;
+    - home use (家居用途) means use in a household or its immediate environment;
 
-  - “house dust mite product” (家居塵蟎產品) means a product whose label, packaging or accompanying literature states that the product is suitable for use against house dust mites, but does not indicate that the product is suitable for use against ants, cockroaches or other household crawling arthropods;
+    - house dust mite (家居塵蟎) means mites that feed primarily on skin cells shed in the home by humans and pets;
 
-  - “industrial use” (工業用途) means use for or in a manufacturing, mining or chemical process, or use in the operation of factories, processing plants and similar sites;
+    - house dust mite product (家居塵蟎產品) means a product whose label, packaging or accompanying literature states that the product is suitable for use against house dust mites, but does not indicate that the product is suitable for use against ants, cockroaches or other household crawling arthropods;
 
-  - “insecticide” (除蟲劑) means any pesticide product that is designed for use against insects or other arthropods, but excluding products that are—
+    - industrial use (工業用途) means use for or in a manufacturing, mining or chemical process, or use in the operation of factories, processing plants and similar sites;
 
-    - (a) for agricultural use;
+    - insect repellent (驅蟲劑) means any pesticide product that is designed to be applied on human skin, hair or attire worn on humans in order to prevent contact with or repel biting insects or arthropods;
 
-    - (b) for industrial use; or
+    - insecticide (除蟲劑) means any pesticide product that is designed for use against insects or other arthropods, but excluding products that are—
 
-    - (c) for institutional use;
+      - (a) for agricultural use;
 
-  - “insecticide fogger” (除蟲劑噴霧器) means any insecticide product that is designed to release all or most of its content, as a fog or mist, into indoor areas during a single application;
+      - (b) for industrial use; or
 
-  - “insect repellent” (驅蟲劑) means any pesticide product that is designed to be applied on human skin, hair or attire worn on humans in order to prevent contact with or repel biting insects or arthropods;
+      - (c) for institutional use;
 
-  - “institutional use” (機構用途) means use within the lines of or on property necessary for the operation of buildings such as hospitals, schools, libraries, auditoriums and office complexes;
+    - insecticide fogger (除蟲劑噴霧器) means any insecticide product that is designed to release all or most of its content, as a fog or mist, into indoor areas during a single application;
 
-  - “lawn and garden insecticide” (草地及花園除蟲劑) means any insecticide product that is labelled primarily to be used in household lawn and garden areas to protect plants from insects or other arthropods;
+    - institutional use (機構用途) means use within the lines of or on property necessary for the operation of buildings such as hospitals, schools, libraries, auditoriums and office complexes;
 
-  - “liquid” (液體) means a substance or mixture of substances that is capable of a visually detectable flow, but does not include powders or other materials that are composed entirely of solid particles;
+    - lawn and garden insecticide (草地及花園除蟲劑) means any insecticide product that is labelled primarily to be used in household lawn and garden areas to protect plants from insects or other arthropods;
 
-  - “lubricant” (潤滑劑) means a product that is designed to reduce friction, heat, noise, or wear between moving parts, or to loosen rusted or immovable parts or mechanisms, but does not include—
+    - liquid (液體) means a substance or mixture of substances that is capable of a visually detectable flow, but does not include powders or other materials that are composed entirely of solid particles;
 
-    - (a) automotive power steering fluids;
+    - lubricant (潤滑劑) means a product that is designed to reduce friction, heat, noise, or wear between moving parts, or to loosen rusted or immovable parts or mechanisms, but does not include—
 
-    - (b) products for use inside power generating motors, engines and turbines, and their associated power-transfer gearboxes;
+      - (a) automotive power steering fluids;
 
-    - (c) 2-cycle oils or other products designed to be added to fuels;
+      - (b) products for use inside power generating motors, engines and turbines, and their associated power-transfer gearboxes;
 
-    - (d) products for use on human body or animals; or
+      - (c) 2-cycle oils or other products designed to be added to fuels;
 
-    - (e) products that are—
+      - (d) products for use on human body or animals; or
 
-      - (i) sold exclusively to an establishment that manufactures or constructs goods or commodities; and
+      - (e) products that are—
 
-      - (ii) labelled “not for retail sale”;
+        - (i) sold exclusively to an establishment that manufactures or constructs goods or commodities; and
 
-  - “LVP-VOC” (低汽壓揮發性有機化合物) means a low vapour pressure volatile organic compound, which is a chemical compound or chemical mixture containing at least one carbon atom and meeting one of the following criteria—
+        - (ii) labelled “not for retail sale”;
 
-    - (a) has a vapour pressure less than 0.1 mm Hg at 20°C;
+    - LVP-VOC (低汽壓揮發性有機化合物) means a low vapour pressure volatile organic compound, which is a chemical compound or chemical mixture containing at least one carbon atom and meeting one of the following criteria—
 
-    - (b) is a chemical compound with more than 12 carbon atoms, or a chemical mixture consisting solely of chemical compounds with more than 12 carbon atoms as verified by formulation data and the vapour pressure and boiling point of which are unknown;
+      - (a) has a vapour pressure less than 0.1 mm Hg at 20°C;
 
-    - (c) is a chemical compound with a boiling point greater than 216°C; or
+      - (b) is a chemical compound with more than 12 carbon atoms, or a chemical mixture consisting solely of chemical compounds with more than 12 carbon atoms as verified by formulation data and the vapour pressure and boiling point of which are unknown;
 
-    - (d) is the percent by weight of a chemical mixture that boils above 216°C;
+      - (c) is a chemical compound with a boiling point greater than 216°C; or
 
-  - “Method 18” (方法18) means Method 18, “Measurement of Gaseous Organic Compound Emissions by Gas Chromatography”, as adopted by US EPA;
+      - (d) is the percent by weight of a chemical mixture that boils above 216°C;
 
-  - “Method 24” (方法24) means Method 24, “Determination of Volatile Matter Content, Water Content, Density, Volume Solids, and Weight Solids of Surface Coatings”, as adopted by US EPA;
+    - Method 18 (方法18) means Method 18, “Measurement of Gaseous Organic Compound Emissions by Gas Chromatography”, as adopted by US EPA;
 
-  - “Method 24A” (方法24A) means Method 24A, “Determination of Volatile Matter Content and Density of Publication Rotogravure Inks and Related Publication Rotogravure Coatings”, as adopted by US EPA;
+    - Method 24 (方法24) means Method 24, “Determination of Volatile Matter Content, Water Content, Density, Volume Solids, and Weight Solids of Surface Coatings”, as adopted by US EPA;
 
-  - “Method 300.7” (方法300.7) means Method 300.7, “Dissolved Sodium, Ammonium, Potassium, and Calcium in Wet Deposition by Chemically Suppressed Ion Chromatography”, as adopted by US EPA;
+    - Method 24A (方法24A) means Method 24A, “Determination of Volatile Matter Content and Density of Publication Rotogravure Inks and Related Publication Rotogravure Coatings”, as adopted by US EPA;
 
-  - “Method 310” (方法310) means Method 310, “Determination of Volatile Organic Compounds in Consumer Products and Reactive Organic Compounds in Aerosol Coating Products”, as adopted by the Air Resources Board of California, United States;
+    - Method 300.7 (方法300.7) means Method 300.7, “Dissolved Sodium, Ammonium, Potassium, and Calcium in Wet Deposition by Chemically Suppressed Ion Chromatography”, as adopted by US EPA;
 
-  - “Method 1400” (方法1400) means Method 1400, “Alcohol I, Analysis of Acetone and Ethanol by Gas Chromatography, NIOSH Manual of Analytical Methods, Volume 1”, as adopted by NIOSH;
+    - Method 310 (方法310) means Method 310, “Determination of Volatile Organic Compounds in Consumer Products and Reactive Organic Compounds in Aerosol Coating Products”, as adopted by the Air Resources Board of California, United States;
 
-  - “Method 8260B” (方法8260B) means Method 8260B, “Volatile Organic Compounds by Gas Chromatography/Mass Spectrometry (GC/MS), Test Methods for Evaluating Solid Waste, Volume 1B, Chapter 4, Section 4.3.2; Laboratory Manual Physical/Chemical Methods, SW-846”, as adopted by US EPA;
+    - Method 1400 (方法1400) means Method 1400, “Alcohol I, Analysis of Acetone and Ethanol by Gas Chromatography, NIOSH Manual of Analytical Methods, Volume 1”, as adopted by NIOSH;
 
-  - “moth-proofing product” (防蛀蟲產品) means a product whose label, packaging or accompanying literature indicates that the product is designed to protect fabrics from damage by moths, but does not indicate that the product is suitable for use against flying insects or other flying arthropods;
+    - Method 8260B (方法8260B) means Method 8260B, “Volatile Organic Compounds by Gas Chromatography/Mass Spectrometry (GC/MS), Test Methods for Evaluating Solid Waste, Volume 1B, Chapter 4, Section 4.3.2; Laboratory Manual Physical/Chemical Methods, SW-846”, as adopted by US EPA;
 
-  - “multi-purpose dry lubricant” (多用途乾性潤滑劑) means any lubricant that is—
+    - moth-proofing product (防蛀蟲產品) means a product whose label, packaging or accompanying literature indicates that the product is designed to protect fabrics from damage by moths, but does not indicate that the product is suitable for use against flying insects or other flying arthropods;
 
-    - (a) designed and labelled to provide lubricity by depositing a thin film of graphite, molybdenum disulphide (“moly”), or polytetrafluoroethylene or closely related fluoropolymer (“teflon”) on surfaces; and
+    - multi-purpose dry lubricant (多用途乾性潤滑劑) means any lubricant that is—
 
-    - (b) designed and labelled for general purpose lubrication, or for use in a wide variety of applications;
+      - (a) designed and labelled to provide lubricity by depositing a thin film of graphite, molybdenum disulphide (moly), or polytetrafluoroethylene or closely related fluoropolymer (teflon) on surfaces; and
 
-  - “multi-purpose lubricant” (多用途潤滑劑) means any lubricant that is designed for general purpose lubrication, or for use in a wide variety of applications, but does not include multi-purpose dry lubricant, penetrant or silicone-based multi-purpose lubricant;
+      - (b) designed and labelled for general purpose lubrication, or for use in a wide variety of applications;
 
-  - “penetrant” (滲透劑) means a lubricant that is designed and labelled primarily to loosen metal parts that have bonded together due to rusting, oxidation or other causes, but does not include multi-purpose lubricant that claims to have penetrating qualities and is not labelled primarily to loosen bonded parts;
+    - multi-purpose lubricant (多用途潤滑劑) means any lubricant that is designed for general purpose lubrication, or for use in a wide variety of applications, but does not include multi-purpose dry lubricant, penetrant or silicone-based multi-purpose lubricant;
 
-  - “propellant” (推進劑) means a liquefied or compressed gas that is used in whole or in part, such as cosolvent, to expel a liquid or any other material from the same self-pressurized container or from a separate container;
+    - penetrant (滲透劑) means a lubricant that is designed and labelled primarily to loosen metal parts that have bonded together due to rusting, oxidation or other causes, but does not include multi-purpose lubricant that claims to have penetrating qualities and is not labelled primarily to loosen bonded parts;
 
-  - “pump spray” (泵噴) means a packaging system in which the product ingredients within the container are not under pressure and in which the product is expelled only while a pumping action is applied to a button, trigger or other actuator;
+    - propellant (推進劑) means a liquefied or compressed gas that is used in whole or in part, such as cosolvent, to expel a liquid or any other material from the same self-pressurized container or from a separate container;
 
-  - “silicone-based multi-purpose lubricant” (多用途硅基潤滑劑) means any lubricant that is—
+    - pump spray (泵噴) means a packaging system in which the product ingredients within the container are not under pressure and in which the product is expelled only while a pumping action is applied to a button, trigger or other actuator;
 
-    - (a) designed and labelled primarily to provide lubricity through the use of silicone compounds, including but not limited to polydimethylsiloxane; and
+    - silicone-based multi-purpose lubricant (多用途硅基潤滑劑) means any lubricant that is—
 
-    - (b) designed and labelled for general purpose lubrication, or for use in a wide variety of applications,
+      - (a) designed and labelled primarily to provide lubricity through the use of silicone compounds, including but not limited to polydimethylsiloxane; and
 
-  - but does not include products that are designed and labelled exclusively to release manufactured products from moulds;
+      - (b) designed and labelled for general purpose lubrication, or for use in a wide variety of applications,
 
-  - “single phase aerosol air freshener” (單段式噴霧空氣清新劑) means an aerosol air freshener with the liquid contents in a single homogeneous phase and which does not require the product container to be shaken before use;
+    - but does not include products that are designed and labelled exclusively to release manufactured products from moulds;
 
-  - “solid” (固體) means a substance or mixture of substances that, either in whole or subdivided such as the particles comprising a powder, is not capable of visually detectable flow;
+    - single phase aerosol air freshener (單段式噴霧空氣清新劑) means an aerosol air freshener with the liquid contents in a single homogeneous phase and which does not require the product container to be shaken before use;
 
-  - “styling” (造型) means the forming, sculpting or manipulating the hair to temporarily alter the shape of the hair;
+    - solid (固體) means a substance or mixture of substances that, either in whole or subdivided such as the particles comprising a powder, is not capable of visually detectable flow;
 
-  - “toilet or urinal care product” (廁所或尿廁護理產品) means any product that is designed or labelled to clean or to deodorize toilet bowl, toilet tank or urinal;
+    - styling (造型) means the forming, sculpting or manipulating the hair to temporarily alter the shape of the hair;
 
-  - “wax” (蠟) means a material or synthetic thermoplastic substance generally of high molecular weight hydrocarbons or high molecular weight esters of fatty acids or alcohols, except glycerol and high polymers (plastics).
+    - toilet or urinal care product (廁所或尿廁護理產品) means any product that is designed or labelled to clean or to deodorize toilet bowl, toilet tank or urinal;
 
-- (L.N. 107 of 2009)
+    - wax (蠟) means a material or synthetic thermoplastic substance generally of high molecular weight hydrocarbons or high molecular weight esters of fatty acids or alcohols, except glycerol and high polymers (plastics).
 
-- PART 2 MAXIMUM LIMIT OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED CONSUMER PRODUCT TO WHICH SECTION 13(1) OF THIS REGULATION APPLIES
+- (L.N. 107 of 2009; E.R. 1 of 2022)
+
+- Part 2 Maximum Limit of Volatile Organic Compound Content for Regulated Consumer Product to which Section 13(1) of this Regulation Applies
 
   - 1. The following maximum limit of volatile organic compound content, expressed as percent by weight, is specified for the following regulated consumer product—
 
@@ -172,13 +174,13 @@ REGULATED CONSUMER PRODUCTS
 
     - (a)
 
-      - “volatile organic compound” (揮發性有機化合物) means any volatile compound of carbon excluding carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds;
+      - volatile organic compound (揮發性有機化合物) means any volatile compound of carbon excluding carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds;
 
     - (b) in calculating the volatile organic compound content of the regulated consumer product, fragrances incorporated into the product up to a combined level of 2% by weight of the product shall be excluded;
 
     - (c)
 
-      - “exempt compound” (豁免化合物) means any of the following compounds—
+      - exempt compound (豁免化合物) means any of the following compounds—
 
         - (i) acetone;
 
@@ -222,13 +224,19 @@ REGULATED CONSUMER PRODUCTS
 
         - (xxi) difluoromethane (HFC-32);
 
-        - (xxii) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OCH3);
+        - (xxii) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-
+
+        - heptafluoropropane ((CF3)2CFCF2OCH3);
 
         - (xxiii) ethane;
 
-        - (xxiv) 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OC2H5);
+        - (xxiv) 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-
 
-        - (xxv) 3-ethoxy-1,1,1,2,3,4,4,5,5,6,6,6-dodecafluoro-2-(trifluoromethyl)-hexane (HFE-7500);
+        - heptafluoropropane ((CF3)2CFCF2OC2H5);
+
+        - (xxv) 3-ethoxy-1,1,1,2,3,4,4,5,5,6,6,6-dodecafluoro-2-
+
+        - (trifluoromethyl)-hexane (HFE-7500);
 
         - (xxvi) 1-ethoxy-1,1,2,2,3,3,4,4,4-nonafluorobutane (C4F9OC2H5 or HFE-7200);
 
@@ -286,7 +294,7 @@ REGULATED CONSUMER PRODUCTS
 
         - (liii) trifluoromethane (HFC-23).
 
-- PART 3 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED CONSUMER PRODUCTS TO WHICH SECTION 13(2) OF THIS REGULATION APPLIES The following maximum limits of volatile organic compound content, expressed as percent by weight, are specified for the following regulated consumer products—
+- Part 3 Maximum Limits of Volatile Organic Compound Content for Regulated Consumer Products to which Section 13(2) of this Regulation Applies The following maximum limits of volatile organic compound content, expressed as percent by weight, are specified for the following regulated consumer products—
 
 - Item | Regulated consumer products | Maximum limits of volatile organic compound content
 
@@ -314,7 +322,7 @@ REGULATED CONSUMER PRODUCTS
 
 - (c) Insecticide fogger | 45
 
-- PART 4 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED CONSUMER PRODUCTS TO WHICH SECTION 13(3) OF THIS REGULATION APPLIES The following maximum limits of volatile organic compound content, expressed as percent by weight, are specified for the following regulated consumer products—
+- Part 4 Maximum Limits of Volatile Organic Compound Content for Regulated Consumer Products to which Section 13(3) of this Regulation Applies The following maximum limits of volatile organic compound content, expressed as percent by weight, are specified for the following regulated consumer products—
 
 - Item | Regulated consumer products | Maximum limits of volatile organic compound content
 
@@ -334,7 +342,7 @@ REGULATED CONSUMER PRODUCTS
 
 - (b) Aerosol flying bug insecticide | 25
 
-- PART 5 EXCLUSIONS FROM PARTS 3 AND 4 Notwithstanding Parts 3 and 4, the limits of volatile organic compound content specified in those Parts do not apply to the following—
+- Part 5 Exclusions from Parts 3 and 4 Notwithstanding Parts 3 and 4, the limits of volatile organic compound content specified in those Parts do not apply to the following—
 
   - (a) air freshener that, less exempt compounds, comprises entirely fragrance;
 
@@ -342,17 +350,17 @@ REGULATED CONSUMER PRODUCTS
 
   - (c) bait station insecticide, which is a container enclosing an insecticidal bait that is not more than 14.2 grams by weight, where the bait is designed to be ingested by insects and is composed of solid material feeding stimulants with less than 5% by weight of active ingredients.
 
-- PART 6 GENERAL PROVISIONS FOR PARTS 3, 4 AND 5 For the purposes of Parts 3, 4 and 5—
+- Part 6 General Provisions for Parts 3, 4 and 5 For the purposes of Parts 3, 4 and 5—
 
   - (a)
 
-    - “volatile organic compound” (揮發性有機化合物) means any volatile compound containing at least one atom of carbon, excluding carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds;
+    - volatile organic compound (揮發性有機化合物) means any volatile compound containing at least one atom of carbon, excluding carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds;
 
   - (b) in calculating the volatile organic compound content of the regulated consumer product, fragrances incorporated into the product up to a combined level of 2% by weight of the product shall be excluded;
 
   - (c)
 
-    - “exempt compound” (豁免化合物) means any of the following compounds—
+    - exempt compound (豁免化合物) means any of the following compounds—
 
       - (i) acetone;
 
@@ -414,7 +422,7 @@ REGULATED CONSUMER PRODUCTS
 
       - (xxx) trifluoromethane (HFC-23).
 
-- PART 7 METHOD OF CALCULATING THE VOLATILE ORGANIC COMPOUND CONTENT OF REGULATED CONSUMER PRODUCTS
+- Part 7 Method of Calculating the Volatile Organic Compound Content of Regulated Consumer Products
 
   - 1. The volatile organic compound content of regulated consumer products listed in Parts 2, 3 and 4 shall be determined by Appendices A and B of Method 310 and using the equations set out in sections 2, 3 and 4 of this Part as may be applicable.
 

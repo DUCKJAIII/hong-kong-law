@@ -1,16 +1,16 @@
-# SCHEDULE 4
+# Schedule 4
 
 [s. 2]
 
-LITHOGRAPHIC HEATSET WEB PRINTING MACHINES: MEANING OF VOLATILE ORGANIC COMPOUND
+Lithographic Heatset Web Printing Machines: Meaning of Volatile Organic Compound
 
 - 1.
 
-  - For the purposes of Part 5 of this Regulation, “volatile organic compound” (揮發性有機化合物) means any volatile compound of carbon excluding methane, carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds.
+  - For the purposes of Part 5 of this Regulation, volatile organic compound (揮發性有機化合物) means any volatile compound of carbon excluding methane, carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds.
 
 - 2.
 
-  - In section 1, unless the context otherwise requires, “exempt compound” (豁免化合物) means any of the following compounds—
+  - In section 1, unless the context otherwise requires, exempt compound (豁免化合物) means any of the following compounds—
 
   - (a) acetone;
 

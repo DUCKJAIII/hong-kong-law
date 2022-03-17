@@ -1,252 +1,254 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2, 3, 4, 5, 8 & 9]
 
-REGULATED ARCHITECTURAL PAINTS
+Regulated Architectural Paints
 
 (L.N. 107 of 2009)
 
-- PART 1 DEFINITIONS In this Schedule, unless the context otherwise requires—
+- Part 1 Definitions
 
-  - “aluminium roof coatings” (屋頂銀漆) means roof coatings containing at least 84 grams of elemental aluminium pigment per litre of coating when in a ready to use condition;
+  - In this Schedule, unless the context otherwise requires—
 
-  - “appurtenances” (附屬物) means accessories to a stationary structure, including but not limited to hand railings, cabinets, bathroom and kitchen fixtures, fences, rain-gutters and down-spouts, window screens, lamp-posts, heating and air conditioning equipment, other mechanical equipment, large fixed stationary tools, signs, motion picture and television production sets, and concrete forms;
+    - aluminium roof coatings (屋頂銀漆) means roof coatings containing at least 84 grams of elemental aluminium pigment per litre of coating when in a ready to use condition;
 
-  - “architectural coatings” (建築塗料) means any coatings that are applied to stationary structures and their appurtenances, to pavements or to kerbs;
+    - appurtenances (附屬物) means accessories to a stationary structure, including but not limited to hand railings, cabinets, bathroom and kitchen fixtures, fences, rain-gutters and down-spouts, window screens, lamp-posts, heating and air conditioning equipment, other mechanical equipment, large fixed stationary tools, signs, motion picture and television production sets, and concrete forms;
 
-  - “below-ground wood preservatives” (地下木料防腐劑) means wood preservatives that are formulated for architectural use to protect below-ground wood;
+    - architectural coatings (建築塗料) means any coatings that are applied to stationary structures and their appurtenances, to pavements or to kerbs;
 
-  - “bituminous coating materials” (瀝青塗料物料) means black or brownish coating materials, soluble in carbon disulphide, consisting mainly of hydrocarbons and are obtained from natural deposits, or as residues from the distillation of crude petroleum oils or of low grades of coal;
+    - below-ground wood preservatives (地下木料防腐劑) means wood preservatives that are formulated for architectural use to protect below-ground wood;
 
-  - “bond breakers” (黏合分隔材料) means coatings that are formulated for or applied between layers of concrete to prevent the freshly poured top layer of concrete from bonding to the substrate over which it is poured;
+    - bituminous coating materials (瀝青塗料物料) means black or brownish coating materials, soluble in carbon disulphide, consisting mainly of hydrocarbons and are obtained from natural deposits, or as residues from the distillation of crude petroleum oils or of low grades of coal;
 
-  - “clear brushing lacquers” (透明手髹漆) means clear wood finishes that—
+    - bond breakers (黏合分隔材料) means coatings that are formulated for or applied between layers of concrete to prevent the freshly poured top layer of concrete from bonding to the substrate over which it is poured;
 
-    - (a) are formulated with nitrocellulose or synthetic resins to dry by solvent evaporation without chemical reaction and to provide a solid protective film; and
+    - clear brushing lacquers (透明手髹漆) means clear wood finishes that—
 
-    - (b) are intended exclusively for application by brush,
+      - (a) are formulated with nitrocellulose or synthetic resins to dry by solvent evaporation without chemical reaction and to provide a solid protective film; and
 
-  - but does not include clear lacquer sanding sealers;
+      - (b) are intended exclusively for application by brush,
 
-  - “clear wood finishes” (透明木面塗料) means clear and semi-transparent architectural coatings, including lacquers and varnishes, that are applied to wood substrates to provide a transparent or translucent solid film;
+    - but does not include clear lacquer sanding sealers;
 
-  - “concrete-curing compounds” (混凝土養護混合料) means coatings that are formulated for or applied to freshly poured concrete to retard the evaporation of water;
+    - clear wood finishes (透明木面塗料) means clear and semi-transparent architectural coatings, including lacquers and varnishes, that are applied to wood substrates to provide a transparent or translucent solid film;
 
-  - “dry-fog coatings” (乾霧塗料) means architectural coatings that are formulated only for spray application so that when sprayed, overspray droplets dry before falling on floors and other surfaces;
+    - concrete-curing compounds (混凝土養護混合料) means coatings that are formulated for or applied to freshly poured concrete to retard the evaporation of water;
 
-  - “exempt compound” (豁免化合物) means any of the following compounds—
+    - dry-fog coatings (乾霧塗料) means architectural coatings that are formulated only for spray application so that when sprayed, overspray droplets dry before falling on floors and other surfaces;
 
-    - (a) acetone;
+    - exempt compound (豁免化合物) means any of the following compounds—
 
-    - (b) 1-chloro-1,1-difluoroethane (HCFC-142b);
+      - (a) acetone;
 
-    - (c) chlorodifluoromethane (HCFC-22);
+      - (b) 1-chloro-1,1-difluoroethane (HCFC-142b);
 
-    - (d) 1-chloro-1-fluoroethane (HCFC-151a);
+      - (c) chlorodifluoromethane (HCFC-22);
 
-    - (e) chlorofluoromethane (HCFC-31);
+      - (d) 1-chloro-1-fluoroethane (HCFC-151a);
 
-    - (f) chloropentafluoroethane (CFC-115);
+      - (e) chlorofluoromethane (HCFC-31);
 
-    - (g) 2-chloro-1,1,1,2-tetrafluoroethane (HCFC-124);
+      - (f) chloropentafluoroethane (CFC-115);
 
-    - (h) cyclic, branched, or linear, completely fluorinated alkanes;
+      - (g) 2-chloro-1,1,1,2-tetrafluoroethane (HCFC-124);
 
-    - (i) cyclic, branched, or linear, completely fluorinated ethers with no unsaturations;
+      - (h) cyclic, branched, or linear, completely fluorinated alkanes;
 
-    - (j) cyclic, branched, or linear, completely fluorinated tertiary amines with no unsaturations;
+      - (i) cyclic, branched, or linear, completely fluorinated ethers with no unsaturations;
 
-    - (k) cyclic, branched, or linear, completely methylated siloxanes (VMS);
+      - (j) cyclic, branched, or linear, completely fluorinated tertiary amines with no unsaturations;
 
-    - (l) 1,1,1,2,3,4,4,5,5,5-decafluoropentane (HFC-43-10mee);
+      - (k) cyclic, branched, or linear, completely methylated siloxanes (VMS);
 
-    - (m) dichlorodifluoromethane (CFC-12);
+      - (l) 1,1,1,2,3,4,4,5,5,5-decafluoropentane (HFC-43-10mee);
 
-    - (n) 1,1-dichloro-1-fluoroethane (HCFC-141b);
+      - (m) dichlorodifluoromethane (CFC-12);
 
-    - (o) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC-225ca);
+      - (n) 1,1-dichloro-1-fluoroethane (HCFC-141b);
 
-    - (p) 1,3-dichloro-1,1,2,2,3-pentafluoropropane (HCFC-225cb);
+      - (o) 3,3-dichloro-1,1,1,2,2-pentafluoropropane (HCFC-225ca);
 
-    - (q) 1,2-dichloro-1,1,2,2-tetrafluoroethane (CFC-114);
+      - (p) 1,3-dichloro-1,1,2,2,3-pentafluoropropane (HCFC-225cb);
 
-    - (r) 2,2-dichloro-1,1,1-trifluoroethane (HCFC-123);
+      - (q) 1,2-dichloro-1,1,2,2-tetrafluoroethane (CFC-114);
 
-    - (s) 1,2-dichloro-1,1,2-trifluoroethane (HCFC-123a);
+      - (r) 2,2-dichloro-1,1,1-trifluoroethane (HCFC-123);
 
-    - (t) 1,1-difluoroethane (HFC-152a);
+      - (s) 1,2-dichloro-1,1,2-trifluoroethane (HCFC-123a);
 
-    - (u) difluoromethane (HFC-32);
+      - (t) 1,1-difluoroethane (HFC-152a);
 
-    - (v) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OCH3);
+      - (u) difluoromethane (HFC-32);
 
-    - (w) ethane;
+      - (v) 2-(difluoromethoxymethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OCH3);
 
-    - (x) 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OC2H5);
+      - (w) ethane;
 
-    - (y) 1-ethoxy-1,1,2,2,3,3,4,4,4-nonafluorobutane (C4F9OC2H5);
+      - (x) 2-(ethoxydifluoromethyl)-1,1,1,2,3,3,3-heptafluoropropane ((CF3)2CFCF2OC2H5);
 
-    - (z) ethylfluoride (HFC-161);
+      - (y) 1-ethoxy-1,1,2,2,3,3,4,4,4-nonafluorobutane (C4F9OC2H5);
 
-    - (za) 1,1,1,2,3,3-hexafluoropropane (HFC-236ea);
+      - (z) ethylfluoride (HFC-161);
 
-    - (zb) 1,1,1,3,3,3-hexafluoropropane (HFC-236fa);
+      - (za) 1,1,1,2,3,3-hexafluoropropane (HFC-236ea);
 
-    - (zc) methyl acetate;
+      - (zb) 1,1,1,3,3,3-hexafluoropropane (HFC-236fa);
 
-    - (zd) methylene chloride (dichloromethane);
+      - (zc) methyl acetate;
 
-    - (ze) 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-butane (C4F9OCH3);
+      - (zd) methylene chloride (dichloromethane);
 
-    - (zf) parachlorobenzotrifluoride (PCBTF);
+      - (ze) 1,1,1,2,2,3,3,4,4-nonafluoro-4-methoxy-butane (C4F9OCH3);
 
-    - (zg) 1,1,1,3,3-pentafluorobutane (HFC-365mfc);
+      - (zf) parachlorobenzotrifluoride (PCBTF);
 
-    - (zh) pentafluoroethane (HFC-125);
+      - (zg) 1,1,1,3,3-pentafluorobutane (HFC-365mfc);
 
-    - (zi) 1,1,2,2,3-pentafluoropropane (HFC-245ca);
+      - (zh) pentafluoroethane (HFC-125);
 
-    - (zj) 1,1,2,3,3-pentafluoropropane (HFC-245ea);
+      - (zi) 1,1,2,2,3-pentafluoropropane (HFC-245ca);
 
-    - (zk) 1,1,1,2,3-pentafluoropropane (HFC-245eb);
+      - (zj) 1,1,2,3,3-pentafluoropropane (HFC-245ea);
 
-    - (zl) 1,1,1,3,3-pentafluoropropane (HFC-245fa);
+      - (zk) 1,1,1,2,3-pentafluoropropane (HFC-245eb);
 
-    - (zm) perchloroethylene (tetrachloroethylene);
+      - (zl) 1,1,1,3,3-pentafluoropropane (HFC-245fa);
 
-    - (zn) sulphur-containing perfluorocarbons with no unsaturations and with sulphur bonds only to carbon and fluorine;
+      - (zm) perchloroethylene (tetrachloroethylene);
 
-    - (zo) 1,1,2,2-tetrafluoroethane (HFC-134);
+      - (zn) sulphur-containing perfluorocarbons with no unsaturations and with sulphur bonds only to carbon and fluorine;
 
-    - (zp) 1,1,1,2-tetrafluoroethane (HFC-134a);
+      - (zo) 1,1,2,2-tetrafluoroethane (HFC-134);
 
-    - (zq) 1,1,1-trichloroethane (methyl chloroform);
+      - (zp) 1,1,1,2-tetrafluoroethane (HFC-134a);
 
-    - (zr) trichlorofluoromethane (CFC-11);
+      - (zq) 1,1,1-trichloroethane (methyl chloroform);
 
-    - (zs) 1,1,2-trichloro-1,2,2-trifluoroethane (CFC-113);
+      - (zr) trichlorofluoromethane (CFC-11);
 
-    - (zt) 1,1,1-trifluoroethane (HFC-143a);
+      - (zs) 1,1,2-trichloro-1,2,2-trifluoroethane (CFC-113);
 
-    - (zu) trifluoromethane (HFC-23);
+      - (zt) 1,1,1-trifluoroethane (HFC-143a);
 
-  - “extreme high-gloss coatings for metal” (極高光金屬塗料) means architectural coatings for metal parts and products that, when tested by ASTM D523, show a reflectance of 75 or more on a 60-degree meter;
+      - (zu) trifluoromethane (HFC-23);
 
-  - “fire-proofing exterior coatings” (防燃外部塗料) means opaque architectural coatings that are formulated to protect the structural integrity of outdoor steel and other outdoor construction materials and listed by the Underwriters Laboratories Inc. of the United States for the fire protection of steel;
+    - extreme high-gloss coatings for metal (極高光金屬塗料) means architectural coatings for metal parts and products that, when tested by ASTM D523, show a reflectance of 75 or more on a 60-degree meter;
 
-  - “fire-retardant coatings” (阻燃塗料) means architectural coatings that are labelled and formulated to retard ignition and flame spread;
+    - fire-proofing exterior coatings (防燃外部塗料) means opaque architectural coatings that are formulated to protect the structural integrity of outdoor steel and other outdoor construction materials and listed by the Underwriters Laboratories Inc. of the United States for the fire protection of steel;
 
-  - “flat coatings” (啞面塗料) means architectural coatings that register a gloss of less than 15 on a 85-degree meter or less than 5 on a 60-degree meter;
+    - fire-retardant coatings (阻燃塗料) means architectural coatings that are labelled and formulated to retard ignition and flame spread;
 
-  - “floor coatings” (地台塗料) means opaque coatings that are formulated for or applied to flooring, including but not limited to decks, porches, gymnasiums and bowling alleys, but do not include industrial maintenance coatings;
+    - flat coatings (啞面塗料) means architectural coatings that register a gloss of less than 15 on a 85-degree meter or less than 5 on a 60-degree meter;
 
-  - “granite look-alike coatings or textured undercoaters” (仿石塗料或浮雕底漆) means granite look-alike, ceramic look-alike or mosaic look-alike lithic paints and textured undercoaters;
+    - floor coatings (地台塗料) means opaque coatings that are formulated for or applied to flooring, including but not limited to decks, porches, gymnasiums and bowling alleys, but do not include industrial maintenance coatings;
 
-  - “graphic arts (sign) coatings” (印藝(標誌)塗料) means coatings that are formulated for hand-application by artists using brush or roller techniques to indoor and outdoor signs (excluding structural components) and murals, including lettering enamels, poster colours, copy blockers and bulletin enamels;
+    - granite look-alike coatings or textured undercoaters (仿石塗料或浮雕底漆) means granite look-alike, ceramic look-alike or mosaic look-alike lithic paints and textured undercoaters;
 
-  - “high-temperature industrial maintenance coatings” (耐高溫工業保養塗料) means industrial maintenance coatings that are formulated for or applied to substrates exposed continuously or intermittently to temperatures above 204°C;
+    - graphic arts (sign) coatings (印藝(標誌)塗料) means coatings that are formulated for hand-application by artists using brush or roller techniques to indoor and outdoor signs (excluding structural components) and murals, including lettering enamels, poster colours, copy blockers and bulletin enamels;
 
-  - “industrial maintenance coatings” (工業保養塗料) means architectural coatings, including primers, sealers, undercoaters, intermediate coatings and topcoats, that are formulated for or applied to substrates (including floors) that are exposed to one or more of the following extreme environmental conditions—
+    - high-temperature industrial maintenance coatings (耐高溫工業保養塗料) means industrial maintenance coatings that are formulated for or applied to substrates exposed continuously or intermittently to temperatures above 204°C;
 
-    - (a) immersion in water, waste water, or chemical solutions (aqueous and non-aqueous solutions) or chronic exposure of interior surfaces to moisture condensation;
+    - industrial maintenance coatings (工業保養塗料) means architectural coatings, including primers, sealers, undercoaters, intermediate coatings and topcoats, that are formulated for or applied to substrates (including floors) that are exposed to one or more of the following extreme environmental conditions—
 
-    - (b) acute or chronic exposure to corrosive, caustic or acidic agents, or similar chemicals, chemical fumes, chemical mixtures or solutions;
+      - (a) immersion in water, waste water, or chemical solutions (aqueous and non-aqueous solutions) or chronic exposure of interior surfaces to moisture condensation;
 
-    - (c) repeated exposure to temperatures in excess of 121°C;
+      - (b) acute or chronic exposure to corrosive, caustic or acidic agents, or similar chemicals, chemical fumes, chemical mixtures or solutions;
 
-    - (d) repeated heavy abrasion, including mechanical wear and repeated scrubbing with industrial solvents, cleaners or scouring agents; or
+      - (c) repeated exposure to temperatures in excess of 121°C;
 
-    - (e) exterior exposure of metal structures;
+      - (d) repeated heavy abrasion, including mechanical wear and repeated scrubbing with industrial solvents, cleaners or scouring agents; or
 
-  - “interior stains” (室內索色劑) means stains that are labelled and formulated exclusively for use on interior surfaces;
+      - (e) exterior exposure of metal structures;
 
-  - “Japans or faux finishing coatings” (仿藝漆) means glazes that are designed for wet-in-wet techniques and used as a stain or glaze to create artistic effects, including but not limited to dirt, old age, smoke damage and simulated marble and wood grain;
+    - interior stains (室內索色劑) means stains that are labelled and formulated exclusively for use on interior surfaces;
 
-  - “lacquers” (清漆) means clear or pigmented wood finishes, including clear lacquer sanding sealers, that are formulated with nitrocellulose or synthetic resins to dry by evaporation without chemical reaction;
+    - Japans or faux finishing coatings (仿藝漆) means glazes that are designed for wet-in-wet techniques and used as a stain or glaze to create artistic effects, including but not limited to dirt, old age, smoke damage and simulated marble and wood grain;
 
-  - “low-solids coatings” (低固含量塗料) means architectural coatings containing 0.12 kg or less of solids per litre of material;
+    - lacquers (清漆) means clear or pigmented wood finishes, including clear lacquer sanding sealers, that are formulated with nitrocellulose or synthetic resins to dry by evaporation without chemical reaction;
 
-  - “magnesite cement coatings” (菱鎂土水泥塗料) means coatings that are formulated for or applied to magnesite cement decking to protect the magnesite cement substrate from erosion by water;
+    - low-solids coatings (低固含量塗料) means architectural coatings containing 0.12 kg or less of solids per litre of material;
 
-  - “mastic coatings” (膠脂塗料) means architectural coatings that are formulated to cover holes and minor cracks and to conceal surface irregularities, and applied to a thickness of at least 0.25 mm (dry, single coat);
+    - magnesite cement coatings (菱鎂土水泥塗料) means coatings that are formulated for or applied to magnesite cement decking to protect the magnesite cement substrate from erosion by water;
 
-  - “metallic pigmented coatings” (金屬顏料塗料) means architectural coatings in a ready to use condition, excluding roof coatings, containing at least 48 grams per litre of coating, of elemental metallic pigment (excluding zinc), mica particles or any combination of metallic pigments and mica particles;
+    - mastic coatings (膠脂塗料) means architectural coatings that are formulated to cover holes and minor cracks and to conceal surface irregularities, and applied to a thickness of at least 0.25 mm (dry, single coat);
 
-  - “Method 24” (方法24) means Method 24, “Determination of Volatile Matter Content, Water Content, Density, Volume Solids, and Weight Solids of Surface Coatings”, as adopted by US EPA;
+    - metallic pigmented coatings (金屬顏料塗料) means architectural coatings in a ready to use condition, excluding roof coatings, containing at least 48 grams per litre of coating, of elemental metallic pigment (excluding zinc), mica particles or any combination of metallic pigments and mica particles;
 
-  - “Method 303” (方法303) means Method 303, “Determination of Exempt Compounds”, as adopted by the South Coast Air Quality Management District of California, United States;
+    - Method 24 (方法24) means Method 24, “Determination of Volatile Matter Content, Water Content, Density, Volume Solids, and Weight Solids of Surface Coatings”, as adopted by US EPA;
 
-  - “multi-colour coatings” (多彩漆) means architectural coatings that exhibit more than one colour when applied and are packaged in a single container and applied in a single coat;
+    - Method 303 (方法303) means Method 303, “Determination of Exempt Compounds”, as adopted by the South Coast Air Quality Management District of California, United States;
 
-  - “non-flat coatings” (非啞面塗料) means architectural coatings that register a gloss of 5 or greater on a 60-degree meter and a gloss of 15 or greater on a 85-degree meter;
+    - multi-colour coatings (多彩漆) means architectural coatings that exhibit more than one colour when applied and are packaged in a single container and applied in a single coat;
 
-  - “other architectural coatings” (其他建築塗料) means any architectural coatings not otherwise listed in this Schedule;
+    - non-flat coatings (非啞面塗料) means architectural coatings that register a gloss of 5 or greater on a 60-degree meter and a gloss of 15 or greater on a 85-degree meter;
 
-  - “post-consumer coatings” (用後塗料) means finished coatings that would have been disposed of as waste, having completed their usefulness to a consumer, and do not include manufacturing wastes;
+    - other architectural coatings (其他建築塗料) means any architectural coatings not otherwise listed in this Schedule;
 
-  - “pre-treatment coatings for metal” (預處理金屬塗料) means architectural coatings that contain no more than 12% solids by weight, and at least 0.5% acid by weight, are used to provide surface etching, and are applied directly to metal surfaces to provide corrosion resistance, adhesion and ease of stripping;
+    - post-consumer coatings (用後塗料) means finished coatings that would have been disposed of as waste, having completed their usefulness to a consumer, and do not include manufacturing wastes;
 
-  - “pre-treatment wash primers” (預處理蝕洗底漆) means architectural coatings that contain a minimum of 0.5% acid by weight, applied directly to bare metal surfaces to provide necessary surface etching;
+    - pre-treatment coatings for metal (預處理金屬塗料) means architectural coatings that contain no more than 12% solids by weight, and at least 0.5% acid by weight, are used to provide surface etching, and are applied directly to metal surfaces to provide corrosion resistance, adhesion and ease of stripping;
 
-  - “primers” (底漆) means architectural coatings that are applied to a surface to provide a firm bond between the substrate and subsequent coats;
+    - pre-treatment wash primers (預處理蝕洗底漆) means architectural coatings that contain a minimum of 0.5% acid by weight, applied directly to bare metal surfaces to provide necessary surface etching;
 
-  - “quick-dry enamels” (快乾磁漆) means non-flat coatings that—
+    - primers (底漆) means architectural coatings that are applied to a surface to provide a firm bond between the substrate and subsequent coats;
 
-    - (a) are capable of being applied directly from the container by brush or roller under normal conditions (the normal conditions being ambient temperatures between 16°C and 27°C);
+    - quick-dry enamels (快乾磁漆) means non-flat coatings that—
 
-    - (b) when tested by ASTM D1640, are set-to-touch in 2 hours or less, dry-hard in 8 hours or less and tack-free in 4 hours or less by the mechanical test method; and
+      - (a) are capable of being applied directly from the container by brush or roller under normal conditions (the normal conditions being ambient temperatures between 16°C and 27°C);
 
-    - (c) have a dried film gloss of 70 or greater on a 60-degree meter;
+      - (b) when tested by ASTM D1640, are set-to-touch in 2 hours or less, dry-hard in 8 hours or less and tack-free in 4 hours or less by the mechanical test method; and
 
-  - “quick-dry primers, sealers and undercoaters” (快乾底漆、封固底劑及中層底漆) means primers, sealers and undercoaters that are intended to be applied to a surface to provide a firm bond between the substrate and subsequent coats and that are dry-to-touch in half an hour and can be recoated in 2 hours (ASTM D1640);
+      - (c) have a dried film gloss of 70 or greater on a 60-degree meter;
 
-  - “recycled coatings” (再造塗料) means architectural coatings that are formulated such that 50% or more of the total weight consists of secondary and post-consumer coatings and 10% or more of the total weight consists of post-consumer coatings;
+    - quick-dry primers, sealers and undercoaters (快乾底漆、封固底劑及中層底漆) means primers, sealers and undercoaters that are intended to be applied to a surface to provide a firm bond between the substrate and subsequent coats and that are dry-to-touch in half an hour and can be recoated in 2 hours (ASTM D1640);
 
-  - “roof coatings” (屋頂塗料) means coatings that are formulated for application to roofs for the primary purpose of preventing penetration of the substrate by water or reflecting heat and ultraviolet radiation;
+    - recycled coatings (再造塗料) means architectural coatings that are formulated such that 50% or more of the total weight consists of secondary and post-consumer coatings and 10% or more of the total weight consists of post-consumer coatings;
 
-  - “roof primers (bituminous)” (屋頂底漆(瀝青)) means primers that are formulated for or applied to roofing that incorporates bituminous coating materials;
+    - roof coatings (屋頂塗料) means coatings that are formulated for application to roofs for the primary purpose of preventing penetration of the substrate by water or reflecting heat and ultraviolet radiation;
 
-  - “rust preventative coatings” (防銹塗料) means architectural coatings that are formulated for use in preventing the corrosion of metal surfaces in residential and commercial situations;
+    - roof primers (bituminous) (屋頂底漆(瀝青)) means primers that are formulated for or applied to roofing that incorporates bituminous coating materials;
 
-  - “sanding sealers” (摻砂封固底劑) means clear wood architectural coatings that are formulated for or applied to bare wood for sanding and to seal the wood for subsequent application of coatings;
+    - rust preventative coatings (防銹塗料) means architectural coatings that are formulated for use in preventing the corrosion of metal surfaces in residential and commercial situations;
 
-  - “sealers” (封固底劑) means architectural coatings that are applied to either block materials from penetrating into or leaching out of a substrate, to prevent subsequent coatings from being absorbed by the substrate or to prevent harm to subsequent coatings by materials in the substrate;
+    - sanding sealers (摻砂封固底劑) means clear wood architectural coatings that are formulated for or applied to bare wood for sanding and to seal the wood for subsequent application of coatings;
 
-  - “shellacs” (蟲膠) means clear or pigmented architectural coatings that are formulated solely with the resinous secretions of the lac beetle (laccifer lacca), thinned with alcohol, and formulated to dry by evaporation without a chemical reaction;
+    - sealers (封固底劑) means architectural coatings that are applied to either block materials from penetrating into or leaching out of a substrate, to prevent subsequent coatings from being absorbed by the substrate or to prevent harm to subsequent coatings by materials in the substrate;
 
-  - “specialty primers” (專業底漆) means architectural coatings that are formulated for or applied to a substrate to seal fire, smoke or water damage, or to condition excessively chalky surfaces that have chalk rating of 4 or less as determined by the ASTM D4214–Photographic Reference Standard No. 1;
+    - shellacs (蟲膠) means clear or pigmented architectural coatings that are formulated solely with the resinous secretions of the lac beetle (laccifer lacca), thinned with alcohol, and formulated to dry by evaporation without a chemical reaction;
 
-  - “stains” (索色劑) means opaque or semi-transparent architectural coatings that are formulated to change the colour but not conceal the grain pattern or texture;
+    - specialty primers (專業底漆) means architectural coatings that are formulated for or applied to a substrate to seal fire, smoke or water damage, or to condition excessively chalky surfaces that have chalk rating of 4 or less as determined by the ASTM D4214–Photographic Reference Standard No. 1;
 
-  - “superior durability solvent-borne coatings for metal” (極耐用油性金屬塗料) means solvent-borne architectural coatings for metal with—
+    - stains (索色劑) means opaque or semi-transparent architectural coatings that are formulated to change the colour but not conceal the grain pattern or texture;
 
-    - (a) a minimum of 10 years’ durability;
+    - superior durability solvent-borne coatings for metal (極耐用油性金屬塗料) means solvent-borne architectural coatings for metal with—
 
-    - (b) no less than 500 hours weather resistance as determined by ASTM G154; and
+      - (a) a minimum of 10 years’ durability;
 
-    - (c) protection against corrosion in an acidic or alkaline environment;
+      - (b) no less than 500 hours weather resistance as determined by ASTM G154; and
 
-  - “swimming pool coatings” (游泳池塗料) means coatings that are specifically formulated for or applied to the interior of swimming pools and to resist swimming pool chemicals;
+      - (c) protection against corrosion in an acidic or alkaline environment;
 
-  - “swimming pool repair coatings” (游泳池維修塗料) means chlorinated and rubber-based coatings that are used for the repair and maintenance of swimming pools over existing chlorinated and rubber-based coatings;
+    - swimming pool coatings (游泳池塗料) means coatings that are specifically formulated for or applied to the interior of swimming pools and to resist swimming pool chemicals;
 
-  - “traffic coatings” (道路塗料) means coatings that are formulated for or applied to public streets, highways and other surfaces, including but not limited to kerbs, berms, driveways and parking lots;
+    - swimming pool repair coatings (游泳池維修塗料) means chlorinated and rubber-based coatings that are used for the repair and maintenance of swimming pools over existing chlorinated and rubber-based coatings;
 
-  - “undercoaters” (中層底漆) means architectural coatings that are formulated for or applied to substrates to provide a smooth surface for subsequent coats;
+    - traffic coatings (道路塗料) means coatings that are formulated for or applied to public streets, highways and other surfaces, including but not limited to kerbs, berms, driveways and parking lots;
 
-  - “varnishes” (光油) means clear wood finishes that are formulated with various resins to dry by chemical reaction;
+    - undercoaters (中層底漆) means architectural coatings that are formulated for or applied to substrates to provide a smooth surface for subsequent coats;
 
-  - “volatile organic compound” (揮發性有機化合物) means any volatile compound of carbon excluding methane, carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds;
+    - varnishes (光油) means clear wood finishes that are formulated with various resins to dry by chemical reaction;
 
-  - “waterproofing concrete or masonry sealers” (防水混凝土或磚石封固底劑) means clear or pigmented sealers that are formulated for sealing concrete and masonry to provide resistance against water, alkalis, acids, ultraviolet light and staining;
+    - volatile organic compound (揮發性有機化合物) means any volatile compound of carbon excluding methane, carbon monoxide, carbon dioxide, carbonic acid, metallic carbides, metallic carbonates, ammonium carbonate and exempt compounds;
 
-  - “waterproofing sealers” (防水封固底劑) means architectural coatings that are formulated for the primary purpose of preventing penetration of porous substrates by water;
+    - waterproofing concrete or masonry sealers (防水混凝土或磚石封固底劑) means clear or pigmented sealers that are formulated for sealing concrete and masonry to provide resistance against water, alkalis, acids, ultraviolet light and staining;
 
-  - “wood preservatives” (木料防腐劑) means architectural coatings that are formulated to protect wood from decay or insect attack by the addition of a wood preservative chemical;
+    - waterproofing sealers (防水封固底劑) means architectural coatings that are formulated for the primary purpose of preventing penetration of porous substrates by water;
 
-  - “zinc-rich industrial maintenance primers” (富鋅工業保養底漆) means primers that are formulated to contain a minimum of 65% metallic zinc powder (zinc dust) by weight of total solids for application to metal substrates.
+    - wood preservatives (木料防腐劑) means architectural coatings that are formulated to protect wood from decay or insect attack by the addition of a wood preservative chemical;
 
-- PART 2 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED ARCHITECTURAL PAINTS TO WHICH SECTION 3(1) OF THIS REGULATION APPLIES (L.N. 107 of 2009) The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of coating and as determined under section 1 of Part 5, are specified for the following regulated architectural paints when in a ready to use condition— (L.N. 107 of 2009)
+    - zinc-rich industrial maintenance primers (富鋅工業保養底漆) means primers that are formulated to contain a minimum of 65% metallic zinc powder (zinc dust) by weight of total solids for application to metal substrates.
+
+- Part 2 Maximum Limits of Volatile Organic Compound Content for Regulated Architectural Paints to which Section 3(1) of this Regulation Applies (L.N. 107 of 2009) The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of coating and as determined under section 1 of Part 5, are specified for the following regulated architectural paints when in a ready to use condition— (L.N. 107 of 2009)
 
 - Item | Regulated architectural paints | Maximum limits of volatile organic compound content
 
@@ -300,7 +302,7 @@ REGULATED ARCHITECTURAL PAINTS
 
 - 25. | Wood preservatives (other) | 350
 
-- PART 3 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED ARCHITECTURAL PAINTS TO WHICH SECTION 3(2) OF THIS REGULATION APPLIES (L.N. 107 of 2009) The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of coating and as determined under section 1 of Part 5, are specified for the following regulated architectural paints when in a ready to use condition— (L.N. 107 of 2009)
+- Part 3 Maximum Limits of Volatile Organic Compound Content for Regulated Architectural Paints to which Section 3(2) of this Regulation Applies (L.N. 107 of 2009) The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of coating and as determined under section 1 of Part 5, are specified for the following regulated architectural paints when in a ready to use condition— (L.N. 107 of 2009)
 
 - Item | Regulated architectural paints | Maximum limits of volatile organic compound content
 
@@ -318,7 +320,7 @@ REGULATED ARCHITECTURAL PAINTS
 
 - 7. | Roof primers (bituminous) | 350
 
-- PART 4 MAXIMUM LIMITS OF VOLATILE ORGANIC COMPOUND CONTENT FOR REGULATED ARCHITECTURAL PAINTS TO WHICH SECTION 3(3) OF THIS REGULATION APPLIES (L.N. 107 of 2009)
+- Part 4 Maximum Limits of Volatile Organic Compound Content for Regulated Architectural Paints to which Section 3(3) of this Regulation Applies (L.N. 107 of 2009)
 
   - 1. The following maximum limits of volatile organic compound content, expressed as grams of volatile organic compounds per litre of coating and as determined under section 1 of Part 5, are specified for the following regulated architectural paints when in a ready to use condition— (L.N. 107 of 2009)
 
@@ -366,7 +368,7 @@ REGULATED ARCHITECTURAL PAINTS
 
   - 1. | Low-solids coatings | 120
 
-- PART 5 METHOD OF CALCULATING THE VOLATILE ORGANIC COMPOUND CONTENT OF REGULATED ARCHITECTURAL PAINTS (L.N. 107 of 2009)
+- Part 5 Method of Calculating the Volatile Organic Compound Content of Regulated Architectural Paints (L.N. 107 of 2009)
 
   - 1. With the exception of low-solids coatings, the volatile organic compound content of regulated architectural paints in a ready to use condition shall be calculated by the following formula— (L.N. 107 of 2009)
 

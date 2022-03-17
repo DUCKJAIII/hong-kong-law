@@ -1,4 +1,4 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 16]
 
@@ -28,17 +28,17 @@ Registrar of Plant Variety Rights 植物品種權利註冊處處長 | Respondent
 
 TO THE COURT OF FIRST INSTANCE, 致原訟法庭：
 
-Take notice that I/we ., do hereby give notice to
+Take notice that I/we ., do hereby give notice
 
-請注意：本人／我們 .，現發出通知，根
+請注意：本人／我們 .，現發出通
 
-appeal under section 32 of the Plant Varieties Protection Ordinance against
+to appeal under section 32 of the Plant Varieties Protection Ordinance
 
-據《植物品種保護條例》第32條提出針對植物品種權利註冊處處長所
+知，根據《植物品種保護條例》第32條提出針對植物品種權利註冊處
 
-the decision made by the Registrar of Plant Variety Rights.
+against the decision made by the Registrar of Plant Variety Rights.
 
-作決定的上訴。
+處長所作決定的上訴。
 
 On appeal from the decision of the Registrar of Plant Variety Rights
 
