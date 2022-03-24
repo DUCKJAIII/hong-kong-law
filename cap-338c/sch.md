@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [rule 2]
 
@@ -18,7 +18,11 @@ Note: | (a) | Insert full name and address of each claimant and, in the case of 
 
 (L.N. 14 of 1995)
 
-Form 2 | [s. 12]
+__________
+
+Form 2
+
+[s. 12]
 
 Small Claims Tribunal Ordinance (Chapter 338) FORM OF CLAIM [title as in Form 1]
 
@@ -46,7 +50,11 @@ Note: | (a) | Set out sufficient particulars to inform the defendant of the grou
 
 (L.N. 14 of 1995)
 
-Form 3 | [s. 14]
+__________
+
+Form 3
+
+[s. 14]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF PLACE AND DAY FIXED FOR HEARING [title as in Form 1]
 
@@ -70,7 +78,11 @@ Note: | (a) | Service shall be effected in accordance with section 14(2) of the 
 
 (L.N. 254 of 1988; L.N. 14 of 1995)
 
-Form 4 | [s. 14]
+__________
+
+Form 4
+
+[s. 14]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF NEW PLACE AND NEW DAY FIXED FOR HEARING [title as in Form 1]
 
@@ -82,7 +94,9 @@ Dated this.day of.19.
 
 Registrar. L.S.
 
-(a) This notice was served by me on..by means of.on the.day of.19.
+(a) This notice was served by me on.
+
+.by means of.on the.day of.19.
 
 (Signature of recipient of notice if obtained). | (Signature of process server).
 
@@ -92,13 +106,25 @@ Note: | (a) | Service shall be effected in accordance with section 14(2) of the 
 
 (L.N. 254 of 1988; L.N. 14 of 1995)
 
-Form 5 | [s. 16]
+__________
+
+Form 5
+
+[s. 16]
 
 Small Claims Tribunal Ordinance (Chapter 338) SUMMONS TO WITNESS [title as in Form 1]
 
 To (a)
 
-YOU ARE HEREBY SUMMONED to attend at..on.the.day of.19.at.o’clock, and so from day to day, until the proceedings are heard, to give evidence in the above claim *and also bring with you and produce the several documents hereunder specified:
+YOU ARE HEREBY SUMMONED to attend at.
+
+.on.the.day
+
+of.19.at.o’clock, and so from day to day,
+
+until the proceedings are heard, to give evidence in the above claim *and
+
+also bring with you and produce the several documents hereunder specified:
 
 [Here insert list of documents required to be produced.]
 
@@ -118,11 +144,15 @@ Sum to be paid or tendered to witness $
 
 Note: | (a) | Insert name of person to be served.
 
-(b) | Service to be effected in accordance with the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+(b) | Service to be effected in accordance with the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 254 of 1988; L.N. 14 of 1995; 28 of 1999 s. 18)
+(L.N. 254 of 1988; L.N. 14 of 1995; 28 of 1999 s. 18; E.R. 1 of 2022)
 
-Form 6 | [s. 18]
+__________
+
+Form 6
+
+[s. 18]
 
 Small Claims Tribunal Ordinance (Chapter 338) FORM OF *AWARD/ORDER [title as in Form 1]
 
@@ -152,7 +182,11 @@ For attention of parties:
 
 (L.N. 27 of 1978; L.N. 14 of 1995; 25 of 1998 s. 2)
 
-Form 7 | [s. 27]
+__________
+
+Form 7
+
+[s. 27]
 
 Small Claims Tribunal Ordinance (Chapter 338) APPLICATION FOR REVIEW BY THE COURT OF FIRST INSTANCE OF TRIBUNAL’S DECISION TO TRANSFER A CLAIM [title as in Form 1]
 
@@ -172,7 +206,11 @@ Note: | (a) | Insert full name of the party making application.
 
 (L.N. 214 of 1982; 14 of 1986 s. 12; L.N. 14 of 1995; 25 of 1998 s. 2; 28 of 1999 s. 18)
 
-Form 8 | [s. 27]
+__________
+
+Form 8
+
+[s. 27]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF REVIEW BY THE COURT OF FIRST INSTANCE ON THE
 
@@ -180,7 +218,7 @@ APPLICATION OF A PARTY [title as in Form 1]
 
 To All Parties Interested.
 
-An Application has been made by (a) .a party to this claim, for a review under section 27 of the Small Claims Tribunal Ordinance of the tribunal’s decision made on the.day of.19.to transfer this claim to the *Minor Employment Claims Adjudication Board/LabourTribunal/Lands Tribunal/District Court/Court of First Instance.
+An Application has been made by (a) .a party to this claim, for a review under section 27 of the Small Claims Tribunal Ordinance of the tribunal’s decision made on the.day of.19.to transfer this claim to the *Minor Employment Claims Adjudication Board/Labour Tribunal/Lands Tribunal/District Court/Court of First Instance.
 
 Take Notice that the Court of First Instance will review the decision at.on the.day of.19.at.*a.m./p.m.
 
@@ -196,11 +234,15 @@ Registrar, High Court. L.S.
 
 Note: (a) | Insert full name of the party by whom the application has been made.
 
-(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 214 of 1982; 14 of 1986 s. 12; L.N. 254 of 1988; L.N. 14 of 1995; 25 of 1998 s. 2; 28 of 1999 s. 18)
+(L.N. 214 of 1982; 14 of 1986 s. 12; L.N. 254 of 1988; L.N. 14 of 1995; 25 of 1998 s. 2; 28 of 1999 s. 18; E.R. 1 of 2022)
 
-Form 8A | [s. 27A(2)(a)]
+__________
+
+Form 8A
+
+[s. 27A(2)(a)]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF REVIEW BY AN ADJUDICATOR
 
@@ -210,7 +252,11 @@ To All Parties Interested.
 
 TAKE NOTICE that in exercise of the powers conferred by section 27A(1) of the Small Claims Tribunal Ordinance, ..Adjudicator, will review the *award/order made on the.day of.19.against (a) .*claimant(s)/defendant(s) to this claim.
 
-AND TAKE NOTICE that the review will be heard at. .on the.day of.19.at.*a.m./p.m.
+AND TAKE NOTICE that the review will be heard at.
+
+.on the.day of.19.
+
+at.*a.m./p.m.
 
 Dated this.day of.19.
 
@@ -224,11 +270,15 @@ Registrar. L.S.
 
 Note: | (a) | Insert full name and address of party against whom award/order was made.
 
-(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 27 of 1978; L.N. 254 of 1988; L.N. 14 of 1995)
+(L.N. 27 of 1978; L.N. 254 of 1988; L.N. 14 of 1995; E.R. 1 of 2022)
 
-Form 8B | [s. 27A(2)(b)]
+__________
+
+Form 8B
+
+[s. 27A(2)(b)]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF REVIEW BY AN ADJUDICATOR ON
 
@@ -252,11 +302,15 @@ Registrar. L.S.
 
 Note: | (a) | Insert full name of the party by whom the application has been made.
 
-(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 27 of 1978; L.N. 254 of 1988; L.N. 14 of 1995)
+(L.N. 27 of 1978; L.N. 254 of 1988; L.N. 14 of 1995; E.R. 1 of 2022)
 
-Form 8C | [s. 27A]
+__________
+
+Form 8C
+
+[s. 27A]
 
 Small Claims Tribunal Ordinance (Chapter 338) APPLICATION FOR REVIEW OF AN *AWARD/ORDER
 
@@ -278,7 +332,11 @@ Note: | (a) | Insert full name of the party making application.
 
 (L.N. 27 of 1978; L.N. 14 of 1995)
 
-Form 8D | [s. 32A]
+__________
+
+Form 8D
+
+[s. 32A]
 
 Small Claims Tribunal Ordinance (Chapter 338) APPLICATION TO SET ASIDE AN *AWARD/ORDER [title as in Form 1]
 
@@ -300,7 +358,11 @@ Note: | (a) | Insert full name of the party making application.
 
 (L.N. 27 of 1978; L.N. 14 of 1995)
 
-Form 8E | [s. 32A]
+__________
+
+Form 8E
+
+[s. 32A]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF DAY FIXED FOR HEARING OF AN APPLICATION
 
@@ -324,11 +386,15 @@ Registrar.
 
 Note: | (a) | Insert full name of the party by whom the application has been made.
 
-(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+(b) | Service shall be effected in the manner prescribed under the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 27 of 1978; L.N. 254 of 1988; L.N. 14 of 1995)
+(L.N. 27 of 1978; L.N. 254 of 1988; L.N. 14 of 1995; E.R. 1 of 2022)
 
-Form 9 | [s. 28]
+__________
+
+Form 9
+
+[s. 28]
 
 Small Claims Tribunal Ordinance (Chapter 338) APPLICATION FOR LEAVE TO APPEAL ON POINT OF LAW [title as in Form 1]
 
@@ -384,7 +450,11 @@ Note: | (a) | Insert full name of the party making the application for leave to 
 
 (L.N. 27 of 1978; L.N. 214 of 1982; L.N. 14 of 1995; 25 of 1998 s. 2)
 
-Form 10 | [(Gen.) rule 8]
+__________
+
+Form 10
+
+[(Gen.) rule 8]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF DAY FIXED FOR HEARING OF AN APPLICATION
 
@@ -404,11 +474,15 @@ Registrar, High Court. L.S.
 
 * Delete whichever is not applicable.
 
-Note: | (a) | Service to be effected in accordance with the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+Note: | (a) | Service to be effected in accordance with the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 254 of 1988; L.N. 14 of 1995; 25 of 1998 s. 2)
+(L.N. 254 of 1988; L.N. 14 of 1995; 25 of 1998 s. 2; E.R. 1 of 2022)
 
-Form 11 | [(Gen.) rule 9(1)(c)]
+__________
+
+Form 11
+
+[(Gen.) rule 9(1)(c)]
 
 Small Claims Tribunal Ordinance (Chapter 338) NOTICE OF DAY FIXED FOR HEARING OF AN APPEAL In the Court of First Instance [title as in Form 1]
 
@@ -428,6 +502,6 @@ Registrar, High Court. L.S.
 
 * Delete whichever is not applicable.
 
-Note: | (a) | Service to be effected in accordance with the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg.).
+Note: | (a) | Service to be effected in accordance with the Small Claims Tribunal (General) Rules (Cap. 338 sub. leg. A).
 
-(L.N. 214 of 1982; L.N. 254 of 1988; L.N. 14 of 1995; 25 of 1998 s. 2)
+(L.N. 214 of 1982; L.N. 254 of 1988; L.N. 14 of 1995; 25 of 1998 s. 2; E.R. 1 of 2022)
