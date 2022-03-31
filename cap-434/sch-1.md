@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 3 & 28]
 
-ATHENS CONVENTION RELATING TO THE CARRIAGE OF PASSENGERS AND THEIR LUGGAGE BY SEA, 1974
+Athens Convention Relating to the Carriage of Passengers and their Luggage by Sea, 1974
 
 ARTICLE 1 Definitions In this Convention the following expressions have the meaning hereby assigned to them—
 
@@ -10,11 +10,11 @@ ARTICLE 1 Definitions In this Convention the following expressions have the mean
 
   - (a)
 
-    - “carrier”(承運人) means a person by or on behalf of whom a contract of carriage has been concluded, whether the carriage is actually performed by him or by a performing carrier;
+    - “carrier” (承運人) means a person by or on behalf of whom a contract of carriage has been concluded, whether the carriage is actually performed by him or by a performing carrier;
 
   - (b)
 
-    - “performing carrier”(實際承運人) means a person other than the carrier, being the owner, charterer or operator of a ship, who actually performs the whole or a part of the carriage;
+    - “performing carrier” (實際承運人) means a person other than the carrier, being the owner, charterer or operator of a ship, who actually performs the whole or a part of the carriage;
 
 - 2.
 

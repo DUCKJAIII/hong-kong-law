@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 12 & 28]
 
-CONVENTION ON LIMITATION OF LIABILITY FOR MARITIME CLAIMS, 1976
+Convention on Limitation of Liability for Maritime Claims, 1976
 
 Chapter I. The Right of Limitation ARTICLE 1 Persons entitled to limit liability
 
