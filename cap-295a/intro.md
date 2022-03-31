@@ -1,5 +1,3 @@
-DANGEROUS GOODS (APPLICATION AND EXEMPTION) REGULATIONS
+Dangerous Goods (Application and Exemption) Regulations
 
-(Cap. 295, section 5)
-
-[1 April 1964] L.N. 35 of 1964
+(Repealed L.N. 55 of 2012)
