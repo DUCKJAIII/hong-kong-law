@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2, 3, 17B, 25 & 27] (Amended 6 of 2007 s. 48)
 
-PROVISIONS WITH RESPECT TO THE COUNCIL AND MEMBERS THEREOF
+Provisions with respect to the Council and Members thereof
 
 - 1.
 
