@@ -1,28 +1,22 @@
-# SCHEDULE
+# Schedule
 
 [ss. 5 & 5A] (Amended 7 of 1997 s. 5)
 
-- PART I PROPERTY HITHERTO HELD FOR “THE TRUSTEES OF THE METHODIST CHURCH, HONG KONG DISTRICT” or
+- Part I Property Hitherto Held for “The Trustees of The Methodist Church, Hong Kong District” or “The Methodist Church, Hong Kong District” (“Wei Li Kung Hui”) by:—
 
-- “THE METHODIST CHURCH, HONG KONG DISTRICT”
-
-- (“WEI LI KUNG HUI”)
-
-- BY:—
-
-  - (A) “THE METHODIST CHURCH, HONG KONG DISTRICT (PROPERTY HOLDING), LIMITED”
+  - (A) “The Methodist Church, Hong Kong District (Property Holding), Limited”
 
   - which has also been described as
 
-  - “THE METHODIST CHURCH, (PROPERTY HOLDING) LIMITED”
+  - “The Methodist Church, (Property Holding) Limited”
 
-  - “THE METHODIST CHURCH (PROPERTY HOLDING), LIMITED”
+  - “The Methodist Church (Property Holding), Limited”
 
-  - “THE METHODIST CHURCH, HONG KONG DISTRICT (PROPERTY HOLDING) LIMITED”
+  - “The Methodist Church, Hong Kong District (Property Holding) Limited”
 
-  - And
+  - and
 
-  - “THE METHODIST CHURCH HONG KONG DISTRICT (PROPERTY HOLDING) LIMITED”
+  - “The Methodist Church Hong Kong District (Property Holding) Limited”
 
 - Item No. | Descriptions of Property | Crown Lease/Conditions of Sale/Conditions of Grant/Conditions of Exchange/Conditions of Regrant/New Grant
 
@@ -86,23 +80,21 @@
 
 - 26. | ALL THAT one equal undivided twenty second part or share of and in ALL THOSE pieces or parcels of ground situate lying and being at Victoria Hong Kong and known and registered in the Land Office respectively as THE REMAINING PORTION OF SECTION E OF INLAND LOT NO. 67, THE REMAINING PORTION OF SECTION A OF INLAND LOT NO. 67, THE REMAINING PORTION OF SECTION A OF INLAND LOT NO. 68, THE REMAINING PORTION OF SUBSECTION 2 OF SECTION A OF INLAND LOT NO. 67 and THE REMAINING PORTION OF SUBSECTION 2 OF SECTION A OF INLAND LOT NO. 68 and of and in the building thereon known as NOS. 29 AND 31 CAINE ROAD TOGETHER with the full and exclusive right and privilege to hold use occupy and enjoy ALL THAT FLAT NO. B on the EIGHTH FLOOR of the said building NOS. 29 and 31 CAINE ROAD (which said Flat is more particularly shown and delineated on the Plan annexed to an Indenture of Assignment dated the 26th day of March 1970 and registered in the Land Office by Memorial No. 739812 and thereon coloured Pink and is also known as the Eighth Floor of No. 31 Caine Road). | Two several Crown Leases both dated the 27th day of August 1853.
 
-  - (B) “BISHOP W. ANGIE SMITH, SIDNEY R. ANDERSON, JUDITH L. HAWKS, YOLAY YOUNG, PAU-WAUNG YANG, CHEN KUAN YU AND JACK Y. H. YUEN, TRUSTEES OF THE METHODIST CHURCH, HONG KONG DISTRICT”
+  - (B) “Bishop W. Angie Smith, Sidney R. Anderson, Judith L. Hawks, Yolay Young, Pau-Waung Yang, Chen Kuan Yu and Jack Y. H. Yuen, Trustees of The Methodist Church, Hong Kong District”
+
+- Item No. | Descriptions of Property | Conditions of Grant
 
 - 1. | INLAND LOT NO. 7690 (Upper Cheung Hong Street). | Conditions of Grant No. 6658.
 
-- PART II PROPERTY HITHERTO HELD FOR THE HONG KONG CHINESE DISTRICT OF THE METHODIST CHURCH (UNITED KINGDOM)
+- Part II Property Hitherto Held for The Hong Kong Chinese District of The Methodist Church (United Kingdom) (“Tsun To Kung Wool”) by:—
 
-- (“TSUN TO KUNG WOOL”)
-
-- BY:—
-
-  - (A) “METHODIST MISSIONARY TRUST ASSOCIATION”
+  - (A) “Methodist Missionary Trust Association”
 
   - which has also been described and known as
 
-  - “THE METHODIST MISSIONARY TRUST ASSOCIATION” And
+  - “The Methodist Missionary Trust Association” and
 
-  - “METHODIST TRUST ASSOCIATION”
+  - “Methodist Trust Association”
 
 - Item No. | Descriptions of Property | Crown Lease/Conditions of Grant/New Grant
 
@@ -122,9 +114,9 @@
 
 - 8. | LANTAO PEAK LOT NO. 26 (Lantao Peak) (Tai Tung Shan or Mui Wo Peak). | New Grant No. 1831 (C.S.O. 42/4126/1933).
 
-  - (B) “THE WESLEYAN METHODIST MISSIONARY TRUST ASSOCIATION”
+  - (B) “The Wesleyan Methodist Missionary Trust Association”
 
-  - which has also been described and known as “THE WESLEYAN METHODIST TRUST ASSOCIATION”
+  - which has also been described and known as “The Wesleyan Methodist Trust Association”
 
 - Item No. | Descriptions of Property | Crown Lease
 
@@ -132,23 +124,19 @@
 
 - 2. | CHEUNG CHAU INLAND LOT NO. 34. | Crown Lease dated the 25th day of January 1921.
 
-- PART III PROPERTY HITHERTO HELD FOR THE HONG KONG ENGLISH DISTRICT OF THE METHODIST CHURCH, UNITED KINGDOM (also known as ENGLISH SPEAKING METHODIST CHURCH)
+- Part III Property Hitherto Held for The Hong Kong English District of The Methodist Church, United Kingdom (also known as English Speaking Methodist Church) by:—
 
-- BY:—
+- The Wesleyan Methodist Missionary Trust Association
 
-- THE WESLEYAN METHODIST MISSIONARY TRUST ASSOCIATION
-
-- until 23 December 1983 and THE CORPORATION until 1 September 1988 (Replaced 7 of 1997 s. 5)
+- until 23 December 1983 and the Corporation until 1 September 1988 (Replaced 7 of 1997 s. 5)
 
 - Item No. | Description of Property | Crown Lease
 
 - 1. | THE REMAINING PORTION OF INLAND LOT NO. 1316 (No. 271 Queen’s Road East, Hong Kong). | Crown Lease dated the 17th day of March 1893.
 
-- PART IV PROPERTY HITHERTO HELD FOR THE METHODIST CHURCH (UNITED KINGDOM)
+- Part IV Property Hitherto Held for The Methodist Church (United Kingdom) by:—
 
-- BY:—
-
-- THE WESLEYAN METHODIST MISSIONARY TRUST ASSOCIATION
+- The Wesleyan Methodist Missionary Trust Association
 
 - Item No. | Description of Property | Crown Lease
 

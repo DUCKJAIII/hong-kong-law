@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 Description of Property | Registered Owner
 
