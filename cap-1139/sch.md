@@ -1,7 +1,3 @@
-# SCHEDULE
+# Schedule
 
-[s. 4]
-
-AMENDMENTS TO THE CHINESE UNIVERSITY OF HONG KONG ORDINANCE (Cap. 1109)
-
-(Amendments incorporated)
+(Omitted as spent—E.R. 2 of 2022)
