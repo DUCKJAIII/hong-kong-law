@@ -19,3 +19,5 @@
 9. Those portions of the buildings known as Dormitories 7A and 7B in the Lai King Correctional Institution situated at 16 Wa Tai Road, Kwai Chung, New Territories. (L.N. 53 of 2008)
 
 10. (Repealed L.N. 10 of 2014)
+
+11. Sha Tsui Correctional Institution (the place and buildings situated at 35 Shek Pik Reservoir Road, Lantau Island), except those parts of the Institution known as Blocks A, D, E and F and Workshops No. 1 and 2. (L.N. 53 of 2022)
