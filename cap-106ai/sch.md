@@ -1,6 +1,8 @@
 # Schedule
 
-[ss. 1 & 2]
+[s. 2]
+
+(E.R. 3 of 2022)
 
 Specified Information of Eligible Persons
 
