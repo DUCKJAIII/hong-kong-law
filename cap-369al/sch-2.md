@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [reg. 9A] (L.N. 138 of 1994)
 
-STABILITY INFORMATION
+Stability Information
 
 - The information relating to the stability of a ship to be provided for the master pursuant to regulation 9A shall include particulars appropriate to the ship of the matters specified below. Such particulars shall be in the form of a statement unless the contrary is indicated. (L.N. 138 of 1994)
 
@@ -32,7 +32,7 @@ STABILITY INFORMATION
 
   - (1) A diagram showing cross curves of stability indicating the height of the assumed axis from which the righting levers are measured and the trim which has been assumed. In the case of ships having raked keels, where a datum other than the top of keel has been used the position of the assumed axis shall be clearly defined.
 
-  - (2) Subject to the following paragraph, only enclosed superstructures shall be taken into account in deriving such curves.
+  - (2) Subject to the following subparagraph, only enclosed superstructures shall be taken into account in deriving such curves. (E.R. 3 of 2022)
 
   - (3) The following structures may be taken into account in deriving such curves if the Director is satisfied that their location, integrity and means of closure will contribute to the ship’s stability—
 

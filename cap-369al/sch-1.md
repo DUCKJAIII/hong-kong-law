@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 6]
 
-CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
+Calculation of Maximum Length of Watertight Compartments
 
-- PART I
+- Part I
 
   - 1. General
 
@@ -18,15 +18,11 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
     - (3)
 
-      - In this Schedule the expression “passenger spaces” (客艙) shall include galleys, laundries and other similar spaces provided for the service of passengers, in addition to space provided for the use of passengers.
+      - In this Schedule the expression passenger spaces (客艙) shall include galleys, laundries and other similar spaces provided for the service of passengers, in addition to space provided for the use of passengers.
 
-  - 2. Permissible length Subject to the provisions of paragraph 6 of this Schedule, the length of a compartment shall not exceed its permissible length. _
+  - 2. Permissible length Subject to the provisions of paragraph 6 of this Schedule, the length of a compartment shall not exceed its permissible length.
 
-- PART II SHIPS OF CLASS I, CLASS II OR CLASS II(A),
-
-- OTHER THAN SHIPS TO WHICH PART III
-
-- OF THIS SCHEDULE APPLIES
+- Part II Ships of Class I, Class II or Class II(A), other than Ships to which Part III of this Schedule Applies
 
   - 3. Assumptions of permeability
 
@@ -36,7 +32,15 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
         - (i) The assumed average permeability throughout the machinery space shall be determined by the following formula—
 
-        - 85 + 10 (a-c) v where a = volume of the passenger spaces and crew spaces below the margin line within the limits of the machinery space; c = volume of the between-deck spaces below the margin line within the limits of the machinery space which are appropriated for cargo, coal or stores; and v = volume of the machinery space below the margin line.
+        - 85 + 10 | (a − c) | where
+
+        - v
+
+        - a | = | volume of the passenger spaces and crew spaces below the margin line within the limits of the machinery space;
+
+        - c | = | volume of the between-deck spaces below the margin line within the limits of the machinery space which are appropriated for cargo, coal or stores; and
+
+        - v | = | volume of the machinery space below the margin line.
 
         - (ii) In any case in which the average permeability throughout the machinery space, as determined by detailed calculation, is less than that given by the aforesaid formula, the calculated value may be substituted. For the purposes of such calculation, the permeability of passenger spaces and crew spaces shall be taken to be 95, that of all spaces appropriated for cargo, coal or stores shall be taken to be 60, and that of double bottom, oil fuel and other tanks forming part of the structure of the ship shall be taken to be 95 or such lesser figure as the Director may approve in the case of that ship.
 
@@ -46,7 +50,13 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
           - (1) by the following formula—
 
-          - 63 + 35 a v where a = volume of the passenger spaces and crew spaces which are situated below the margin line before or abaft the machinery space, as the case may be; and v = volume of the portion of the ship below the margin line before or abaft the machinery space, as the case may be; or
+          - 63 + 35 | a | where
+
+          - v
+
+          - a | = | volume of the passenger spaces and crew spaces which are situated below the margin line before or abaft the machinery space, as the case may be; and
+
+          - v | = | volume of the portion of the ship below the margin line before or abaft the machinery space, as the case may be; or
 
           - (2) if the Director determines in the case of any ship at any time not later than 40 days after a Government Surveyor has received a plan of the ship showing the watertight subdivision thereof, by detailed calculation for the purpose of which the permeability of spaces shall be assumed to be as follows—
 
@@ -66,7 +76,11 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
     - (1) Subject to the provisions of subparagraph (4), in the case of ships of 131 metres in length or over, the factor of subdivision F shall be determined by the following formula—
 
-    - F = A - (A-B)(Cs-23) 100 where A and B are respectively determined in accordance with the provisions of subparagraph (5) and Cs is the criterion numeral determined in accordance with the provisions of paragraph 5.
+    - F = A − | (A − B) (Cs − 23)
+
+    - 100
+
+    - where A and B are respectively determined in accordance with the provisions of subparagraph (5) and Cs is the criterion numeral determined in accordance with the provisions of paragraph 5.
 
     - Provided that—
 
@@ -76,39 +90,67 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
     - (2) Subject to the provisions of subparagraph (4), in the case of ships the length of which is less than 131 metres but not less than 79 metres having a criterion numeral of not less than
 
-    - 3574-25L 13
+    - 3574 − 25L
+
+    - 13
 
     - (hereinafter in this paragraph referred to as S), the factor of subdivision F shall be determined by the following formula—
 
-    - F = 1 - (1-B)(Cs-S) 123-S where B is the factor determined in accordance with the provisions of subparagraph (5) and Cs is the criterion numeral determined in accordance with the provisions of paragraph 5.
+    - F = 1 − | (1 − B) (Cs − S)
+
+    - 123 − S
+
+    - where B is the factor determined in accordance with the provisions of subparagraph (5) and Cs is the criterion numeral determined in accordance with the provisions of paragraph 5.
 
     - (3) In the case of ships the length of which is less than 131 metres but not less than 79 metres and having a criterion numeral less than S or in the case of ships the length of which is less than 79 metres the factor of subdivision shall be unity.
 
     - (4) In the case of a ship of any length which is intended to carry a number of passengers exceeding 12 but not exceeding
 
-    - L 2 650 or 50 whichever is the lower, the factor of subdivision shall be determined in the manner provided in subparagraph (3).
+    - L2 | or 50
+
+    - 650
+
+    - whichever is the lower, the factor of subdivision shall be determined in the manner provided in subparagraph (3).
 
     - (5) For the purposes of this paragraph the factors A and B shall be determined by the following formulae—
 
-    - A = 58.2 L-60 + .18 (where L = 131 and upwards) B = 30.3 L-42 + .18 (where L = 79 and upwards)
+    - A = | 58.2 | + .18 (where L = 131 and upwards)
+
+    - L − 60
+
+    - B = | 30.3 | +.18 (where L = 79 and upwards).
+
+    - L − 42
+
+    - (E.R. 3 of 2022)
 
   - 5. Criterion of service The criterion numeral for ships to which this Part applies shall be determined by the following formulae—
 
-    - (a) when P1 is greater than P Cs = 72 M+2P 1 V+P 1 -P
+    - (a) when P1 is greater than P
 
-    - (b) and in all other cases Cs = 72 M+2P V where—
+  - Cs = 72 | M + 2P1
 
-    - Cs | = | the criterion numeral;
+  - V + P1 − P
 
-    - M | = | the volume of the machinery space, as defined in regulation 1, with the addition thereto of the volume of any permanent oil fuel bunkers which may be situated above the inner bottom and before or abaft the machinery space;
+    - (b) and in all other cases
 
-    - P | = | the volume of the passenger spaces and crew spaces below the margin line;
+  - Cs = 72 | M + 2P
 
-    - V | = | the volume of the ship below the margin line;
+  - V
 
-    - N | = | number of passengers which the ship is intended to carry; and
+  - where—
 
-    - P1 | = | .056LN.
+  - Cs | = | the criterion numeral;
+
+  - M | = | the volume of the machinery space, as defined in regulation 1, with the addition thereto of the volume of any permanent oil fuel bunkers which may be situated above the inner bottom and before or abaft the machinery space;
+
+  - P | = | the volume of the passenger spaces and crew spaces below the margin line;
+
+  - V | = | the volume of the ship below the margin line;
+
+  - N | = | number of passengers which the ship is intended to carry; and
+
+  - P1 | = | .056LN.
 
     - Provided that—
 
@@ -148,7 +190,7 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
       - (c) the compartment over which the step extends does not exceed the permissible length corresponding to a margin line taken 76 millimetres below the step.
 
-    - (4) Recesses in bulkheads— If any part of a recess lies outside vertical surfaces on either side of the ship situated at a distance from the shell plating equal to one-fifth of the breadth of the ship and measured at right angles to the centre line at the level of the deepest subdivision load water line, the whole of such recess shall be deemed to be a step in a bulkhead for the purposes of subparagraph (3).
+    - (4) Recesses in bulkheads— If any part of a recess lies outside vertical surfaces on either side of the ship situated at a distance from the shell plating equal to one-fifth of the breadth of the ship and measured at right angles to the centre line at the level of the deepest subdivision load waterline, the whole of such recess shall be deemed to be a step in a bulkhead for the purposes of subparagraph (3). (E.R. 3 of 2022)
 
     - (5) Equivalent plane bulkheads— Where a bulkhead required by these regulations to be watertight is recessed or stepped an equivalent plane bulkhead shall be assumed in determining the subdivision.
 
@@ -156,6 +198,6 @@ CALCULATION OF MAXIMUM LENGTH OF WATERTIGHT COMPARTMENTS
 
     - (7) Allowance for local subdivision— Where in any ship a main transverse watertight compartment contains local subdivision and the Director is satisfied that, after any assumed side damage extending over a length of .03L + 3.05 metres, or 10.67 metres, or .1L, whichever is the least, the whole volume of the main compartment will not be flooded, a proportionate allowance may be made in the permissible length otherwise required for such compartment. In such a case the volume of effective buoyancy assumed on the undamaged side shall not be greater than that assumed on the damaged side. Allowance under this subparagraph will be made only if the Director is satisfied that such allowance is not likely to prevent compliance with paragraph 2 of Schedule 3.
 
-    - (8) Where in any ship the required factor of subdivision is .50 or less, the combined length of any 2 adjacent compartments shall not exceed the floodable length or twice the permissible length whichever is the less. _
+    - (8) Where in any ship the required factor of subdivision is .50 or less, the combined length of any 2 adjacent compartments shall not exceed the floodable length or twice the permissible length whichever is the less.
 
-- PART III (Repealed L.N. 157 of 2001)
+- Part III (Repealed L.N. 157 of 2001)

@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [reg. 11]
 
-STABILITY IN DAMAGED CONDITION
+Stability in Damaged Condition
 
 - 1. Calculations of stability in damaged condition
 
@@ -26,7 +26,7 @@ STABILITY IN DAMAGED CONDITION
 
       - (ii) Higher surface permeabilities shall be assumed in respect of spaces which, in the vicinity of the damaged water plane, contain no substantial quantity of accommodation or machinery and spaces which are not generally occupied by any substantial quantity of cargo or stores.
 
-    - (c) The extent of damage shall be assumed to be as follows —
+    - (c) The extent of damage shall be assumed to be as follows—
 
       - (i) longitudinal extent: 3.05 metres plus 3% of the length of the ship, or 10.67 metres or 10% of the length of the ship, whichever is the least. Provided that where the required factor of subdivision is .33 or less, the assumed longitudinal extent of damage shall be increased as necessary so as to include any two consecutive main transverse watertight bulkheads;
 
@@ -36,7 +36,7 @@ STABILITY IN DAMAGED CONDITION
 
       - (iiia) for a ro/ro passenger ship—throughout the ship’s length; (L.N. 255 of 2018)
 
-      - (iv) if any damage of lesser extent than that indicated in sub-subparagraphs (i), (ii), (iii) and (iiia) would result in a more severe condition regarding heel or loss of metacentric height, such damage shall be assumed for the purposes of the calculation. (L.N. 255 of 2018)
+      - (iv) if any damage of lesser extent than that indicated in sub-sub-subparagraphs (i), (ii), (iii) and (iiia) would result in a more severe condition regarding heel or loss of metacentric height, such damage shall be assumed for the purposes of the calculation. (L.N. 255 of 2018; E.R. 3 of 2022)
 
     - (d) Where the ship is fitted with decks, inner skins or longitudinal bulkheads of sufficient tightness to restrict the flow of water, regard shall be had to such restrictions in the calculation.
 
@@ -54,8 +54,8 @@ STABILITY IN DAMAGED CONDITION
 
   - (b) In the event of unsymmetrical flooding—
 
-    - (i) the provisions of subparagraph (a)(i) shall apply;
+    - (i) the provisions of sub-subparagraph (a)(i) shall apply;
 
-    - (ii) the provisions of subparagraph (a)(ii) shall apply;
+    - (ii) the provisions of sub-subparagraph (a)(ii) shall apply;
 
-    - (iii) at the final stage of flooding, and after equalization measures, if any, have been taken the angle of heel is not to exceed 7o and the margin line is not to be submerged.
+    - (iii) at the final stage of flooding, and after equalization measures, if any, have been taken the angle of heel is not to exceed 7o and the margin line is not to be submerged. (E.R. 3 of 2022)

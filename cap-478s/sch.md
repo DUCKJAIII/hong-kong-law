@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 4]
 
-PARTICULARS TO BE SHOWN IN THE ACCOUNT OF WAGES TO BE DELIVERED TO A SEAFARER UNDER SECTION 85(1) and (4) OF THE ORDINANCE
+Particulars to be Shown in the Account of Wages to be Delivered to a Seafarer under Section 85(1) and (4) of the Ordinance
 
 Particulars of the seafarer and of the Hong Kong ship
 
@@ -22,9 +22,7 @@ Particulars of employment
 
 Allotments
 
-- 5.
-
-- Sums payable under each allotment note, date when the first payment was due, the intervals between payments, and the total of all such sums.
+- 5. Sums payable under each allotment note, date when the first payment was due, the intervals between payments, and the total of all such sums.
 
 Gross wages
 
