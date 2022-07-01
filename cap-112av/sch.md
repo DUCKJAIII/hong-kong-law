@@ -1,4 +1,6 @@
-* The Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Hashemite Kingdom of Jordan concerning Air Services was established in a single original in the English and Arabic languages. Both the English and Arabic language texts of the Agreement are available for inspection at the Transport and Housing Bureau of the Government of the HKSAR. (L.N. 130 of 2007)
+____________________
+
+* | The Agreement between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of the Hashemite Kingdom of Jordan concerning Air Services was established in a single original in the English and Arabic languages. Both the English and Arabic language texts of the Agreement are available for inspection at the Transport and Logistics Bureau of the Government of the HKSAR. (L.N. 130 of 2007; L.N. 144 of 2022)
 
 # Schedule
 

@@ -42,7 +42,7 @@
 
 - 1. | This form is to be used by a person who is aggrieved by a decision of the Authority under section 8, 9, 10, 12, 13, 14, 15 or 21 of the Ordinance.
 
-- 2. | This form must be completed in accordance with the directions in the form and served on the Chairman of the Appeal Board at the office of the Home Affairs Bureau not more than 28 days after you received notice from the Authority of the decision you wish to appeal against.
+- 2. | This form must be completed in accordance with the directions in the form and served on the Chairman of the Appeal Board at the office of the Home and Youth Affairs Bureau not more than 28 days after you received notice from the Authority of the decision you wish to appeal against.
 
 - 3. | At the same time, you are required to serve a copy of this notice on the Authority either personally or by registered post addressed to the last known address of the Authority.
 
@@ -50,9 +50,9 @@
 
 - 5. | You are advised to read the Bedspace Apartments Ordinance and the Bedspace Apartments (Appeal Board) Regulation before serving this notice of appeal.
 
-- (L.N. 362 of 1997; E.R. 4 of 2020)
+- (L.N. 362 of 1997; E.R. 4 of 2020; L.N. 144 of 2022)
 
-_
+__________
 
 - Form 2
 
@@ -96,7 +96,7 @@ _
 
 - (E.R. 4 of 2020)
 
-_
+__________
 
 - Form 3
 
@@ -130,7 +130,7 @@ _
 
 - (E.R. 4 of 2020)
 
-_
+__________
 
 - Form 4
 

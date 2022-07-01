@@ -1,4 +1,4 @@
-* The Agreement between the Government of Hong Kong and the Swiss Federal Council concerning Air Services was established in a single original in the English and French languages. Both the English and French language texts of the Agreement are available for inspection at the Transport and Housing Bureau of the Government of the HKSAR. (L.N. 130 of 2007)
+* The Agreement between the Government of Hong Kong and the Swiss Federal Council concerning Air Services was established in a single original in the English and French languages. Both the English and French language texts of the Agreement are available for inspection at the Transport and Logistics Bureau of the Government of the HKSAR. (L.N. 130 of 2007; L.N. 144 of 2022)
 
 # Schedule
 

@@ -30,7 +30,7 @@ Appellant.
 
 Please note:
 
-- 1. This form is to be used by a person who is aggrieved by a decision of the public officer appointed by the Secretary for Home Affairs (“the public officer”) under section 5, 6 or 9 of the Ordinance.
+- 1. This form is to be used by a person who is aggrieved by a decision of the public officer appointed by the Secretary for Home and Youth Affairs (“the public officer”) under section 5, 6 or 9 of the Ordinance.
 
 - 2. This form must be completed in accordance with the directions specified in the form and lodged with the Chairman of the Appeal Board (“the Chairman”) at the office of the Registrar, High Court before the expiry of 28 days after the service upon you of notice from the public officer in respect of the decision you wish to appeal against.
 
@@ -38,9 +38,9 @@ Please note:
 
 - 4. You are advised to read the Amusement Game Centres Ordinance (Cap. 435) and the Amusement Game Centres (Appeal Board) Regulation (Cap. 435 sub. leg. A) before lodging this notice of appeal.
 
-(25 of 1998 s. 2; 17 of 2011 s. 28)
+(25 of 1998 s. 2; 17 of 2011 s. 28; L.N. 144 of 2022)
 
-_
+__________
 
 Form 2
 
@@ -58,7 +58,7 @@ In the matter of the Appeal lodged by
 
 To: . (Appellant)
 
-and to the public officer appointed by the Secretary for Home Affairs:
+and to the public officer appointed by the Secretary for Home and Youth Affairs:
 
 TAKE NOTICE that the above appeal will be heard at
 
@@ -78,9 +78,9 @@ on the . day of . 19 .
 
 Recipient of notice. | Process server.
 
-(17 of 2011 s. 28)
+(17 of 2011 s. 28; L.N. 144 of 2022)
 
-_
+__________
 
 Form 3
 
@@ -104,13 +104,13 @@ Documents required to be produced
 
 Dated this . day of . 19 .
 
-*Appellant/ public officer appointed by the Secretary for Home Affairs.
+*Appellant/ public officer appointed by the Secretary for Home and Youth Affairs.
 
 * Delete as necessary.
 
-(17 of 2011 s. 28)
+(17 of 2011 s. 28; L.N. 144 of 2022)
 
-_
+__________
 
 Form 4
 

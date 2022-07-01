@@ -4,7 +4,7 @@
 
 - 1. Premises of any corporation which is registered under the Building Management Ordinance (Cap. 344). (27 of 1993 s. 55)
 
-- 2. Premises of any mutual aid committee approved for the purposes of the Societies Ordinance (Cap. 151) by the Secretary for Home Affairs by notice in writing.
+- 2. Premises of any mutual aid committee approved for the purposes of the Societies Ordinance (Cap. 151) by the Secretary for Home and Youth Affairs by notice in writing. (L.N. 144 of 2022)
 
 - 3-4. (Repealed L.N. 189 of 2012)
 

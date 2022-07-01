@@ -12,17 +12,17 @@ Provisions as respects the Board, its Members and Assessors
 
 - 2A. Resignation
 
-  - (1) A person holding the office of the Chairperson or an appointed member may, by notice in writing to the Secretary for Food and Health, resign from the office.
+  - (1) A person holding the office of the Chairperson or an appointed member may, by notice in writing to the Secretary for Environment and Ecology, resign from the office.
 
   - (2) A person holding the office of an elected member or an assessor may, by notice in writing to the Chairperson, resign from the office.
 
-  - (3) A resignation under this section takes effect on the date specified in the notice given to the Secretary for Food and Health or the Chairperson or, if a date is not so specified, on the date on which the Secretary for Food and Health or the Chairperson receives the notice.
+  - (3) A resignation under this section takes effect on the date specified in the notice given to the Secretary for Environment and Ecology or the Chairperson or, if a date is not so specified, on the date on which the Secretary for Environment and Ecology or the Chairperson receives the notice.
 
-- (Added 6 of 2015 s. 16)
+- (Added 6 of 2015 s. 16. Amended L.N. 144 of 2022)
 
-- 2B. Office of Chairperson declared to be vacant by Secretary for Food and Health
+- 2B. Office of Chairperson declared to be vacant by Secretary for Environment and Ecology (Amended L.N. 144 of 2022)
 
-  - (1) The Secretary for Food and Health must declare, by notice published in the Gazette, that the office of the Chairperson becomes vacant if—
+  - (1) The Secretary for Environment and Ecology must declare, by notice published in the Gazette, that the office of the Chairperson becomes vacant if— (Amended L.N. 144 of 2022)
 
     - (a) the Chairperson dies;
 
@@ -38,7 +38,7 @@ Provisions as respects the Board, its Members and Assessors
 
     - (e) the Chairperson is sentenced to imprisonment for a term exceeding 3 months; or
 
-    - (f) the Secretary for Food and Health is satisfied that the Chairperson is unable or unfit to perform the duties and exercise the powers of a Chairperson because of physical or mental illness or any other reason.
+    - (f) the Secretary for Environment and Ecology is satisfied that the Chairperson is unable or unfit to perform the duties and exercise the powers of a Chairperson because of physical or mental illness or any other reason. (Amended L.N. 144 of 2022)
 
   - (2) For subsection (1)(e), it does not matter—
 
@@ -52,9 +52,9 @@ Provisions as respects the Board, its Members and Assessors
 
 - (Added 6 of 2015 s. 16)
 
-- 2C. Office of appointed member declared to be vacant by Secretary for Food and Health
+- 2C. Office of appointed member declared to be vacant by Secretary for Environment and Ecology (Amended L.N. 144 of 2022)
 
-  - (1) The Secretary for Food and Health must declare, by notice published in the Gazette, that the office of an appointed member becomes vacant if—
+  - (1) The Secretary for Environment and Ecology must declare, by notice published in the Gazette, that the office of an appointed member becomes vacant if— (Amended L.N. 144 of 2022)
 
     - (a) the appointed member dies;
 
@@ -72,7 +72,7 @@ Provisions as respects the Board, its Members and Assessors
 
     - (f) the appointed member is sentenced to imprisonment for a term exceeding 3 months; or
 
-    - (g) the Secretary for Food and Health is satisfied that the appointed member is unable or unfit to perform the duties and exercise the powers of a member because of physical or mental illness or any other reason.
+    - (g) the Secretary for Environment and Ecology is satisfied that the appointed member is unable or unfit to perform the duties and exercise the powers of a member because of physical or mental illness or any other reason. (Amended L.N. 144 of 2022)
 
   - (2) For subsection (1)(f), it does not matter—
 
@@ -166,7 +166,7 @@ Provisions as respects the Board, its Members and Assessors
 
   - (5) The Board may make rules, not inconsistent with this section, setting out the procedures to be followed at meetings.
 
-  - (6) The Board must lodge a copy of any rules made under subsection (5) with the Secretary for Food and Health. (Amended 78 of 1999 s. 7; L.N. 106 of 2002; L.N. 130 of 2007)
+  - (6) The Board must lodge a copy of any rules made under subsection (5) with the Secretary for Environment and Ecology. (Amended 78 of 1999 s. 7; L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022)
 
 - (Amended 6 of 2015 s. 16)
 

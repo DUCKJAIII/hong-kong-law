@@ -84,7 +84,7 @@
 
   - (2) An election under this paragraph shall only be exercisable if at the time of the election the whole of the relevant part of the residuary estate consists of property in possession, but, for the purposes of this paragraph, a life interest in property partly in possession and partly not in possession shall be treated as consisting of 2 separate life interests in those respective parts of the property.
 
-  - (3) The capital value shall be reckoned in such manner approved by the Chief Justice as the Secretary for Home Affairs may by notice in the Gazette prescribe.
+  - (3) The capital value shall be reckoned in such manner approved by the Chief Justice as the Secretary for Home and Youth Affairs may by notice in the Gazette prescribe. (Amended L.N. 144 of 2022)
 
   - (4) An election under this paragraph shall be exercisable—
 

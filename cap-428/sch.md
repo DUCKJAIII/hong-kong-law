@@ -42,7 +42,7 @@ Provisions as Respects the Council and its Members
 
   - (5) The Council may make rules, not inconsistent with this section, setting out the procedures to be followed at meetings.
 
-  - (6) The Council shall lodge a copy of any rules made under subsection (5) with the Secretary for Food and Health. (Amended L.N. 106 of 2002; L.N. 130 of 2007)
+  - (6) The Council shall lodge a copy of any rules made under subsection (5) with the Secretary for Health. (Amended L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022)
 
 - 5. The Council may transact any of its business by circulation of papers amongst members whether any such member is in or outside Hong Kong, and a resolution in writing which is approved in writing by a majority of the members shall be as valid and effectual as if it had been passed at a meeting of the Council.
 
