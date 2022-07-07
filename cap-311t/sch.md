@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 9]
 
-TESTING PROCEDURES FOR PERCHLOROETHYLENE CONCENTRATIONIN DRUM OF NON-VENTED TYPE DRY-CLEANING MACHINE
+Testing Procedures for Perchloroethylene Concentration in Drum of Non-vented Type Dry-cleaning Machine
 
 - 1. Duties of Accredited Laboratory An Accredited Laboratory shall be responsible for the testing of the perchloroethylene concentration in the drum of a non-vented type dry-cleaning machine. It shall follow the testing conditions and testing methods as specified in this Schedule and shall issue a test report which shall bear the endorsement of HOKLAS or an accreditation body which has entered into a mutual recognition agreement with HKAS for the chemical analysis of air samples for perchloroethylene concentration.
 

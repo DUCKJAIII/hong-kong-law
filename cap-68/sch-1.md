@@ -1,10 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [s. 6(2)]
 
-DEFINITIONS OF UNITS OF MEASUREMENT
+Definitions of Units of Measurement
 
-- PART I Measurement of Length
+- Part I Measurement of Length
 
 - (a) | Metric Units
 
@@ -40,7 +40,7 @@ DEFINITIONS OF UNITS OF MEASUREMENT
 
 - 1 fan | = | 0.1 tsun
 
-- PART II Measurement of Area
+- Part II Measurement of Area
 
 - (a) | Metric Units
 
@@ -70,7 +70,7 @@ DEFINITIONS OF UNITS OF MEASUREMENT
 
 - 1 square inch | = | 1/144 square foot
 
-- PART III Measurement of Volume
+- Part III Measurement of Volume
 
 - (a) | Metric Units
 
@@ -96,7 +96,7 @@ DEFINITIONS OF UNITS OF MEASUREMENT
 
 - 1 cubic inch | = | 1/1 728 cubic foot
 
-- PART IV Measurement of Capacity
+- Part IV Measurement of Capacity
 
 - (a) | Metric Units
 
@@ -122,7 +122,7 @@ DEFINITIONS OF UNITS OF MEASUREMENT
 
 - 1 fluid ounce | = | 1/20 pint
 
-- PART V Measurement of Mass or Weight
+- Part V Measurement of Mass or Weight
 
 - (a) | Metric Units
 

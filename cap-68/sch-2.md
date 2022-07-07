@@ -1,10 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [ss. 2, 6(3), 11(1) & 14]
 
-UNITS OF MEASUREMENT AND PERMITTED SYMBOLS OR ABBREVIATIONS OF UNITS OF MEASUREMENT LAWFUL FOR USE FOR TRADE
+Units of Measurement and Permitted Symbols or Abbreviations of Units of Measurement Lawful for Use for Trade
 
-- PART I Measurement of Length
+- Part I Measurement of Length
 
 - Metric Units | Imperial Units | Chinese Units
 
@@ -18,7 +18,7 @@ UNITS OF MEASUREMENT AND PERMITTED SYMBOLS OR ABBREVIATIONS OF UNITS OF MEASUREM
 
 - inch | in
 
-- PART II Measurement of Area
+- Part II Measurement of Area
 
 - Metric Units | Imperial Units
 
@@ -36,7 +36,7 @@ UNITS OF MEASUREMENT AND PERMITTED SYMBOLS OR ABBREVIATIONS OF UNITS OF MEASUREM
 
 - square millimetre | mm2
 
-- PART III Measurement of Volume
+- Part III Measurement of Volume
 
 - Metric Units | Imperial Units
 
@@ -48,7 +48,7 @@ UNITS OF MEASUREMENT AND PERMITTED SYMBOLS OR ABBREVIATIONS OF UNITS OF MEASUREM
 
 - litre | L
 
-- PART IV Measurement of Capacity
+- Part IV Measurement of Capacity
 
 - Metric Units | Imperial Units
 
@@ -60,9 +60,9 @@ UNITS OF MEASUREMENT AND PERMITTED SYMBOLS OR ABBREVIATIONS OF UNITS OF MEASUREM
 
 - millilitre | mL | gill
 
-- fluid ounce | fl.oz
+- fluid ounce | fl. oz
 
-- PART V Measurement of Mass or Weight
+- Part V Measurement of Mass or Weight
 
 - Metric Units | Imperial Units | Chinese Units
 

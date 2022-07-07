@@ -1,10 +1,10 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [ss. 6(4), 8(2), 11(1) & 14]
 
-WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
+Weights and Measures which are Lawful for Use for Trade
 
-- PART I Linear Measures
+- Part I Linear Measures
 
 - (a) | Metric System
 
@@ -46,7 +46,7 @@ WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
 
 - 1 chek or any multiple thereof
 
-- PART II Square Measures
+- Part II Square Measures
 
 - (a) | Metric System
 
@@ -56,7 +56,7 @@ WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
 
 - Measures of, or any multiple of, 1 square foot.
 
-- PART III Cubic Measures
+- Part III Cubic Measures
 
 - (a) | Metric System
 
@@ -76,7 +76,7 @@ WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
 
 - Measures of, or of any multiple of, 1/4 cubic yard and 1 cubic foot.
 
-- PART IV Capacity Measures
+- Part IV Capacity Measures
 
 - (a) | Metric System
 
@@ -118,7 +118,7 @@ WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
 
 - 1/2 pint | 1 fluid ounce
 
-- PART V Mass or Weight Measures
+- Part V Mass or Weight Measures
 
 - (a) | Metric System
 
@@ -288,7 +288,7 @@ WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
 
 - Weights of—
 
-- any multiples of 100 taels troy
+- any multiple of 100 taels troy
 
 - 100 taels troy | 2 taels troy
 
@@ -310,4 +310,4 @@ WEIGHTS AND MEASURES WHICH ARE LAWFUL FOR USE FOR TRADE
 
 - 3 taels troy | 1 candareen troy
 
-- (Amended L.N. 344 of 1988)
+- (Amended L.N. 344 of 1988; E.R. 3 of 2022)
