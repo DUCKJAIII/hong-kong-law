@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [ss. 3, 22 & 27] (Amended L.N. 1 of 2009)
 
-MAXIMUM AMOUNT OF LOAN TO WHICH ORDINANCE APPLIES
+Maximum Amount of Loan to which Ordinance Applies
 
 $100,000
 

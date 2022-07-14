@@ -1,10 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [ss. 4 & 6A] (Amended 8 of 2006 s. 38)
 
-FORM 1 | [No. 1 Register (1896)]
+Form 1 | [No. 1 register (1896)]
 
-REGISTER BOOK OF DEATHS
+Register Book of Deaths
 
 死亡登記冊 , , Deaths in the district of , Hong Kong. 年 月 日，香港 區死亡登記。
 
@@ -30,9 +30,11 @@ Signature of Registrar 登記官簽署
 
 (Amended 8 of 2006 s. 38)
 
-FORM 2 | [No. 2 Register (1896)]
+__________
 
-REGISTER BOOK OF DEATHS
+Form 2 | [No. 2 register (1896)]
+
+Register Book of Deaths
 
 死亡登記冊 , , Deaths in the district of , Hong Kong. 年 月 日，香港 區死亡登記。
 

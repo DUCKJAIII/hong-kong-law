@@ -1,10 +1,10 @@
-# FIFTH SCHEDULE
+# Fifth Schedule
 
-- PART I
+- Part I
 
 - [s. 9]
 
-- FEES
+- Fees
 
 - The following fees shall be paid in connection with searches, corrections of errors and certified copies of entries in the registers—
 
@@ -24,15 +24,13 @@
 
 - if required to be sent by airmail to an addressee outside Hong Kong | 275 plus an additional fee equal to the airmail postage at the normal rate
 
-- (Replaced L.N. 77 of 1991. Amended L.N. 207 of 1993; L.N. 340 of 1994; L.N. 205 of 1995; L.N. 231 of 1996; L.N. 435 of 1997; 8 of 2006 s. 30; 17 of 2018 s. 63)
+- (Part I replaced L.N. 77 of 1991. Amended L.N. 207 of 1993; L.N. 340 of 1994; L.N. 205 of 1995; L.N. 231 of 1996; L.N. 435 of 1997; 8 of 2006 s. 30; 17 of 2018 s. 63)
 
-- PART II
+- Part II
 
 - [s. 12]
 
-- Form 1 Declaration for Correction of Error in
-
-- Special Register of Births
+- Form 1 Declaration for Correction of Error in Special Register of Births
 
 - We, A.B. of
 

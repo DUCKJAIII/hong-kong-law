@@ -1,10 +1,10 @@
-# FOURTH SCHEDULE
+# Fourth Schedule
 
 [ss. 4 & 6A] (Amended 8 of 2006 s. 29)
 
-FORM 1 | [No. 1 Register (1934)]
+Form 1 | [No. 1 register (1934)]
 
-REGISTER BOOK OF BIRTHS
+Register Book of Births
 
 出生登記冊
 
@@ -36,9 +36,11 @@ Name if added after registration of birth 出生登記後加上的名字
 
 (Amended 8 of 2006 s. 29)
 
-FORM 2 | [No. 2 Register (1934)]
+__________
 
-REGISTER BOOK OF BIRTHS
+Form 2 | [No. 2 register (1934)]
+
+Register Book of Births
 
 出生登記冊
 

@@ -1,10 +1,10 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [ss. 4 & 6A] (Amended 8 of 2006 s. 39)
 
-FORM 1 | [No. 1 Register (1934)]
+Form 1 | [No. 1 register (1934)]
 
-REGISTER BOOK OF DEATHS
+Register Book of Deaths
 
 死亡登記冊 , , Deaths in the district of , Hong Kong. 年 月 日，香港 區死亡登記。
 
@@ -30,9 +30,11 @@ Signature of Registrar 登記官簽署
 
 (Amended 8 of 2006 s. 39)
 
-FORM 2 | [No. 2 Register (1934)]
+__________
 
-REGISTER BOOK OF DEATHS
+Form 2 | [No. 2 register (1934)]
+
+Register Book of Deaths
 
 死亡登記冊 , , Deaths in the district of , Hong Kong. 年 月 日，香港 區死亡登記。
 

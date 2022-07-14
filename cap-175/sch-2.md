@@ -1,10 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [ss. 4 & 6A] (Amended 8 of 2006 s. 27)
 
-FORM 1 | [No. 1 Register (1872)]
+Form 1 | [No. 1 register (1872)]
 
-REGISTER BOOK OF BIRTHS
+Register Book of Births
 
 出生登記冊 , 1872, Births in the district of , Hong Kong. 1872 年 月 日，香港 區出生登記。
 
@@ -30,9 +30,11 @@ Signature of Registrar 登記官簽署
 
 Baptismal name if added after registration of birth 出生登記後加上的敎名
 
-FORM 2 | [No. 2 Register (1872)]
+__________
 
-REGISTER BOOK OF BIRTHS
+Form 2 | [No. 2 register (1872)]
+
+Register Book of Births
 
 出生登記冊 , 1872, Births in the district of , Hong Kong. 1872年 月 日，香港 區出生登記。
 

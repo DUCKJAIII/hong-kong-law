@@ -1,10 +1,10 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [ss. 4 & 6A] (Amended 8 of 2006 s. 28)
 
-FORM 1 | [No. 1 Register (1896)]
+Form 1 | [No. 1 register (1896)]
 
-REGISTER BOOK OF BIRTHS
+Register Book of Births
 
 出生登記冊
 
@@ -34,11 +34,13 @@ Signature of Registrar 登記官簽署
 
 Name if added after registration of birth 出生登記後加上的名字
 
-( Amended 8 of 2006 s. 28)
+(Amended 8 of 2006 s. 28)
 
-FORM 2 | [No. 2 Register (1896)]
+__________
 
-REGISTER BOOK OF BIRTHS
+Form 2 | [No. 2 register (1896)]
+
+Register Book of Births
 
 出生登記冊
 
@@ -68,4 +70,4 @@ Consent and signature of Registrar 登記官同意及簽署 | Consent given 同�
 
 Name if added after registration of birth 出生登記後加上的名字
 
-( Amended 8 of 2006 s. 28) (Third Schedule replaced L.N. 499 of 1995)
+(Amended 8 of 2006 s. 28) (Third Schedule replaced L.N. 499 of 1995)

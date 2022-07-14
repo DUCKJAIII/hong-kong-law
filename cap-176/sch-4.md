@@ -1,10 +1,10 @@
-# FOURTH SCHEDULE
+# Fourth Schedule
 
-- PART I
+- Part I
 
 - [s. 9]
 
-- FEES The following fees shall be paid in connection with searches, corrections of errors and certified copies of entries in the registers—
+- Fees The following fees shall be paid in connection with searches, corrections of errors and certified copies of entries in the registers—
 
 - Item | Particular | Fee $
 
@@ -22,15 +22,13 @@
 
 - if required to be sent by airmail to an addressee outside Hong Kong | 275 plus an additional fee equal to the airmail postage at the normal rate
 
-- (Replaced L.N. 79 of 1991. Amended L.N. 208 of 1993; L.N. 342 of 1994; L.N. 206 of 1995; L.N. 232 of 1996; L.N. 436 of 1997; 8 of 2006 s. 40; 17 of 2018 s. 64)
+- (Part I replaced L.N. 79 of 1991. Amended L.N. 208 of 1993; L.N. 342 of 1994; L.N. 206 of 1995; L.N. 232 of 1996; L.N. 436 of 1997; 8 of 2006 s. 40; 17 of 2018 s. 64)
 
-- PART II
+- Part II
 
 - [s. 12]
 
-- Form 1 Declaration for Correction of Error in
-
-- Special Register of Deaths
+- Form 1 Declaration for Correction of Error in Special Register of Deaths
 
 - We, A.B. of . and C.D. of . solemnly and sincerely declare that when the death of E.F. was registered on the . day of ., the following errors of fact or substance occurred in the register, viz., (here set forth the error or errors).
 
