@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Schedule 4
 
 [s. 25] (78 of 1999 s. 7)
 
-PARTS OF SLAUGHTERED FOOD ANIMAL TO BE COLLECTED FROM ABATTOIR BY OWNER
+Parts of Slaughtered Food Animal to be Collected from Abattoir by Owner
 
 Column 1 | Column 2
 

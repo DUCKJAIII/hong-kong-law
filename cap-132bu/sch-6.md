@@ -2,7 +2,7 @@
 
 [s. 25(1)] (78 of 1999 s. 7)
 
-REQUIREMENTS FOR TRANSPORTATION OF DRESSED CARCASSES AND OFFAL
+Requirements for Transportation of Dressed Carcasses and Offal
 
 - 1. The motor vehicle shall be clean and free from refuse, dirt, or other offensive matter.
 

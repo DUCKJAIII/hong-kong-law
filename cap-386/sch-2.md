@@ -1,4 +1,4 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 7(2) & 21]
 

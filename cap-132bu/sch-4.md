@@ -2,7 +2,7 @@
 
 [s. 13]
 
-STATEMENT AS TO ADMISSION OF FOOD ANIMALS AND CARCASSES TO LICENSED SLAUGHTERHOUSE
+Statement as to Admission of Food Animals and Carcasses to Licensed Slaughterhouse
 
 To: | The Authorized Officer, | Slaughterhouse
 

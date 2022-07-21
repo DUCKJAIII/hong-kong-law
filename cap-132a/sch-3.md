@@ -1,8 +1,10 @@
-# SCHEDULE 3
+# Schedule 3
 
-FORM 1 | [s. 11(1)]
+Form 1
 
-ABATTOIRS REGULATION STATEMENT AS TO ADMISSION OF FOOD ANIMALS TO ABATTOIR
+[s. 11(1)]
+
+Abattoirs Regulation STATEMENT AS TO ADMISSION OF FOOD ANIMALS TO ABATTOIR
 
 The Manager, . Abattoir:
 
@@ -26,11 +28,13 @@ Address:
 
 * Note: Delete whichever is inapplicable.
 
-(10 of 1986 s. 32(2); L.N. 279 of 1991; L.N. 164 of 1996; 78 of 1999 s. 7)
+(10 of 1986 s. 32; L.N. 279 of 1991; L.N. 164 of 1996; 78 of 1999 s. 7)
 
-FORM 2 | [s. 17(1)]
+Form 2
 
-ABATTOIRS REGULATION
+[s. 17(1)]
+
+Abattoirs Regulation
 
 APPLICATION FOR REGISTRATION AS OWNER OF
 

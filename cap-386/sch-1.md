@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 7(2) & 21] (Amended 46 of 1999 s. 4)
 
