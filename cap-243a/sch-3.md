@@ -1,4 +1,4 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 Form 1 | [s. 7(2)]
 

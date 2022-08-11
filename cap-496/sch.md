@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 4]
 
-NAMES OF WHALES
+Names of Whales
 
-- PART I RIGHT WHALES
+- Part I Right Whales
 
 Arctic right whale | North Atlantic right whale
 
@@ -20,13 +20,13 @@ Greenland whale | Southern right whale
 
 Nordkaper
 
-- PART II BLUE WHALES
+- Part II Blue Whales
 
 Blue whales | Sulphur bottom
 
 Sibbald’s rorqual
 
-- PART III FIN WHALES
+- Part III Fin Whales
 
 Common finback | Fin whale
 
@@ -36,7 +36,7 @@ Common rorqual | Razorback
 
 Finback | True fin whale
 
-- PART IV GREY WHALES
+- Part IV Grey Whales
 
 California grey | Grey whale
 

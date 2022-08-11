@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 31]
 
-AREA OF FLOOR SPACE PER CHILD
+Area of Floor Space Per Child
 
 Column 1 | Column 2 | Column 3
 

@@ -1,32 +1,30 @@
-# *FIRST SCHEDULE
+# First Schedule
 
-- PART IA INTERPRETATION
+- Part IA Interpretation In this Schedule—
 
-  - In this Schedule—
+  - kindergarten education (幼稚園教育) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
 
-    - “kindergarten education” (幼稚園教育) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
+  - nursery education (幼兒教育) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
 
-    - “nursery education” (幼兒教育) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
+  - principal (校長), in relation to a school, means a teacher who is approved as the principal of a school under—
 
-    - “principal” (校長), in relation to a school, means a teacher who is approved as the principal of a school under—
+    - (a) section 53(2) or section 57(2) of the Education Ordinance (Cap. 279); or
 
-      - (a) section 53(2) or section 57(2) of the Education Ordinance (Cap. 279); or
+    - (b) either of the repealed Ordinances;
 
-      - (b) either of the repealed Ordinances;
+  - registered teacher (檢定教員) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
 
-    - “registered teacher” (檢定教員) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
+  - repealed Ordinances (已廢除條例) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
 
-    - “repealed Ordinances” (已廢除條例) has the meaning assigned to it under section 3(1) of the Education Ordinance (Cap. 279);
+  - school (學校) means a school registered under the Education Ordinance (Cap. 279).
 
-    - “school” (學校) means a school registered under the Education Ordinance (Cap. 279).
+- (Part IA added 15 of 2005 s. 19)
 
-  - (Part IA added 15 of 2005 s. 19)
-
-- PART I
+- Part I
 
 - [regs. 3(1)(a) & 4(7)(a)]
 
-- (15 of 2005 s. 19) Qualifications for entry in the register kept under regulation 3(1)(a) (L.N. 317 of 1982)
+- (15 of 2005 s. 19) Qualifications for Entry in the Register Kept under Regulation 3(1)(a) (L.N. 317 of 1982)
 
   - 1. Successful completion of a training course approved by the Director. OR
 
@@ -50,11 +48,11 @@
 
   - (15 of 2005 s. 19)
 
-- PART II
+- Part II
 
 - [regs. 3(1)(b) & 4(7)(b)]
 
-- (15 of 2005 s. 19) Qualifications for a child care worker
+- (15 of 2005 s. 19) Qualifications for a Child Care Worker
 
   - 1. Successful completion of a training course approved by the Director. OR
 
@@ -72,10 +70,10 @@
 
   - (15 of 2005 s. 19)
 
-- PART III (Repealed 15 of 2005 s. 19)
+- Part III (Repealed 15 of 2005 s. 19)
 
 (First Schedule replaced L.N. 90 of 1980)
 
 Editorial Note:
 
-* This Schedule has been amended by 15 of 2005. For savings and transitional provisions, please see sections 21 and 22 of 15 of 2005.
+The First Schedule was amended by 15 of 2005. For savings and transitional provisions, please see sections 21 and 22 of 15 of 2005.
