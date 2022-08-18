@@ -1,14 +1,14 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [ss. 5(1) & 7(2)]
 
-RULES FOR CONDUCT OF ELECTIONS
+Rules for Conduct of Elections
 
 - 1. General provisions The following provisions shall apply to all elections—
 
   - (a)
 
-    - Every person entitled to vote shall have one vote for each vacancy. In the case of elections for Special Councillors, Councillors may vote only for vacancies in their own district of Tai Po, Yuen Long or Southern District as the case may be, and in this Schedule the term “district” (區、地區) shall be read and construed as referring only to such places.
+    - Every person entitled to vote shall have one vote for each vacancy. In the case of elections for Special Councillors, Councillors may vote only for vacancies in their own district of Tai Po, Yuen Long or Southern District as the case may be, and in this Schedule the term district (區、地區) shall be read and construed as referring only to such places.
 
   - (b) Voting shall be by secret ballot.
 
@@ -28,7 +28,7 @@ RULES FOR CONDUCT OF ELECTIONS
 
 - 5. Elections of Chairman and Vice-Chairmen
 
-  - (1) Subject to sub-paragraph (2), any Ex Officio Member or Ordinary Member of the Executive Committee is eligible for election as Chairman or Vice-Chairman so long as before the election he declares to the Returning Officer his willingness to serve. (Replaced 18 of 1988 s. 9)
+  - (1) Subject to subparagraph (2), any Ex Officio Member or Ordinary Member of the Executive Committee is eligible for election as Chairman or Vice-Chairman so long as before the election he declares to the Returning Officer his willingness to serve. (Replaced 18 of 1988 s. 9)
 
   - (2) No member of the Executive Committee from the same district as the newly elected Chairman shall be eligible as a candidate for the office of Vice-Chairmen. Similarly no member of the Executive Committee from the district of either the newly elected Chairman or newly elected Vice-Chairman shall be eligible as a candidate for the other office of Vice-Chairman.
 
@@ -38,7 +38,7 @@ RULES FOR CONDUCT OF ELECTIONS
 
   - (2) Where 15 or fewer persons are nominated and approved under section 3(2)(c), their confirmation need not be conducted by secret ballot unless a member of the Full Council so requests in respect of one or more of the nominated persons.
 
-  - (3) A person in respect of whom a secret ballot is conducted under sub-paragraph (2) shall be confirmed if he receives a majority of supporting votes.
+  - (3) A person in respect of whom a secret ballot is conducted under subparagraph (2) shall be confirmed if he receives a majority of supporting votes.
 
 - (Added 18 of 1988 s. 9)
 

@@ -2,6 +2,8 @@ To provide for the establishment and functions of an advisory and consultative b
 
 [11 December 1959]
 
+(Format changes—E.R. 3 of 2022)
+
 Preamble WHEREAS—
 
 - (a) the HEUNG YEE KUK has in the past served as a valuable advisory body to the Government on New Territories affairs and has been a forum where leaders of opinion in the Territories have been able to exchange views; and

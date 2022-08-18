@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2, 3, 7 & 8]
 
-CONVENTION FOR THE PROTECTION OF SUBMARINE CABLES
+Convention for the Protection of Submarine Cables
 
 [Preamble omitted] ARTICLE I
 
