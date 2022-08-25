@@ -1,5 +1,7 @@
-WHOLESALE VEGETABLE MARKET (ESTABLISHMENT) NOTICE
+Wholesale Vegetable Market (Establishment) Notice
 
-(Agricultural Products (Marketing) Regulations, regulation 3)
+(Cap. 277 sub. leg. A, regulation 3)
 
 [11 June 1965]
+
+(Format changes—E.R. 4 of 2022)

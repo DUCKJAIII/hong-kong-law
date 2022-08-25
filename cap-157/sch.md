@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 AU Kam Moon | LEE Ching Iu
 
