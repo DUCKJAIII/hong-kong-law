@@ -1,5 +1,3 @@
-TRAVEL AGENTS ORDINANCE (SPECIFICATION OF FUND LEVY) NOTICE
+Travel Agents Ordinance (Specification of Fund Levy) Notice
 
-(Cap. 218, section 32H(2))
-
-[2 May 1997]
+(Repealed 37 of 2018 s. 171)

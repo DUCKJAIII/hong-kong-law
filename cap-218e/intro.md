@@ -1,5 +1,3 @@
-TRAVEL INDUSTRY COMPENSATION FUND (AMOUNT OF EX GRATIA PAYMENTS AND FINANCIAL PENALTY) RULES
+Travel Industry Compensation Fund (Amount of Ex gratia Payments and Financial Penalty) Rules
 
-(Cap. 218, section 32G(2))
-
-[21 January 1994] L.N. 77 of 1994
+(Repealed 37 of 2018 s. 171)

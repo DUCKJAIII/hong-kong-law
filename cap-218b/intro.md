@@ -1,5 +1,3 @@
-TRAVEL AGENTS ORDINANCE (SPECIFIED DATE) NOTICE
+Travel Agents Ordinance (Specified Date) Notice
 
-(Cap. 218, section 11(4))
-
-[29 July 1988]
+(Repealed 37 of 2018 s. 171)

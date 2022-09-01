@@ -1,5 +1,3 @@
-TRAVEL AGENTS REGULATIONS
+Travel Agents Regulations
 
-(Cap. 218, section 50(2) and Cap. 1, section 29)
-
-[13 December 1985]
+(Repealed 37 of 2018 s. 171)

@@ -1,5 +1,3 @@
-TRAVEL AGENTS ORDINANCE (SPECIFICATION OF COUNCIL LEVY) NOTICE
+Travel Agents Ordinance (Specification of Council Levy) Notice
 
-(Cap. 218, section 32I(1))
-
-[15 October 1993]
+(Repealed 37 of 2018 s. 171)
