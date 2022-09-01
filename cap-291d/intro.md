@@ -1,5 +1,9 @@
-MARINE FISH (MARKETING) (RATE OF COMMISSION) NOTICE
+Marine Fish (Marketing) (Rate of Commission) Notice
 
-(Marine Fish (Marketing) By-laws by-law 21(1A))
+(Cap. 291 sub. leg. B, by-law 21(1A))
+
+(Enacting provision omitted—E.R. 4 of 2022)
 
 [25 June 1999]
+
+(Format changes—E.R. 4 of 2022)

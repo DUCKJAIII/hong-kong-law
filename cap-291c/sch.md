@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 - 1. The Aberdeen Wholesale Marine Fish Market at No. 102, Shek Pai Wan Road, Hong Kong.
 
