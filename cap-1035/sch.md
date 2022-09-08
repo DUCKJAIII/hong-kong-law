@@ -1,30 +1,24 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 4]
 
-ARTICLES OF CONSTITUTION
-
-(Adaptation amendments retroactively made - see 41 of 1999 s. 3)
+Articles of Constitution
 
 - 1. Citation These articles shall be cited as the articles of constitution of the Matilda and War Memorial Hospital.
 
 - 2. Interpretation In these articles, unless the context otherwise requires—
 
-  - “Hospital” (醫院) means the Matilda and War Memorial Hospital;
+  - Hospital (醫院) means the Matilda and War Memorial Hospital;
 
-  - “Matilda Hospital” means the hospital erected and maintained in pursuance of the will and codicil of Granville Sharp, deceased, and a scheme approved by the Supreme Court in Action No. 46 of 1904 and by an order of the said court made on the 7th day of March, 1923;
+  - Matilda Hospital means the hospital erected and maintained in pursuance of the will and codicil of Granville Sharp, deceased, and a scheme approved by the Supreme Court in Action No. 46 of 1904 and by an order of the said court made on the 7th day of March, 1923;
 
-  - “Ordinance” (條例) means the Matilda and War Memorial Hospital Ordinance (Cap. 1035);
+  - Ordinance (條例) means the Matilda and War Memorial Hospital Ordinance (Cap. 1035);
 
-  - “War Memorial Hospital” (戰爭紀念醫院) means the hospital specified in the War Memorial Nursing Home Trustees Ordinance 1923 (14 of 1923).
+  - War Memorial Hospital (戰爭紀念醫院) means the hospital specified in the War Memorial Nursing Home Trustees Ordinance 1923 (14 of 1923).
 
 - 3. Title of Hospital The Hospital shall be called the Matilda and War Memorial Hospital.
 
-- 4.
-
-- Objects of Hospital
-
-- The objects of the Hospital shall be—
+- 4. Objects of Hospital The objects of the Hospital shall be—
 
   - (a) in continuation of the work and traditions of the Matilda and War Memorial Hospital and in memory of Matilda Lincolne Sharp, resident of Hong Kong from 1858 to 1893, and in continuation also of the work and traditions of the War Memorial Nursing Home (first established after the Great War of 1914-18 as a memorial to those residents of Hong Kong who saw active service in that War)—
 
@@ -36,7 +30,7 @@ ARTICLES OF CONSTITUTION
 
     - (iv) to provide facilities for and to promote (and join in promoting) research into and investigation of diseases and their causes, diagnosis, treatment and cure and research aimed at the progressive elimination of diseases and the promotion of good health among all members of the community;
 
-  - (b) to raise funds and to accept and administer subscriptions, gifts and bequests for all or any of the foregoing objects or for other purposes which in the opinion of the board of governors can conveniently be carried into effect by the Hospital as part of or in conjunction or connexion with its work in Hong Kong and without derogation from the generality of the foregoing to continue the administration and application of all such funds and all gifts that have been made or may hereafter be made to the Hospital (including among the gifts that have been made a gift of ￡50,000 pound sterling made by Mr. Haakon J. Wallem in memory of Sir Vandeleur M. Grayburn) and to administer and apply the same together with any other funds which may be or be made available for the purposes of the Hospital or for similar purposes and so that the care and facilities provided by the Hospital may be made available without charge or in return for such payment and on such terms generally in all respects as the board of governors in their absolute discretion think fit;
+  - (b) to raise funds and to accept and administer subscriptions, gifts and bequests for all or any of the foregoing objects or for other purposes which in the opinion of the board of governors can conveniently be carried into effect by the Hospital as part of or in conjunction or connexion with its work in Hong Kong and without derogation from the generality of the foregoing to continue the administration and application of all such funds and all gifts that have been made or may hereafter be made to the Hospital (including among the gifts that have been made a gift of ￡50,000 sterling made by Mr. Haakon J. Wallem in memory of Sir Vandeleur M. Grayburn) and to administer and apply the same together with any other funds which may be or be made available for the purposes of the Hospital or for similar purposes and so that the care and facilities provided by the Hospital may be made available without charge or in return for such payment and on such terms generally in all respects as the board of governors in their absolute discretion think fit;
 
   - (c) generally to do all things which the board of governors consider reasonably necessary or expedient for, or conducive or incidental to, the carrying out of all or any of the objects aforesaid.
 
@@ -44,11 +38,7 @@ ARTICLES OF CONSTITUTION
 
 - 5. Supreme control of Hospital The supreme control, government and management of all the property and affairs of the Hospital shall be vested in the board of governors.
 
-- 6.
-
-- Powers of board of governors
-
-- The board of governors may exercise all such powers and do all such acts and things as the corporation may do but without prejudice to the general powers conferred upon them it is hereby expressly declared that they shall have the following powers, that is to say, power—
+- 6. Powers of board of governors The board of governors may exercise all such powers and do all such acts and things as the corporation may do but without prejudice to the general powers conferred upon them it is hereby expressly declared that they shall have the following powers, that is to say, power—
 
   - (a) to appoint and at their discretion dismiss or suspend such medical superintendents, doctors, matrons, secretaries, nursing sisters, paramedical staff, nurses, housekeepers or other officers and servants whether appointed for permanent, temporary or special services as they may from time to time think fit and to determine their powers and duties and make provision for the remuneration of and payment of pensions and gratuities to such persons including the provision of pensions and other benefits for any spouse or dependants of any such person; (Amended 21 of 1984 s. 8)
 
@@ -72,11 +62,7 @@ ARTICLES OF CONSTITUTION
 
   - (k) to exercise all or any of the foregoing powers so far as they are applicable in relation to liabilities or obligations whether legal or moral previously incurred by the trustees or by the nursing home trustees and to assume responsibility for payments by way of gratuities, pensions or otherwise for services rendered to the Matilda Hospital or the War Memorial Hospital and to charge such payments to the funds of the corporation and generally at the discretion of the board to sanction new payments in respect of services previously rendered to the Matilda Hospital or the War Memorial Hospital.
 
-- 7.
-
-- Constitution of board of governors
-
-- The board of governors shall consist of the following persons—
+- 7. Constitution of board of governors The board of governors shall consist of the following persons—
 
   - (a) one member who and whose successors shall be appointed by the Chairman for the time being of The Hongkong and Shanghai Banking Corporation; (Amended L.N. 333 of 1989)
 
@@ -94,11 +80,7 @@ ARTICLES OF CONSTITUTION
 
 - (Replaced 21 of 1984 s. 8)
 
-- 8.
-
-- Board of governors.Tenure of office
-
-- Each member of the board of governors shall hold office—
+- 8. Board of governors. Tenure of office Each member of the board of governors shall hold office—
 
   - (a) until he submits his resignation in writing to the board of governors; or
 
@@ -124,11 +106,7 @@ ARTICLES OF CONSTITUTION
 
 - 11. Appointment of treasurer and secretary The board of governors may appoint a treasurer of the Hospital who shall be an honorary officer and may appoint from outside their own members a secretary or secretaries of the Hospital who shall perform such duties and receive such remuneration as the board from time to time may determine.
 
-- 12.
-
-- Minutes
-
-- The board of governors shall cause minutes to be made in books provided for the purpose—
+- 12. Minutes The board of governors shall cause minutes to be made in books provided for the purpose—
 
   - (a) of all appointments of officers made by the board;
 
