@@ -2,6 +2,8 @@ To make provision for the establishment of a trust fund to be known as the “Gr
 
 [4 March 1955]
 
+(Format changes—E.R. 4 of 2022)
+
 Preamble WHEREAS—
 
 - (a) The benefactors, hereinafter referred to as the founders, wishing to commemorate the governorship of His Excellency Sir Alexander William George Herder Grantham, Knight Grand Cross of the Most Distinguished Order of Saint Michael and Saint George, have raised by subscription the sum of $250,000:
