@@ -1,20 +1,18 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-CONSTITUTION OF THE HELENA MAY
+Constitution of The Helena May
 
-(Adaptation amendments retroactively made - see 41 of 1999 s. 3)
-
-GENERAL POLICY
+General Policy
 
 - 1. This constitution may be cited as the Constitution of The Helena May.
 
 - 2. In this constitution, unless the context otherwise requires—
 
-  - “Ordinance” (條例) means The Helena May Incorporation Ordinance (Cap. 1021);
+  - Ordinance (條例) means The Helena May Incorporation Ordinance (Cap. 1021);
 
-  - “secretary” (秘書) means the secretary for the time being of the corporation.
+  - secretary (秘書) means the secretary for the time being of the corporation.
 
 - 3. The object of the corporation shall be to provide for the welfare of women and girls in Hong Kong and for that purpose to—
 
@@ -28,7 +26,9 @@ GENERAL POLICY
 
 - 5. The corporation may permit its premises to be used upon such terms as may be agreed upon for the delivery and holding of lectures, exhibitions, public meetings, conferences and gatherings of a like nature approved by the corporation.
 
-- 6. Save as aforesaid the income and property of the corporation, whencesoever derived, shall be used and applied solely towards the promotion of the object of the corporation. MEMBERSHIP
+- 6. Save as aforesaid the income and property of the corporation, whencesoever derived, shall be used and applied solely towards the promotion of the object of the corporation.
+
+Membership
 
 - 7. There shall be 2 categories of members of the association conducted by the corporation, namely—
 
@@ -104,7 +104,9 @@ GENERAL POLICY
 
 - 16. No member whose subscription is in arrear or who shall have failed to pay any moneys due from her to the corporation shall be competent to propose or second any applicant for membership or bring a visitor to the premises or to vote on any occasion whatsoever.
 
-- 17. A subscriber member may relinquish her membership by giving notice to the secretary but will be held liable for the subscription for the month in which notice is given. MANAGEMENT
+- 17. A subscriber member may relinquish her membership by giving notice to the secretary but will be held liable for the subscription for the month in which notice is given.
+
+Management
 
 - 18. The management of the affairs of the corporation shall be vested in the council.
 
@@ -172,9 +174,13 @@ GENERAL POLICY
 
     - (f) the admission of and privileges to be extended to visitors; and
 
-    - (g) the regulation of the conduct of residential and subscriber members, and may from time to time amend, vary, rescind, or suspend any rules made and make or issue new rules.
+    - (g) the regulation of the conduct of residential and subscriber members,
 
-  - (2) All rules made by the council and any amendment, variation, rescission or suspension thereof shall be entered in a book to be kept by the secretary for that purpose, and such book shall be open at all reasonable times to the inspection of all members and visitors. MEETINGS
+  - and may from time to time amend, vary, rescind, or suspend any rules made and make or issue new rules.
+
+  - (2) All rules made by the council and any amendment, variation, rescission or suspension thereof shall be entered in a book to be kept by the secretary for that purpose, and such book shall be open at all reasonable times to the inspection of all members and visitors.
+
+Meetings
 
 - 28. The annual general meeting of the residential and subscriber members shall be held in the month of October in each year or as soon thereafter as may be possible, at the premises on a date and at a time to be fixed by the council.
 
@@ -190,11 +196,13 @@ GENERAL POLICY
 
 - 32. All decisions of the annual general meeting or of an extraordinary general meeting shall be arrived at by a majority of the votes of the members present at such meeting but no residential member shall be competent to vote on the election of members of the council other than that for the residential members of the council as provided in paragraph 21.
 
-- 33. Ten members whether residential or subscriber personally present shall be a quorum for an annual or extraordinary general meeting and no voting by proxy shall be allowed. AMENDMENT OF THE CONSTITUTION
+- 33. Ten members whether residential or subscriber personally present shall be a quorum for an annual or extraordinary general meeting and no voting by proxy shall be allowed.
+
+Amendment of the Constitution
 
 - 34.
 
-  - (1) No proposal for the alteration, amendment or rescission of the constitution shall be entertained unless notice thereof in writing shall have been given to the secretary not less than 7 days before the date fixed for holding the annual general meeting. Alternatively if the council shall consider that it is expedient to put forward a proposal for alteration, amendment or rescission of the constitution at any other time, the council may require the secretary to and the secretary shall therefor convene an extraordinary meeting of members of which at least 14 days notice shall be given to all members together with the substance of the proposed alteration or rescission.
+  - (1) No proposal for the alteration, amendment or rescission of the constitution shall be entertained unless notice thereof in writing shall have been given to the secretary not less than 7 days before the date fixed for holding the annual general meeting. Alternatively if the council shall consider that it is expedient to put forward a proposal for alteration, amendment or rescission of the constitution at any other time, the council may require the secretary to and the secretary shall therefor convene an extraordinary meeting of members of which at least 14 days’ notice shall be given to all members together with the substance of the proposed alteration or rescission. (Amended E.R. 4 of 2022)
 
   - (2) The notice given to the secretary shall state the substance of the proposed alteration, amendment or rescission, and a copy of the notice shall be posted in a prominent place in the premises not less than 3 clear days before the annual general meeting.
 
@@ -202,12 +210,16 @@ GENERAL POLICY
 
 - 35. No alteration, amendment or rescission shall be made in this constitution unless the same shall have been carried by a majority consisting of at least two-thirds of the members present at an annual or extraordinary general meeting of the members and voting thereon.
 
-- 36. No alteration, amendment or rescission of the constitution shall come into operation until the same shall have been approved by the Chief Executive. (Amended 41 of 1999 s. 3) ACCOUNTS
+- 36. No alteration, amendment or rescission of the constitution shall come into operation until the same shall have been approved by the Chief Executive. (Amended 41 of 1999 s. 3)
+
+Accounts
 
 - 37. The council shall cause true accounts to be kept of the moneys received and expended and of the assets, credits and liabilities of the corporation.
 
 - 38. The accounts shall be made up to the 31st August in each year and the council shall cause a balance sheet containing a summary of the property and liabilities of the corporation to be prepared and audited.
 
-- 39. Not less than 10 days before each annual general meeting a printed copy of the balance sheet, profit and loss account and report by the council shall be sent to every member except members whose names are on the absent members list. INDEMNITY
+- 39. Not less than 10 days before each annual general meeting a printed copy of the balance sheet, profit and loss account and report by the council shall be sent to every member except members whose names are on the absent members list.
+
+Indemnity
 
 - 40. Every member of the council and every officer or servant of the corporation shall be indemnified by the corporation against, and it shall be the duty of the corporation out of the funds of the corporation to pay, all costs, losses and expenses which any such member, officer or servant may incur or become liable to by reason of any contract entered into or act or deed done as such member, officer or servant or in any way in the discharge of his or her duties and in connexion with which such member, officer, or servant has not been guilty of any negligence, default, breach of trust or breach of duty whatsoever. (Schedule replaced 78 of 1974 s. 7)

@@ -4,6 +4,8 @@ To incorporate the Hong Kong Tuberculosis, Chest and Heart Diseases Association.
 
 [3 February 1967]
 
+(Format changes—E.R. 4 of 2022)
+
 Preamble WHEREAS—
 
 - (1) the former Hong Kong Anti-Tuberculosis Association was incorporated by Ordinance in 1948 with its main purpose to combat tuberculosis in Hong Kong:
