@@ -52,7 +52,7 @@ CONDITIONS
 
 (a) | cause to be prepared a statement of income and expenditure setting out all the moneys collected or received from the sale of lottery tickets and all the disbursements made from the moneys so collected or received;
 
-(b) | obtain a written report made by a practice unit within the meaning of the Professional Accountants Ordinance (Cap. 50) stating that—
+(b) | obtain a written report made by a practice unit as defined by section 2(1) of the Accounting and Financial Reporting Council Ordinance (Cap. 588) stating that—
 
 (i) | in the opinion of the practice unit, the statement of income and expenditure is properly prepared from the books and records of the licensee made available to the practice unit; and
 
@@ -72,7 +72,7 @@ The following note is not part of the conditions of the licence but is provided 
 
 Note: | 1. You are advised to refer to section 22 of the Gambling Ordinance and the Gambling Regulations. 2. You are warned that the conditions of the licence must be strictly complied with. A breach of a condition may result in the licence being revoked and in your prosecution for an offence. 3. This licence shall cease to have effect on the day named herein.
 
-(L.N. 164 of 1977; L.N. 92 of 2002; 17 of 2011 s. 28; L.N. 144 of 2022)
+(L.N. 164 of 1977; L.N. 92 of 2002; 17 of 2011 s. 28; L.N. 66 of 2022; L.N. 144 of 2022)
 
 _
 

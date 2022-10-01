@@ -252,7 +252,7 @@ Finances of Council
 
 - 29. Audit of statement of accounts
 
-  - (1) The Council must appoint as its auditor a person who is registered under the Professional Accountants Ordinance (Cap. 50) and holds a practising certificate within the meaning of that Ordinance.
+  - (1) The Council must appoint as its auditor a person who is a certified public accountant (practising) as defined by section 2(1) of the Accounting and Financial Reporting Council Ordinance (Cap. 588). (Amended L.N. 66 of 2022)
 
   - (2) As soon as practicable after the end of a financial year of the Council, the auditor must—
 

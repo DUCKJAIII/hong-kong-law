@@ -1,4 +1,6 @@
-Registration of Determinations and Orders of Public Interest Entities Auditors Review Tribunal Rules
+Registration of Determinations and Orders of Accounting and Financial Reporting Review Tribunal Rules
+
+(L.N. 66 of 2022)
 
 (Cap. 588, section 37ZJ(b))
 
