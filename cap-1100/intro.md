@@ -2,6 +2,8 @@ To establish a trust fund for the training of social workers.
 
 [18 August 1961]
 
+(Format changes—E.R. 4 of 2022)
+
 Preamble WHEREAS—
 
 - (a) The United Kingdom Committee For World Refugee Year has given to the Government the sum of $2,200,000.00 to inaugurate a fund to be applied in the provision of training facilities for social workers and for persons desirous of becoming social workers;
