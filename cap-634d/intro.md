@@ -1,5 +1,7 @@
 Travel Industry Compensation Fund (Amount of Ex Gratia Payments) Regulation
 
-(Made by the Travel Industry Authority under section 149(1) of the Travel Industry Ordinance (Cap. 634) after consulting the Secretary for Commerce and Economic Development)
+(Cap. 634, section 149(1))
+
+(Enacting provision omitted—E.R. 5 of 2022)
 
 [1 September 2022]

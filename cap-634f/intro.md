@@ -1,5 +1,7 @@
 Travel Industry (General) Regulation
 
-(Made by the Travel Industry Authority under section 163 of the Travel Industry Ordinance (Cap. 634))
+(Cap. 634, section 163)
+
+(Enacting provision omitted—E.R. 5 of 2022)
 
 [1 September 2022]

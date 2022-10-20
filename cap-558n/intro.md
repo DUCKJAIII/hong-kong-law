@@ -1,5 +1,7 @@
 International Organizations (Privileges and Immunities) (World Intellectual Property Organization) Order
 
-(Made by the Chief Executive in Council under section 3 of the International Organizations (Privileges and Immunities) Ordinance (Cap. 558))
+(Cap. 558, section 3)
+
+(Enacting provision omitted—E.R. 5 of 2022)
 
 [15 July 2022]

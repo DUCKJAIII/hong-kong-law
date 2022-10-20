@@ -2,4 +2,4 @@ An Ordinance to establish a Travel Industry Authority; to provide for the licens
 
 [2 December 2019] L.N. 93 of 2019
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 5 of 2022)

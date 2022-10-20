@@ -1,5 +1,7 @@
 Waste Disposal (Prescribed Sign for Waste Vehicles in Private Use (with Compactor)) Notice
 
-(Made by the Director of Environmental Protection under section 20X(2) of the Waste Disposal Ordinance (Cap. 354))
+(Cap. 354, section 20X(2))
+
+(Enacting provision omitted—E.R. 5 of 2022)
 
 [1 September 2022]

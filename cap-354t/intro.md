@@ -1,5 +1,7 @@
 Waste Disposal (Prescribed Sign for Waste Vehicles in Government Service) Notice
 
-(Made by the Director of Food and Environmental Hygiene under section 20X(1) of the Waste Disposal Ordinance (Cap. 354))
+(Cap. 354, section 20X(1))
+
+(Enacting provision omitted—E.R. 5 of 2022)
 
 [1 September 2022]
