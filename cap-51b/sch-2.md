@@ -1,18 +1,18 @@
-# SCHEDULE 2
+# Schedule 2
 
 [regs. 26, 31 & 35]
 
-CONDITIONS TO BE COMPLIED WITH BEFORE PERMIT IS ISSUED FOR GAS VEHICLE
+Conditions to be Complied with before Permit is Issued for Gas Vehicle
 
-- PART 1 ROAD TANKERS
+- Part 1 Road Tankers
 
   - 1. In this Part, unless the context otherwise requires—
 
-    - “compression ignition engine” (壓燃式引擎) means a compression ignition engine within the meaning of the Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg.);
+    - compression ignition engine (壓燃式引擎) means a compression ignition engine within the meaning of the Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg. A); (E.R. 5 of 2022)
 
-    - “overall height” (總高度) means overall height within the meaning of the Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg.);
+    - overall height (總高度) means overall height within the meaning of the Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg. A); (E.R. 5 of 2022)
 
-    - “vessel” (盛器), in relation to a road tanker, means that part of the tanker which is used to contain liquefied petroleum gas in bulk.
+    - vessel (盛器), in relation to a road tanker, means that part of the tanker which is used to contain liquefied petroleum gas in bulk.
 
   - 2. All equipment of the road tanker shall be in good and efficient working order and in such condition as not to be likely to cause danger to any person upon the tanker or upon a road.
 
@@ -130,11 +130,11 @@ CONDITIONS TO BE COMPLIED WITH BEFORE PERMIT IS ISSUED FOR GAS VEHICLE
 
   - 18. Each valve fitted to the road tanker, other than a safety relief valve, shall be prominently and legibly identified in the English and Chinese languages.
 
-- PART 2 CYLINDER WAGONS
+- Part 2 Cylinder Wagons
 
   - 1. In this Part, unless the context otherwise requires—
 
-    - “compression ignition engine” (壓燃式引擎) means a compression ignition engine within the meaning of the Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg.).
+    - compression ignition engine (壓燃式引擎) means a compression ignition engine within the meaning of the Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg. A). (E.R. 5 of 2022)
 
   - 2. The cylinder wagon and its equipment shall be in good and efficient working order and in such condition as not to be likely to cause danger to any person upon the wagon or upon a road.
 

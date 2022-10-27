@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 [paras. 2, 3 & 5A]
 
@@ -298,4 +298,4 @@ Zambia
 
 Zimbabwe
 
-(L.N. 308 of 1997)
+(Schedule 1 replaced L.N. 308 of 1997)

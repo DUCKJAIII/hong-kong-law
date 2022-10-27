@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 1 & 2]
 
@@ -292,6 +292,10 @@ Consultant | Consultant | 9.5.1973
 
 Consumer Services Inspector | Consumer Services Inspector | 18.1.1991
 
+Controller of Posts | Chief Controller of Posts Senior Controller of Posts Controller of Posts Assistant Controller of Posts I | 12.4.1972 1.4.1962 4.6.1941 1.4.1962
+
+Assistant Controller of Posts II | 1.4.1962
+
 Controller, Centre for Food Safety | Controller, Centre for Food Safety | 2.5.2006
 
 (L.N. 13 of 2008)
@@ -301,10 +305,6 @@ Controller, Centre for Health Protection | Controller, Centre for Health Protect
 (L.N. 13 of 2008)
 
 Controller, Government Flying Service | Controller, Government Flying Service | 1.4.1993
-
-Controller of Posts | Chief Controller of Posts Senior Controller of Posts Controller of Posts Assistant Controller of Posts I | 12.4.1972 1.4.1962 4.6.1941 1.4.1962
-
-Assistant Controller of Posts II | 1.4.1962
 
 Cook | Cook | 1.10.1989
 
@@ -370,20 +370,6 @@ Deputy Registrar, District Court | Deputy Registrar, District Court | 23.6.2000
 
 Dietitian | Senior Dietitian Dietitian | 1.4.1966 1.4.1951
 
-Director-General of Civil Aviation | Director-General of Civil Aviation | 19.3.1948
-
-Deputy Director-General of Civil Aviation | 4.9.1973
-
-Assistant Director-General of Civil Aviation | 8.12.1965
-
-Director-General of Investment Promotion | Director-General of Investment Promotion | 1.7.2000
-
-Director-General of Telecommunications | Director-General of Telecommunications | 1.7.1993
-
-Deputy Director-General of Telecommunications | 25.5.2001
-
-Assistant Director of Telecommunications | 1.7.1993
-
 Director of Accounting Services | Director of Accounting Services | 1.3.1975
 
 Deputy Director of Accounting Services | 1.3.1975
@@ -446,7 +432,11 @@ Director of Health | Director of Health Deputy Director of Health Assistant Dire
 
 Director of Highways | Director of Highways | 1.6.1986
 
-Director of Housing | Director of Housing Deputy Director of Housing Senior Assistant Director of Housing | 17.9.1973 1.4.1973 19.1.1990
+Director of Housing | Director of Housing | 17.9.1973
+
+Deputy Director of Housing | 1.4.1973
+
+Senior Assistant Director of Housing | 19.1.1990
 
 Assistant Director of Housing | 1.4.1973
 
@@ -489,6 +479,20 @@ Assistant Director of the Hong Kong Observatory | 4.5.1977
 Director of Water Supplies | Director of Water Supplies Deputy Director of Water Supplies | 1.4.1965 13.10.1982
 
 Assistant Director of Water Supplies | 10.10.1984
+
+Director-General of Civil Aviation | Director-General of Civil Aviation | 19.3.1948
+
+Deputy Director-General of Civil Aviation | 4.9.1973
+
+Assistant Director-General of Civil Aviation | 8.12.1965
+
+Director-General of Investment Promotion | Director-General of Investment Promotion | 1.7.2000
+
+Director-General of Telecommunications | Director-General of Telecommunications | 1.7.1993
+
+Deputy Director-General of Telecommunications | 25.5.2001
+
+Assistant Director of Telecommunications | 1.7.1993
 
 Dispenser | Chief Dispenser Senior Dispenser Dispenser Student Dispenser | 1.4.1959 23.4.1949 1.4.1957 1.4.1957
 
@@ -604,7 +608,9 @@ Experimental Officer | Principal Experimental Officer | 21.5.1986
 
 Chief Experimental Officer | 17.1.1973
 
-Senior Experimental Officer Experimental Officer | 1.7.1959 1.7.1959
+Senior Experimental Officer | 1.7.1959
+
+Experimental Officer | 1.7.1959
 
 Explosives Depot Attendant | Explosives Depot Attendant | 1.10.2008
 
@@ -712,8 +718,6 @@ Hawker Control Officer | 16.7.1993
 
 Assistant Hawker Control Officer | 16.7.1993
 
-Head, Efficiency Unit | Head, Efficiency Unit | 1.9.1993
-
 Head of Create Hong Kong | Head of Create Hong Kong | 1.6.2009
 
 (L.N. 80 of 2011)
@@ -729,6 +733,8 @@ Head of Tree Management Office | Head of Tree Management Office | 22.1.2010
 Head Property Attendant | Head Property Attendant | 1.6.1995
 
 Head Steward | Chief Steward Head Steward | 28.11.1979 17.5.1967
+
+Head, Efficiency Unit | Head, Efficiency Unit | 1.9.1993
 
 Health Inspector | Senior Superintendent of Environmental Health | 16.4.1969
 
@@ -746,13 +752,15 @@ Hospital Administrator I Hospital Administrator II | 17.4.1980 17.4.1980
 
 Hospital Foreman | Chief Hospital Foreman Senior Hospital Foreman Hospital Foreman | 24.6.1981 24.6.1981 24.6.1981
 
-Hostel Manager/ Manageress | Senior Hostel Manager/ Manageress | 1.10.1979
+Hostel Manager/ Manageress | Senior Hostel Manager/Manageress | 1.10.1979
 
-Hostel Manager/ Manageress | 1.10.1979
+Hostel Manager/Manageress | 1.10.1979
 
 Housekeeper | Housekeeper | 1.4.1950
 
-Housing Manager | Chief Housing Manager Senior Housing Manager Housing Manager Assistant Housing Manager Housing Officer | 10.2.1982 7.1.1970 15.3.1956 1.4.1958 18.10.1989
+Housing Manager | Chief Housing Manager Senior Housing Manager Housing Manager Assistant Housing Manager | 10.2.1982 7.1.1970 15.3.1956 1.4.1958
+
+Housing Officer | 18.10.1989
 
 Hydrographer | Hydrographer | 26.11.1993
 
@@ -794,7 +802,7 @@ Insolvency Officer | Chief Insolvency Officer Senior Insolvency Officer Insolven
 
 Inspector (Graduate) | Principal Inspector Senior Inspector Inspector (Graduate) Assistant Inspector (Graduate) | 1.4.1972 1.4.1972 1.4.1972 1.4.1972
 
-Inspector (Non- graduate) | Inspector (Non-graduate) Assistant Inspector (Non- graduate) | 1.4.1972 1.4.1972
+Inspector (Non-graduate) | Inspector (Non-graduate) Assistant Inspector (Non-graduate) | 1.4.1972 1.4.1972
 
 Inspector (Telecommunications)/ Controller (Telecommunications) | Senior Controller (Telecommunications) | 7.7.1976
 
@@ -810,7 +818,9 @@ Inspector of Apprentices | Senior Inspector of Apprentices | 11.2.1981
 
 Inspector of Apprentices | 7.7.1976
 
-Inspector/ Superintendent of Customs and Excise | Chief Superintendent of Customs and Excise | 11.6.1993
+Inspector of Works | Senior Inspector of Works Inspector of Works Assistant Inspector of Works | 18.1.1991 18.1.1991 1.6.1954
+
+Inspector/Superintendent of Customs and Excise | Chief Superintendent of Customs and Excise | 11.6.1993
 
 Senior Superintendent of Customs and Excise | 12.8.1977
 
@@ -821,8 +831,6 @@ Assistant Superintendent of Customs and Excise | 12.8.1977
 Senior Inspector of Customs and Excise | 12.8.1977
 
 Inspector of Customs and Excise | 12.8.1977
-
-Inspector of Works | Senior Inspector of Works Inspector of Works Assistant Inspector of Works | 18.1.1991 18.1.1991 1.6.1954
 
 Instructor (Correctional Services) | Instructor (Correctional Services) | 1.2.1982
 
@@ -842,8 +850,6 @@ Interviewer | Head Interviewer Interviewer | 14.8.1973 14.8.1973
 
 Investment Promotion Project Officer | Investment Promotion Project Officer | 12.6.1984
 
-Judge, Court of Final Appeal | Judge, Court of Final Appeal | 1.7.1997
-
 Judge of the District Court | Chief Judge of the District Court | 8.7.1994
 
 Principal Family Court Judge, District Court (L.N. 80 of 2011) | 4.7.2008
@@ -855,6 +861,8 @@ Judge of the High Court | Chief Judge of the High Court | 1.7.1997
 Justice of Appeal of the Court of Appeal of the High Court | 20.2.1976
 
 Judge of the Court of First Instance of the High Court | 20.2.1976
+
+Judge, Court of Final Appeal | Judge, Court of Final Appeal | 1.7.1997
 
 Judicial Clerk | Principal Judicial Clerk Chief Judicial Clerk Senior Judicial Clerk I Senior Judicial Clerk II Judicial Clerk | 26.10.1983 1.4.1976 26.10.1983 26.10.1983 1.6.1961
 
@@ -928,7 +936,7 @@ Law Translation Officer | 25.1.1989
 
 Leading Sewerman | Leading Sewerman | 1.10.1989
 
-Lecturer (Non- graduate) | Lecturer (Non-graduate) Assistant Lecturer | 1.4.1972 1.10.1979
+Lecturer (Non-graduate) | Lecturer (Non-graduate) Assistant Lecturer | 1.4.1972 1.10.1979
 
 Legal Aid Counsel | Deputy Principal Legal Aid Counsel | 15.2.1984
 
@@ -1070,7 +1078,7 @@ Occupational Therapy Assistant | Occupational Therapy Assistant | 22.7.1970
 
 Office Assistant | Office Assistant | 10.11.1976
 
-Officer/ Superintendent of Correctional Services | Chief Superintendent of Correctional Services | 11.6.1993
+Officer/Superintendent of Correctional Services | Chief Superintendent of Correctional Services | 11.6.1993
 
 Senior Superintendent of Correctional Services | 1.2.1982
 
@@ -1142,7 +1150,7 @@ Senior Police Communications Officer | 7.1.1976
 
 Police Communications Officer | 7.1.1976
 
-Police Inspector/ Superintendent | Chief Superintendent of Police | 1.4.1948
+Police Inspector/Superintendent | Chief Superintendent of Police | 1.4.1948
 
 Senior Superintendent of Police | 1.4.1951
 
@@ -1256,6 +1264,8 @@ Assistant Recreation and Sport Officer II | 10.2.1982
 
 Registered Nurse | Principal Nursing Officer Regional Nursing Officer Chief Nursing Officer Senior Nursing Officer Nursing Officer Registered Nurse Student Nurse | 12.2.1993 11.11.1981 1.4.1971 1.10.1979 4.5.1990 17.12.1975 1.4.1957
 
+Registrar of Companies | Registrar of Companies | 1.5.1993
+
 Registrar, District Court | Registrar, District Court | 23.6.2000
 
 Registrar, High Court | Registrar, High Court | 9.12.1932
@@ -1265,8 +1275,6 @@ Senior Deputy Registrar, High Court | 10.7.1985
 Deputy Registrar, High Court | 12.3.1999
 
 Assistant Registrar, High Court | 29.11.1972
-
-Registrar of Companies | Registrar of Companies | 1.5.1993
 
 Registry Manager | Registry Manager | 1.5.1993
 
@@ -1374,7 +1382,7 @@ Staff Officer, Civil Aid Service | Chief Staff Officer, Civil Aid Service | 23.3
 
 Staff Officer, Civil Aid Service | 9.12.1987
 
-Station Officer/ Divisional Officer | Senior Divisional Officer Divisional Officer | 30.8.1979 1.4.1970
+Station Officer/Divisional Officer | Senior Divisional Officer Divisional Officer | 30.8.1979 1.4.1970
 
 Assistant Divisional Officer | 1.4.1970
 
@@ -1398,7 +1406,9 @@ Structural Engineer | 6.7.1948
 
 Assistant Structural Engineer | 1.4.1950
 
-Superintendent of Aids to Navigation | Superintendent of Aids to Navigation Assistant Superintendent of Aids to Navigation | 25.6.1986 25.6.1986
+Superintendent of Aids to Navigation | Superintendent of Aids to Navigation | 25.6.1986
+
+Assistant Superintendent of Aids to Navigation | 25.6.1986
 
 Supervisor of Typing Services | Supervisor of Typing Services | 1.4.1976
 
@@ -1574,4 +1584,4 @@ Workshop Attendant | Workshop Attendant | 1.10.2008
 
 Workshop Instructor | Workshop Instructor I Workshop Instructor II Workshop Instructor III | 1.4.1972 1.4.1972 24.6.1981
 
-(Schedule 1 amended L.N. 244 of 2003; L.N. 13 of 2008; L.N. 80 of 2011; L.N. 85 of 2014; L.N. 121 of 2017)
+(Schedule 1 amended L.N. 244 of 2003; L.N. 13 of 2008; L.N. 80 of 2011; L.N. 85 of 2014; E.R. 5 of 2022)

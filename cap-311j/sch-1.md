@@ -1,8 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 4A]
 
-VEHICLE DESIGN STANDARDS FOR SMOKE EMISSION FROM MOTOR VEHICLES
+Vehicle Design Standards for Smoke Emission from Motor Vehicles
+
+(Format changes—E.R. 5 of 2022)
 
 Test procedure | Maximum permitted smoke level | Maximum permitted smoke level in absolute units of light absorption
 

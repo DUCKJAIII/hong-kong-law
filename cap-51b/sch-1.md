@@ -1,20 +1,22 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 2(1)]
 
-Fees | $
+Fees
+
+$
 
 1. | Fee for application for construction approval of construction work (regulation 4(2)(b)(ii))—
 
-(a) | in the case of a gas installation referred to in paragraph (a) or (b) of the definition of “notifiable gas installation” (應具報氣體裝置) | 21,550
+(a) | in the case of a gas installation referred to in paragraph (a) or (b) of the definition of notifiable gas installation | 21,550
 
-(b) | in the case of a gas installation referred to in paragraph (c) of the definition of “notifiable gas installation” (應具報氣體裝置) | 10,110
+(b) | in the case of a gas installation referred to in paragraph (c) of the definition of notifiable gas installation | 10,110
 
-(c) | in the case of a gas installation referred to in paragraph (d) of the definition of “notifiable gas installation” (應具報氣體裝置) | 7,230
+(c) | in the case of a gas installation referred to in paragraph (d) of the definition of notifiable gas installation | 7,230
 
-(d) | in the case of a gas installation referred to in paragraph (e) of the definition of “notifiable gas installation” (應具報氣體裝置) | 3,540
+(d) | in the case of a gas installation referred to in paragraph (e) of the definition of notifiable gas installation | 3,540
 
-(e) | in the case of a gas installation referred to in paragraph (f) of the definition of “notifiable gas installation” (應具報氣體裝置)—
+(e) | in the case of a gas installation referred to in paragraph (f) of the definition of notifiable gas installation—
 
 (i) | where the store is designed to contain not more than 0.25 tonnes of liquefied petroleum gas | 2,390
 
@@ -24,19 +26,19 @@ Fees | $
 
 (iv) | where the store is designed to contain more than 25 tonnes of liquefied petroleum gas | 13,750
 
-(f) | in the case of a gas installation referred to in paragraph (g) of the definition of “notifiable gas installation” (應具報氣體裝置) | 4,820
+(f) | in the case of a gas installation referred to in paragraph (g) of the definition of notifiable gas installation | 4,820
 
 2. | Fee for request for approval to use notifiable gas installation (regulation 6(1)(b))— (L.N. 259 of 1997)
 
-(a) | in the case of a gas installation referred to in paragraph (a) or (b) of the definition of “notifiable gas installation” (應具報氣體裝置) | 14,580
+(a) | in the case of a gas installation referred to in paragraph (a) or (b) of the definition of notifiable gas installation | 14,580
 
-(b) | in the case of a gas installation referred to in paragraph (c) of the definition of “notifiable gas installation” (應具報氣體裝置) | 6,520
+(b) | in the case of a gas installation referred to in paragraph (c) of the definition of notifiable gas installation | 6,520
 
-(c) | in the case of a gas installation referred to in paragraph (d) of the definition of “notifiable gas installation” (應具報氣體裝置) | 4,960
+(c) | in the case of a gas installation referred to in paragraph (d) of the definition of notifiable gas installation | 4,960
 
-(d) | in the case of a gas installation referred to in paragraph (e) of the definition of “notifiable gas installation” (應具報氣體裝置) | 2,120
+(d) | in the case of a gas installation referred to in paragraph (e) of the definition of notifiable gas installation | 2,120
 
-(e) | in the case of a gas installation referred to in paragraph (f) of the definition of “notifiable gas installation” (應具報氣體裝置)—
+(e) | in the case of a gas installation referred to in paragraph (f) of the definition of notifiable gas installation—
 
 (i) | where the store is designed to contain not more than 0.25 tonnes of liquefied petroleum gas | 1,560
 
@@ -46,7 +48,7 @@ Fees | $
 
 (iv) | where the store is designed to contain more than 25 tonnes of liquefied petroleum gas | 9,950
 
-(f) | in the case of a gas installation referred to in paragraph (g) of the definition of “notifiable gas installation” (應具報氣體裝置) | 2,950
+(f) | in the case of a gas installation referred to in paragraph (g) of the definition of notifiable gas installation | 2,950
 
 3. | Fee for issue of permit (regulation 26(1))—
 
@@ -62,4 +64,4 @@ Fees | $
 
 5. | Fee for issue of duplicate permit or label | 230
 
-(L.N. 314 of 1993; L.N. 604 of 1994; L.N. 35 of 1997; L.N. 23 of 1998; L.N. 136 of 1998)
+(L.N. 314 of 1993; L.N. 604 of 1994; L.N. 35 of 1997; L.N. 23 of 1998; L.N. 136 of 1998; E.R. 5 of 2022)

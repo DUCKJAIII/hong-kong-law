@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [para. 3(2)] (26 of 2002 s. 4)
 
-DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
+Drug Trafficking (Recovery of Proceeds) Ordinance as Modified
 
 - 1. .............................
 
@@ -10,7 +10,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (1) In this Ordinance, unless the context otherwise requires—
 
-    - “authorized officer” (獲授權人) means—
+    - authorized officer (獲授權人) means—
 
       - (a) any police officer;
 
@@ -18,11 +18,11 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
       - (c) any other person authorized in writing by the Secretary for Justice for the purposes of this Ordinance; (L.N. 362 of 1997)
 
-    - “corresponding law” (相應的法律) has the same meaning as in section 2(1) of the Dangerous Drugs Ordinance (Cap. 134);
+    - corresponding law (相應的法律) has the same meaning as in section 2(1) of the Dangerous Drugs Ordinance (Cap. 134);
 
-    - “dangerous drug” (毒品) has the same meaning as in section 2(1) of the Dangerous Drugs Ordinance (Cap. 134);
+    - dangerous drug (毒品) has the same meaning as in section 2(1) of the Dangerous Drugs Ordinance (Cap. 134);
 
-    - “dealing” (處理), in relation to property referred to in the definition of “drug trafficking” or section 10(1), includes—
+    - dealing (處理), in relation to property referred to in the definition of drug trafficking or section 10(1), includes—
 
       - (a) receiving or acquiring the property;
 
@@ -34,7 +34,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
       - (e) using the property to borrow money, or as security (whether by way of charge, mortgage or pledge or otherwise); (89 of 1995 s. 33)
 
-    - “drug trafficking” (販毒) means doing or being concerned in, whether in Hong Kong or elsewhere, any act constituting—
+    - drug trafficking (販毒) means doing or being concerned in, whether in Hong Kong or elsewhere, any act constituting—
 
       - (a) an offence specified in Schedule 1; or
 
@@ -42,11 +42,11 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
     - and includes dealing, whether in Hong Kong or elsewhere, with any property which in whole or in part directly or indirectly represents any person’s proceeds of drug trafficking; (89 of 1995 s. 33)
 
-    - “interest” (權益) in relation to property, includes right;
+    - interest (權益) in relation to property, includes right;
 
-    - “property” (財產) includes both movable and immovable property within the meaning of section 3 of the Interpretation and General Clauses Ordinance (Cap. 1);
+    - property (財產) includes both movable and immovable property within the meaning of section 3 of the Interpretation and General Clauses Ordinance (Cap. 1);
 
-    - “Registrar” (司法常務官) means the Registrar of the High Court. (89 of 1995 s. 33; 25 of 1998 s. 2)
+    - Registrar (司法常務官) means the Registrar of the High Court. (89 of 1995 s. 33; 25 of 1998 s. 2)
 
   - (2) The expressions listed in the left hand column below are respectively defined or (as the case may be) fall to be construed in accordance with the provisions of this Ordinance listed in the right hand column in relation to those expressions.
 
@@ -76,7 +76,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (4) .
 
-  - (5) References in this Ordinance to property received in connection with drug trafficking include a reference to property received both in that connection and in some other connection, and whether received before or after the commencement of the Drug Trafficking (Recovery of Proceeds) (Designated Countries and Territories) Order (Cap. 405 sub. leg. A) and whether received in connection with drug trafficking carried on by the recipient or some other person.
+  - (5) References in this Ordinance to property received in connection with drug trafficking include a reference to property received both in that connection and in some other connection, and whether received before or after the commencement* of the Drug Trafficking (Recovery of Proceeds) (Designated Countries and Territories) Order (Cap. 405 sub. leg. A) and whether received in connection with drug trafficking carried on by the recipient or some other person.
 
   - (6) Subsections (7) to (13) shall have effect for the interpretation of this Ordinance.
 
@@ -104,6 +104,10 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (13) An order is subject to appeal until (disregarding any power of a court to grant leave to appeal out of time) there is not further possibility of an appeal on which the order could be varied or set aside.
 
+- Editorial Note:
+
+- * Commencement date: 18 January 1991.
+
 - 3. External confiscation orders
 
   - (1) An order made by a court in a designated country for the purpose of—
@@ -118,13 +122,13 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
     - (b) depriving a person of a pecuniary advantage obtained in connection with drug trafficking,
 
-  - and whether the proceedings which gave rise to the order are criminal or civil in nature, and whether those proceedings are in the form of proceedings against a person or property, is referred to in this Ordinance as an “external confiscation order” (外地沒收令). (87 of 1997 s. 36)
+  - and whether the proceedings which gave rise to the order are criminal or civil in nature, and whether those proceedings are in the form of proceedings against a person or property, is referred to in this Ordinance as an external confiscation order (外地沒收令). (87 of 1997 s. 36)
 
   - (2) In subsection (1) the reference to an order includes any order, decree, direction or judgment, or any part thereof, however described.
 
   - (3)
 
-    - A person (however described in the proceedings in the designated country) against whom, or in relation to whose property, an external confiscation order has been, or may be, made is referred to in this Ordinance as “the defendant” (被告). (L.N. 247 of 1993)
+    - A person (however described in the proceedings in the designated country) against whom, or in relation to whose property, an external confiscation order has been, or may be, made is referred to in this Ordinance as the defendant (被告). (L.N. 247 of 1993)
 
 - 4-6. .............................
 
@@ -140,7 +144,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (1)
 
-    - In this Ordinance, “realisable property” (可變現財產) means, subject to subsection (2)—
+    - In this Ordinance, realisable property (可變現財產) means, subject to subsection (2)—
 
       - (a) in relation to an external confiscation order—
 
@@ -178,7 +182,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (5)
 
-    - Subject to subsection (10), references in this Ordinance to the value at any time (referred to in subsection (6) as “the material time” (關鍵時間)) of a gift caught by this Ordinance or of any payment or reward are references to—
+    - Subject to subsection (10), references in this Ordinance to the value at any time (referred to in subsection (6) as the material time (關鍵時間)) of a gift caught by this Ordinance or of any payment or reward are references to—
 
       - (a) the value of the gift, payment or reward to the recipient when he received it adjusted to take account of subsequent changes in the value of money; or
 
@@ -196,7 +200,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (7)-(8) .
 
-  - (9) A gift (including a gift made before the commencement of the Drug Trafficking (Recovery of Proceeds) (Designated Countries and Territories) Order (Cap. 405 sub. leg. A)) is caught by this Ordinance if—
+  - (9) A gift (including a gift made before the commencement* of the Drug Trafficking (Recovery of Proceeds) (Designated Countries and Territories) Order (Cap. 405 sub. leg. A)) is caught by this Ordinance if—
 
     - (a) it was made by the defendant at any time since the beginning of the period of 6 years ending when the proceedings were instituted against him; or
 
@@ -236,6 +240,10 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (12) Where a person obtains a pecuniary advantage referred to in section 3(1)(b), he is to be treated for the purposes of this Ordinance as if he had obtained in connection with the drug trafficking to which the advantage relates a sum of money equal to the value of the advantage, and the other provisions of this Ordinance shall be construed accordingly. (87 of 1997 s. 36)
 
+- Editorial Note:
+
+- * Commencement date: 18 January 1991.
+
 - 8. .............................
 
 - 9. Cases in which restraint orders and charging orders may be made
@@ -258,7 +266,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
 - 10. Restraint orders
 
-  - (1) The Court of First Instance may by order (in this Ordinance referred to as a “restraint order” (限制令)) prohibit any person from dealing with any realisable property, subject to such conditions and exceptions as may be specified in the order. (25 of 1998 s. 2)
+  - (1) The Court of First Instance may by order (in this Ordinance referred to as a restraint order (限制令)) prohibit any person from dealing with any realisable property, subject to such conditions and exceptions as may be specified in the order. (25 of 1998 s. 2)
 
   - (2) A restraint order may apply to any realisable property, including property transferred to a person after the making of the order. (L.N. 247 of 1993)
 
@@ -396,11 +404,11 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
     - “(2) An application under section 10(4) or 11(3) shall be supported by an affidavit which shall—
 
-    - (a) state, where applicable, the grounds for believing that an external confiscation order may be made in the proceedings instituted or to be instituted in the designated country concerned;
+      - (a) state, where applicable, the grounds for believing that an external confiscation order may be made in the proceedings instituted or to be instituted in the designated country concerned;
 
-    - (b) to the best of the deponent’s ability, give particulars of the realisable property in respect of which the order is sought and specify the person or persons holding such property;
+      - (b) to the best of the deponent’s ability, give particulars of the realisable property in respect of which the order is sought and specify the person or persons holding such property;
 
-    - (c) in a case to which section 9(2) applies, indicate when it is intended that proceedings should be instituted in the designated country concerned.”.
+      - (c) in a case to which section 9(2) applies, indicate when it is intended that proceedings should be instituted in the designated country concerned.”.
 
   - (3) (Repealed 89 of 1995 s. 33)
 
@@ -564,9 +572,9 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (5) In this section—
 
-    - “company” (公司) means any company which may be wound up under the Companies (Winding Up and Miscellaneous Provisions) Ordinance (Cap. 32); (28 of 2012 ss. 912 & 920)
+    - company (公司) means any company which may be wound up under the Companies (Winding Up and Miscellaneous Provisions) Ordinance (Cap. 32); (28 of 2012 ss. 912 & 920)
 
-    - “the relevant time” (有關時間) means—
+    - the relevant time (有關時間) means—
 
       - (a) where no order for the winding up of the company has been made, the time of the passing of the resolution for voluntary winding up;
 
@@ -596,7 +604,7 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
   - (3)
 
-    - In this section “insolvency officer” (債務處理人) means—
+    - In this section insolvency officer (債務處理人) means—
 
       - (a) the Official Receiver; or
 
@@ -626,9 +634,11 @@ DRUG TRAFFICKING (RECOVERY OF PROCEEDS) ORDINANCE AS MODIFIED
 
 - 31. Amendment of Schedules The Chief Executive in Council may, by order, amend Schedule 1, 1A or 2. (89 of 1995 s. 33; 15 of 1999 s. 3)
 
-SCHEDULE 1 | [s. 2]
+Schedule 1
 
-DRUG TRAFFICKING OFFENCES
+[s. 2]
+
+Drug Trafficking Offences
 
 Item | Offence | Description*
 
@@ -658,13 +668,15 @@ Item | Offence | Description*
 
 12. | aiding, abetting, counselling or procuring the commission of any of the offences specified in items 1 to 7 | —
 
-* Note: The short description of offences in this Schedule is for ease of reference only.
+* Note: | The short description of offences in this Schedule is for ease of reference only.
 
 (89 of 1995 s. 33)
 
-SCHEDULE 1A | [s. 2(11)]
+Schedule 1A
 
-INSTITUTION OF PROCEEDINGS
+[s. 2(11)]
+
+Institution of Proceedings
 
 Designated country | Point at which proceedings are instituted
 
@@ -720,9 +732,11 @@ Scotland | (a) | when a petition warrant is granted; or
 
 United States of America | When an indictment, information or complaint has been filed against a person in respect of an offence.
 
-SCHEDULE 2 | [s. 11]
+Schedule 2
 
-ASSETS ON WHICH A CHARGING ORDER MAY BE IMPOSED
+[s. 11]
+
+Assets on which a Charging Order may be Imposed
 
 - 1. Land in Hong Kong.
 
@@ -740,8 +754,8 @@ ASSETS ON WHICH A CHARGING ORDER MAY BE IMPOSED
 
   - (a)
 
-    - the terms “Government stock” (政府證券) and “land” (土地) have the same meaning as in section 2 of the High Court Ordinance (Cap. 4); (25 of 1998 s. 2)
+    - the terms Government stock (政府證券) and land (土地) have the same meaning as in section 2 of the High Court Ordinance (Cap. 4); (25 of 1998 s. 2)
 
   - (b)
 
-    - the terms “stock” (股份) and “unit trust” (單位信託基金) have the same meaning as in section 20A of that Ordinance.
+    - the terms stock (股份) and unit trust (單位信託基金) have the same meaning as in section 20A of that Ordinance.
