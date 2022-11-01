@@ -13,6 +13,7 @@ s-010.md
 s-011.md
 s-012.md
 s-013.md
+s-013A.md
 s-014.md
 s-015.md
 s-016.md
@@ -90,4 +91,6 @@ s-050.md
 s-051.md
 s-052.md
 s-053.md
+s-054.md
+sch-1.md
 sch.md
