@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 12]
 
-PROPERTY TO VEST IN THE CORPORATION
+Property to Vest in the Corporation
 
 - 1. All that piece or parcel of land registered at the Land Registry being the Remaining Portion of Lot No. 1822 in D.D. 10 at Paak Ngau Shek, New Territories, Hong Kong and registered in the name of the Association. (Amended 20 of 2002 s. 5)
 
