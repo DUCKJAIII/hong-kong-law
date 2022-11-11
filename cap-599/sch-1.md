@@ -58,6 +58,8 @@ Scheduled Infectious Diseases
 
 - 23. Measles (麻疹)
 
+- 23A. Melioidosis (類鼻疽) (Added L.N. 215 of 2022)
+
 - 24. Meningococcal infection (invasive) (腦膜炎雙球菌感染(侵入性))
 
 - 24A. Middle East Respiratory Syndrome (中東呼吸綜合症) (Added L.N. 104 of 2013)
