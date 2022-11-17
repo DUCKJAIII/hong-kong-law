@@ -1,8 +1,10 @@
-AIR POLLUTION CONTROL (FURNACES, OVENS AND CHIMNEYS) (INSTALLATION AND ALTERATION) REGULATIONS
+Air Pollution Control (Furnaces, Ovens and Chimneys) (Installation and Alteration) Regulations
 
 (Cap. 311, section 43)
 
 [15 December 1972]
+
+(Format changes—E.R. 5 of 2022)
 
 Editorial Note:
 

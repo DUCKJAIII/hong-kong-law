@@ -1,16 +1,16 @@
-# SCHEDULE
+# Schedule
 
 [reg. 25]
 
-FORM 1
+Form 1
 
-Notice of investigation MERCHANT SHIPPING ORDINANCE (Chapter 281) MERCHANT SHIPPING (MARINE COURTS) REGULATIONS Notice of Investigation
+Notice of investigation Merchant Shipping Ordinance (Chapter 281) MERCHANT SHIPPING (MARINE COURTS) REGULATIONS Notice of Investigation
 
 TO .
 
 .
 
-TAKE NOTICE that
+Take Notice that
 
 * | a marine court has been appointed under section 52 of the Merchant Shipping Ordinance to make investigation as to a casualty affecting
 
@@ -32,26 +32,26 @@ Dated this . day of . 19 .
 
 ** Delete if inapplicable.
 
-(L.N. 144 of 1971) FORM 2 Summons to witness MERCHANT SHIPPING (MARINE COURTS) REGULATIONS
+(L.N. 144 of 1971) __________ Form 2 Summons to witness MERCHANT SHIPPING (MARINE COURTS) REGULATIONS
 
 TO .
 
 .
 
-WHEREAS—
+Whereas—
 
 * | a marine court has been appointed under section 52 of the Merchant Shipping Ordinance to make investigation as to a casualty affecting
 
 * | a marine court has been appointed under section 52 of the Merchant Shipping Ordinance to inquire into charges of incompetency/misconduct on the part of . when
 
-AND WHEREAS it appears that you are likely to give evidence which is material to the investigation/inquiry.
+And whereas it appears that you are likely to give evidence which is material to the investigation/inquiry.
 
-THESE ARE, THEREFORE, to require you to be and appear on . day the . day of . 19 . at . o’clock in the . noon at . before the marine court then sitting there to testify what you know concerning the matter of the investigation/inquiry.
+These are, therefore, to require you to be and appear on . day the . day of . 19 . at . o’clock in the . noon at . before the marine court then sitting there to testify what you know concerning the matter of the investigation/inquiry.
 
 Dated this . day of . 19 .
 
 .
 
-President.
+President
 
-* Delete whichever is inapplicable.
+* Delete whichever is inapplicable. (E.R. 5 of 2022)

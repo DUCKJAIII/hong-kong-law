@@ -1,10 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
+
+Form 1
 
 [reg. 6(3)]
 
-FORM 1
-
-MERCHANT SHIPPING (TRAWLER SURVEY) REGULATIONS DECLARATION OF SURVEY
+Merchant Shipping (Trawler Survey) Regulations DECLARATION OF SURVEY
 
 Name of Ship | Port of Registry Official Number | Gross Tonnage | Name & Address of Owner, Agent or Master
 
@@ -24,21 +24,23 @@ Dated at Hong Kong, this . day of . 19 .
 
 .
 
-Government Surveyor.
+Government Surveyor
 
-(24 of 2005 s. 36)
+(24 of 2005 s. 36; E.R. 5 of 2022)
 
-_
+__________
 
-FORM 2 | [reg. 7]
+Form 2
 
-MERCHANT SHIPPING (TRAWLER SURVEY) REGULATIONS CERTIFICATE OF SURVEY
+[reg. 7]
+
+Merchant Shipping (Trawler Survey) Regulations CERTIFICATE OF SURVEY
 
 Name of Ship | Port of Registry Official Number | Gross Tonnage
 
 This is to certify:—
 
-  - 1. That the above-mentioned ship has been duly surveyed in accordance with the provisions of the Merchant Shipping (Trawler Survey) Regulations.
+  - 1. That the above-mentioned ship has been duly surveyed in accordance with the provisions of the Merchant Shipping (Trawler Survey) Regulations (Cap. 281 sub. leg. L).
 
   - 2. That the hull, closing appliances, freeing ports, guard rails, machinery installation, fuel oil installation, pressure vessels, bilge pumping and draining, and steering gear are in all respects satisfactory for the purpose intended.
 
@@ -54,6 +56,6 @@ Issued at Hong Kong, the . day of . 19 .
 
 .
 
-Director of Marine.
+Director of Marine
 
-(L.N. 543 of 1996)
+(L.N. 543 of 1996; E.R. 5 of 2022)

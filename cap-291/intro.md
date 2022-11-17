@@ -3,3 +3,5 @@ To provide for the control of the landing and wholesale marketing of marine fish
 (Amended 14 of 1978 s. 2)
 
 [21 December 1962] G.N.A. 126 of 1962
+
+(Format changes—E.R. 5 of 2022)

@@ -1,10 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [reg. 6(2)]
 
-INSTRUCTIONS TO SURVEYORS
+Instructions to Surveyors
 
-SURVEY OF TRAWLERS
+Survey of Trawlers
 
 - 1. Examination of a trawler shall, if possible, be carried out in the presence of the owner, agent or master of the trawler.
 
@@ -50,7 +50,7 @@ SURVEY OF TRAWLERS
 
 - 4. If survey of a trawler is carried out by more than one Government surveyor, each such surveyor shall make a declaration of survey respect of any item in the declaration of survey which concerns him and cancel the rest of the items. All such declarations of survey shall be considered together for the issue of a certificate of survey.
 
-ANNEX PART 1—FIRE-FIGHTING APPLIANCES
+Annex Part 1—Fire-Fighting Appliances
 
 - 1. Every trawler shall be provided with appliances whereby at least one jet of water can reach any part of the trawler normally accessible to the persons on the trawler while it is being navigated and any store room and any part of any cargo space when empty.
 
@@ -80,7 +80,7 @@ ANNEX PART 1—FIRE-FIGHTING APPLIANCES
 
 - 10. Every trawler shall be provided with at least one fireman’s axe.
 
-PART 2—LIFE SAVING APPLIANCES
+Part 2—Life Saving Appliances
 
 - 1. Subject to paragraph 2 of this Annex, every trawler shall carry—
 

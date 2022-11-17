@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [reg. 10]
 
-FORM OF CERTIFICATE OF APPROVAL
+Form of Certificate of Approval
 
 Air Pollution Control (Furnaces, Ovens And Chimneys)
 
