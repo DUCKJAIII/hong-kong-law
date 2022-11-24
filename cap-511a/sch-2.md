@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 5]
 
-FEES
+Fees
 
 Item | Matter in respect of which the fee is payable | Fee $
 

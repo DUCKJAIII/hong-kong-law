@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 2]
 
-AUTHORIZED REDUCTION AMOUNT
+Authorized Reduction Amount
 
 Item | Licence | Amount $
 

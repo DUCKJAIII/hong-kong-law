@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 4]
 
-INDEX
+Index
 
 Register of licences | Form 1
 
@@ -412,7 +412,9 @@ to
 
 to carry on estate agency work as an estate agent.
 
-This licence shall, unless earlier suspended or revoked, cease to have effect on _.
+This licence shall, unless earlier suspended or revoked, cease to
+
+have effect on | .
 
 This licence is subject to the conditions set out herein.
 
@@ -468,7 +470,9 @@ to
 
 to carry on estate agency work as an estate agent.
 
-This licence shall, unless earlier suspended or revoked, cease to have effect on _.
+This licence shall, unless earlier suspended or revoked, cease to
+
+have effect on | .
 
 This licence is subject to the conditions set out herein.
 
@@ -524,7 +528,9 @@ to
 
 to carry on estate agency work as a salesperson.
 
-This licence shall, unless earlier suspended or revoked, cease to have effect on _.
+This licence shall, unless earlier suspended or revoked, cease to
+
+have effect on | .
 
 This licence is subject to the conditions set out herein.
 
@@ -610,7 +616,7 @@ Business Name of Partnership
 
 B-2 | Particulars of Partner
 
-Name in English (Surname first) | Name in Chinese | H.K.I.D. Card/Travel Document *No. | Estate Agent’s Licence No. (if applicable)
+Name in English (Surname first) | Name in Chinese | H.K.I.D. Card/Travel Document* No. | Estate Agent’s Licence No. (if applicable)
 
 B-3 | Declaration | Note: | Questions 1 to 5 below refer to factors which will be considered in the determination for the grant of Statement of Particulars of Business. They form an integral part of this form and must be answered.
 
@@ -620,7 +626,7 @@ Yes | No
 
 2. | Are you a director or officer of a company which is now disqualified under the Estate Agents Ordinance (Cap. 511) for holding a licence, or were you a director or officer of that company at the date when the company was so disqualified? | □ | □
 
-3. | Are you a mentally disordered person or a patient within the meaning of section 2 of the Mental Health Ordinance (Cap.136)? | □ | □
+3. | Are you a mentally disordered person or a patient within the meaning of section 2 of the Mental Health Ordinance (Cap. 136)? | □ | □
 
 4. | Have you ever been convicted, whether in Hong Kong or elsewhere, on the basis of any fraudulent, corrupt or dishonest acts? | □ | □
 
@@ -634,7 +640,7 @@ Date (DD/MM/YYYY) | Name of Partner (in BLOCK LETTERS) | Signature
 
 B-2 | Particulars of Partner
 
-Name in English (Surname first) | Name in Chinese | H.K.I.D. Card/Travel Document *No. | Estate Agent’s Licence No. (if applicable)
+Name in English (Surname first) | Name in Chinese | H.K.I.D. Card/Travel Document* No. | Estate Agent’s Licence No. (if applicable)
 
 B-3 | Declaration | Note: | Questions 1 to 5 below refer to factors which will be considered in the determination for the grant of Statement of Particulars of Business. They form an integral part of this form and must be answered.
 
@@ -644,7 +650,7 @@ Yes | No
 
 2. | Are you a director or officer of a company which is now disqualified under the Estate Agents Ordinance (Cap. 511) for holding a licence, or were you a director or officer of that company at the date when the company was so disqualified? | □ | □
 
-3. | Are you a mentally disordered person or a patient within the meaning of section 2 of the Mental Health Ordinance (Cap.136)? | □ | □
+3. | Are you a mentally disordered person or a patient within the meaning of section 2 of the Mental Health Ordinance (Cap. 136)? | □ | □
 
 4. | Have you ever been convicted, whether in Hong Kong or elsewhere, on the basis of any fraudulent, corrupt or dishonest acts? | □ | □
 
@@ -656,7 +662,7 @@ I hereby declare that all the foregoing information is FULL, COMPLETE AND TRUE t
 
 Date (DD/MM/YYYY) | Name of Partner (in BLOCK LETTERS) | Signature
 
-(L.N. 147 of 2001)
+(L.N. 147 of 2001; E.R. 5 of 2022)
 
 __________
 
@@ -678,7 +684,11 @@ Business Name
 
 Place of business
 
-This Statement of Particulars of Business is valid from _to_. The licensee(s) above is/are subject to the conditions set out herein.
+This Statement of Particulars of Business is valid from
+
+to | .
+
+The licensee(s) above is/are subject to the conditions set out herein.
 
 General Conditions
 
@@ -718,7 +728,7 @@ __________
 
 Form 10 | ESTATE AGENTS AUTHORITY APPLICATION FOR REPLACEMENT OF LICENCE/STATEMENT OF PARTICULARS OF BUSINESS
 
-Sections 55(1)(c) and (d) of the Estate Agents Ordinance (Cap. 511) makes it an offence punishable by a fine at level 6 and/or imprisonment for 1 year on conviction upon indictment or by a fine at level 5 and/or imprisonment for 6 months on summary conviction if a person makes any false or misleading statement or furnishes any false or misleading information in connection with an application for the grant or renewal of a licence.
+Section 55(1)(c) and (d) of the Estate Agents Ordinance (Cap. 511) makes it an offence punishable by a fine at level 6 and/or imprisonment for 1 year on conviction upon indictment or by a fine at level 5 and/or imprisonment for 6 months on summary conviction if a person makes any false or misleading statement or furnishes any false or misleading information in connection with an application for the grant or renewal of a licence.
 
 Note: | 1) | This form has to be completed and signed by the licensee.
 
@@ -754,7 +764,7 @@ Date (DD/MM/YYYY) | Name of Representative (for company licensee only) (in BLOCK
 
 Estate Agent’s Licence (Individual) number of Representative (for company licensee only) | Signature of licensee (Authorized signature and company chop are required if the licensee is a company, a sole proprietor or a partner)
 
-(L.N. 147 of 2001)
+(L.N. 147 of 2001; E.R. 5 of 2022)
 
 __________
 
@@ -1132,7 +1142,7 @@ Yes | No
 
 2. | Are you a director or officer of a company which is now disqualified under the Estate Agents Ordinance (Cap. 511) for holding a licence, or were you a director or officer of that company at the date when the company was so disqualified? | □ | □
 
-3. | Are you a mentally disordered person or a patient within the meaning of section 2 of the Mental Health Ordinance (Cap.136)? | □ | □
+3. | Are you a mentally disordered person or a patient within the meaning of section 2 of the Mental Health Ordinance (Cap. 136)? | □ | □
 
 4. | Have you ever been convicted, whether in Hong Kong or elsewhere, on the basis of any fraudulent, corrupt or dishonest acts? | □ | □
 
@@ -1168,4 +1178,4 @@ I hereby declare that all the foregoing information is FULL, COMPLETE AND TRUE t
 
 Date (DD/MM/YYYY) | Name of Partner (in BLOCK LETTERS) | Signature
 
-(L.N. 147 of 2001)
+(L.N. 147 of 2001; E.R. 5 of 2022)
