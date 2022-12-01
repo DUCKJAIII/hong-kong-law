@@ -1,27 +1,29 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 5]
 
-PRESCRIBED ARTICLES
+Prescribed Articles
 
-- 1. Any plate or plated articles.
+- 1. Any plate or plated articles
 
-- 2. Linen or articles of clothing.
+- 2. Linen or articles of clothing
 
-- 3. Pictures or prints.
+- 3. Pictures or prints
 
-- 4. China, glassware or antiques.
+- 4. China, glassware or antiques
 
-- 5. Items of furniture.
+- 5. Items of furniture
 
-- 6. Items of jewellery.
+- 6. Items of jewellery
 
-- 7. Household appliances and utensils.
+- 7. Household appliances and utensils
 
-- 8. Electrical appliances and equipment.
+- 8. Electrical appliances and equipment
 
-- 9. Articles of personal use or ornament.
+- 9. Articles of personal use or ornament
 
-- 10. Ornaments and musical instruments.
+- 10. Ornaments and musical instruments
 
-- 11. Any scientific instrument or apparatus.
+- 11. Any scientific instrument or apparatus
+
+(Amended E.R. 5 of 2022)

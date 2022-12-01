@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 37]
 
-CONTENTS OF FIRST AID BOXES
+Contents of First Aid Boxes
 
 - (a) A copy of a leaflet issued by the Director of Health giving advice on first-aid treatment. (L.N. 76 of 1989)
 

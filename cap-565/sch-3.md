@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 39]
 
-TRANSITIONAL AND SAVINGS
+Transitional and Savings
 
 - 1. Continuance of employment
 
@@ -10,13 +10,17 @@ TRANSITIONAL AND SAVINGS
 
     - (a) a person who, immediately before the appointed day was employed by HKIEC, HKITCC or PHKSPCL, continues to be employed by the Corporation on the same terms and conditions, including the remuneration payable, as applied to that person immediately before that day; and
 
-    - (b) there is no break or interruption in the employment of such person only because of the commencement of Part VII of this Ordinance.
+    - (b) there is no break or interruption in the employment of such person only because of the commencement* of Part VII of this Ordinance.
 
   - (2) The employment of a person referred to in subsection (1) may be terminated, or the terms and conditions of such employment varied, after the appointed day by the Corporation in the same manner and to the same extent as immediately before that day.
 
   - (3) Notwithstanding section 14 of this Ordinance, the person who held the offices of the Chief Executive of HKIEC, the Chief Executive Officer of HKITCC and the Chief Executive Officer of PHKSPCL immediately before the appointed day becomes the Chief Executive Officer of the Corporation as if he were appointed under that section, and holds such office until the Board makes the appointment under that section.
 
   - (4) The person referred to in subsection (3) is employed by the Corporation on the same terms and conditions, including the remuneration payable, as applied to that person immediately before that day.
+
+- Editorial Note:
+
+- * Commencement date: 1 May 2001.
 
 - 2. Unexpired term of office The term of office of the chairman or any other member of—
 
@@ -50,7 +54,7 @@ TRANSITIONAL AND SAVINGS
 
   - (2)
 
-    - In this section “documents” (文件) has the same meaning as in section 46 of the Evidence Ordinance (Cap. 8).
+    - In this section documents (文件) has the same meaning as in section 46 of the Evidence Ordinance (Cap. 8).
 
 - 7. Effect of existing agreements, etc. Any agreement, arrangement or contract made or entered into or transaction effected or other thing done by, to or in relation to HKIEC, HKITCC or PHKSPCL which is in force or effective immediately before the appointed day or which is to take effect on or after that day shall have effect as from that day as if made, entered into, effected or done by, to or in relation to the Corporation (as the case may be).
 

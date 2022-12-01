@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 4]
 
-CONSTITUTION AND PROCEEDINGS OF BOARD
+Constitution and Proceedings of Board
 
 - 1. Membership of Board
 

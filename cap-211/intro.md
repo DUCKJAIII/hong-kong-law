@@ -3,3 +3,5 @@ To provide for the design, manufacture and installation of aerial ropeways, the 
 (Amended 37 of 1981 s. 2)
 
 [30 April 1976]
+
+(Format changes—E.R. 5 of 2022)
