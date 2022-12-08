@@ -1,8 +1,8 @@
-# FIFTH SCHEDULE
+# Fifth Schedule
 
 [reg. 6(2)(d)]
 
-METHOD OF DETERMINING TEMPERATURE OF LIQUID FUEL
+Method of Determining Temperature of Liquid Fuel
 
 - 1. The temperature of liquid fuel at the burner tip or point of ignition may be determined by—
 

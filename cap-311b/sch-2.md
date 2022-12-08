@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 6(2)(a)]
 
-METHOD OF TAKING SAMPLE OF DUST AND GRIT
+Method of Taking Sample of Dust and Grit
 
 - 1. Any sample required to determine the grit or dust burden from any furnace, oven, chimney, flue or industrial plant shall be taken when the appliance or plant is operating under normal running conditions and the period during which the sample is taken may include any period when customary peak loads are experienced.
 

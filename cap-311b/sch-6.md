@@ -1,8 +1,8 @@
-# SIXTH SCHEDULE
+# Sixth Schedule
 
 [reg. 10]
 
-LIMITS OF EMISSION OF DUST AND GRIT
+Limits of Emission of Dust and Grit
 
 - 1. If a furnace, oven or industrial plant is burning solid fuel at a rate not exceeding 1 000 kg per hour, or if any boiler has a maximum continuous rating not exceeding 7 600 kg of steam per hour—
 
@@ -20,37 +20,39 @@ LIMITS OF EMISSION OF DUST AND GRIT
 
 - 4. If more than one furnace, oven or industrial plant is connected to a common chimney or flue the total permitted limit of dust and grit burden shall not exceed the sum of the permitted limits for each furnace, oven or industrial plant so connected.
 
-- TABLE | [para. 3]
+- Table
+
+- [para. 3]
 
 - Rate of liquid fuel consumption in kilograms per hour | Permitted percentage of total fuel fired
 
-- 0－ 1 800 | 0.40
+- 0-1 800 | 0.40
 
-- exceeding | 1 800－ 2 700 | 0.38
+- exceeding | 1 800-2 700 | 0.38
 
-- ” | 2 700－ 4 100 | 0.37
+- ” | 2 700-4 100 | 0.37
 
-- ” | 4 100－ 4 550 | 0.36
+- ” | 4 100-4 550 | 0.36
 
-- ” | 4 550－ 5 000 | 0.35
+- ” | 4 550-5 000 | 0.35
 
-- ” | 5 000－ 6 350 | 0.34
+- ” | 5 000-6 350 | 0.34
 
-- ” | 6 350－ 6 800 | 0.33
+- ” | 6 350-6 800 | 0.33
 
-- ” | 6 800－ 7 700 | 0.32
+- ” | 6 800-7 700 | 0.32
 
-- ” | 7 700－ 8 600 | 0.31
+- ” | 7 700-8 600 | 0.31
 
-- ” | 8 600－ 9 050 | 0.30
+- ” | 8 600-9 050 | 0.30
 
-- ” | 9 050－1 0000 | 0.29
+- ” | 9 050-1 0000 | 0.29
 
-- ” | 10 000－10 450 | 0.28
+- ” | 10 000-10 450 | 0.28
 
-- ” | 10 450－11 350 | 0.27
+- ” | 10 450-11 350 | 0.27
 
-- exceeding over | 11 350－12 250 | 0.26
+- exceeding over | 11 350-12 250 | 0.26
 
 - 12 250 | 0.24
 

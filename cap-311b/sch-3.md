@@ -1,8 +1,8 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [reg. 6(2)(b)]
 
-METHOD OF TAKING SAMPLES OF DUST AND GRIT FOR SIZE ANALYSIS OR DETERMINATION OF THE RELATIVE PROPORTION OF DUST AND GRIT BURDEN
+Method of Taking Samples of Dust and Grit for Size Analysis or Determination of the Relative Proportion of Dust and Grit Burden
 
 - 1. Any sample required for size analysis or determination of the relative proportion of dust and grit burden from any furnace, oven, chimney, flue or industrial plant shall be taken when the appliance or plant is operating under normal running conditions and the period during which the sample is taken may include any period when customary peak loads are experienced.
 

@@ -1,7 +1,7 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2 & 20]
 
-CLOSED AREAS
+Closed Areas
 
 All waters of Hong Kong except Causeway Bay Typhoon Shelter and Cheung Chau Typhoon Shelter.

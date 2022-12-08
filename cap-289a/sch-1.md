@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [r. 5] (L.N. 556 of 1995)
 
-FORM 1 TAX RESERVE CERTIFICATE
+Form 1 TAX RESERVE CERTIFICATE
 
 This Certificate is issued by the Commissioner of Inland Revenue in acknowledgement of the sum stated below, and entitles the applicant to repayment of the sum so stated together with any interest which might accrue, in accordance with the conditions set out in the Tax Reserve Certificates (Fourth Series) Rules.
 
@@ -30,9 +30,9 @@ Date | Signature
 
 (L.N. 114 of 1970; L.N. 556 of 1995)
 
-_
+__________
 
-FORM 2 TAX RESERVE CERTIFICATE (FOR CONDITIONAL STANDOVER ORDER—OBJECTION/
+Form 2 TAX RESERVE CERTIFICATE (FOR CONDITIONAL STANDOVER ORDER—OBJECTION/
 
 APPEAL AGAINST THE NOTICE OF ASSESSMENT FOR
 

@@ -1,8 +1,8 @@
-# FOURTH SCHEDULE
+# Fourth Schedule
 
 [reg. 6(2)(c)]
 
-METHOD OF TAKING SAMPLE OF LIQUID FUEL
+Method of Taking Sample of Liquid Fuel
 
 - 1. Before any sample of liquid fuel is taken, a quantity of liquid fuel not less than the fuel consumption of the burner at its full rated capacity for 5 minutes shall be run off or consumed.
 

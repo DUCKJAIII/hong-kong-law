@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2 & 20]
 
-PRESCRIBED AREAS
+Prescribed Areas
 
 Causeway Bay Typhoon Shelter
 
