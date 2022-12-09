@@ -6,13 +6,13 @@ Specified Certificates etc.
 
 (L.N. 22 of 2019)
 
-- 1. An International Sewage Pollution Prevention Certificate issued by the Director under the Merchant Shipping (Prevention of Pollution by Sewage) Regulation (Cap. 413 sub. leg. K).
+- 1. A sewage certificate or exemption certificate within the meaning of the Merchant Shipping (Prevention of Pollution by Sewage) Regulation (Cap. 413 sub. leg. K). (L.N. 181 of 2022)
 
-- 2. A HKAPP Certificate, IAPP Certificate, IEE Certificate or Statement of Compliance within the meaning of the Merchant Shipping (Prevention of Air Pollution) Regulation (Cap. 413 sub. leg. P). (L.N. 20 of 2016; E.R. 1 of 2016; L.N. 22 of 2019)
+- 2. A HKAPP Certificate, IAPP Certificate, IAPPE Certificate, IEE Certificate or Statement of Compliance within the meaning of the Merchant Shipping (Prevention of Air Pollution) Regulation (Cap. 413 sub. leg. P). (L.N. 20 of 2016; E.R. 1 of 2016; L.N. 22 of 2019; L.N. 181 of 2022)
 
 - 3. An IAFS Certificate within the meaning of the Merchant Shipping (Control of Harmful Anti-Fouling Systems on Ships) Regulation (Cap. 413 sub. leg. N). (L.N. 53 of 2015; E.R. 1 of 2016)
 
-- 4. A HKOPP Certificate or IOPP Certificate within the meaning of the Merchant Shipping (Prevention of Oil Pollution) Regulations (Cap. 413 sub. leg. A). (L.N. 90 of 2018)
+- 4. A HKOPP Certificate, IOPP Certificate or IOPPE Certificate within the meaning of the Merchant Shipping (Prevention of Oil Pollution) Regulations (Cap. 413 sub. leg. A). (L.N. 90 of 2018; L.N. 181 of 2022)
 
 - 5. A HKNLS Certificate or INLS Certificate within the meaning of the Merchant Shipping (Control of Pollution by Noxious Liquid Substances in Bulk) Regulations (Cap. 413 sub. leg. B). (L.N. 90 of 2018)
 
