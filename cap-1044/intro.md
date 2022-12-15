@@ -4,6 +4,8 @@ To provide for the incorporation of the Secretary for Home and Youth Affairs.
 
 [10 April 1928]
 
+(Format changes—E.R. 6 of 2022)
+
 Editorial Note:
 
 Please see paragraph (3) of the Resolution of the Legislative Council (L.N. 144 of 2022) for the saving and transitional provisions relating to the amendment of “The Secretary for Home Affairs Incorporated” to “The Secretary for Home and Youth Affairs Incorporated”.
