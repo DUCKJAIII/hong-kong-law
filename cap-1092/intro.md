@@ -2,6 +2,8 @@ To provide for the incorporation of the Council of Caritas—Hong Kong and for p
 
 [13 November 1981]
 
+(Format changes—E.R. 6 of 2022)
+
 Preamble WHEREAS—
 
 - (1) Caritas—Hong Kong was established on 16 June 1958 by Bishop Bianchi, the then Bishop of the Roman Catholic Church in Hong Kong, as the official social welfare bureau of the Roman Catholic Church in Hong Kong:

@@ -1,3 +1,3 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [s. 9]
