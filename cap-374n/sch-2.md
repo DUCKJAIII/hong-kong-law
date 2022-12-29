@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [regs. 7 & 11]
 
-PERMIT FEES
+Permit Fees
 
 1. | Upon the issue or renewal of a permit for driver operated village vehicle | $98
 

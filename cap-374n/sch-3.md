@@ -1,8 +1,10 @@
-# SCHEDULE 3
+# Schedule 3
 
 [reg. 18]
 
-RESTRICTED ROADS
+Restricted Roads
+
+(Schedule 3 added L.N. 290 of 2000)
 
 Capeland Drive, Discovery Bay
 
@@ -39,5 +41,3 @@ Seahorse Lane, Discovery Bay
 Serene Avenue, Discovery Bay
 
 Vista Avenue, Discovery Bay
-
-(Schedule 3 added L.N. 290 of 2000)

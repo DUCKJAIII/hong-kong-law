@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 5]
 
-PARTICULARS TO BE CONTAINED IN A PERMIT
+Particulars to be Contained in a Permit
 
 Name of vehicle owner
 

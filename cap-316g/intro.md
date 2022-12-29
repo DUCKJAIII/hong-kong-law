@@ -1,4 +1,4 @@
-CENSUS AND STATISTICS (QUARTERLY SURVEY OF EMPLOYMENT AND VACANCIES) ORDER
+Census and Statistics (Quarterly Survey of Employment and Vacancies) Order
 
 (L.N. 115 of 1994)
 
@@ -6,6 +6,4 @@ CENSUS AND STATISTICS (QUARTERLY SURVEY OF EMPLOYMENT AND VACANCIES) ORDER
 
 [5 March 1982]
 
-Editorial Note:
-
-The title of this Order was amended from “Census and Statistics (Quarterly Survey of Employment, Vacancies and Payroll) Order” to “Census and Statistics (Quarterly Survey of Employment and Vacancies) Order” — see L.N. 115 of 1994.
+(Format changes—E.R. 6 of 2022)
