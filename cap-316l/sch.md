@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [para. 4]
 
-MATTERS IN RESPECT OF WHICH INFORMATION IS REQUIRED TO BE GIVEN
+Matters in respect of which Information is Required to be Given
 
 - 1.
 
@@ -28,7 +28,7 @@ MATTERS IN RESPECT OF WHICH INFORMATION IS REQUIRED TO BE GIVEN
 
 - 2. In this Schedule—
 
-  - “place of residence” (居住地), in relation to a party to whom service is rendered or from whom service is provided, means—
+  - place of residence (居住地), in relation to a party to whom service is rendered or from whom service is provided, means—
 
     - (a) where the party is a person other than an individual person—
 
@@ -38,8 +38,8 @@ MATTERS IN RESPECT OF WHICH INFORMATION IS REQUIRED TO BE GIVEN
 
     - (b) where the party is an individual person, the place in which the party resides;
 
-  - “relevant business undertaking” (有關的商業經營), in relation to a questionnaire issued pursuant to paragraph 4, means the business undertaking for which the questionnaire is so issued;
+  - relevant business undertaking (有關的商業經營), in relation to a questionnaire issued pursuant to paragraph 4, means the business undertaking for which the questionnaire is so issued;
 
-  - “relevant survey period” (有關的調查期), in relation to a questionnaire issued pursuant to paragraph 4, means the survey period for which the questionnaire is so issued.
+  - relevant survey period (有關的調查期), in relation to a questionnaire issued pursuant to paragraph 4, means the survey period for which the questionnaire is so issued.
 
 - 3. Where information is given in relation to paragraph 1(1) to (6), (9) and (10) by business undertakings submitting a combined return, the information is required in relation to each undertaking. (L.N. 169 of 1996)

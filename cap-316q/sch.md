@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-MATTERS IN RESPECT OF WHICH INFORMATION IS TO BE GIVEN
+Matters in respect of which Information is to be Given
 
-- 1. In the case of a reporting undertaking, the following matters in respect of that undertaking and each of its related undertakings (individually “the undertaking concerned”)—
+- 1. In the case of a reporting undertaking, the following matters in respect of that undertaking and each of its related undertakings (individually the undertaking concerned)—
 
   - (a) name, business address, place of incorporation, business registration number, nature of business and, if the undertaking concerned is a listed corporation, stock code of the securities concerned; (L.N. 240 of 2001)
 
