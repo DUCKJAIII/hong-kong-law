@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 4]
 
-MATTERS IN RESPECT OF WHICH INFORMATION IS REQUIRED TO BE GIVEN
+Matters in respect of which Information is Required to be Given
 
 - 1. Name and address of business undertaking. (For business undertakings submitting a combined return, this information is required in relation to each business undertaking.)
 

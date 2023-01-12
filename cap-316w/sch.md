@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 4]
 
-MATTERS IN RESPECT OF WHICH INFORMATION IS REQUIRED TO BE GIVEN
+Matters in respect of which Information is Required to be Given
 
 - 1. Information pertaining to the business undertaking as a whole—
 
@@ -58,8 +58,8 @@ MATTERS IN RESPECT OF WHICH INFORMATION IS REQUIRED TO BE GIVEN
 
 - 3. In this Schedule—
 
-  - “payment period” (酬金期) means a period in respect of which an end of year payment is payable;
+  - payment period (酬金期) means a period in respect of which an end of year payment is payable;
 
-  - “relevant wage period” (相關工資期), in relation to an employee of a business undertaking, means the employee’s last wage period ending on or before the last day of the survey reference period applicable to the business undertaking;
+  - relevant wage period (相關工資期), in relation to an employee of a business undertaking, means the employee’s last wage period ending on or before the last day of the survey reference period applicable to the business undertaking;
 
-  - “survey reference period” (調查參照期), in relation to a business undertaking, means either the month of April, May or June of the calendar year in which a survey is carried out as the Commissioner may specify in such schedule as the Commissioner may issue to the business undertaking for giving information for the purposes of the survey.
+  - survey reference period (調查參照期), in relation to a business undertaking, means either the month of April, May or June of the calendar year in which a survey is carried out as the Commissioner may specify in such schedule as the Commissioner may issue to the business undertaking for giving information for the purposes of the survey.
