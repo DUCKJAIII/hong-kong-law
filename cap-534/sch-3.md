@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 3(2)]
 
-GENERAL HOLIDAYS FOR 1998
+General Holidays for 1998
 
 Every Sunday
 

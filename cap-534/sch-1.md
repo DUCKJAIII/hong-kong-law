@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2(1)]
 
-ADDITIONAL STATUTORY HOLIDAYS FOR 1997
+Additional Statutory Holidays for 1997
 
 Hong Kong Special Administrative Region Establishment Day | Tuesday | 1 July 1997
 

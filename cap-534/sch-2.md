@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2(2)]
 
-ADDITIONAL GENERAL HOLIDAYS FOR 1997
+Additional General Holidays for 1997
 
 Hong Kong Special Administrative Region Establishment Day | Tuesday | 1 July 1997
 
