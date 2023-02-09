@@ -1,10 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [rules 6(1) & 8]
 
 Forms
 
-FORM 1 | [rule 6(1)]
+Form 1
+
+[rule 6(1)]
 
 IN THE DISTRICT COURT OF HONG KONG CIVIL JURISDICTION
 
@@ -48,7 +50,9 @@ and to:
 
 _
 
-FORM 2 | [rule 8]
+Form 2
+
+[rule 8]
 
 IN THE DISTRICT COURT OF HONG KONG CIVIL JURISDICTION
 

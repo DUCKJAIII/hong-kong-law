@@ -1,5 +1,7 @@
 Inland Revenue (Multilateral Convention to Implement Tax Treaty Related Measures to Prevent Base Erosion and Profit Shifting) Order
 
-(Made by the Chief Executive in Council under section 49(1A) of the Inland Revenue Ordinance (Cap. 112))
+(Cap. 112, section 49(1A))
+
+(Enacting provision omitted—E.R. 1 of 2023)
 
 [9 December 2022]

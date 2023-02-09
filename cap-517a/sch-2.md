@@ -1,10 +1,12 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-FORMS
+Forms
 
-FORM I | [s. 2(2)]
+Form I
+
+[s. 2(2)]
 
 Declaration of applicant for enrolment declining medical examination
 
@@ -14,7 +16,9 @@ Signature of witness. | Signature of Applicant.
 
 Date. | Date.
 
-Form II | [s. 2(3)]
+Form II
+
+[s. 2(3)]
 
 Declaration of member who has not passed the medical examination
 
