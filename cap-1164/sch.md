@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 6]
 
-LANDS VESTED IN THE INSTITUTION PRIOR TO THECOMMENCEMENT OF THIS ORDINANCE
+Lands Vested in the Institution prior to the Commencement* of this Ordinance
 
 Property descriptions | Documents of title
 
@@ -19,3 +19,7 @@ Property descriptions | Documents of title
 6. | St. John Hospital, Cheung Chau Lot No. 789 and the Extension Thereto | New Grant No. 1793 New Grant No. 1982
 
 7. | St. John War Memorial at Wong Nei Chong Gap Road | Licence dated 3 December 1992; Licence Agreement No. DLO/HW NH-0073
+
+Editorial Note:
+
+* Commencement date: 27 June 1997.

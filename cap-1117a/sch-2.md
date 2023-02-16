@@ -1,10 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 29]
 
-TRANSITIONAL ARRANGEMENTS
+Transitional Arrangements
 
-- 1. As at the commencement of this Regulation—
+- 1. As at the commencement* of this Regulation—
 
   - (a) a person who immediately before that commencement was a member of the committee of the Parent Teacher Association of a school of the Foundation for the purposes of regulation 15.9 of the repealed Regulations and was the Chairman of that committee shall be deemed to be the Chairman of the committee of the Parent Teacher Association of that school for the purposes of paragraph (a) of section 22(1) of this Regulation, pursuant to an election held in accordance with that paragraph;
 
@@ -14,8 +14,10 @@ TRANSITIONAL ARRANGEMENTS
 
 - 3.
 
-  - In this Schedule, “repealed Regulations” (《已廢除規例》) means Regulations made under the Ordinance and in effect immediately before the commencement* of The English Schools Foundation (Amendment) Ordinance 2008 (5 of 2008).
+  - In this Schedule, repealed Regulations (《已廢除規例》) means Regulations made under the Ordinance and in effect immediately before the commencement# of The English Schools Foundation (Amendment) Ordinance 2008 (5 of 2008).
 
 Editorial Note:
 
-* Commencement date: 18 April 2008.
+* | Commencement date: 9 May 2008.
+
+\# | Commencement date: 18 April 2008.

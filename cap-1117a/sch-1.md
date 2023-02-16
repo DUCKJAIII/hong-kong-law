@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 28]
 
-ELECTION OF PARENT MEMBERS TO THE BOARD OF GOVERNORS UNDER SECTION 6(1)(b) OR (c) OF THE ORDINANCE
+Election of Parent Members to the Board of Governors under Section 6(1)(b) or (c) of the Ordinance
 
 Secret ballot
 
@@ -16,7 +16,7 @@ Notice of election
 
 - 3.
 
-  - (1) The Chief Executive Officer shall give notice of an election (“Election Notice”) specifying a date not less than 1 month from the giving of the notice as the date for the return of ballot papers to the Foundation.
+  - (1) The Chief Executive Officer shall give notice of an election (Election Notice) specifying a date not less than 1 month from the giving of the notice as the date for the return of ballot papers to the Foundation.
 
   - (2) The Election Notice shall be given in such manner as the Chief Executive Officer may decide and, without limiting the discretion of the Chief Executive Officer in that regard, may be given—
 
@@ -30,7 +30,7 @@ Nomination of candidates
 
 - 4.
 
-  - (1) The Chief Executive Officer shall send to each parent in writing a notice inviting the nomination of candidates, together with a copy of the form for nomination of candidates (“Nomination Form”).
+  - (1) The Chief Executive Officer shall send to each parent in writing a notice inviting the nomination of candidates, together with a copy of the form for nomination of candidates (Nomination Form).
 
   - (2) A person who is eligible for election as a member shall be regarded as validly nominated as a candidate for an election if—
 
@@ -100,12 +100,12 @@ Vacancies
 
   - (2) An election to fill a casual vacancy may be deferred until the start of the next academic year.
 
-Interpretation, etc
+Interpretation, etc. (E.R. 1 of 2023)
 
 - 9.
 
   - (1)
 
-    - In this Schedule, unless the context otherwise requires, “parent” (家長) means a parent of a student of a school of the Foundation.
+    - In this Schedule, unless the context otherwise requires, parent (家長) means a parent of a student of a school of the Foundation.
 
   - (2) Any communication required or permitted to be sent to a parent in writing or by post may be sent by post addressed to the billing address held by the Foundation.
