@@ -1,8 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
-FORM 1 | [s. 4]
+Form 1
 
-PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+[s. 4]
+
+Public Health and Municipal Services Ordinance
 
 (Chapter 132)
 
@@ -44,11 +46,13 @@ Warning: | A person who makes this application knowing or having reason to belie
 
 (78 of 1999 s. 7)
 
-_
+__________
 
-FORM 2 | [s. 4]
+Form 2
 
-PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+[s. 4]
+
+Public Health and Municipal Services Ordinance
 
 (Chapter 132)
 
@@ -84,11 +88,13 @@ Address
 
 (78 of 1999 s. 7)
 
-_
+__________
 
-FORM 3 | [s. 5]
+Form 3
 
-PUBLIC HEALTH AND MUNICIPAL SERVICES ORDINANCE
+[s. 5]
+
+Public Health and Municipal Services Ordinance
 
 (Chapter 132)
 

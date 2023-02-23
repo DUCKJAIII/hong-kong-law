@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 9]
 
-EVIDENCE
+Evidence
 
 (L.N. 132 of 2004)
 
