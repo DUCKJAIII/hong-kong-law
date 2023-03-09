@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 1]
 
-SPECIFIED PROCESSES
+Specified Processes
 
 1. | Aluminium Works
 

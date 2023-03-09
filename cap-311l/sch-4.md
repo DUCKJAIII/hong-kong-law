@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Schedule 4
 
 [s. 2]
 
-SPECIFICATIONS OF MOTOR VEHICLE BIODIESEL LABEL
+Specifications of Motor Vehicle Biodiesel Label
 
 1. The design of the label must be as specified in the diagram below—
 
@@ -14,7 +14,9 @@ SPECIFICATIONS OF MOTOR VEHICLE BIODIESEL LABEL
 
 本汽車生化柴油為《空氣污染管制(汽車燃料)規例》(第311章，附屬法例L)所指的汽車生化柴油。 This motor vehicle biodiesel is the motor vehicle biodiesel within the meaning of the Air Pollution Control (Motor Vehicle Fuel) Regulation (Cap. 311 sub. leg. L).
 
-* 實際酯含量與本標籤所示的含量，相差不多於1%。 * The actual ester content does not deviate by more than 1% from the content shown on this label.
+* | 實際酯含量與本標籤所示的含量，相差不多於1%。
+
+* | The actual ester content does not deviate by more than 1% from the content shown on this label.
 
 2. The label must be rectangular in shape and must have a minimum size of 60 cm wide and 45 cm high and surrounded by a black line as demarcation.
 

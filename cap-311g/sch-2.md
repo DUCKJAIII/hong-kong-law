@@ -1,10 +1,12 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 1]
 
-FORM
+Form
 
-Air Pollution Control Ordinance (Chapter 311) NOTIFICATION OF THE EXISTENCE OF PREMISES USED FOR THE CONDUCT OF A SPECIFIED PROCESS PURSUANT TO SECTION 19(1)
+Air Pollution Control Ordinance (Chapter 311) NOTIFICATION OF THE EXISTENCE OF PREMISES USED FOR THE CONDUCT
+
+OF A SPECIFIED PROCESS PURSUANT TO SECTION 19(1)
 
 To: The Authority
 
@@ -122,7 +124,7 @@ Normal
 
 Air Pollution Control Equipment | Type
 
-Pollutant to be controlled
+Pollutant to be Controlled
 
 Designed Efficiency (%)
 
@@ -134,4 +136,4 @@ Operating Days per Month
 
 Please provide schematic diagrams of process flow showing the flow of materials, including raw materials in process of manufacture, manufactured materials, by-products and waste materials. All emission points and processes/equipment, including air pollution control equipment, associated with each emission point, must be identified and labelled with consistent reference numbers.
 
-* Delete whichever is inapplicable. (L.N. 212 of 1996)
+* Delete whichever is inapplicable. (L.N. 212 of 1996; E.R. 1 of 2023)

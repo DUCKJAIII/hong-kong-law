@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 2]
 
-SPECIFICATIONS OF MOTOR VEHICLE DIESEL
+Specifications of Motor Vehicle Diesel
 
 Any motor vehicle diesel must—
 
@@ -42,10 +42,10 @@ Any motor vehicle diesel must—
 
   - (r) contain an ester content of not more than 5%, as determined in accordance with EN 14078:2003.
 
-Note: In this Schedule—
+Note: | In this Schedule—
 
-- “EN” followed by a numerical symbol (“EN number”) means the document published by the European Committee for Standardization commonly known by that EN number;
+EN followed by a numerical symbol (EN number) means the document published by the European Committee for Standardization commonly known by that EN number;
 
-- “EN ISO” followed by a numerical symbol (“EN ISO number”) means the document published by the European Committee for Standardization commonly known by that EN ISO number.
+EN ISO followed by a numerical symbol (EN ISO number) means the document published by the European Committee for Standardization commonly known by that EN ISO number.
 
 (Schedule 1 replaced L.N. 50 of 2010)

@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 2]
 
-SPECIFICATIONS OF PURE MOTOR VEHICLE BIODIESEL
+Specifications of Pure Motor Vehicle Biodiesel
 
 Any pure motor vehicle biodiesel must—
 
@@ -58,12 +58,12 @@ Any pure motor vehicle biodiesel must—
 
   - (z) contain no substance other than those specified in the preceding paragraphs (unless the substance is an additive). (L.N. 50 of 2010)
 
-Note: In this Schedule—
+Note: | In this Schedule—
 
-- “EN” followed by a numerical symbol (“EN number”) means the document published by the European Committee for Standardization commonly known by that EN number;
+EN followed by a numerical symbol (EN number) means the document published by the European Committee for Standardization commonly known by that EN number;
 
-- “EN ISO” followed by a numerical symbol (“EN ISO number”) means the document published by the European Committee for Standardization commonly known by that EN ISO number;
+EN ISO followed by a numerical symbol (EN ISO number) means the document published by the European Committee for Standardization commonly known by that EN ISO number;
 
-- “ISO” followed by a numerical symbol (“ISO number”) means the document published by the International Organization for Standardization commonly known by that ISO number.
+ISO followed by a numerical symbol (ISO number) means the document published by the International Organization for Standardization commonly known by that ISO number.
 
 (Schedule 3 added L.N. 233 of 2009. L.N. 50 of 2010)

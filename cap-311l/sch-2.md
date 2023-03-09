@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-SPECIFICATIONS OF UNLEADED PETROL
+Specifications of Unleaded Petrol
 
 Any unleaded petrol must—
 
@@ -50,12 +50,12 @@ Any unleaded petrol must—
 
   - (v) have not less than 75.0% by volume evaporated at 150oC, as determined in accordance with EN ISO 3405:2000.
 
-Note: In this Schedule—
+Note: | In this Schedule—
 
-- “EN” followed by a numerical symbol (“EN number”) means the document published by the European Committee for Standardization commonly known by that EN number;
+EN followed by a numerical symbol (EN number) means the document published by the European Committee for Standardization commonly known by that EN number;
 
-- “EN ISO” followed by a numerical symbol (“EN ISO number”) means the document published by the European Committee for Standardization commonly known by that EN ISO number;
+EN ISO followed by a numerical symbol (EN ISO number) means the document published by the European Committee for Standardization commonly known by that EN ISO number;
 
-- “other oxygenates” as appearing in paragraph (s) means mono-alcohols and ethers other than those specified in paragraphs (m) to (r).
+other oxygenates as appearing in paragraph (s) means mono-alcohols and ethers other than those specified in paragraphs (m) to (r).
 
 (Schedule 2 replaced L.N. 50 of 2010)
