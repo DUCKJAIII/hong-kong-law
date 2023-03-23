@@ -1,14 +1,14 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2, 9(3) & (4) & 31]
 
-RANKS IN AUXILIARY MEDICAL SERVICE
+Ranks in Auxiliary Medical Service
 
-- PART I COMMISSIONER Senior Grade VII Officer
+- Part I Commissioner Senior Grade VII Officer
 
-- PART II OFFICERS
+- Part II Officers
 
-- (OTHER THAN COMMISSIONER) Grade VII Officer
+- (Other than Commissioner) Grade VII Officer
 
 - Grade VI Officer
 
@@ -20,4 +20,4 @@ RANKS IN AUXILIARY MEDICAL SERVICE
 
 - Grade IV Officer
 
-- PART III OTHER RANKS Senior Grade III Officer Grade III Officer Grade II Officer Grade I Officer
+- Part III Other Ranks Senior Grade III Officer Grade III Officer Grade II Officer Grade I Officer

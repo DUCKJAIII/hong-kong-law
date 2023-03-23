@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 32(2)]
 
-TRANSITIONAL ARRANGEMENTS REGARDING RANKS IN SERVICE
+Transitional Arrangements regarding Ranks in Service
 
 Rank formerly held in the Auxiliary Medical Services Unit of the Essential Services Corps | Rank held in the Auxiliary Medical Service Corps for the purposes of section 32(2)
 

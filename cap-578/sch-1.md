@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2 & 40]
 
-CHEMICALS LISTED FOR THE PURPOSES OF THE DEFINITION OF “SCHEDULE 1 CHEMICAL”
+Chemicals Listed for the Purposes of the Definition of Schedule 1 Chemical
 
 CAS registry number
 

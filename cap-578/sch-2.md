@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2 & 40]
 
-CHEMICALS LISTED FOR THE PURPOSES OF THE DEFINITION OF “SCHEDULE 2 CHEMICAL”
+Chemicals Listed for the Purposes of the Definition of Schedule 2 Chemical
 
 CAS registry number
 
@@ -16,7 +16,7 @@ A. | Toxic chemicals:
 
 B. | Precursors:
 
-(4) | Chemicals, except for those listed in Schedule 1, containing a phosphorus atom to which is bonded one methyl, ethyl or propyl (normal or iso) group but not further carbon atoms,
+(4) | Chemicals, except for those listed in Schedule 1, containing a phosphorus atom to which is bonded one methyl, ethyl or propyl (normal or iso) group but not further carbon atoms (Amended E.R. 1 of 2023)
 
 e.g. | Methylphosphonyl dichloride | (676-97-1)
 
