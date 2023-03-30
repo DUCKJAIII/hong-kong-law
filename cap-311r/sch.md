@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [ss. 4, 5 & 6]
 
-DUST CONTROL REQUIREMENTS
+Dust Control Requirements
 
-- PART I CONTROL REQUIREMENTS FOR NOTIFIABLE WORKS
+- Part I Control Requirements for Notifiable Works
 
   - 1. Site formation In the case of site formation, any relevant requirements set out in Parts III and IV shall be met.
 
@@ -38,7 +38,7 @@ DUST CONTROL REQUIREMENTS
 
   - 7. Road construction work In the case of road construction work, any relevant requirements set out in Parts III and IV, except section 13(c), shall be met.
 
-- PART II CONTROL REQUIREMENTS FOR REGULATORY WORKS
+- Part II Control Requirements for Regulatory Works
 
   - 8. Renovation carried out on the outer surface of the external wall or upper surface of the roof of a building In the case of renovation carried out on the outer surface of the external wall or upper surface of the roof of a building—
 
@@ -74,7 +74,7 @@ DUST CONTROL REQUIREMENTS
 
   - 11. Other regulatory work In the case of any regulatory work not covered by section 8, 9 or 10, any relevant requirements set out in Parts III and IV shall be met.
 
-- PART III GENERAL CONTROL REQUIREMENTS
+- Part III General Control Requirements
 
   - 12. General requirements
 
@@ -108,7 +108,7 @@ DUST CONTROL REQUIREMENTS
 
     - (2)
 
-      - In this section, “main haul road” (主要運輸通路) means any course inside a construction site having a vehicle passing rate of higher than 4 in any 30 minutes.
+      - In this section, main haul road (主要運輸通路) means any course inside a construction site having a vehicle passing rate of higher than 4 in any 30 minutes.
 
   - 15. Cement and dry pulverized fuel ash (PFA)
 
@@ -130,7 +130,7 @@ DUST CONTROL REQUIREMENTS
 
   - 17. Dusty materials Cement, pulverized fuel ash or any other dusty materials collected by fabric filters or other air pollution control system or equipment shall be disposed of in totally enclosed containers.
 
-- PART IV CONTROL REQUIREMENTS FOR INDIVIDUAL ACTIVITIES
+- Part IV Control Requirements for Individual Activities
 
   - 18. Stockpiling of dusty materials Any stockpile of dusty materials shall be either—
 
