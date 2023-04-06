@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 [s. 8A] (L.N. 218 of 2004)
 

@@ -1,10 +1,12 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 1]
 
-FORM
+Form
 
-Air Pollution Control Ordinance (Chapter 311) NOTIFICATION OF THE EXISTENCE OF PREMISES USED FOR THE CONDUCT OF A SPECIFIED PROCESS PURSUANT TO SECTION 19(1)
+Air Pollution Control Ordinance (Chapter 311) NOTIFICATION OF THE EXISTENCE OF PREMISES USED FOR THE CONDUCT
+
+OF A SPECIFIED PROCESS PURSUANT TO SECTION 19(1)
 
 To: The Authority
 
@@ -20,7 +22,7 @@ Date:
 
 2. Details of Owner(s)
 
-Name(s) of Owner(s) (Surname First) | Status (e.g. lessee, occupier) | Correspondence Address | Telephone Number | Identity Card/Certificate of Incorporation* Number
+Name(s) of Owner(s) (Surname first) | Status (e.g. lessee, occupier) | Correspondence Address | Telephone Number | Identity Card/ Certificate of Incorporation* Number
 
 English | Chinese
 
@@ -30,13 +32,13 @@ Name of Premises | Address | Telephone Number
 
 English | Chinese
 
-Contact Person in the Premises (Surname First) | Title or Position | Correspondence Address | Telephone Number
+Contact Person in the Premises (Surname first) | Title or Position | Correspondence Address | Telephone Number
 
 English | Chinese
 
 Business Registration No. | Certificate of Incorporation No. | No. of Employees in the Premises | Area of the Premises (m2) | Land Status
 
-Names(s) of Land Owner(s) | Address | Telephone Number
+Name(s) of Land Owner(s) | Address | Telephone Number
 
 English | Chinese
 
@@ -62,7 +64,7 @@ Annual | Annual
 
 Installed/Processing* Capacity
 
-Total Storage Capacity of the Tanks used to store Organic Liquids (For Organic Chemical Works only)
+Total Storage Capacity of the Tanks used to store Organic Liquids (For Organic Chemical Works Only)
 
 Operating Schedule | Normal Operating Hours | From To
 
@@ -144,7 +146,7 @@ Operating Days per Month
 
 (b) | a block plan showing the locations of all emission points in the premises with consistent reference numbers.
 
-(2) | All emission points and processes/equipment, including air pollution control equipment, associated with each emission point, must be identified and labelled with consistent reference numbers.
+(2) All emission points and processes/equipment, including air pollution control equipment, associated with each emission point, must be identified and labelled with consistent reference numbers.
 
 * Delete whichever is inapplicable.
 
