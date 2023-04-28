@@ -1,8 +1,12 @@
 # Schedule 5
 
-[s. 17(5)]
+[s. 17A]
 
-Offences to be Prosecuted within 6 Months from Offence being Discovered by or Coming to Notice of Commissioner
+(Amended 5 of 2023 s. 15)
+
+Offences to be Prosecuted within 9 Months from Offence being Discovered by or Coming to Notice of Commissioner
+
+(Amended 5 of 2023 s. 15)
 
 - 1. Contravention of section 9(1) of this Ordinance.
 

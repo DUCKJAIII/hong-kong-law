@@ -33,11 +33,14 @@ s-031.md
 s-032.md
 s-033.md
 s-034.md
+s-034A.md
 s-035.md
 s-036.md
 s-037.md
 s-038.md
 s-039.md
+s-039A.md
+s-039B.md
 s-040.md
 s-041.md
 s-042.md
