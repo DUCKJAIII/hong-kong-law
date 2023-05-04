@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-CONSTITUTION
+Constitution
 
 Article I
 
@@ -71,5 +71,3 @@ Article VI
 Appointments to be honorary
 
 - No member of the committee or officer of the corporation (other than the auditor, secretary and treasurer) shall be entitled to or be paid any remuneration whatever for his services.
-
-(Amended by resolution of 12.11.1973)
