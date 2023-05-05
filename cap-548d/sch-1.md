@@ -36,6 +36,8 @@ Class II | (a) | crane barge
 
 (i) | floating workshop
 
+(ia) | gas carrier (L.N. 23 of 2023)
+
 (j) | hopper barge
 
 (k) | landing platform
