@@ -1,5 +1,3 @@
-IMMIGRATION (VIETNAMESE REFUGEE CENTRES) (OPEN CENTRE) RULES
+Immigration (Vietnamese Refugee Centres) (Open Centre) Rules
 
-(Cap. 115, section 13C(2))
-
-[12 June 1981]
+(Repealed L.N. 48 of 2023)
