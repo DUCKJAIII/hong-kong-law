@@ -1,5 +1,3 @@
-IMMIGRATION (VIETNAMESE REFUGEE CENTRES) (DEPARTURE CENTRE) RULES
+Immigration (Vietnamese Refugee Centres) (Departure Centre) Rules
 
-(Cap. 115, section 13C(2))
-
-[12 June 1981]
+(Repealed L.N. 49 of 2023)
