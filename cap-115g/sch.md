@@ -1,13 +1,3 @@
 # Schedule
 
-[para. 2]
-
-- 1. (Repealed L.N. 143 of 1992)
-
-- 2. (Repealed L.N. 201 of 2000)
-
-- 3. (Repealed L.N. 74 of 1996)
-
-- 4. New Horizons Vietnamese Refugee Departure Centre situated at Kwun Tong Road and Wang Chiu Road, being the Ground and the First Floors of the building known as the New Horizons School Building shown coloured green and all the land and buildings shown coloured pink on a plan numbered KM4264 signed by the Secretary for Security and dated 14 April 1992, copies of which are deposited in the offices of the Security Branch of the Government Secretariat, Central Government Offices, Hong Kong and at the New Horizons Vietnamese Refugee Departure Centre. (L.N. 105 of 1992)
-
-- 5. (Repealed L.N. 394 of 1991)
+(Repealed L.N. 47 of 2023)
