@@ -1,5 +1,3 @@
-IMMIGRATION (VIETNAMESE BOAT PEOPLE) (SHEK KWU CHAU DETENTION CENTRE) RULES
+Immigration (Vietnamese Boat People) (Shek Kwu Chau Detention Centre) Rules
 
-(Cap. 115, section 13H)
-
-[15 June 1991]
+(Repealed L.N. 52 of 2023)
