@@ -18,8 +18,8 @@ Meetings and Procedures of the Court
 
 - 6. A meeting of the Court may be adjourned by the Chairman or the person presiding or, where a majority of the members present so resolves, by the members.
 
-- 7. Subject to this Ordinance and any statutes, the Court may determine its own procedure and may exclude from any of its meetings or any part thereof the President, the Vice-President or the President of the Students’ Union or any member appointed under section 9(1)(d) or (e) of the Ordinance when, in the opinion of the Chairman or the person presiding, such exclusion is in the best interests of the University.
+- 7. Subject to this Ordinance and any statutes, the Court may determine its own procedure and may exclude from any of its meetings or any part thereof the President, the Vice-President or any member appointed under section 9(1)(d), (e), (h) or (ha) of the Ordinance when, in the opinion of the Chairman or the person presiding, such exclusion is in the best interests of the University. (Amended 17 of 2023 s. 11)
 
-- 8. Without prejudice to the generality of paragraph 7, the President for the time being of the Students’ Union is not entitled to participate in considering the appointment, promotion or personal affairs of individual officers, teachers and other staff members or the admission or academic assessment of individual students.
+- 8. Without prejudice to the generality of paragraph 7, the full-time student appointed under section 9(1)(h) or (ha) of the Ordinance is not entitled to participate in considering the appointment, promotion or personal affairs of individual officers, teachers and other staff members or the admission or academic assessment of individual students. (Amended 17 of 2023 s. 11)
 
 - 9. The Court may transact any of its business by circulation of papers, and unless 5 members in writing request the Chairman to refer any particular item of the business being transacted to the next meeting of the Court a resolution in writing which is approved in writing by a majority of the members shall be valid and effectual as if it had been passed at a meeting of the Court.
