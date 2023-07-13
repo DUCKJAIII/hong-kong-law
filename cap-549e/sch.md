@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2 & 3]
 
-FEES
+Fees
 
 Item | Relevant section of the Ordinance | Description | Amount $
 
