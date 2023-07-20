@@ -1,12 +1,10 @@
-# SCHEDULE
-
-(Adaptation amendments retroactively made - see 25 of 1998 s. 2)
+# Schedule
 
 [regs. 3, 7, 8 & 12]
 
-FORM 1 | [reg. 3]
+Form 1 | [reg. 3]
 
-CLUBS (SAFETY OF PREMISES) ORDINANCE (Chapter 376) NOTICE OF APPEAL UNDER SECTION 13
+Clubs (Safety of Premises) Ordinance (Chapter 376) NOTICE OF APPEAL UNDER SECTION 13
 
 Before completing this form read the note below.
 
@@ -34,15 +32,15 @@ Please note:
 
 3. | At the same time that this notice is lodged you are required to serve a copy of the notice on the Secretary, personally, or by registered post addressed to the last known address of the Secretary and to furnish to the Secretary and the Chairman a statement specifying the particulars of the appeal which you seek to establish, including such particulars of evidence to be adduced, documents to be produced, names of witnesses to be called and other circumstances as may suffice to ensure that the Appeal Board and the Secretary are fully and fairly informed of the grounds on which the appeal is based. You may also be required to furnish further particulars or produce documents for the inspection of the Secretary.
 
-4. | You are advised to read the Clubs (Safety of Premises) Ordinance and the Clubs (Safety of Premises) (Appeal Board) Regulations (Cap. 376 sub. leg.) before lodging this notice of appeal.
+4. | You are advised to read the Clubs (Safety of Premises) Ordinance (Cap. 376) and the Clubs (Safety of Premises) (Appeal Board) Regulations (Cap. 376 sub. leg. A) before lodging this notice of appeal.
 
-(25 of 1998 s. 2)
+(25 of 1998 s. 2; E.R. 2 of 2023)
 
-_
+__________
 
-FORM 2 | [regs. 7 & 12]
+Form 2 | [regs. 7 & 12]
 
-CLUBS (SAFETY OF PREMISES) ORDINANCE (Chapter 376) NOTICE OF DATE, TIME AND PLACE FIXED
+Clubs (Safety of Premises) Ordinance (Chapter 376) NOTICE OF DATE, TIME AND PLACE FIXED
 
 FOR HEARING OF AN APPEAL
 
@@ -72,11 +70,11 @@ on the.day of.19.
 
 Recipient of notice. | Process server.
 
-_
+__________
 
-FORM 3 | [reg. 8]
+Form 3 | [reg. 8]
 
-CLUBS (SAFETY OF PREMISES) ORDINANCE (Chapter 376) APPLICATION FOR SUMMONS TO A WITNESS
+Clubs (Safety of Premises) Ordinance (Chapter 376) APPLICATION FOR SUMMONS TO A WITNESS
 
 Appeal No.: . of 19 .
 
@@ -96,11 +94,11 @@ Dated this . day of . 19 .
 
 *Delete as necessary.
 
-_
+__________
 
-FORM 4 | [reg. 8]
+Form 4 | [reg. 8]
 
-CLUB (SAFETY OF PREMISES) ORDINANCE (Chapter 376) SUMMONS TO A WITNESS
+Clubs (Safety of Premises) Ordinance (Chapter 376) SUMMONS TO A WITNESS
 
 Appeal No.: . of 19 .
 
