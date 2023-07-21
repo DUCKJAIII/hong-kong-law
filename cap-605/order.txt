@@ -16,6 +16,11 @@ s-014.md
 s-015.md
 s-016.md
 s-017.md
+s-017A.md
+s-017B.md
+s-017C.md
+s-017D.md
+s-017E.md
 s-018.md
 s-019.md
 s-020.md
@@ -32,6 +37,7 @@ s-030.md
 s-031.md
 s-032.md
 s-033.md
+s-033A.md
 s-034.md
 s-035.md
 s-036.md
@@ -39,3 +45,4 @@ s-037.md
 s-038.md
 s-039.md
 s-040.md
+sch.md
