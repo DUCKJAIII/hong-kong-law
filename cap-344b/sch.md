@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 5]
 
-FORM OF NOTICE OF INSURANCE
+Form of Notice of Insurance
 
 Building Management Ordinance
 

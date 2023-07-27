@@ -1,7 +1,9 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 2 & 19]
 
-BODY WEIGHT
+Body Weight
 
-20 kg or above.
+20 kg or above
+
+(E.R. 3 of 2023)
