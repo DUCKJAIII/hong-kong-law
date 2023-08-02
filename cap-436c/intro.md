@@ -1,5 +1,3 @@
-WESTERN HARBOUR CROSSING REGULATION
+Western Harbour Crossing Regulation
 
-(Cap. 436, section 22)
-
-[14 March 1997]
+(Repealed 18 of 2023 s. 7)

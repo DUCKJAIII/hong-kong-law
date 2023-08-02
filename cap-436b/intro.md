@@ -1,5 +1,3 @@
-WESTERN HARBOUR CROSSING (APPLICATION OF BUILDINGS ORDINANCE) NOTICE 1994
+Western Harbour Crossing (Application of Buildings Ordinance) Notice 1994
 
-(Cap. 436, section 15(2))
-
-[16 September 1994]
+(Repealed 18 of 2023 s. 7)

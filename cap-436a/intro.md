@@ -1,5 +1,3 @@
-WESTERN HARBOUR CROSSING (DESIGNATION OF AGREEMENTS) NOTICE
+Western Harbour Crossing (Designation of Agreements) Notice
 
-(Cap. 436, section 2(1))
-
-[17 September 1993]
+(Repealed 18 of 2023 s. 7)
