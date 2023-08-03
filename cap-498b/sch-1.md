@@ -1,227 +1,199 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 1, 2 & 28]
 
 (L.N. 38 of 2020; 29 of 2021 s. 53)
 
-TRAFFIC SIGNS AND LIGHT SIGNALS
+Traffic Signs and Light Signals
 
-FIGURE NO. 1 (Repealed L.N. 38 of 2020)
+Figure No. 1 (Repealed L.N. 38 of 2020)
 
-FIGURE NO. 2
+Figure No. 2
 
-TUNNEL AREA
+Tunnel Area
 
-THIS SIGN INDICATES THE START OF THE AREA WHERE THE TSING MA CONTROL AREA ORDINANCE, THE TSING MA CONTROL AREA (FEES AND CHARGES) REGULATION AND THE TSING MA CONTROL AREA (GENERAL) REGULATION APPLY.
+This sign indicates the start of the area where the Tsing Ma Control Area Ordinance (Cap. 498), the Tsing Ma Control Area (Fees and Charges) Regulation (Cap. 498 sub. leg. A) and the Tsing Ma Control Area (General) Regulation (Cap. 498 sub. leg. B) apply.
 
-(L.N. 38 of 2020)
+(L.N. 38 of 2020; E.R. 3 of 2023)
 
-FIGURE NO. 3
+Figure No. 3
 
-TUNNEL AREA END
+Tunnel Area End
 
-THIS SIGN INDICATES THE END OF THE AREA WHERE THE TSING MA CONTROL AREA ORDINANCE AND THE TSING MA CONTROL AREA (FEES AND CHARGES) REGULATION AND THE TSING MA CONTROL AREA (GENERAL) REGULATION APPLY.
+This sign indicates the end of the area where the Tsing Ma Control Area Ordinance (Cap. 498) and the Tsing Ma Control Area (Fees and Charges) Regulation (Cap. 498 sub. leg. A) and the Tsing Ma Control Area (General) Regulation (Cap. 498 sub. leg. B) apply.
 
-(L.N. 38 of 2020)
+(L.N. 38 of 2020; E.R. 3 of 2023)
 
-FIGURE NO. 4
+Figure No. 4
 
-TSING MA CONTROL AREA
+Tsing Ma Control Area
 
-THIS SIGN INDICATES THE START OF THE AREA WHERE THE TSING MA CONTROL AREA ORDINANCE, THE TSING MA CONTROL AREA (FEES AND CHARGES) REGULATION AND THE TSING MA CONTROL AREA (GENERAL) REGULATION APPLY.
+This sign indicates the start of the area where the Tsing Ma Control Area Ordinance (Cap. 498), the Tsing Ma Control Area (Fees and Charges) Regulation (Cap. 498 sub. leg. A) and the Tsing Ma Control Area (General) Regulation (Cap. 498 sub. leg. B) apply.
 
-(L.N. 38 of 2020)
+(L.N. 38 of 2020; E.R. 3 of 2023)
 
-FIGURE NO. 5
+Figure No. 5
 
-TSING MA CONTROL AREA END
+Tsing Ma Control Area End
 
-THIS SIGN INDICATES THE END OF THE AREA WHERE THE TSING MA CONTROL AREA ORDINANCE, THE TSING MA CONTROL AREA (FEES AND CHARGES) REGULATION AND THE TSING MA CONTROL AREA (GENERAL) REGULATION APPLY.
+This sign indicates the end of the area where the Tsing Ma Control Area Ordinance (Cap. 498), the Tsing Ma Control Area (Fees and Charges) Regulation (Cap. 498 sub. leg. A) and the Tsing Ma Control Area (General) Regulation (Cap. 498 sub. leg. B) apply.
 
-(L.N. 38 of 2020)
+(L.N. 38 of 2020; E.R. 3 of 2023)
 
-FIGURE NO. 6
+Figure No. 6
 
-DANGEROUS GOODS PROHIBITED
+Dangerous Goods Prohibited
 
-THIS SIGN INDICATES THAT VEHICLES CARRYING DANGEROUS GOODS OF PARTICULAR CLASSES ARE PROHIBITED FROM PASSING BEYOND THE SIGN.
+This sign indicates that vehicles carrying dangerous goods of particular classes are prohibited from passing beyond the sign.
 
-IT MAY BE USED IN CONJUNCTION WITH THE SIGN IN FIGURE NO. 7. (29 of 2021 s. 53)
+It may be used in conjunction with the sign in Figure No. 7. (29 of 2021 s. 53)
 
-FIGURE NO. 7
+Figure No. 7
 
-THIS SIGN WHEN USED IN CONJUNCTION WITH THE SIGN IN FIGURE NO. 6 INDICATES THE CLASS OR CLASSES OF DANGEROUS GOODS REFERRED TO IN THAT FIGURE.
+This sign when used in conjunction with the sign in Figure No. 6 indicates the class or classes of dangerous goods referred to in that figure.
 
-(29 of 2021 s. 53) FIGURE NO. 8 (Repealed L.N. 38 of 2020)
+(29 of 2021 s. 53) Figure No. 8 (Repealed L.N. 38 of 2020)
 
-FIGURE NO. 9
+Figure No. 9
 
-KEEP IN LANE
+Keep in Lane
 
-THIS SIGN INDICATES THAT VEHICLES MUST KEEP IN THEIR LANES.
+This sign indicates that vehicles must keep in their lanes.
 
-FIGURE NO. 10 (Repealed L.N. 38 of 2020)
+Figure No. 10 (Repealed L.N. 38 of 2020) Figure No. 10A (Repealed L.N. 38 of 2020) Figure Nos. 11-13 (Repealed L.N. 38 of 2020)
 
-FIGURE NO. 10A
+Figure No. 14
 
-(Repealed L.N. 38 of 2020)
+Lane Signal
 
-FIGURE NO. 11 (Repealed L.N. 38 of 2020)
+The signal may in a tunnel area be placed in a vertical or horizontal position above or at the side of a lane for the control of that traffic proceeding along the lane over or at the side of and in relation to which the signals have been placed, provided that when the signal is placed above the lane the green arrow shall point downwards.
 
-FIGURE NO. 12
+The significance of the signal shall be as follows—
 
-(Repealed L.N. 38 of 2020)
+- (a) when a green arrow is displayed vehicular traffic proceeding in the lane above or at the side of and in relation to which it is displayed may proceed along that lane;
 
-FIGURE NO. 13 (Repealed L.N. 38 of 2020)
+- (b) when a steady or intermittent amber light is displayed vehicular traffic proceeding in the lane above or at the side of and in relation to which it is displayed shall proceed along that lane with caution and be prepared to stop, provided that the amber light may be omitted from any signal installation when the signal shall consist of a light capable of showing a red cross and a light capable of showing a green arrow;
 
-FIGURE NO. 14
-
-LANE SIGNAL
-
-THE SIGNAL MAY IN A TUNNEL AREA BE PLACED IN A VERTICAL OR HORIZONTAL POSITION ABOVE OR AT THE SIDE OF A LANE FOR THE CONTROL OF THAT TRAFFIC PROCEEDING ALONG THE LANE OVER OR AT THE SIDE OF AND IN RELATION TO WHICH THE SIGNALS HAVE BEEN PLACED, PROVIDED THAT WHEN THE SIGNAL IS PLACED ABOVE THE LANE THE GREEN ARROW SHALL POINT DOWNWARDS.
-
-THE SIGNIFICANCE OF THE SIGNAL SHALL BE AS FOLLOWS—
-
-(a) WHEN A GREEN ARROW IS DISPLAYED VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE OR AT THE SIDE OF AND IN RELATION TO WHICH IT IS DISPLAYED MAY PROCEED ALONG THAT LANE;
-
-(b) WHEN A STEADY OR INTERMITTENT AMBER LIGHT IS DISPLAYED VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE OR AT THE SIDE OF AND IN RELATION TO WHICH IT IS DISPLAYED SHALL PROCEED ALONG THAT LANE WITH CAUTION AND BE PREPARED TO STOP, PROVIDED THAT THE AMBER LIGHT MAY BE OMITTED FROM ANY SIGNAL INSTALLATION WHEN THE SIGNAL SHALL CONSIST OF A LIGHT CAPABLE OF SHOWING A RED CROSS AND A LIGHT CAPABLE OF SHOWING A GREEN ARROW;
-
-(c) WHEN A RED CROSS IS DISPLAYED VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE OR AT THE SIDE OF AND IN RELATION TO WHICH IT IS DISPLAYED SHALL NOT PROCEED BENEATH OR BEYOND OR PAST THE RED CROSS.
+- (c) when a red cross is displayed vehicular traffic proceeding in the lane above or at the side of and in relation to which it is displayed shall not proceed beneath or beyond or past the red cross.
 
 (L.N. 104 of 2009; L.N. 38 of 2020)
 
-FIGURE NO. 15
+Figure No. 15
 
-PARKING PLACE FOR MOTOR CYCLES
+Parking Place for Motor Cycles
 
-THIS SIGN INDICATES THAT WHEN USED IN CONJUNCTION WITH THE ROAD MARKING IN FIGURE NO. 2 IN SCHEDULE 2, THE PARKING PLACE IS FOR MOTOR CYCLES ONLY.
+This sign indicates that when used in conjunction with the road marking in Figure No. 2 in Schedule 2, the parking place is for motor cycles only.
 
-FIGURE NO. 16
+Figure No. 16
 
-PARKING FOR BUSES
+Parking for Buses
 
-THIS SIGN INDICATES THAT WHEN USED IN CONJUNCTION WITH THE ROAD MARKING IN FIGURE NO. 1 OR 3 OR BOTH IN SCHEDULE 2, THE PARKING PLACE OR PARKING SPACE IS FOR BUSES ONLY.
+This sign indicates that when used in conjunction with the road marking in Figure No. 1 or 3 or both in Schedule 2, the parking place or parking space is for buses only.
 
-FIGURE NO. 17
+Figure No. 17
 
-PARKING FOR VEHICLES OTHER THAN
+Parking for Vehicles other than Medium and Heavy Goods Vehicles, Buses, Motor Cycles and Pedal Cycles
 
-MEDIUM AND HEAVY GOODS VEHICLES,
+This sign indicates that when used in conjunction with the road marking in Figure No. 1 or 3 or both in Schedule 2, the parking place or parking space is for vehicles other than medium and heavy goods vehicles, buses, motor cycles and pedal cycles.
 
-BUSES, MOTOR CYCLES AND PEDAL CYCLES
+Figure No. 18
 
-THIS SIGN INDICATES THAT WHEN USED IN CONJUNCTION WITH THE ROAD MARKING IN FIGURE NO. 1 OR 3 OR BOTH IN SCHEDULE 2, THE PARKING PLACE OR PARKING SPACE IS FOR VEHICLES OTHER THAN MEDIUM AND HEAVY GOODS VEHICLES, BUSES, MOTOR CYCLES AND PEDAL CYCLES.
+Other Danger Ahead
 
-FIGURE NO. 18
+This sign warns of potential danger ahead.
 
-OTHER DANGER AHEAD
+Figure No. 19
 
-THIS SIGN WARNS OF POTENTIAL DANGER AHEAD.
+Lane Use Signal
 
-FIGURE NO. 19
-
-LANE USE SIGNAL
-
-THIS SIGN WHEN DISPLAYED CONVEYS TO VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE AND IN RELATION TO WHICH IT IS DISPLAYED THAT TRAFFIC MAY PROCEED OR CONTINUE TO DO SO IN THE SAID LANE BENEATH OR BEYOND THE SAID ARROW AND IN THE DIRECTION OPPOSITE TO THAT IN WHICH THE ARROW FACES.
+This sign when displayed conveys to vehicular traffic proceeding in the lane above and in relation to which it is displayed that traffic may proceed or continue to do so in the said lane beneath or beyond the said arrow and in the direction opposite to that in which the arrow faces.
 
 (L.N. 104 of 2009; L.N. 38 of 2020)
 
-FIGURE NO. 20
+Figure No. 20
 
-PROCEED LEFT OR KEEP LEFT
+Proceed Left or Keep Left
 
-THE DIRECTION OF THE ARROW MAY BE REVERSED TO GIVE—
+The direction of the arrow may be reversed to give—
 
-PROCEED RIGHT OR KEEP RIGHT
+Proceed Right or Keep Right
 
-THIS SIGN INDICATES THAT VEHICLES MUST PROCEED TO THE LEFT-HAND LANE, OR TO THE RIGHT-HAND LANE, IF THE DIRECTION OF THE ARROW IS REVERSED.
+This sign indicates that vehicles must proceed to the left-hand lane, or to the right-hand lane, if the direction of the arrow is reversed.
 
-FIGURE NO. 21
+Figure No. 21
 
-LANE USE SIGNAL
+Lane Use Signal
 
-THIS SIGN WHEN DISPLAYED CONVEYS TO VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE AND IN RELATION TO WHICH IT IS DISPLAYED THE PROHIBITION THAT SUCH TRAFFIC SHALL NOT PROCEED BENEATH OR BEYOND THE RED CROSS IN THE SAID LANE IN THE DIRECTION OPPOSITE TO THAT IN WHICH THE RED CROSS FACES.
+This sign when displayed conveys to vehicular traffic proceeding in the lane above and in relation to which it is displayed the prohibition that such traffic shall not proceed beneath or beyond the red cross in the said lane in the direction opposite to that in which the red cross faces.
 
 (L.N. 104 of 2009; L.N. 38 of 2020)
 
-FIGURE NO. 22
+Figure No. 22
 
-SPEED LIMIT
+Speed Limit
 
-THIS SIGN INDICATES THAT A SPEED LIMIT OF 50 KM PER HOUR IS IMPOSED ON THE SECTION OF THE ROAD IMMEDIATELY FOLLOWING THE SIGN.
+This sign indicates that a speed limit of 50 km per hour is imposed on the section of the road immediately following the sign.
 
-THE NUMERALS IN THE SIGN MAY BE ALTERED TO SUIT THE SPEED LIMIT IN FORCE.
+The numerals in the sign may be altered to suit the speed limit in force.
 
-FIGURE NO. 23
+Figure No. 23
 
-DIVERSION TO ANOTHER
+Diversion to another Carriageway to Right Ahead
 
-CARRIAGEWAY TO RIGHT AHEAD
+The symbol may be reversed to give— Diversion to another Carriageway to Left Ahead
 
-THE SYMBOL MAY BE REVERSED TO GIVE—
+This sign will be used to divert traffic from one carriageway of a dual carriageway road to the other carriageway.
 
-DIVERSION TO ANOTHER
+Figure No. 24
 
-CARRIAGEWAY TO LEFT AHEAD
+Diversion to another Carriageway to Right Ahead
 
-THIS SIGN WILL BE USED TO DIVERT TRAFFIC FROM ONE CARRIAGEWAY OF A DUAL CARRIAGEWAY ROAD TO THE OTHER CARRIAGEWAY.
+The symbol may be reversed to give— Diversion to another Carriageway to Left Ahead
 
-FIGURE NO. 24
+This sign will be used to divert traffic from one carriageway of a dual carriageway road to the other carriageway.
 
-DIVERSION TO ANOTHER
+The numerals indicate the distance to a diversion.
 
-CARRIAGEWAY TO RIGHT AHEAD
+Figure No. 25
 
-THE SYMBOL MAY BE REVERSED TO GIVE—
+Two Way Traffic
 
-DIVERSION TO ANOTHER
+This sign informs road users of the start of a section of the road which is carrying two way traffic on the same carriageway when on the previous section traffic was carried on a road comprising one way traffic carriageways.
 
-CARRIAGEWAY TO LEFT AHEAD
+Figure No. 26
 
-THIS SIGN WILL BE USED TO DIVERT TRAFFIC FROM ONE CARRIAGEWAY OF A DUAL CARRIAGEWAY ROAD TO THE OTHER CARRIAGEWAY.
+Two Way Traffic
 
-THE NUMERALS INDICATE THE DISTANCE TO A DIVERSION.
+This sign informs road users of the start of a section of the road which is carrying two way traffic on the same carriageway when on the previous section traffic was carried on a road comprising one way traffic carriageways.
 
-FIGURE NO. 25
+The numerals indicate the distance to a two way traffic.
 
-TWO WAY TRAFFIC
+Figure No. 27
 
-THIS SIGN INFORMS ROAD USERS OF THE START OF A SECTION OF THE ROAD WHICH IS CARRYING TWO WAY TRAFFIC ON THE SAME CARRIAGEWAY WHEN ON THE PREVIOUS SECTION TRAFFIC WAS CARRIED ON A ROAD COMPRISING ONE WAY TRAFFIC CARRIAGEWAYS.
+Car Symbol
 
-FIGURE NO. 26
+This sign when displayed indicates that wind susceptible vehicles are not allowed to proceed beyond the sign.
 
-TWO WAY TRAFFIC
+Figure No. 28
 
-THIS SIGN INFORMS ROAD USERS OF THE START OF A SECTION OF THE ROAD WHICH IS CARRYING TWO WAY TRAFFIC ON THE SAME CARRIAGEWAY WHEN ON THE PREVIOUS SECTION TRAFFIC WAS CARRIED ON A ROAD COMPRISING ONE WAY TRAFFIC CARRIAGEWAYS.
+Car Symbol
 
-THE NUMERALS INDICATE THE DISTANCE TO A TWO WAY TRAFFIC.
+This sign when displayed indicates that wind susceptible vehicles are not allowed to proceed beyond the sign.
 
-FIGURE NO. 27
+Figure No. 29
 
-CAR SYMBOL
+Keep to Nearside Lane or Middle Lane of Tunnel
 
-THIS SIGN WHEN DISPLAYED INDICATES THAT WIND SUSCEPTIBLE VEHICLES ARE NOT ALLOWED TO PROCEED BEYOND THE SIGN.
-
-FIGURE NO. 28
-
-CAR SYMBOL
-
-THIS SIGN WHEN DISPLAYED INDICATES THAT WIND SUSCEPTIBLE VEHICLES ARE NOT ALLOWED TO PROCEED BEYOND THE SIGN.
-
-FIGURE NO. 29
-
-KEEP TO NEARSIDE LANE OR MIDDLE LANE OF TUNNEL
-
-THIS SIGN INDICATES THAT MEDIUM GOODS VEHICLES AND HEAVY GOODS VEHICLES MUST KEEP TO THE NEARSIDE LANE OR THE MIDDLE LANE OF THE TUNNEL.
+This sign indicates that medium goods vehicles and heavy goods vehicles must keep to the nearside lane or the middle lane of the tunnel.
 
 (L.N. 104 of 2009)
 
-FIGURE NO. 30
+Figure No. 30
 
-KEEP TO NEARSIDE LANE OF TUNNEL
+Keep to Nearside Lane of Tunnel
 
-THIS SIGN INDICATES THAT BUSES MUST KEEP TO THE NEARSIDE LANE OF THE TUNNEL.
+This sign indicates that buses must keep to the nearside lane of the tunnel.
 
-THE WORD AND CHARACTERS “BUSES” AND “巴士” MAY BE REPLACED BY ANY DESCRIPTION OF VEHICLES TO INDICATE THAT THOSE VEHICLES MUST KEEP TO THE NEARSIDE LANE OF THE TUNNEL.
+The word and characters “BUSES” and “巴士” may be replaced by any description of vehicles to indicate that those vehicles must keep to the nearside lane of the tunnel.
 
 (L.N. 104 of 2009)

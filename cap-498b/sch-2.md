@@ -1,31 +1,31 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 1 & 2]
 
-ROAD MARKINGS
+Road Markings
 
-FIGURE NO. 1
+Figure No. 1
 
-PARKING SPACES-PARALLEL
+Parking Spaces—Parallel
 
-PARKING SPACES-ANGULAR
+Parking Spaces—Angular
 
-ROAD MARKINGS FOR PARKING PLACES
+Road Markings for Parking Places
 
-THIS ROAD MARKING IS USED TO INDICATE PARKING PLACES FOR VEHICLES SUBJECT TO SUCH CONDITIONS, IF ANY, AS MAY BE IN FORCE.
+This road marking is used to indicate parking places for vehicles subject to such conditions, if any, as may be in force.
 
-FIGURE NO. 2
+Figure No. 2
 
-MOTOR CYCLE PARKING PLACES
+Motor Cycle Parking Places
 
-THIS ROAD MARKING IS USED TO INDICATE PARKING PLACES FOR MOTOR CYCLES ONLY SUBJECT TO SUCH CONDITIONS, IF ANY, AS MAY BE IN FORCE AS INDICATED BY RELEVANT SIGNS IN THE VICINITY.
+This road marking is used to indicate parking places for motor cycles only subject to such conditions, if any, as may be in force as indicated by relevant signs in the vicinity.
 
-FIGURE NO. 3
+Figure No. 3
 
-PARKING SPACES-PARALLEL
+Parking Spaces—Parallel
 
-PARKING SPACES-ANGULAR
+Parking Spaces—Angular
 
-ROAD MARKINGS FOR PARKING PLACES
+Road Markings for Parking Places
 
-THIS ROAD MARKING IS USED TO INDICATE PARKING PLACES FOR VEHICLES, SUBJECT TO SUCH CONDITIONS, IF ANY, AS MAY BE IN FORCE AS INDICATED BY RELEVANT SIGNS IN THE VICINITY.
+This road marking is used to indicate parking places for vehicles, subject to such conditions, if any, as may be in force as indicated by relevant signs in the vicinity.

@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-CONSTITUTION OF THE CHINESE YOUNG MEN’S CHRISTIAN ASSOCIATION OF HONG KONG
+Constitution of the Chinese Young Men’s Christian Association of Hong Kong
 
 Article I—Name and General Policy
 
