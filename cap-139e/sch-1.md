@@ -1,7 +1,7 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [regs. 2 & 3]
 
-NAME OF COUNTRY
+Name of Country
 
 - 1. (Repealed 33 of 2003 s. 4)
