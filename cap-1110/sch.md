@@ -1,10 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 6]
 
 Application of Income Allocated for Educational Purposes
-
-(For the saving and transitional provisions relating to the amendments made by the Resolution of the Legislative Council (L.N. 130 of 2007), see paragraph (12) of that Resolution.)
 
 - 1. Application Income of the fund allocated for the purposes of section 6(1)(a) shall be applied as specified in this Schedule.
 

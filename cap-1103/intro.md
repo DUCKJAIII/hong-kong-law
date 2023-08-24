@@ -4,6 +4,8 @@ To make provision for the establishment of a trust fund to be known as the Emerg
 
 [15 June 1962]
 
+(Format changes—E.R. 3 of 2023)
+
 Preamble WHEREAS—
 
 - (a) in response to appeals made from time to time, members of the public donated sums of money for the aid and relief of persons who suffered loss as a result of Typhoon Mary, the Hung Hom Valley Hill fire, the Yuen Long floods and the New Kowloon Squatter Area fire, and for the establishment of a fund for community relief;
