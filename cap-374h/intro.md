@@ -1,7 +1,7 @@
-SPECIFICATION OF SAFETY GLASS NOTICE
+Specification of Safety Glass Notice
 
-(Road Traffic (Construction and Maintenance of Vehicles)
-
-Regulations, regulation 28)
+(Cap. 374 sub. leg. A, regulation 28)
 
 [15 January 1988]
+
+(Format changes—E.R. 3 of 2023)
