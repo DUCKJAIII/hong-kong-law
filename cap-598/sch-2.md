@@ -22,6 +22,12 @@ Specification of Energy Labels
 
   - 8. The requirements to be complied with by energy label for induction cookers are specified in Part 9. (Added L.N. 4 of 2018)
 
+  - 9. The requirements to be complied with by energy label for LED lamps are specified in Part 10. (Added L.N. 29 of 2023)
+
+  - 10. The requirements to be complied with by energy label for gas cookers are specified in Part 11. (Added L.N. 29 of 2023)
+
+  - 11. The requirements to be complied with by energy label for gas instantaneous water heaters are specified in Part 12. (Added L.N. 29 of 2023)
+
 - Part 2 Requirements to be Complied with by Energy Label for Room Air Conditioners#
 
   - 1. The colour and design of the energy label for a room air conditioner of cooling only type within the meaning of Division 1 of Part 2 of Schedule 1 must be as specified in the diagram below— (Amended L.N. 4 of 2018)
@@ -142,7 +148,21 @@ Specification of Energy Labels
 
 - 空調機 | 9 point DFHeiMedium (Chinese)
 
-- Brand Model Reference Number / Year Information Provider 品牌： 型號： 參考編號 / 年份： 資料提供者： | 9 point Helvetica Roman (English) 9 point DFHeiMedium (Chinese)
+- Brand | 9 point Helvetica Roman (English)
+
+- Model
+
+- Reference Number / Year
+
+- Information Provider
+
+- 品牌： | 9 point DFHeiMedium (Chinese)
+
+- 型號：
+
+- 參考編號 / 年份：
+
+- 資料提供者：
 
 - Characters of brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English)
 
@@ -226,9 +246,21 @@ Specification of Energy Labels
 
 - 冷凍器具 | 9 point DFHeiMedium (Chinese)
 
-- Brand Model Reference Number / Year Information Provider | 9 point Helvetica Roman (English)
+- Brand | 9 point Helvetica Roman (English)
 
-- 品牌： 型號： 參考編號/年份： 資料提供者： | 9 point DFHeiMedium (Chinese)
+- Model
+
+- Reference Number / Year
+
+- Information Provider
+
+- 品牌： | 9 point DFHeiMedium (Chinese)
+
+- 型號：
+
+- 參考編號/年份：
+
+- 資料提供者：
 
 - Characters of brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English)
 
@@ -248,7 +280,9 @@ Specification of Energy Labels
 
 - Part 4 Requirements to be Complied with by Energy Label for Compact Fluorescent Lamps
 
-  - 1. The colour and design of the largest energy label must be as specified in the diagram below. There are two versions of the energy labels, namely the colour version and black-on-white version. The supplier is to choose either one of the two versions.
+  - 1. The colour and design of the energy label must be as specified in the diagram below. There are two versions of the energy label, namely the colour version and black-on-white version. The supplier is to choose either one of the two versions.
+
+- (Amended L.N. 29 of 2023)
 
   - 2. The dimensions of the largest energy label must be as specified in the diagram below—
 
@@ -264,7 +298,7 @@ Specification of Energy Labels
 
 - III | The reference number assigned by the Director, the year in which the reference number is assigned or, where the energy efficiency grading is calculated in accordance with the new calculation method under section 12 of this Ordinance, the year in which the new calculation method takes effect.
 
-  - 4. The specifications for the font size of the words printed on the energy label in Part 4 are as follows—
+  - 4. The specifications for the font size of the words printed on the largest energy label are as follows— (Amended L.N. 29 of 2023)
 
 - Description on the Energy Label | Font and font size
 
@@ -306,19 +340,33 @@ Specification of Energy Labels
 
 - EMSD and its logo | 11.6 point Futura Bold Condensed (English)
 
-  - 5. The energy label is to be—
+  - 5.
 
-    - (a) printed on or affixed to a prominent position of the individual product packaging and is to be clearly visible; or
+    - (1) Subject to subsection (2), the energy label is to be printed on or affixed to a prominent position of the individual product packaging and is to be clearly visible.
 
-    - (b) attached to the product packaging in a manner approved by the Director.
+    - (2) The energy label may be attached to the product packaging in a manner, if any, approved by the Director.
 
-  - 6. The size of the energy label is to be chosen according to the following criteria—
+  - (Replaced L.N. 29 of 2023)
 
-    - (a) The energy label is to be contained in a blank border the width of which must be at least 2 mm; the energy label must not cover more than 50% of the surface area of the largest side of the product packaging.
+  - 6. The size of the energy label is to be chosen in accordance with the following criteria— (Amended L.N. 29 of 2023)
 
-    - (b) The largest energy label is to be first chosen and checked whether it complies with all the requirements in paragraph (a). If those requirements cannot be met, then the second largest energy label (in the descending order of 90%, 80%, 70% or 60% of the largest energy label) is to be chosen. 60% of the largest energy label is the minimum size to be used. This selection process is to be repeated until an appropriate energy label is chosen.
+    - (a) the energy label is to be encircled by a blank border that is at least 2 mm wide, and it must not cover more than 50% of the surface area of the largest side of the product packaging; (Replaced L.N. 29 of 2023)
 
-    - (c) Where the product packaging is too small to accommodate the smallest energy label specified in this Part, the specified person of the product is to apply for the Director’s directions on the manner of displaying the energy label on the packaging.
+    - (b) the size specified in section 2 of this Part (largest label size) is to be chosen if all the requirements in paragraph (a) (paragraph (a) requirements) can be complied with by choosing that size; (Replaced L.N. 29 of 2023)
+
+    - (c) if the paragraph (a) requirements cannot be complied with by choosing the largest label size, then the largest of the following sizes that complies with the paragraph (a) requirements is to be chosen—
+
+      - (i) 90% of the largest label size;
+
+      - (ii) 80% of the largest label size;
+
+      - (iii) 70% of the largest label size;
+
+      - (iv) 60% of the largest label size; (Replaced L.N. 29 of 2023)
+
+    - (d) if a size smaller than the largest label size is chosen in accordance with paragraph (c), sections 2 and 4 of this Part have effect as if the dimensions specified in that section 2 and the font size specified in that section 4 were adjusted proportionately; (Added L.N. 29 of 2023)
+
+    - (e) if the product packaging is so small that choosing a size of 60% of the largest label size would not comply with the paragraph (a) requirements, the specified person in respect of the product is to apply for the Director’s directions on the manner of displaying the energy label on the packaging. (Added L.N. 29 of 2023)
 
 - Part 5 Requirements to be Complied with by Energy Label for Washing Machines (Part 5 added L.N. 204 of 2009)
 
@@ -388,7 +436,21 @@ Specification of Energy Labels
 
 - 洗衣機 | 9 point DFHeiMedium (Chinese)
 
-- Brand Model Reference Number / Year Information Provider 品牌： 型號： 參考編號 / 年份： 資料提供者： | 9 point Helvetica Roman (English) 9 point DFHeiMedium (Chinese)
+- Brand | 9 point Helvetica Roman (English)
+
+- Model
+
+- Reference Number / Year
+
+- Information Provider
+
+- 品牌： | 9 point DFHeiMedium (Chinese)
+
+- 型號：
+
+- 參考編號 / 年份：
+
+- 資料提供者：
 
 - Characters of brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English)
 
@@ -474,7 +536,21 @@ Specification of Energy Labels
 
 - 抽濕機 | 9 point DFHeiMedium (Chinese)
 
-- Brand Model Reference Number / Year Information Provider 品牌： 型號： 參考編號 / 年份： 資料提供者： | 9 point Helvetica Roman (English) 9 point DFHeiMedium (Chinese)
+- Brand | 9 point Helvetica Roman (English)
+
+- Model
+
+- Reference Number / Year
+
+- Information Provider
+
+- 品牌： | 9 point DFHeiMedium (Chinese)
+
+- 型號：
+
+- 參考編號 / 年份：
+
+- 資料提供者：
 
 - Characters of brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English)
 
@@ -560,7 +636,21 @@ Specification of Energy Labels
 
 - 電視機 | 9 point DFHeiMedium (Chinese)
 
-- Brand Model Reference Number / Year Information Provider 品牌： 型號： 參考編號 / 年份： 資料提供者： | 9 point Helvetica Roman (English) 9 point DFHeiMedium (Chinese)
+- Brand | 9 point Helvetica Roman (English)
+
+- Model
+
+- Reference Number / Year
+
+- Information Provider
+
+- 品牌： | 9 point DFHeiMedium (Chinese)
+
+- 型號：
+
+- 參考編號 / 年份：
+
+- 資料提供者：
 
 - Characters of brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English) 7.5 point DFHeiMedium (Chinese)
 
@@ -636,9 +726,21 @@ Specification of Energy Labels
 
 - 儲水式電熱水器 | 9 point DFHeiMedium (Chinese)
 
-- Brand Model Reference Number / Year Information Provider | 9 point Helvetica Roman (English)
+- Brand | 9 point Helvetica Roman (English)
 
-- 品牌： 型號： 參考編號 / 年份： 資料提供者： | 9 point DFHeiMedium (Chinese)
+- Model
+
+- Reference Number / Year
+
+- Information Provider
+
+- 品牌： | 9 point DFHeiMedium (Chinese)
+
+- 型號：
+
+- 參考編號 / 年份：
+
+- 資料提供者：
 
 - Characters of brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English) 7.5 point DFHeiMedium (Chinese)
 
@@ -721,3 +823,293 @@ Specification of Energy Labels
     - (2) To avoid doubt, if only part of the induction cooker is being exhibited, the energy label is to be attached or affixed to a prominent position of that part and is to be clearly visible.
 
     - (3) The energy label may be attached to the induction cooker or its packaging in a manner specified by the Director where the Director has approved its being so attached.
+
+- Part 10 Requirements to be Complied with by Energy Label for LED Lamps (Part 10 added L.N. 29 of 2023)
+
+  - 1. The colour and design of the energy label must be as specified in the diagram below—
+
+  - 2. The dimensions of the largest energy label must be as specified in the diagram below—
+
+  - 3. The energy label under section 1 of this Part is divided into 3 rectangular areas (marked “I”, “II” and “III” by the side of the label). The information to be contained in each area of the energy label is specified in column 2 of Table I in relation to the area specified opposite to that information in column 1 of the Table.
+
+- Table I
+
+- Column 1 | Column 2
+
+- Area | Information to be contained
+
+- I | The energy efficiency grading of the model, calculated in accordance with the approved code of practice. The head of the arrow containing the energy efficiency grade number is to be placed at the same level and has the same colour as the head of the relevant arrow on the left.
+
+- II | The lumens per watt, being the lamp lumen efficacy calculated by computing the ratio of the measured lamp luminous flux and the lamp electrical power input, determined in accordance with the approved code of practice.
+
+- III | The reference number assigned by the Director and the year in which the reference number is assigned or, if the energy efficiency grading is calculated in accordance with the new calculation method under section 12 of this Ordinance, the year in which the new calculation method takes effect.
+
+  - 4. The specifications for the font and font size of the words printed on the largest energy label are as follows—
+
+  - Column 1 | Column 2
+
+  - Description on the energy label | Font and font size
+
+  - ENERGY LABEL 能源標籤 | 13 point Italic Kabel Ult BT (English) 12.5 point DFHeiBold (Chinese)
+
+  - more efficient | 9.6 point Helvetica Neue Bold (English)
+
+  - 效益較高 | 9.1 point DFHeiBold (Chinese)
+
+  - less efficient | 9.6 point Helvetica Neue Bold (English)
+
+  - 效益較低 | 9.1 point DFHeiBold (Chinese)
+
+  - Grade on the left (1, 2, 3, 4, 5) | 10.6 point Helvetica Neue Bold (English)
+
+  - Grade on the right—
+
+  - The word “Grade” | 8 point Helvetica Neue Bold Condensed (English)
+
+  - The figure “1” | 27 point Helvetica Neue Bold (English)
+
+  - The word “級” | 14 point DFHeiBold (Chinese)
+
+  - lm/W | 11.8 point Helvetica Neue Medium (English)
+
+  - (流明/瓦) | 10.8 point DFHeiBold (Chinese)
+
+  - Figure of lm/W | 11.8 point Helvetica Neue Medium (English)
+
+  - Ref/Yr | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - 編號/年份： | 10.8 point DFHeiBold Condensed (Chinese)
+
+  - Characters of reference number and year | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - LED Lamp / | 10.65 point Helvetica Neue Medium (English)
+
+  - LED燈 | 10.65 point Helvetica Neue Medium (English)
+
+  - 10.65 point DFHeiBold (Chinese)
+
+  - 機電工程署 | 10.4 point Monotype Yuen (Chinese)
+
+  - EMSD and its logo | 11.6 point Futura Bold Condensed (English)
+
+  - 5.
+
+    - (1) Subject to subsection (2), the energy label is to be printed on or affixed to a prominent position of the individual product packaging and is to be clearly visible.
+
+    - (2) The energy label may be attached to the product packaging in a manner, if any, approved by the Director.
+
+  - 6. The size of the energy label is to be chosen in accordance with the following criteria—
+
+    - (a) the energy label is to be encircled by a blank border that is at least 2 mm wide, and it must not cover more than 50% of the surface area of the largest side of the product packaging;
+
+    - (b) the size specified in section 2 of this Part (largest label size) is to be chosen if all the requirements in paragraph (a) (paragraph (a) requirements) can be complied with by choosing that size;
+
+    - (c) if the paragraph (a) requirements cannot be complied with by choosing the largest label size, then the largest of the following sizes that complies with the paragraph (a) requirements is to be chosen—
+
+      - (i) 90% of the largest label size;
+
+      - (ii) 80% of the largest label size;
+
+      - (iii) 70% of the largest label size;
+
+      - (iv) 60% of the largest label size;
+
+    - (d) if a size smaller than the largest label size is chosen in accordance with paragraph (c), sections 2 and 4 of this Part have effect as if the dimensions specified in that section 2 and the font size specified in that section 4 were adjusted proportionately;
+
+    - (e) if the product packaging is so small that choosing a size of 60% of the largest label size would not comply with the paragraph (a) requirements, the specified person in respect of the product is to apply for the Director’s directions on the manner of displaying the energy label on the packaging.
+
+- Part 11 Requirements to be Complied with by Energy Label for Gas Cookers (Part 11 added L.N. 29 of 2023)
+
+  - 1. The colour and design of the energy label for a gas cooker that burns town gas must be as specified in the diagram below—
+
+  - 2. The dimensions of the energy label for a gas cooker that burns town gas must be as specified in the diagram below—
+
+  - 3. The colour and design of the energy label for a gas cooker that burns liquefied petroleum gas must be as specified in the diagram below—
+
+  - 4. The dimensions of the energy label for a gas cooker that burns liquefied petroleum gas must be as specified in the diagram below—
+
+  - 5. The energy label under section 1 or 3 of this Part is divided into 4 rectangular areas (marked “I”, “II”, “III” and “IV” by the side of the label). The information to be contained in each area of the energy label is specified in column 2 of Table J in relation to the area specified opposite to that information in column 1 of the Table.
+
+- Table J
+
+- Column 1 | Column 2
+
+- Area | Information to be contained
+
+- I | The energy efficiency grading of the model, calculated in accordance with the approved code of practice. The head of the arrow containing the energy efficiency grade number is to be placed at the same level and has the same colour as the head of the relevant arrow on the left.
+
+- II | The thermal efficiency, calculated by computing the ratio of the heat generated at a given time to the measured heat input, determined in accordance with the approved code of practice.
+
+- III | The reference number assigned by the Director and the year in which the reference number is assigned or, if the energy efficiency grading is calculated in accordance with the new calculation method under section 12 of this Ordinance, the year in which the new calculation method takes effect.
+
+- IV | The type of gas burnt by a gas cooker of the model.
+
+  - 6. The specifications for the font and font size of the words printed on one or both of the energy labels in this Part are as follows—
+
+  - Column 1 | Column 2
+
+  - Description on the energy label | Font and font size
+
+  - ENERGY LABEL (GAS) | 13 point Italic Kabel Ult BT (English)
+
+  - 能源標籤(氣體) | 12.5 point DFHeiBold (Chinese)
+
+  - more efficient | 9.6 point Helvetica Neue Bold (English)
+
+  - 效益較高 | 9.1 point DFHeiBold (Chinese)
+
+  - less efficient | 9.6 point Helvetica Neue Bold (English)
+
+  - 效益較低 | 9.1 point DFHeiBold (Chinese)
+
+  - Grade on the left (1, 2, 3, 4, 5) | 10.6 point Helvetica Neue Bold (English)
+
+  - Grade on the right—
+
+  - The word “Grade” | 8 point Helvetica Neue Bold Condensed (English)
+
+  - The figure “1” | 27 point Helvetica Neue Bold (English)
+
+  - The word “級” | 14 point DFHeiBold (Chinese)
+
+  - Thermal Eff.(Gas) | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - 熱效率(氣體) | 10.8 point DFHeiBold Condensed (Chinese)
+
+  - Figure of thermal efficiency and the sign “%” | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - Ref/Yr | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - 編號/年份： | 10.8 point DFHeiBold Condensed (Chinese)
+
+  - Characters of reference number and year | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - Gas Type: | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - 氣體類別： | 10.8 point DFHeiBold Condensed (Chinese)
+
+  - Town Gas | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - 煤氣 | 10.8 point DFHeiBold Condensed (Chinese)
+
+  - LPG | 11.8 point Helvetica Neue Medium Condensed (English)
+
+  - 石油氣 | 10.8 point DFHeiBold Condensed (Chinese)
+
+  - Gas Cooker | 10.65 point Helvetica Neue Medium (English)
+
+  - 氣體煮食爐 | 10.65 point DFHeiBold (Chinese)
+
+  - 機電工程署 | 10.4 point Monotype Yuen (Chinese)
+
+  - EMSD and its logo | 11.6 point Futura Bold Condensed (English)
+
+  - 7.
+
+    - (1) Subject to subsection (3), the energy label is to be attached or affixed to a prominent position of the gas cooker and is to be clearly visible.
+
+    - (2) To avoid doubt, if only a part of the gas cooker is being exhibited, the energy label is to be attached or affixed to a prominent position of that part and is to be clearly visible.
+
+    - (3) The energy label may be attached to the gas cooker or its packaging in a manner, if any, approved by the Director.
+
+- Part 12 Requirements to be Complied with by Energy Label for Gas Instantaneous Water Heaters (Part 12 added L.N. 29 of 2023)
+
+  - 1. The colour and design of the energy label for a gas instantaneous water heater that burns town gas must be as specified in the diagram below—
+
+  - 2. The dimensions of the energy label for a gas instantaneous water heater that burns town gas must be as specified in the diagram below—
+
+  - 3. The colour and design of the energy label for a gas instantaneous water heater that burns liquefied petroleum gas must be as specified in the diagram below—
+
+  - 4. The dimensions of the energy label for a gas instantaneous water heater that burns liquefied petroleum gas must be as specified in the diagram below—
+
+  - 5. The energy label under section 1 or 3 of this Part is divided into 4 rectangular areas (marked “I”, “II”, “III” and “IV” by the side of the label). The information to be contained in each area of the energy label is specified in column 2 of Table K in relation to the area specified opposite to that information in column 1 of the Table.
+
+- Table K
+
+- Column 1 | Column 2
+
+- Area | Information to be contained
+
+- I | The energy efficiency grading of the model, calculated in accordance with the approved code of practice. The head of the arrow containing the energy efficiency grade number is to be placed at the same level and has the same colour as the head of the relevant arrow on the left.
+
+- II | The thermal efficiency, calculated by computing the ratios of the heat generated at a given time to the measured heat input at 100% load condition and at 50% load condition, determined in accordance with the approved code of practice.
+
+- III | The rated heat input, as determined in accordance with the approved code of practice.
+
+- IV | The type of gas burnt by a gas instantaneous water heater of the model, the brand name, the product model, the reference number assigned by the Director, the year in which the reference number is assigned or, if the energy efficiency grading is calculated in accordance with the new calculation method under section 12 of this Ordinance, the year in which the new calculation method takes effect and the name of the information provider. The information provider is the specified person who submitted the specified information to the Director.
+
+  - 6. The specifications for the font and font size of the words printed on one or both of the energy labels in this Part are as follows—
+
+  - Column 1 | Column 2
+
+  - Description on the energy label | Font and font size
+
+  - ENERGY LABEL (GAS) | 31 point Italic Kabel Ult BT (English)
+
+  - 能源標籤(氣體) | 24 point DFHeiBold (Chinese)
+
+  - more efficient | 14 point Helvetica Neue Bold (English)
+
+  - 效益較高 | 14 point DFHeiBold (Chinese)
+
+  - less efficient | 14 point Helvetica Neue Bold (English)
+
+  - 效益較低 | 14 point DFHeiBold (Chinese)
+
+  - Grade on the left (1, 2, 3, 4, 5) | 15 point Helvetica Neue Bold (English)
+
+  - Grade on the right—
+
+  - The word “Grade” | 11 point Helvetica Neue Bold Condensed (English)
+
+  - The figure “1” | 35.5 point Helvetica Neue Bold (English)
+
+  - The word “級” | 9.5 point DFHeiBold (Chinese)
+
+  - Thermal Efficiency(Gas)(%) | 11.5 (8) point Helvetica Roman (English)
+
+  - 熱效率(氣體)(%) | 10 (8) point DFHeiMedium (Chinese)
+
+  - -at 100% load condition | 7 point Helvetica Roman (English)
+
+  - 滿載功率 | 7 point DFHeiMedium (Chinese)
+
+  - -at 50% load condition | 7 point Helvetica Roman (English)
+
+  - 半載功率 | 7 point DFHeiMedium (Chinese)
+
+  - Rated Heat Input (kW) | 10 point Helvetica Roman (English)
+
+  - 額定熱負荷(千瓦) | 10 point DFHeiMedium (Chinese)
+
+  - Figures of thermal efficiency and rated heat input on the right | 20 point Helvetica Medium (English)
+
+  - Gas Instantaneous Water Heater | 9 point Helvetica Bold (English)
+
+  - 即熱式氣體熱水爐 | 9 point DFHeiBold (Chinese)
+
+  - Gas Type | 9 point Helvetica Roman (English)
+
+  - Brand
+
+  - Model
+
+  - Reference Number / Year
+
+  - Information Provider
+
+  - 氣體類別： 品牌： 型號： 參考編號/年份： 資料提供者： | 9 point DFHeiMedium (Chinese)
+
+  - Characters of gas type, brand, model, reference number, year and information provider on the right | 9 point Helvetica Roman (English) 7.5 point DFHeiMedium (Chinese)
+
+  - 機電工程署 | 16 point Monotype Yuen (Chinese)
+
+  - EMSD and its logo | 17.9 point Futura Bold Condensed (English)
+
+  - 7.
+
+    - (1) Subject to subsection (3), the energy label is to be attached or affixed to a prominent position of the gas instantaneous water heater and is to be clearly visible.
+
+    - (2) To avoid doubt, if only a part of the gas instantaneous water heater is being exhibited, the energy label is to be attached or affixed to a prominent position of that part and is to be clearly visible.
+
+    - (3) The energy label may be attached to the gas instantaneous water heater or its packaging in a manner, if any, approved by the Director.
