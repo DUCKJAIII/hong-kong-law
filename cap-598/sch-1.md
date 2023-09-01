@@ -22,6 +22,12 @@ Prescribed Products*
 
   - 8. Induction cookers within the description in Division 8 of Part 2. (Added L.N. 183 of 2017)
 
+  - 9. LED lamps within the description in Division 9 of Part 2. (Added L.N. 220 of 2022)
+
+  - 10. Gas cookers within the description in Division 10 of Part 2. (Added L.N. 220 of 2022)
+
+  - 11. Gas instantaneous water heaters within the description in Division 11 of Part 2. (Added L.N. 220 of 2022)
+
 - Editorial Note:
 
 - * | Products | Transitional Arrangements | Legal Notices
@@ -39,6 +45,12 @@ Prescribed Products*
 - • | Specified washing machines | See Part 3 of the Energy Efficiency (Labelling of Products) Ordinance (Amendment of Schedules) Order 2018 | L.N. 4 of 2018
 
 - • | Reverse cycle air conditioners
+
+- • | LED lamps | See Part 3 of the Energy Efficiency (Labelling of Products) Ordinance (Amendment of Schedule 1) Order 2022 | L.N. 220 of 2022
+
+- • | Gas cookers
+
+- • | Gas instantaneous water heaters
 
 - Part 2 Definition of Prescribed Products
 
@@ -389,3 +401,111 @@ Prescribed Products*
       - rated power (額定功率) means the power of a heating unit when operating independently, as determined and declared by the manufacturer or importer of the product in accordance with the standard and requirements specified in the approved code of practice;
 
       - total rated power (總額定功率), in relation to a product, means the power of the product as determined and declared by the manufacturer or importer of the product in accordance with the standard and requirements specified in the approved code of practice.
+
+  - Division 9 LED Lamps (Division 9 added L.N. 29 of 2023)
+
+    - 1. In this Schedule—
+
+      - LED lamp (LED燈) means a lamp—
+
+        - (a) that uses the light-emitting diode technology, but not the organic light-emitting diode technology, to emit light; and
+
+        - (b) that—
+
+          - (i) is capable of providing general lighting;
+
+          - (ii) uses mains electricity as the only power source; and
+
+          - (iii) has a rated lamp wattage not exceeding 60 watts.
+
+    - 2. In this Division—
+
+      - general lighting (一般照明) means illumination—
+
+        - (a) that is uniform across the area being illuminated; and
+
+        - (b) with all of the following optical characteristics—
+
+          - (i) chromaticity coordinates x and y are within the range of—
+
+            - (A) 0.270 < x < 0.530; and
+
+            - (B) -2.3172 x2 + 2.3653 x – 0.2199 < y < -2.3172 x2 + 2.3653 x – 0.1595;
+
+          - (ii) luminous flux is not less than 60 lumens;
+
+      - lamp (燈) means a product—
+
+        - (a) that is designed to emit light by using electricity; and
+
+        - (b) that is an encased assembly comprising—
+
+          - (i) a light source;
+
+          - (ii) a single lamp cap; and
+
+          - (iii) a control gear, and any additional component, that is necessary for the stable operation of the product;
+
+      - Note (with no legislative effect)—
+
+      - A luminaire, which is a complete lighting unit comprising one or more lamps or light sources, fittings and electric wires, does not fall within this definition.
+
+      - lamp cap (燈頭), in relation to a product, means a part of the product that connects the product to a lamp-holder or lamp connector for electricity;
+
+      - mains electricity (市電) means the electricity that is supplied in Hong Kong at a voltage of 380/220V and a frequency of 50 Hz;
+
+      - rated lamp wattage (額定瓦數值), in relation to a product, means the wattage of the product as determined and declared by the manufacturer or importer of the product in accordance with the standard and requirements specified in the approved code of practice.
+
+  - Division 10 Gas Cookers (Division 10 added L.N. 29 of 2023)
+
+    - 1. In this Schedule—
+
+      - gas cooker (氣體煮食爐)—
+
+        - (a) means a product—
+
+          - (i) that is a domestic gas appliance as defined by regulation 2 of the Gas Safety (Installation and Use) Regulations (Cap. 51 sub. leg. C);
+
+          - (ii) that is designed for producing flames for cooking by burning town gas, or liquefied petroleum gas, as defined by section 2 of the Gas Safety Ordinance (Cap. 51); and
+
+          - (iii) that—
+
+            - (A) is of either built-in type or tabletop type; and
+
+            - (B) has a rated heat input not exceeding 7 kilowatts for each burner; but
+
+        - (b) does not include a portable cassette cooker.
+
+    - 2. In this Division—
+
+      - burner (燃燒器), in relation to a product, means a part of the product that mixes gas with air for combustion;
+
+      - portable cassette cooker (手提卡式煮食爐) means a product that is designed for producing flames for cooking by burning liquefied petroleum gas supplied by a disposable cylinder as defined by section 2 of the Gas Safety Ordinance (Cap. 51);
+
+      - rated heat input (額定熱負荷), in relation to a burner of a product, means the heat input of the burner when operating independently, as determined and declared by the manufacturer or importer of the product in accordance with the standard and requirements specified in the approved code of practice.
+
+    - 3. For paragraph (a)(iii)(A) of the definition of gas cooker in section 1—
+
+      - (a) a product is of built-in type if it is designed to be installed in a hollow of a similar size as the product in a kitchen worktop; and
+
+      - (b) a product is of tabletop type if it is designed to be a stand-alone appliance that rests on a flat surface.
+
+  - Division 11 Gas Instantaneous Water Heaters (Division 11 added L.N. 29 of 2023)
+
+    - 1. In this Schedule—
+
+      - gas instantaneous water heater (即熱式氣體熱水爐) means a product—
+
+        - (a) that is a domestic gas appliance as defined by regulation 2 of the Gas Safety (Installation and Use) Regulations (Cap. 51 sub. leg. C);
+
+        - (b) that—
+
+          - (i) is designed for heating water that flows through the product’s heat exchanger by burning town gas, or liquefied petroleum gas, as defined by section 2 of the Gas Safety Ordinance (Cap. 51); and
+
+          - (ii) has a mechanism to control gas passage relative to water flow; and
+
+        - (c) that has a rated heat input not exceeding 70 kilowatts.
+
+    - 2. In section 1—
+
+      - rated heat input (額定熱負荷), in relation to a product, means the heat input of the product as determined and declared by the manufacturer or importer of the product in accordance with the standard and requirements specified in the approved code of practice.
