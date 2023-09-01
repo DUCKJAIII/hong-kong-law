@@ -1,6 +1,8 @@
 # Schedule
 
-[ss. 27 & 28]
+[ss. 6, 27, 28, 29, 33 & 43]
+
+(Amended 25 of 2023 s. 89)
 
 - Part I
 

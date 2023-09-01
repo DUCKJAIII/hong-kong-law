@@ -1,6 +1,6 @@
 # Schedule
 
-[ss. 32, 33, 34 & 38]
+[ss. 32, 33, 34, 38 & 48] (Amended 25 of 2023 s. 105)
 
 - Part I
 
