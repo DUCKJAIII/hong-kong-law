@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-FEES IN RESPECT OF LICENCES
+Fees in respect of Licences
 
 Item | Particular | Fee $
 
@@ -10,7 +10,7 @@ Item | Particular | Fee $
 
 2. | Application for the renewal of a licence (section 23(3) of the Ordinance) | 3,500
 
-3. | Annual fee of a licence issued (section 21A of the Ordinance) or renewed (section 23(5A) of the Ordinance) under Part IV of the Ordinance before the commencement† of the Security and Guarding Services (Fees) (Amendment) Regulation 2006 (L.N. 104 of 2006) for— (L.N. 104 of 2006)
+3. | Annual fee of a licence issued (section 21A of the Ordinance) or renewed (section 23(5A) of the Ordinance) under Part IV of the Ordinance before the commencement* of the Security and Guarding Services (Fees) (Amendment) Regulation 2006 (L.N. 104 of 2006) for— (L.N. 104 of 2006)
 
 (a) security work type I | 15,610
 
@@ -28,7 +28,7 @@ Item | Particular | Fee $
 
 In this item, a reference to a security work type is a reference to that security work type as set out in the licence form in Schedule 2 to the Security and Guarding Services (Licensing) Regulation (Cap. 460 sub. leg. B).
 
-3A. | Annual fee of a licence issued (section 21A of the Ordinance) or renewed (section 23(5A) of the Ordinance) under Part IV of the Ordinance on or after the commencement† of the Security and Guarding Services (Fees) (Amendment) Regulation 2006 (L.N. 104 of 2006) for—
+3A. | Annual fee of a licence issued (section 21A of the Ordinance) or renewed (section 23(5A) of the Ordinance) under Part IV of the Ordinance on or after the commencement* of the Security and Guarding Services (Fees) (Amendment) Regulation 2006 (L.N. 104 of 2006) for—
 
 (a) security work type I | 14,650
 
@@ -52,4 +52,4 @@ In this item, a reference to a security work type is a reference to that securit
 
 Editorial Note:
 
-† Commencement date: 17 July 2006.
+* Commencement date: 17 July 2006.
