@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-SPECIAL EFFECTS MATERIALS LIST
+Special Effects Materials List
 
-- PART I PYROTECHNIC SPECIAL EFFECTS MATERIALS
+- Part I Pyrotechnic Special Effects Materials
 
 Item | Description
 
@@ -24,7 +24,7 @@ Item | Description
 
 8. | Other materials which are designed to produce heat, light, sound, gas, smoke, or a combination of these effects as a result of a self-sustaining and self-contained exothermic chemical reaction by combustion, deflagration or detonation
 
-- PART II PYROTECHNIC SPECIAL EFFECTS MATERIALS
+- Part II Pyrotechnic Special Effects Materials
 
 Item | Description
 
@@ -54,7 +54,7 @@ Item | Description
 
 13. | Bullet hits other than detonators
 
-- PART III NON-PYROTECHNIC SPECIAL EFFECTS MATERIALS Division A
+- Part III Non-Pyrotechnic Special Effects Materials Division A
 
 - Liquefied petroleum gas (LPG) within the meaning of the Gas Safety Ordinance (Cap. 51)
 

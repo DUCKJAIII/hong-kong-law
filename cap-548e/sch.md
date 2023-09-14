@@ -1,12 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2, 4, 5 & 12] (L.N. 63 of 2004)
 
-PERMITTED LENGTH OVERALL FOR LOCAL VESSELS IN
+Permitted Length Overall for Local Vessels in Typhoon Shelters
 
-TYPHOON SHELTERS
+Permitted length overall
 
-Item | Typhoon shelters | Permitted length overall (in metres)
+Item | Typhoon shelters | (in metres)
 
 1. | Aberdeen South Typhoon Shelter | 30.4
 
