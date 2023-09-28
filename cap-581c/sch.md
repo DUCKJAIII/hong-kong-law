@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2, 3 & 4]
 
-ASSETS IN HONG KONG
+Assets in Hong Kong
 
 Item | Description of assets | Relevant value | Relevant percentage
 
