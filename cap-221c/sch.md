@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [r. 2]
 
