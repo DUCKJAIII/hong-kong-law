@@ -27,3 +27,5 @@ Anti-counterfeit Features of Designated Bag
     - (3) The batch number may vary.
 
     - (4) The QR code may vary.
+
+(L.N. 147 of 2023)

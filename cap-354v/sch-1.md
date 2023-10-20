@@ -19,3 +19,5 @@ Shape, Colour and Design of T-shirt Bag
     - (4) The QR code may vary.
 
     - (5) The wording of the safety warning may vary.
+
+(L.N. 147 of 2023)
