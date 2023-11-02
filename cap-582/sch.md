@@ -26,4 +26,6 @@ Certificates in Electronic Form
 
 - Part 3 e-cert Guidelines
 
-  - Guidelines for the Use of Electronic Certificates FAL.5/Circ.39/Rev.2 dated 20 April 2016) approved by the Facilitation Committee of the International Maritime Organization
+  - Guidelines for the Use of Electronic Certificates (FAL.5/Circ.39/Rev.2 dated 20 April 2016) approved by the Facilitation Committee of the International Maritime Organization
+
+- (Amended E.R. 4 of 2023)

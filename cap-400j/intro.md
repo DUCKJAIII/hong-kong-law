@@ -1,5 +1,3 @@
-NOISE CONTROL ORDINANCE (EXEMPTION FROM SECTION 6(1) AND (2) (CHEK LAP KOK AIRPORT)) ORDER
+Noise Control Ordinance (Exemption from Section 6(1) and (2) (Chek Lap Kok Airport)) Order
 
-(Cap. 400, section 35)
-
-[1 June 1997]
+(Omitted as spent—E.R. 4 of 2023)

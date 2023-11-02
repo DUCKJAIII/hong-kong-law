@@ -1,5 +1,3 @@
-NOISE CONTROL ORDINANCE (EXEMPTION FROM SECTION 6(1) AND (2) (LANTAU FIXED CROSSING)) ORDER
+Noise Control Ordinance (Exemption from Section 6(1) and (2) (Lantau Fixed Crossing)) Order
 
-(Cap. 400, section 35(1))
-
-[20 September 1991]
+(Omitted as expired—E.R. 4 of 2023)

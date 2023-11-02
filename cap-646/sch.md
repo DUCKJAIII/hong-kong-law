@@ -788,13 +788,7 @@ Consequential and Related Amendments
 
   - Division 2 Matrimonial Causes Rules (Cap. 179 sub. leg. A)
 
-    - 76. Rule 2 amended (interpretation)
-
-      - (1) Rule 2(2), definition of registrar— Repeal paragraph (a) Substitute
-
-        - “(a) in relation to proceedings pending in the District Court, the registrar of the District Court; and”.
-
-      - (2) Rule 2(2), definition of registrar— Repeal paragraph (aa).
+    - 76. (Omitted as spent—E.R. 4 of 2023)
 
     - 77. Matrimonial Causes Rules repealed
 

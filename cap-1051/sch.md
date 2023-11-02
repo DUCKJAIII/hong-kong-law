@@ -1,6 +1,4 @@
-# SCHEDULE
-
-(For the saving and transitional provisions relating to the amendments made by the Resolution of the Legislative Council (L.N. 130 of 2007), see paragraph (12) of that Resolution.)
+# Schedule
 
 [ss. 2, 4 & 9]
 
@@ -86,7 +84,7 @@
 
     - (q) to do all such other lawful things as are incidental or conducive to the attainment of the above objects;
 
-    - (r) subject to the provisions of paragraph 1(i) and sub-paragraphs (b), (d) and (e) of this paragraph with regard to approval or consent, to enter into any contract with the Government or any other person.
+    - (r) subject to the provisions of paragraph 1(i) and subparagraphs (b), (d) and (e) of this paragraph with regard to approval or consent, to enter into any contract with the Government or any other person.
 
   - (2) In any transaction for which the consent or approval of the Chief Executive is required, the signature of the Chief Executive endorsed on the document by means of which the transaction is effected shall be sufficient evidence that such consent or approval was obtained. (Amended 4 of 2000 s. 3)
 
@@ -102,7 +100,7 @@
 
   - (2) The following persons and societies shall be ordinary members of the corporation—
 
-    - (a) any persons or societies who at the commencement of this Ordinance were or were deemed to be members of the corporation during their life time or during the existence of the society, by virtue of section 3 of the repealed Ordinance;
+    - (a) any persons or societies who at the commencement* of this Ordinance were or were deemed to be members of the corporation during their life time or during the existence of the society, by virtue of section 3 of the repealed Ordinance;
 
     - (b) any person or society who subscribes to the funds of the corporation such sum as may be specified by the board from time to time and approved by the Secretary for Home and Youth Affairs, and whose name is entered with the consent of the board in the register of members to be kept by the corporation. (Amended L.N. 67 of 1985; L.N. 262 of 1989; L.N. 144 of 2022)
 
@@ -122,11 +120,19 @@
 
   - (5) Any member may at any time resign from the corporation by giving to the corporation not less than 1 month’s notice in writing.
 
+- Editorial Note:
+
+- * Commencement date: 12 February 1971.
+
 - 5. Establishment of board
 
   - (1) There shall be a board of the corporation consisting of not less than 11 nor more than 20 directors.
 
-  - (2) The persons who are directors of the corporation at the commencement of this Ordinance shall constitute the board until 1 April 1971.
+  - (2) The persons who are directors of the corporation at the commencement* of this Ordinance shall constitute the board until 1 April 1971.
+
+- Editorial Note:
+
+- * Commencement date: 12 February 1971.
 
 - 6. Election of directors
 
@@ -142,11 +148,11 @@
 
 - 7. Term of office of directors
 
-  - (1) The directors shall subject to sub-paragraph (2) hold office for a period of 1 year commencing on 1 April or if they are elected after that date until 1 April next following their election.
+  - (1) The directors shall subject to subparagraph (2) hold office for a period of 1 year commencing on 1 April or if they are elected after that date until 1 April next following their election.
 
   - (2) If the election of directors for the ensuing year has not been completed on or before 31 March the directors in office on that day shall continue to hold office until the election of their immediate successors.
 
-- 8. Casual Vacancies in board
+- 8. Casual vacancies in board
 
   - (1) If any director dies, resigns or becomes incapable of further acting, the remaining directors or a majority of them shall have power to elect any persons qualified under the provisions of paragraph 6 to fill the vacancy for the remainder of the term of office of such director.
 
@@ -214,7 +220,7 @@
 
     - (a) not more than 8 persons appointed by the Chief Executive, who shall hold office for a period of 3 years and shall be eligible for re-appointment; (Amended 4 of 2000 s. 3)
 
-    - (b) 1 person elected by the Board from the persons who in the year preceding the year in respect of which he is elected were directors, who shall hold office for a period of 1 year.
+    - (b) 1 person elected by the board from the persons who in the year preceding the year in respect of which he is elected were directors, who shall hold office for a period of 1 year. (Amended E.R. 4 of 2023)
 
   - (4) The advice of the advisory board shall be given at a joint meeting of the board and the advisory board. Such joint meetings shall be called by the chairman—
 
@@ -256,7 +262,7 @@
 
   - (1) An ordinary general meeting of the voting members shall be convened at any time for such purposes as the board thinks fit.
 
-  - (2) Notice of a meeting convened under sub-paragraph (1) shall be sent by the secretary by prepaid post to each voting member, at his last known address in Hong Kong, at least 14 days before the date of the meeting, and every such notice shall specify the place, date and time of such meeting.
+  - (2) Notice of a meeting convened under subparagraph (1) shall be sent by the secretary by prepaid post to each voting member, at his last known address in Hong Kong, at least 14 days before the date of the meeting, and every such notice shall specify the place, date and time of such meeting.
 
 - 25. General provisions with respect to meetings
 
