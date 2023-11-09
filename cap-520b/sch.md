@@ -1,205 +1,165 @@
-# SCHEDULE
+# Schedule
 
 [ss. 1, 2, 7, 9, 10, 17 & 29]
 
-(29 of 2021 s. 59) FIGURE NO. 1
+(29 of 2021 s. 59)
 
-LANE USE SIGNAL
+Figure No. 1
 
-THIS SIGNAL WHEN DISPLAYED CONVEYS TO VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE AND IN RELATION TO WHICH IT IS DISPLAYED THAT TRAFFIC MAY PROCEED OR CONTINUE TO DO SO IN THE SAID LANE BENEATH OR BEYOND THE SAID GREEN ARROW AND IN THE DIRECTION OPPOSITE TO THAT IN WHICH THE GREEN ARROW FACES. IT MAY ALSO BE USED AT A TOLL BOOTH TO INDICATE THAT VEHICLES MAY PROCEED IN THAT LANE.
+Lane Use Signal
 
-_
+This signal when displayed conveys to vehicular traffic proceeding in the lane above and in relation to which it is displayed that traffic may proceed or continue to do so in the said lane beneath or beyond the said green arrow and in the direction opposite to that in which the green arrow faces. It may also be used at a toll booth to indicate that vehicles may proceed in that lane.
 
-FIGURE NO. 2
+Figure No. 2
 
-PROCEED RIGHT OR KEEP RIGHT
+Proceed Right or Keep Right
 
-THE DIRECTION OF THE ARROW MAY BE REVERSED TO GIVE—
+The direction of the arrow may be reversed to give—
 
-PROCEED LEFT OR KEEP LEFT
+Proceed Left or Keep Left
 
-THIS SIGNAL INDICATES THAT VEHICLES MUST PROCEED TO THE RIGHT-HAND LANE, OR TO THE LEFT-HAND LANE, IF THE DIRECTION OF THE ARROW IS REVERSED.
+This signal indicates that vehicles must proceed to the right-hand lane, or to the left-hand lane, if the direction of the arrow is reversed.
 
-_
+Figure No. 3
 
-FIGURE NO. 3
+Lane Use Signal
 
-LANE USE SIGNAL
+This signal when displayed conveys to vehicular traffic proceeding in the lane above and in relation to which it is displayed the prohibition that such traffic shall not proceed beneath or beyond the red cross in the said lane in the direction opposite to that in which the red cross faces. It may also be used at a toll booth to indicate that vehicles may not proceed in that lane.
 
-THIS SIGNAL WHEN DISPLAYED CONVEYS TO VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE AND IN RELATION TO WHICH IT IS DISPLAYED THE PROHIBITION THAT SUCH TRAFFIC SHALL NOT PROCEED BENEATH OR BEYOND THE RED CROSS IN THE SAID LANE IN THE DIRECTION OPPOSITE TO THAT IN WHICH THE RED CROSS FACES. IT MAY ALSO BE USED AT A TOLL BOOTH TO INDICATE THAT VEHICLES MAY NOT PROCEED IN THAT LANE.
+Figure No. 4
 
-_
+Lane Signal
 
-FIGURE NO. 4
+This signal may in the tunnel area be placed in a vertical or horizontal position above or at the side of a lane for the control of that traffic proceeding along the lane over or at the side of and in relation to which the signal has been placed, provided that when the signal is placed above the lane the green arrow shall point downwards.
 
-LANE SIGNAL
+The meaning of the signal shall be as follows—
 
-THIS SIGNAL MAY IN THE TUNNEL AREA BE PLACED IN A VERTICAL OR HORIZONTAL POSITION ABOVE OR AT THE SIDE OF A LANE FOR THE CONTROL OF THAT TRAFFIC PROCEEDING ALONG THE LANE OVER OR AT THE SIDE OF AND IN RELATION TO WHICH THE SIGNAL HAS BEEN PLACED, PROVIDED THAT WHEN THE SIGNAL IS PLACED ABOVE THE LANE THE GREEN ARROW SHALL POINT DOWNWARDS.
+  - (i) when a green arrow is displayed vehicular traffic proceeding in the lane above or at the side of and in relation to which it is displayed may proceed along that lane.
 
-THE MEANING OF THE SIGNAL SHALL BE AS FOLLOWS—
+  - (ii) when a steady or intermittent amber light is displayed vehicular traffic proceeding in the lane above or at the side of and in relation to which it is displayed shall proceed along that lane with caution and be prepared to stop.
 
-(i) WHEN A GREEN ARROW IS DISPLAYED VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE OR AT THE SIDE OF AND IN RELATION TO WHICH IT IS DISPLAYED MAY PROCEED ALONG THAT LANE.
+  - (iii) when a red cross is displayed vehicular traffic proceeding in the lane above or at the side of and in relation to which it is displayed shall not proceed beneath or beyond or past the red cross.
 
-(ii) WHEN A STEADY OR INTERMITTENT AMBER LIGHT IS DISPLAYED VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE OR AT THE SIDE OF AND IN RELATION TO WHICH IT IS DISPLAYED SHALL PROCEED ALONG THAT LANE WITH CAUTION AND BE PREPARED TO STOP.
+This signal may be used at toll booths with the amber light signal omitted.
 
-(iii) WHEN A RED CROSS IS DISPLAYED VEHICULAR TRAFFIC PROCEEDING IN THE LANE ABOVE OR AT THE SIDE OF AND IN RELATION TO WHICH IT IS DISPLAYED SHALL NOT PROCEED BENEATH OR BEYOND OR PAST THE RED CROSS.
+Figure No. 5
 
-THIS SIGNAL MAY BE USED AT TOLL BOOTHS WITH THE AMBER LIGHT SIGNAL OMITTED.
+Use Dipped Headlights
 
-_
+This sign indicates that all traffic shall proceed through the tunnel on dipped headlights.
 
-FIGURE NO. 5
+Figure No. 6
 
-USE DIPPED HEADLIGHTS
+Speed Limit
 
-THIS SIGN INDICATES THAT ALL TRAFFIC SHALL PROCEED THROUGH THE TUNNEL ON DIPPED HEADLIGHTS.
+This sign indicates that a speed limit of 50 km per hour is imposed on the section of the road immediately following the sign. The sign may be erected on both sides of the road and / or on a central reservation in the case of a dual carriageway at the start of a restriction facing oncoming traffic. The 450 mm sized sign may also be erected at intervals along the road to remind motorists of the speed limit in force.
 
-_
+Figure No. 7
 
-FIGURE NO. 6
+Speed Limit
 
-SPEED LIMIT
+This sign indicates that speed limit of 70 km per hour is imposed on the section of the road immediately following the sign. The sign may be erected on both sides of the road and / or on a central reservation in the case of a dual carriageway at the start of a restriction facing oncoming traffic. The 450 mm sized sign may also be erected at intervals along the road to remind motorists of the speed limit in force.
 
-THIS SIGN INDICATES THAT A SPEED LIMIT OF 50 KM PER HOUR IS IMPOSED ON THE SECTION OF THE ROAD IMMEDIATELY FOLLOWING THE SIGN. THE SIGN MAY BE ERECTED ON BOTH SIDES OF THE ROAD AND / OR ON A CENTRAL RESERVATION IN THE CASE OF A DUAL CARRIAGEWAY AT THE START OF A RESTRICTION FACING ONCOMING TRAFFIC. THE 450 MM SIZED SIGN MAY ALSO BE ERECTED AT INTERVALS ALONG THE ROAD TO REMIND MOTORISTS OF THE SPEED LIMIT IN FORCE.
+Figure No. 8
 
-_
+Tunnel Area
 
-FIGURE NO. 7
+This sign indicates the start of the tunnel area where the prohibitions and restrictions imposed by the Discovery Bay Tunnel Link Ordinance (Cap. 520), the Discovery Bay Tunnel Link Regulation (Cap. 520 sub. leg. A) and the Discovery Bay Tunnel Link Bylaw (Cap. 520 sub. leg. B) apply. (E.R. 4 of 2023)
 
-SPEED LIMIT
+Figure No. 9
 
-THIS SIGN INDICATES THAT SPEED LIMIT OF 70 KM PER HOUR IS IMPOSED ON THE SECTION OF THE ROAD IMMEDIATELY FOLLOWING THE SIGN. THE SIGN MAY BE ERECTED ON BOTH SIDES OF THE ROAD AND / OR ON A CENTRAL RESERVATION IN THE CASE OF A DUAL CARRIAGEWAY AT THE START OF A RESTRICTION FACING ONCOMING TRAFFIC. THE 450 MM SIZED SIGN MAY ALSO BE ERECTED AT INTERVALS ALONG THE ROAD TO REMIND MOTORISTS OF THE SPEED LIMIT IN FORCE.
+Tunnel Area End
 
-_
+This sign indicates the end of the tunnel area where the prohibitions and restrictions imposed by the Discovery Bay Tunnel Link Ordinance (Cap. 520), the Discovery Bay Tunnel Link Regulation (Cap. 520 sub. leg. A) and the Discovery Bay Tunnel Link Bylaw (Cap. 520 sub. leg. B) apply. (E.R. 4 of 2023)
 
-FIGURE NO. 8
+Figure No. 10
 
-TUNNEL AREA
+Keep In Lane
 
-THIS SIGN INDICATES THE START OF THE TUNNEL AREA WHERE THE PROHIBITIONS AND RESTRICTIONS IMPOSED BY THE DISCOVERY BAY TUNNEL LINK ORDINANCE, THE DISCOVERY BAY TUNNEL LINK REGULATION AND THE DISCOVERY BAY TUNNEL LINK BYLAW APPLY.
+This sign indicates that vehicles must keep in their lanes.
 
-_
+Figure No. 11
 
-FIGURE NO. 9
+All Vehicles Prohibited Both Directions
 
-TUNNEL AREA END
+This sign prohibits entry to all vehicles in both directions. It is however not used by itself, always being qualified by supplementary signs in Figure No. 12, 13 or 14.
 
-THIS SIGN INDICATES THE END OF THE TUNNEL AREA WHERE THE PROHIBITIONS AND RESTRICTIONS IMPOSED BY THE DISCOVERY BAY TUNNEL LINK ORDINANCE, THE DISCOVERY BAY TUNNEL LINK REGULATION AND THE DISCOVERY BAY TUNNEL LINK BYLAW APPLY.
+Figure No. 12
 
-_
+Except Specified Vehicles
 
-FIGURE NO. 10
+This sign prohibits entry of vehicles into the tunnel area except specified vehicles. It may be used in conjunction with the sign in Figure No. 11.
 
-KEEP IN LANE
+Figure No. 13
 
-THIS SIGN INDICATES THAT VEHICLES MUST KEEP IN THEIR LANES.
+Except Franchised Buses or Licensed Public Buses
 
-_
+This plate when used will be attached to signs to indicate the exception of franchised buses and passenger service licensed public buses to the particular restriction in Figure No. 11. The words “Franchised Buses or Licensed Public Buses” or “專利巴士或獲發營業證公共巴士” may be varied to accord with the specified type or class or description of vehicle excepted.
 
-FIGURE NO. 11
+Figure No. 14
 
-ALL VEHICLES PROHIBITED BOTH DIRECTIONS
+Except Authorized by the Company
 
-THIS SIGN PROHIBITS ENTRY TO ALL VEHICLES IN BOTH DIRECTIONS. IT IS HOWEVER NOT USED BY ITSELF, ALWAYS BEING QUALIFIED BY SUPPLEMENTARY SIGNS IN FIGURE NO. 12 , 13 OR 14.
+This plate may be used with the sign in Figure No. 11.
 
-_
+Figure No. 15
 
-FIGURE NO. 12
+Dangerous Goods Prohibited
 
-EXCEPT SPECIFIED VEHICLES
-
-THIS SIGN PROHIBITS ENTRY OF VEHICLES INTO THE TUNNEL AREA EXCEPT SPECIFIED VEHICLES. IT MAY BE USED IN CONJUNCTION WITH THE SIGN IN FIGURE NO. 11.
-
-_
-
-FIGURE NO. 13
-
-EXCEPT FRANCHISED BUSES OR LICENSED PUBLIC BUSES
-
-THIS PLATE WHEN USED WILL BE ATTACHED TO SIGNS TO INDICATE THE EXCEPTION OF FRANCHISED BUSES AND PASSENGER SERVICE LICENSED PUBLIC BUSES TO THE PARTICULAR RESTRICTION IN FIGURE NO. 11. THE WORDS “Franchised Buses or Licensed Public Buses” OR “專利巴士或獲發營業證公共巴士” MAY BE VARIED TO ACCORD WITH THE SPECIFIED TYPE OR CLASS OR DESCRIPTION OF VEHICLE EXCEPTED.
-
-_
-
-FIGURE NO. 14
-
-EXCEPT AUTHORIZED BY THE COMPANY
-
-THIS PLATE MAY BE USED WITH THE SIGN IN FIGURE NO. 11.
-
-_
-
-FIGURE NO. 15
-
-DANGEROUS GOODS PROHIBITED
-
-THIS SIGN INDICATES THAT VEHICLES CARRYING DANGEROUS GOODS OF PARTICULAR CLASSES ARE PROHIBITED FROM PASSING BEYOND THE SIGN. IT MAY BE USED IN CONJUNCTION WITH THE SIGN IN FIGURE NO. 16.
+This sign indicates that vehicles carrying dangerous goods of particular classes are prohibited from passing beyond the sign. It may be used in conjunction with the sign in Figure No. 16.
 
 (29 of 2021 s. 59)
 
-_
+Figure No. 16
 
-FIGURE NO. 16
+Classes 1, 2, 3, 3A
 
-CLASSES 1, 2, 3, 3A
-
-THIS SIGN WHEN USED IN CONJUNCTION WITH THE SIGN IN FIGURE NO. 15 INDICATES THE CLASS OR CLASSES OF DANGEROUS GOODS REFERRED TO IN THAT FIGURE.
+This sign when used in conjunction with the sign in Figure No. 15 indicates the class or classes of dangerous goods referred to in that figure.
 
 (29 of 2021 s. 59)
 
-_
+Figure No. 17
 
-FIGURE NO. 17
+Height Limit
 
-HEIGHT LIMIT
+This sign prohibits the entry of vehicles the height of which (including load) exceeds 4.6m unless the driver possesses a special permit issued under section 20(1)(a).
 
-THIS SIGN PROHIBITS THE ENTRY OF VEHICLES THE HEIGHT OF WHICH (INCLUDING LOAD) EXCEEDS 4.6M UNLESS THE DRIVER POSSESSES A SPECIAL PERMIT ISSUED UNDER SECTION 20(1)(a).
+Figure No. 18
 
-_
+Stop, Pay Toll Sign
 
-FIGURE NO. 18
+This sign indicates that all drivers must stop and pay the appropriate toll applicable to the vehicle.
 
-STOP, PAY TOLL SIGN
+Figure No. 19
 
-THIS SIGN INDICATES THAT ALL DRIVERS MUST STOP AND PAY THE APPROPRIATE TOLL APPLICABLE TO THE VEHICLE.
+Lane Sign (Autotoll only)
 
-_
+This sign is displayed immediately above the lane which is dedicated for use of an automatic toll collection facility. It indicates that only those vehicles with valid electronic passes and in respect of which an account has been opened with the Company or its agent shall proceed in the said lane.
 
-FIGURE NO. 19
+Figure No. 20
 
-LANE SIGN (AUTOTOLL ONLY)
+Autotoll only—Toll Booth Sign
 
-THIS SIGN IS DISPLAYED IMMEDIATELY ABOVE THE LANE WHICH IS DEDICATED FOR USE OF AN AUTOMATIC TOLL COLLECTION FACILITY. IT INDICATES THAT ONLY THOSE VEHICLES WITH VALID ELECTRONIC PASSES AND IN RESPECT OF WHICH AN ACCOUNT HAS BEEN OPENED WITH THE COMPANY OR ITS AGENT SHALL PROCEED IN THE SAID LANE.
+When this sign is displayed at a toll booth it indicates that the toll booth is dedicated for use of an automatic toll collection facility. It may be used in conjunction with the lane sign in Figure No. 19 and it indicates that only those vehicles with valid electronic passes and in respect of which an account has been opened with the Company or its agent shall proceed in the said lane.
 
-_
+Figure No. 21
 
-FIGURE NO. 20
+Autotoll Payment Signal
 
-AUTOTOLL ONLY—TOLL BOOTH SIGN
+This signal is placed in a vertical position at the side of a lane dedicated for use of an automatic toll collection facility. It may be used in conjunction with the signal in Figure No. 22.
 
-WHEN THIS SIGN IS DISPLAYED AT A TOLL BOOTH IT INDICATES THAT THE TOLL BOOTH IS DEDICATED FOR USE OF AN AUTOMATIC TOLL COLLECTION FACILITY. IT MAY BE USED IN CONJUNCTION WITH THE LANE SIGN IN FIGURE NO. 19 AND IT INDICATES THAT ONLY THOSE VEHICLES WITH VALID ELECTRONIC PASSES AND IN RESPECT OF WHICH AN ACCOUNT HAS BEEN OPENED WITH THE COMPANY OR ITS AGENT SHALL PROCEED IN THE SAID LANE.
+The meaning of the signal shall be as follows—
 
-_
+- (i) the display of a red signal indicates that the appropriate toll payment has not been made.
 
-FIGURE NO. 21
+- (ii) the display of a green signal indicates that the appropriate toll has been made.
 
-AUTOTOLL PAYMENT SIGNAL
+Figure No. 22
 
-THIS SIGNAL IS PLACED IN A VERTICAL POSITION AT THE SIDE OF A LANE DEDICATED FOR USE OF AN AUTOMATIC TOLL COLLECTION FACILITY. IT MAY BE USED IN CONJUNCTION WITH THE SIGNAL IN FIGURE NO. 22.
+Autotoll Account Balance Signal
 
-THE MEANING OF THE SIGNAL SHALL BE AS FOLLOWS—
+This signal is placed in a vertical position at the side of a lane dedicated for use of an automatic toll collection facility. It may be used in conjunction with the signal in Figure No. 21. The meaning of the signal shall be as follows—
 
-(i) THE DISPLAY OF A RED SIGNAL INDICATES THAT THE APPROPRIATE TOLL PAYMENT HAS NOT BEEN MADE.
+- (i) the display of the red dollar sign indicates that the account balance with the Company or its agent in respect of the electronic pass is nil.
 
-(ii) THE DISPLAY OF A GREEN SIGNAL INDICATES THAT THE APPROPRIATE TOLL HAS BEEN MADE.
-
-_
-
-FIGURE NO. 22
-
-AUTOTOLL ACCOUNT BALANCE SIGNAL
-
-THIS SIGNAL IS PLACED IN A VERTICAL POSITION AT THE SIDE OF A LANE DEDICATED FOR USE OF AN AUTOMATIC TOLL COLLECTION FACILITY. IT MAY BE USED IN CONJUNCTION WITH THE SIGNAL IN FIGURE NO. 21. THE MEANING OF THE SIGNAL SHALL BE AS FOLLOWS—
-
-(i) THE DISPLAY OF THE RED DOLLAR SIGN INDICATES THAT THE ACCOUNT BALANCE WITH THE COMPANY OR ITS AGENT IN RESPECT OF THE ELECTRONIC PASS IS NIL.
-
-(ii) THE DISPLAY OF THE AMBER DOLLAR SIGN INDICATES THAT THE ACCOUNT BALANCE WITH THE COMPANY OR ITS AGENT IN RESPECT OF THE ELECTRONIC PASS IS LESS THAN THE AMOUNT SPECIFIED BY THE COMPANY OR ITS AGENT.
+- (ii) the display of the amber dollar sign indicates that the account balance with the Company or its agent in respect of the electronic pass is less than the amount specified by the Company or its agent.
