@@ -2,4 +2,6 @@ An Ordinance to give effect to the Cartagena Protocol on Biosafety to the Conven
 
 [1 March 2011] L.N. 170 of 2010
 
-Enacted by the Legislative Council.
+(Format changes—E.R. 4 of 2023)
+
+(Enacting provision omitted—E.R. 4 of 2023)

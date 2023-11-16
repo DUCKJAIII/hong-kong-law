@@ -2,6 +2,8 @@
 
 [ss. 2, 3 & 50]
 
+(Format changes—E.R. 1 of 2015)
+
 - Part 1 Type 1 Chemicals
 
 Item | Chemical | CAS registry number
@@ -101,5 +103,3 @@ For example, the substances with the following CAS registry numbers may contain 
     - (a) the chemical is a constituent element of a manufactured product; and
 
     - (b) the concentration of the chemical does not exceed 0.005 per cent (or 50 ppm) and its volume does not exceed 0.05 litre.
-
-  - (Format changes—E.R. 1 of 2015)

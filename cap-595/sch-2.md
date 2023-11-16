@@ -2,6 +2,8 @@
 
 [ss. 2, 3 & 50]
 
+(Format changes—E.R. 1 of 2015)
+
 - Part 1 Type 2 Chemicals
 
 - Item | Chemical | CAS registry number
@@ -106,12 +108,10 @@
 
       - (f) any chemical weapons as defined in section 2(1) of the Chemical Weapons (Convention) Ordinance (Cap. 578);
 
-      - (g) any thing listed in Schedules I or II of the Single Convention on Narcotic Drugs, 1961 which was adopted on 30 March 1961, as amended by the 1972 Protocol Amending the Single Convention on Narcotic Drugs, 1961 which was adopted on 24 March 1972; or
+      - (g) any thing listed in Schedule I or II of the Single Convention on Narcotic Drugs, 1961 which was adopted on 30 March 1961, as amended by the 1972 Protocol Amending the Single Convention on Narcotic Drugs, 1961 which was adopted on 24 March 1972; or (Amended E.R. 4 of 2023)
 
       - (h) any thing listed in the Convention on Psychotropic Substances, 1971 which was adopted on 21 February 1971.
 
     - (2) Sections 7(1), 8(1) and 9(1) of this Ordinance do not apply to a Type 2 chemical if the chemical is a constituent element of a manufactured product.
 
     - (3) Sections 7(1) and 8(1) of this Ordinance do not apply to a Type 2 chemical if the chemical is, or is a part of, an article in transit.
-
-  - (Format changes—E.R. 1 of 2015)

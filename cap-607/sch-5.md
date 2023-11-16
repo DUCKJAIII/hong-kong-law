@@ -1,8 +1,8 @@
-# SCHEDULE 5
+# Schedule 5
 
 [ss. 2 & 49]
 
-PRESCRIBED FEES
+Prescribed Fees
 
 Item | Description | Amount
 

@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 8 & 49]
 
-REQUIREMENTS ON RISK ASSESSMENT ON POSSIBLE ADVERSE BIOSAFETY EFFECTS OF GMOs
+Requirements on Risk Assessment on Possible Adverse Biosafety Effects of GMOs
 
 - 1. Risk assessment must be carried out in a scientifically sound and transparent manner, and may take into account expert advice of, and guidelines developed by, relevant international organizations.
 

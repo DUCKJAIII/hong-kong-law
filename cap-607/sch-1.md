@@ -1,33 +1,35 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 6, 12 & 49]
 
-INFORMATION TO BE CONTAINED IN WRITTEN NOTICES ON RELEASE OF GMOs
+Information to be Contained in Written Notices on Release of GMOs
 
-- PART 1
+- Part 1
 
-  - 1. The name and identity of the GMO.
+  - 1. The name and identity of the GMO
 
-  - 2. The location, date and time of release into the environment of the GMO.
+  - 2. The location, date and time of release into the environment of the GMO
 
-  - 3. The circumstances under which the GMO was released.
+  - 3. The circumstances under which the GMO was released
 
-  - 4. The use of the GMO.
+  - 4. The use of the GMO
 
-  - 5. The quantity or volume of the GMO released.
+  - 5. The quantity or volume of the GMO released
 
-  - 6. Any other available information relating to the release of the GMO.
+  - 6. Any other available information relating to the release of the GMO
 
-  - 7. The name, address and contact details of the person making the notification.
+  - 7. The name, address and contact details of the person making the notification
 
-- PART 2
+- Part 2
 
-  - 8. The taxonomic status of the GMO.
+  - 8. The taxonomic status of the GMO
 
-  - 9. The characteristics and traits of the GMO.
+  - 9. The characteristics and traits of the GMO
 
-  - 10. Any available information on the possible adverse biosafety effect of the GMO.
+  - 10. Any available information on the possible adverse biosafety effect of the GMO
 
-  - 11. Any possible risk management measures on the release of the GMO into the environment.
+  - 11. Any possible risk management measures on the release of the GMO into the environment
 
-  - 12. Any other available information relating to the GMO.
+  - 12. Any other available information relating to the GMO
+
+- (Amended E.R. 4 of 2023)
