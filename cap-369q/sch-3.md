@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [reg. 7]
 
-NUMBER OF TENSILE BREAKING LOAD TESTS FOR CHAIN CABLES
+Number of Tensile Breaking Load Tests for Chain Cables
 
 Grade | Method of Manufacture | Number of Breaking Tests
 

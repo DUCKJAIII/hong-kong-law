@@ -1,20 +1,18 @@
-# SCHEDULE 3
+# Schedule 3
 
 [reg. 4(1)(a)]
 
-(Model Instructions relating to the control of Watertight Doors)
+Model Instructions relating to the Control of Watertight Doors—Operational Instructions for the Control of Watertight Doors
 
-OPERATIONAL INSTRUCTIONS FOR THE CONTROL OF
-
-WATERTIGHT DOORS
-
-- 1. These are the Operational Instructions for the control of the ship’s watertight doors required by regulation 4 of the Merchant Shipping (Safety) (Closing of Openings in Hulls and in Watertight Bulkheads) Regulations (Cap. 369 sub. leg. U).
+- 1. These are the Operational Instructions for the control of the ship’s watertight doors required by regulation 4 of the Merchant Shipping (Safety) (Closing of Openings in Hulls and in Watertight Bulkheads) Regulations (Cap. 369 sub. leg. U). (E.R. 4 of 2023)
 
 - 2. All the watertight doors which may be opened during a voyage are to be operated (kept closed or opened) in accordance with the procedures given in these instructions and in the appended diagram entitled “Operation of the Ship’s Watertight Doors”.
 
 Marking and Categorization of Watertight Doors
 
 - 3. Every one of the ship’s [ *] watertight doors is to be given a specific number and, if it is a door which may be opened at any time during a voyage in normal conditions, or a door which may be kept open at any such time, it shall also be assigned one of the following types—Type A, Type B or Type C—to indicate how it may be used in normal conditions.
+
+* Insert appropriate number of doors.
 
 Voyage Conditions
 
@@ -84,7 +82,7 @@ Drills
 
   - (b) all doors to be opened and closed prior to departure if the ship is to remain at sea for more than 7 days;
 
-  - (c) those doors which may be kept open or opened (i.e. Type A, B and C) during a voyage are to be opened and closed daily.
+  - (c) those doors which may be kept open or opened (i.e. Types A, B and C) during a voyage are to be opened and closed daily. (E.R. 4 of 2023)
 
 Instructions in the Use of the Watertight Doors
 
@@ -96,8 +94,4 @@ Emergency Situations
 
 Offences
 
-- 14. It is a punishable offence to contravene any of the provisions of the Merchant Shipping (Safety) (Closing of Openings in Hulls and in Watertight Bulkheads) Regulations (Cap. 369 sub. leg. U).
-
-Editorial Note:
-
-* Insert appropriate number of doors.
+- 14. It is a punishable offence to contravene any of the provisions of the Merchant Shipping (Safety) (Closing of Openings in Hulls and in Watertight Bulkheads) Regulations (Cap. 369 sub. leg. U). (E.R. 4 of 2023)

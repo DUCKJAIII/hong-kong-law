@@ -1,13 +1,13 @@
-# SCHEDULE 5
+# Schedule 5
 
 [reg. 9]
 
-MARKING
+Marking
 
-- PART 1 MARK FOR ANCHORS Fig. 1 X Number of Certificate
+- Part 1 Mark for Anchors Figure 1 X Number of Certificate
 
-- Y Letters indicating Certifying Authority
+- Y Letters indicating Certifying Authority (E.R. 4 of 2023)
 
-- PART 2 MARK FOR CHAIN CABLES Fig. 2 X Number of Certificate
+- Part 2 Mark for Chain Cables Figure 2 X Number of Certificate
 
-- Y Letters indicating Certifying Authority
+- Y Letters indicating Certifying Authority (E.R. 4 of 2023)

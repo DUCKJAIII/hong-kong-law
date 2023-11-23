@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [reg. 4(1)(a)]
 
-OPERATIONAL INSTRUCTIONS
+Operational Instructions
 
 - 1. Operational Instructions submitted for approval to the Director should specify in what circumstances, if any, and subject to what conditions, each watertight door in the ship may be opened. Two conditions of any voyage should always be catered for i.e. those applicable in potentially hazardous situations when the highest standard of watertight integrity is required and those applicable in normal conditions, i.e. when potentially hazardous situations are not present. Potentially hazardous situations for this purpose include voyages—
 
@@ -20,9 +20,7 @@ OPERATIONAL INSTRUCTIONS
 
     - (iii) any other factor.
 
-Control Categories to be assigned to Watertight Doors
-
-for the purpose of Operational Instructions
+Control Categories to be assigned to Watertight Doors for the purpose of Operational Instructions
 
 - 2.
 

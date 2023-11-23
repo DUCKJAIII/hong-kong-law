@@ -1,12 +1,12 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 6]
 
-PROOF LOADS FOR ANCHORS
+Proof Loads for Anchors
 
 Weight of Anchor | Proof Load | Weight of Anchor | Proof Load | Weight of Anchor | Proof Load | Weight of Anchor | Proof Load | Weight of Anchor | Proof Load | Weight of Anchor | Proof Load
 
-Kg. | Tonne | Kg. | Tonne | Kg. | Tonne | Kg. | Tonne | Kg. | Tonne | Kg. | Tonne
+Kg | Tonne | Kg | Tonne | Kg | Tonne | Kg | Tonne | Kg | Tonne | Kg | Tonne
 
 76 | 3.33 | 700 | 15.20 | 2,300 | 39.60 | 4,700 | 65.10 | 7,200 | 82.60 | 15,000 | 117.70
 
@@ -57,3 +57,5 @@ Kg. | Tonne | Kg. | Tonne | Kg. | Tonne | Kg. | Tonne | Kg. | Tonne | Kg. | Tonn
 650 | 14.30 | 2,200 | 38.30 | 4,600 | 64.30 | 7,000 | 81.30 | 14,500 | 115.90
 
 Proof loads for intermediate weights shall be obtained by linear interpolation.
+
+(E.R. 4 of 2023)

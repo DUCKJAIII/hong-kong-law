@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [regs. 7 & 8]
 
-GRADES OF CHAIN CABLES (AND ACCESSORIES)
+Grades of Chain Cables (and Accessories)
 
 Chain Cables (and Accessories) shall be graded for the purposes of these regulations in accordance with the following—
 
@@ -20,14 +20,16 @@ Grade | Material | Method of Manufacture | Tensile Range Kg/mm2 | Elongation (on
 
 2(b) | Steel | Cast | 50 min | 22 | — | — | 3T
 
-3(a) | Steel | Flash-butt welded or drop forged | 70 min | 17 | 40 | ﹜ | *5 kg m (or 49.0 Nm) at 0o C | —
+3(a) | Steel | Flash-butt welded or drop forged | 70 min | 17 | 40 | *5 kg m (or 49.0 Nm) at 0o C | —
 
 3(b) | Steel | Cast | 70 min | 17 | 35 | —
 
-*Average value from three test specimens.
+*Average value from three test specimens
 
 Notes— | (1) | D is the diameter of the tensile test piece.
 
 (2) | T is the diameter or thickness of the bend test piece.
 
 (3) | For the purposes of this Schedule 1 Kg/mm2 = 0.98 h bars or 9.8 MN/m2.
+
+(E.R. 4 of 2023)

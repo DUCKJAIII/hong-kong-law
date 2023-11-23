@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 4(1)(a)]
 
-DESIGN AND OPERATIONAL PRINCIPLES FOR WATERTIGHT DOORS
+Design and Operational Principles for Watertight Doors
 
-GENERAL COMMENT
+General Comment
 
 Most passenger ships are provided with internal watertight subdivision arrangements designed to withstand a specified volume of flooding in the event of the hull being breached. While the effectiveness of these arrangements is dependent upon a number of factors, it is essential to ensure that any watertight door in the divisional bulkheads is closed when breaching occurs, or almost immediately afterwards. It is also essential to limit the number of access openings placed in the divisional bulkheads and also to exercise the strictest control over the operation of the watertight doors provided to close such openings.
 
@@ -20,15 +20,13 @@ Principles to be Observed when Fitting Watertight Doors in New Ships Number and 
 
   - (2) The possible effects of progressive flooding through an unclosed opening should always be taken into account when deciding upon the position and size of any watertight door. An unclosed door, lying wholly below the level of the waterline obviously presents a great potential hazard. To lessen such dangers, watertight doors should be kept as small as possible and be positioned, whenever practicable, close to the centreline with their sills as high as is possible and consistent with safe access and preferably above the level of the waterline.
 
-Means of Controlling Watertight Doors (Applicable to those Ships Fitted
-
-with Central/Local Control Facilities at Navigating Bridge Deck)
+Means of Controlling Watertight Doors (Applicable to those Ships Fitted with Central/Local Control Facilities at Navigating Bridge Deck)
 
 - 2.
 
   - (1) The system adopted to give central control to the watertight doors fitted throughout the ship should be designed not only to ensure their efficient operation but also to reduce the risk of injury to personnel when passing through the doorway. To this end, the watertight door central control unit located on the navigating bridge should have two operating positions, one marked “local control” and the other “doors closed”. When the “local control” position is selected any door should be capable of being opened or closed only by means of the local controller provided at each side of the door—automatic closure of the door should not be possible in this mode of operation.
 
-- Selection of the alternative position—”doors closed”—should cause all the doors to close. It should also ensure automatic closure of any door in the system if it is opened thereafter by the use of the local controllers. BECAUSE OF THE INCREASED RISK OF INJURY TO PERSONNEL WHEN USING THE DOORS IN THE AUTOMATIC CLOSING MODE use of the “doors closed” position should be restricted to emergency and drill or testing purposes, the latter always being preceded by an adequate warning signal.
+- Selection of the alternative position—“doors closed”—should cause all the doors to close. It should also ensure automatic closure of any door in the system if it is opened thereafter by the use of the local controllers. BECAUSE OF THE INCREASED RISK OF INJURY TO PERSONNEL WHEN USING THE DOORS IN THE AUTOMATIC CLOSING MODE use of the “doors closed” position should be restricted to emergency and drill or testing purposes, the latter always being preceded by an adequate warning signal.
 
 - The Speed of Closure of the Watertight Doors (Applicable to all Ships)
 

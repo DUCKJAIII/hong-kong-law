@@ -1,12 +1,12 @@
-# SCHEDULE 4
+# Schedule 4
 
 [reg. 7]
 
-TEST LOADS FOR OPEN LINK OR SHORT LINK, AND STUD LINK CHAIN CABLES
+Test Loads for Open Link or Short Link, and Stud Link Chain Cables
 
-OPEN OR SHORT LINK CHAIN CABLE
+Open or Short Link Chain Cable
 
-CHAIN DIAMETER | GRADE 1 | GRADE 2
+Chain Diameter | Grade 1 | Grade 2
 
 Tensile Proof Load | Tensile Breaking Load | Tensile Proof Load | Tensile Breaking Load
 
@@ -92,9 +92,9 @@ mm | Tonne | Tonne | Tonne | Tonne
 
 51 | 49.20 | 98.30 | 68.80 | 138.00
 
-STUD LINK CHAIN CABLE
+Stud Link Chain Cable
 
-CHAIN DIAMETER | GRADE 1 | GRADE 2 | GRADE 3
+Chain Diameter | Grade 1 | Grade 2 | Grade 3
 
 Tensile Proof Load | Tensile Breaking Load | Tensile Proof Load | Tensile Breaking Load | Tensile Proof Load | Tensile Breaking Load
 
