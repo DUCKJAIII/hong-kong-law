@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [s. 8]
 
-PROPERTIES VESTED
+Properties Vested
 
 Item | Description | Held Under
 
