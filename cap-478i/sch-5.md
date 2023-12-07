@@ -1,16 +1,16 @@
-# SCHEDULE 5
+# Schedule 5
 
 [ss. 3, 20, 41A & 42]
 
 (L.N. 73 of 2016)
 
-MARKING
+Marking
 
-- PART I MARKINGS FOR SLEEPING ROOMS
+- Part I Markings for Sleeping Rooms
 
 - Certified for (*) seafarers
 
-- PART II MARKINGS FOR SPACES OTHER THAN SLEEPING ROOMS
+- Part II Markings for Spaces other than Sleeping Rooms
 
 - Certified for Chief Engineer (†)
 

@@ -1,14 +1,14 @@
-# SCHEDULE 4
+# Schedule 4
 
 [ss. 3, 16, 41A & 42]
 
 (L.N. 73 of 2016)
 
-TRUNKED MECHANICAL VENTILATION SYSTEMS
+Trunked Mechanical Ventilation Systems
 
   - (1)
 
-    - The trunked mechanical ventilation system referred to in section 16 of this Regulation (in this Schedule referred to as “the system”) shall, in relation to the spaces specified in column 2 of Table I of this Schedule, be capable of the respective standards of performance specified in column 3 or 4 of that Table, whichever standard shall be the higher in the circumstances. In this paragraph and in Table I of this Schedule, the term “spaces” (艙位) excludes the spaces mentioned in Table II of this Schedule. (L.N. 259 of 1997)
+    - The trunked mechanical ventilation system referred to in section 16 of this Regulation (in this Schedule referred to as the system) shall, in relation to the spaces specified in column 2 of Table I of this Schedule, be capable of the respective standards of performance specified in column 3 or 4 of that Table, whichever standard shall be the higher in the circumstances. In this paragraph and in Table I of this Schedule, the term spaces (艙位) excludes the spaces mentioned in Table II of this Schedule. (L.N. 259 of 1997)
 
   - (2) The system shall, in relation to the spaces specified in column 2 of Table II, be capable of the respective standards of performance specified in columns 3 and 4 of that Table.
 
@@ -46,7 +46,7 @@ TRUNKED MECHANICAL VENTILATION SYSTEMS
 
     - Compressor: (for each size fitted) 1—Gasket Set 1—Shaft Seal Replacement 1—set Piston Rings 1—complete set Connecting Rod Bolts and Nuts 1—complete set Connecting Rod Bearings 1—set Discharge Valve Discs 1—set Discharge Valve Springs 1—set Suction Valve Discs 1—set Suction Valve Springs 1—Main Bearing—Pump End 1—Main Bearing—Seal End 2—Pump End Bearing Washers (Bronze) 2—Seal End Bearing Washers (Bronze) 2—Seal End Thrust Washers (Steel) 1—Oil Filter Condenser: (for each size fitted) 1—set End Cover Gaskets 1—set Condenser Anodes 1—Tube Cleansing Brush Miscellaneous: 1—Oil Differential Switch 1—High/Low Pressure Switch 1—set Drier Cores 1—Relief Valve 1—set Packing for Refrigerating Line Valves 1—set Vee Belts of each size fitted 1—Expansion Valve of each size fitted 1—Leak Detector
 
-TABLE I
+Table I
 
 (not applicable to Spaces specified in Table II)
 
@@ -102,7 +102,7 @@ TABLE I
 
 - (b) | Provided that whatever the number of seafarers likely to use the room at any one time, the total volume of fresh air per minute shall not be required to exceed such volume per minute as would produce 25 fresh air changes per hour.
 
-TABLE II
+Table II
 
 - 1 Cate-gory | 2 Space | 3 | 4
 

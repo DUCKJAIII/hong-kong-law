@@ -1,12 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
-[ss. 3, 9(1)(a)(ii), 10(3)
-
-& (4), 41A & 42]
+[ss. 3, 9(1)(a)(ii), 10(3) & (4), 41A & 42]
 
 (L.N. 73 of 2016)
 
-DECK COVERINGS
+Deck Coverings
 
 - The material referred to in sections 9(1)(a)(ii) and 10(3) and (4) of this Regulation shall—
 

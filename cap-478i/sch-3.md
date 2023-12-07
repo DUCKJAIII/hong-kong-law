@@ -1,14 +1,14 @@
-# SCHEDULE 3
+# Schedule 3
 
 [ss. 3, 15, 41A & 42]
 
 (L.N. 73 of 2016)
 
-ELECTRIC LIGHTING
+Electric Lighting
 
 Definition
 
-- “general measurement points” (一般量度地點), in relation to any space, means those points which, measured at a height of 850 millimetres above the floor, fall on an imaginary line drawn vertically through the following points—
+- general measurement points (一般量度地點), in relation to any space, means those points which, measured at a height of 850 millimetres above the floor, fall on an imaginary line drawn vertically through the following points—
 
     - (a) every point mid-way between every 2 adjacent lamps in that space;
 

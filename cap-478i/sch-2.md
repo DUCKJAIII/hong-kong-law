@@ -1,10 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 3, 9(1)(b), 41A & 42]
 
 (L.N. 73 of 2016)
 
-INSULATING MATERIAL FOR THE UNDERSIDE OF DECKS
+Insulating Material for the Underside of Decks
 
 - The insulating material referred to in section 9(1)(b) of this Regulation shall—
 

@@ -1,10 +1,10 @@
-# SCHEDULE 6
+# Schedule 6
 
 [ss. 39, 40, 41, 41A & 42]
 
 (L.N. 73 of 2016)
 
-CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1 JULY 1979
+Crew Accommodation Requirements for Certain Hong Kong Ships Constructed before 1 July 1979
 
 (L.N. 73 of 2016)
 
@@ -62,17 +62,17 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
 - 4. Overhead decks
 
-  - (1) In every ship to which this Schedule applies, being a ship constructed of steel or other metal, every deck which forms the crown of any part of the crew accommodation (in this section referred to as an “overhead deck”) and is exposed to the weather shall be constructed of steel or other metal.
+  - (1) In every ship to which this Schedule applies, being a ship constructed of steel or other metal, every deck which forms the crown of any part of the crew accommodation (in this section referred to as an overhead deck) and is exposed to the weather shall be constructed of steel or other metal.
 
   - (2) The upper side of every overhead deck shall be sheathed with wood or with a material which complies with the requirements specified in Appendix 1 to this Schedule. Such sheathing shall be properly laid and, if it consists of wood, shall be properly caulked.
 
-  - (3) Every wooden overhead deck shall be at least 2 1 2 inches thick and every wooden sheathing shall be 2 1 4 inches thick.
+  - (3) Every wooden overhead deck shall be at least 2 1/2 inches thick and every wooden sheathing shall be 2 1/4 inches thick.
 
 - 5. Flooring
 
   - (1) In every ship to which this Schedule applies the decks which form the floors in the crew accommodation shall be properly constructed and shall have a surface which provides a good foothold and is capable of being easily kept clean. The floor covering shall be impervious to water and, if the deck is situated on the top of an oil tank, impervious to oil.
 
-  - (2) Wooden decks which form the floors in the crew accommodation shall be at least 2 1 2 inches thick and shall be properly laid and caulked.
+  - (2) Wooden decks which form the floors in the crew accommodation shall be at least 2 1/2 inches thick and shall be properly laid and caulked.
 
   - (3) The surface of metal decks which form the floors of the crew accommodation, not being floors in sanitary accommodation, galleys, store rooms or laundries, shall be covered with linoleum or wooden planking, or with a material which complies with the requirements specified in Appendix 1 to this Schedule. The joinings of such material with the side walls shall be rounded in a manner which will avoid crevices. Such linoleum, planking or material shall be properly laid.
 
@@ -208,17 +208,17 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
     - (e) Mess rooms
 
-      - 2 | foot-candles at general measurement points.
+      - 2 foot-candles at general measurement points.
 
-      - 5 | foot-candles at any table and sink.
+      - 5 foot-candles at any table and sink.
 
     - (f) Recreation and smoking rooms
 
-      - 2 | foot-candles at general measurement points.
+      - 2 foot-candles at general measurement points.
 
-      - 5 | foot-candles at the recreation tables.
+      - 5 foot-candles at the recreation tables.
 
-      - 6 | foot-candles at any seat at a writing position at a desk or table and at not less than half the remaining seats.
+      - 6 foot-candles at any seat at a writing position at a desk or table and at not less than half the remaining seats.
 
     - (g) Hospital wards
 
@@ -232,9 +232,9 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
     - (h) Offices and studies
 
-      - 2 | foot-candles immediately in front of any drawer and any bookcase.
+      - 2 foot-candles immediately in front of any drawer and any bookcase.
 
-      - 8 | foot-candles at every writing position at a desk or table.
+      - 8 foot-candles at every writing position at a desk or table.
 
     - (i) Sanitary accommodation (including sanitary accommodation in hospitals)
 
@@ -244,9 +244,9 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
       - Wash Rooms and Bath-rooms
 
-        - 3 | foot-candles at general measurement points.
+        - 3 foot-candles at general measurement points.
 
-        - 5 | foot-candles at any wash-basin or washing trough and at or near the head of any bath.
+        - 5 foot-candles at any wash-basin or washing trough and at or near the head of any bath.
 
     - (j) Laundries
 
@@ -268,9 +268,9 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
       - Dry Store Rooms
 
-        - 2 | foot-candles at general measurement points.
+        - 2 foot-candles at general measurement points.
 
-        - 2 | foot-candles immediately in front of shelving and any cupboard.
+        - 2 foot-candles immediately in front of shelving and any cupboard.
 
       - Cold Store Rooms
 
@@ -396,7 +396,7 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
       - In ships of 400 tons or over but under 3 000 tons | 18
 
-      - In ships of 3000 tons or over | 20
+      - In ships of 3 000 tons or over | 20
 
     - The total floor area of the sleeping rooms provided in the ship for special ratings shall not be less than would be required by paragraph (a) to be provided for such number of ratings as would be necessary in substitution for the special ratings if the special ratings were replaced by other ratings.
 
@@ -634,9 +634,9 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
     - (d) a bath, shower or wash-basin shall be deemed to be private if it is appropriated for the exclusive use of not more than 4 seafarers.
 
-  - (5) The wash-basins shall be made of vitreous china or other material having a smooth and impervious surface not likely to crack, flake or become corroded. Every wash-basin provided in a passenger ship, being a basin fitted with hot and cold fresh-water taps, shall have a capacity of at least 1 gallon. Every other wash-basin provided in compliance with this Schedule shall have a capacity of at least 1 1 2 gallons. The capacity of wash-basins shall be measured for the purposes of this subsection to a level at least 1 1 2 inches below the rim of the bowl.
+  - (5) The wash-basins shall be made of vitreous china or other material having a smooth and impervious surface not likely to crack, flake or become corroded. Every wash-basin provided in a passenger ship, being a basin fitted with hot and cold fresh-water taps, shall have a capacity of at least 1 gallon. Every other wash-basin provided in compliance with this Schedule shall have a capacity of at least 1 1/2 gallons. The capacity of wash-basins shall be measured for the purposes of this subsection to a level at least 1 1/2 inches below the rim of the bowl.
 
-  - (6) Every bath shall be at least 4 feet 5 inches in internal length unless it is combined with a shower. Every bath shall be made of vitreous enamelled iron, or other material having a smooth and impervious surface not likely to crack, flake or become corroded. The floor area of every shower space shall be at least 6 1 4 square feet, and each side of the space shall be at least 2 feet 6 inches long.
+  - (6) Every bath shall be at least 4 feet 5 inches in internal length unless it is combined with a shower. Every bath shall be made of vitreous enamelled iron, or other material having a smooth and impervious surface not likely to crack, flake or become corroded. The floor area of every shower space shall be at least 6 1/4 square feet, and each side of the space shall be at least 2 feet 6 inches long.
 
   - (7) Baths and showers provided for any class of seafarers shall be situated in or adjacent to a room containing wash-basins and provided for that class of seafarers. Screening shall be provided to ensure privacy for any bath or shower which is in the same room as any wash-basin or any other bath or shower unless the room is appropriated for the sole use of one seafarer. The screening shall be made of robust and opaque material and shall be rigid on at least 3 sides of every bath and shower space. The screening shall, wherever reasonable and practicable in the circumstances, enclose sufficient space to permit a seafarer to dress and undress in comfort therein.
 
@@ -690,19 +690,19 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
     - (a) One water closet shall be provided for every 8 seafarers in each of the classes as aforesaid and each of such classes shall be provided with at least one water closet. One additional water closet shall be provided for any of such classes in which the total number of seafarers exceeds by 4 or more a multiple of 8:
 
-        - Provided that—
+      - Provided that—
 
-          - (i) in determining the number of water closets required by this subsection no account shall be taken of—
+        - (i) in determining the number of water closets required by this subsection no account shall be taken of—
 
-            - (A) any private water closet; or
+          - (A) any private water closet; or
 
-            - (B) the seafarers for whose use a private water closet is appropriated;
+          - (B) the seafarers for whose use a private water closet is appropriated;
 
-          - (ii) if the number of seafarers in any class exceeds 100, the number of water closets provided for that class shall be the greater of the following—
+        - (ii) if the number of seafarers in any class exceeds 100, the number of water closets provided for that class shall be the greater of the following—
 
-            - (A) 13; or
+          - (A) 13; or
 
-            - (B) 10, together with 4% of the number of seafarers in excess of 100, calculated to the next following whole number.
+          - (B) 10, together with 4% of the number of seafarers in excess of 100, calculated to the next following whole number.
 
   - For the purpose of this subsection a water closet shall be deemed to be private if it is appropriated for the sole use of not more than 4 seafarers.
 
@@ -796,9 +796,9 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
     - (a) every galley shall be provided with one or more cooking appliances with—
 
-      - (i) a total oven capacity, suitable for roasting and baking, of at least 1 4 cubic foot; and
+      - (i) a total oven capacity, suitable for roasting and baking, of at least 1/4 cubic foot; and
 
-      - (ii) an area of range top-plate or boiling table, amounting to at least 1 3 square foot,
+      - (ii) an area of range top-plate or boiling table, amounting to at least 1/3 square foot,
 
     - for each seafarer whom the galley is intended to serve;
 
@@ -892,7 +892,7 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
     - (d) electric bell-pushes so arranged as to be within reach of each bed and communicating with the sleeping room of a seafarer in charge of the patients.
 
-  - (15) A wash-basin having a capacity of at least 1 1 2 gallons shall be fitted in every permanent hospital. In ships of 5 000 tons or over a bath at least 4 feet 5 inches in internal length shall be fitted in washing accommodation forming part of the hospital and adjacent to the hospital ward. The wash-basin and bath shall be made of or coated with hygienic and durable material having a smooth and impervious surface not likely to crack, flake or become corroded. They shall be fitted with an efficient and hygienic discharge system separate, if practicable, from any other discharge system in the ship and in particular the waste pipes shall be fitted in a manner which will facilitate cleaning. A scupper at least 2 inches in diameter shall be fitted in the lowest part of any room (other that a ward) which contains such wash-basin or bath.
+  - (15) A wash-basin having a capacity of at least 1 1/2 gallons shall be fitted in every permanent hospital. In ships of 5 000 tons or over a bath at least 4 feet 5 inches in internal length shall be fitted in washing accommodation forming part of the hospital and adjacent to the hospital ward. The wash-basin and bath shall be made of or coated with hygienic and durable material having a smooth and impervious surface not likely to crack, flake or become corroded. They shall be fitted with an efficient and hygienic discharge system separate, if practicable, from any other discharge system in the ship and in particular the waste pipes shall be fitted in a manner which will facilitate cleaning. A scupper at least 2 inches in diameter shall be fitted in the lowest part of any room (other than a ward) which contains such wash-basin or bath. (E.R. 4 of 2023)
 
   - (16)
 
@@ -964,19 +964,19 @@ CREW ACCOMMODATION REQUIREMENTS FOR CERTAIN HONG KONG SHIPS CONSTRUCTED BEFORE 1
 
 - 32. Accommodation shared with passengers No accommodation provided in compliance with this Schedule shall be used, or appropriated for use, by passengers. No galley or store room provided in compliance with this Schedule shall be used, or appropriated for use, for the preparation or storage of food for passengers.
 
-APPENDIX 1
+- Appendix 1
 
-[ss. 4(2) & 5(3)]
+- [ss. 4(2) & 5(3)]
 
-DECK SHEATHINGS
+- Deck Sheathings
 
-- 1. The material referred to in sections 4(2) and 5(3) of this Schedule (in this Appendix referred to as “the material”) shall comply with the following requirements—
+  - 1. The material referred to in sections 4(2) and 5(3) of this Schedule (in this Appendix referred to as the material) shall comply with the following requirements—
 
     - (a) Foothold. The material, whether wet or dry, shall provide a good foothold.
 
     - (b) Thermal insulation
 
-      - (i) If the material covers a deck exposed to the weather, it shall provide thermal insulation not less than that provided by a wooden deck 2 1 4 inches thick.
+      - (i) If the material covers a deck exposed to the weather, it shall provide thermal insulation not less than that provided by a wooden deck 2 1/4 inches thick.
 
       - (ii) If the material covers any other deck, it shall provide a warm and comfortable surface.
 
@@ -992,126 +992,126 @@ DECK SHEATHINGS
 
     - (h) Resistance to wear and weather. The material shall be sufficiently hard and strong to withstand all conditions of service and shall be sufficiently flexible to prevent cracking under those conditions.
 
-- 2. If the material is laid in a permanent hospital, it shall be material not likely to be damaged by surgical spirit or other liquids which may be used in the hospital.
+  - 2. If the material is laid in a permanent hospital, it shall be material not likely to be damaged by surgical spirit or other liquids which may be used in the hospital.
 
-- 3. If the material is laid on the crown of an oil fuel tank, the material shall be such that if it is immersed in fuel oil for a period of 24 hours at a temperature of 150°F the weight of the material will not increase by more than 1% and the material will not be penetrated by the oil.
+  - 3. If the material is laid on the crown of an oil fuel tank, the material shall be such that if it is immersed in fuel oil for a period of 24 hours at a temperature of 150°F the weight of the material will not increase by more than 1% and the material will not be penetrated by the oil.
 
-APPENDIX 2
+- Appendix 2
 
-[s. 9(3)]
+- [s. 9(3)]
 
-TRUNKED MECHANICAL VENTILATION SYSTEM
+- Trunked Mechanical Ventilation System
 
-- 1. The trunked mechanical ventilation system referred to in section 9(3) of this Schedule (in this Appendix referred to as “the system”) shall, in relation to the spaces specified in column 2 of Table I annexed hereto, be capable of the respective standards of performance specified in column 3 or 4 of that Table, whichever standard shall be the higher in the circumstances. Provided that nothing in Table I shall be taken to relate to a space specified in column 2 of Table II annexed hereto.
+  - 1. The trunked mechanical ventilation system referred to in section 9(3) of this Schedule (in this Appendix referred to as the system) shall, in relation to the spaces specified in column 2 of Table I annexed hereto, be capable of the respective standards of performance specified in column 3 or 4 of that Table, whichever standard shall be the higher in the circumstances. Provided that nothing in Table I shall be taken to relate to a space specified in column 2 of Table II annexed hereto.
 
-- 2. The system shall, in relation to the spaces specified in column 2 of Table II, be capable of the respective standards of performance specified in columns 3 and 4 of that Table.
+  - 2. The system shall, in relation to the spaces specified in column 2 of Table II, be capable of the respective standards of performance specified in columns 3 and 4 of that Table.
 
-- 3. If any store room is served by a fan which provides warmed air for any other space, the store room shall be provided with ventilation trunking separate from that serving such other space.
+  - 3. If any store room is served by a fan which provides warmed air for any other space, the store room shall be provided with ventilation trunking separate from that serving such other space.
 
-- 4. The clear area of the exhaust openings provided in conjunction with the system shall be sufficient to ensure that the velocity of air at each exhaust opening does not exceed 1 000 feet per minute when the system is in operation.
+  - 4. The clear area of the exhaust openings provided in conjunction with the system shall be sufficient to ensure that the velocity of air at each exhaust opening does not exceed 1 000 feet per minute when the system is in operation.
 
-- 5. The speed of every supply fan forming part of the system shall be capable of being varied where direct current motors are used.
+  - 5. The speed of every supply fan forming part of the system shall be capable of being varied where direct current motors are used.
 
-- 6. The system shall be quiet in operation.
+  - 6. The system shall be quiet in operation.
 
-- 7. All trunking forming part of the system shall be provided with non-return flaps where such flaps are necessary for the exclusion of effluvia and the preservation of the health of the crew.
+  - 7. All trunking forming part of the system shall be provided with non-return flaps where such flaps are necessary for the exclusion of effluvia and the preservation of the health of the crew.
 
-- 8. If the system is designed to circulate heated air as the sole means of heating the crew accommodation, the system shall be subdivided into sections which can be separately controlled to the extent necessary to enable a comfortable temperature to be maintained in all parts of the crew accommodation.
+  - 8. If the system is designed to circulate heated air as the sole means of heating the crew accommodation, the system shall be subdivided into sections which can be separately controlled to the extent necessary to enable a comfortable temperature to be maintained in all parts of the crew accommodation.
 
-TABLE I
+- Table I
 
-1 Cate-gory | 2 Space | 3 Fresh air changes per hour | 4 Volume of fresh air, in cubic feet per minute, for each seafarer likely to use the room at any one time
+- 1 Cate-gory | 2 Space | 3 Fresh air changes per hour | 4 Volume of fresh air, in cubic feet per minute, for each seafarer likely to use the room at any one time
 
-A | Rooms (other than rooms in Category C) in deck houses above the upper or shelter deck—
+- A | Rooms (other than rooms in Category C) in deck houses above the upper or shelter deck—
 
-(1) | outside rooms (other than rooms adjoining machinery casing) | 10 | 50
+- (1) | outside rooms (other than rooms adjoining machinery casing) | 10 | 50
 
-(2) | inside rooms and rooms adjoining machinery casing | 15 | 50
+- (2) | inside rooms and rooms adjoining machinery casing | 15 | 50
 
-B | Rooms (other than rooms in Category C) in side-to-side superstructures above the upper or shelter deck—
+- B | Rooms (other than rooms in Category C) in side-to-side superstructures above the upper or shelter deck—
 
-(1) | outside rooms (other than rooms adjoining machinery casing) | 12 | 50
+- (1) | outside rooms (other than rooms adjoining machinery casing) | 12 | 50
 
-(2) | inside rooms and rooms adjoining machinery casing | 15 | 50
+- (2) | inside rooms and rooms adjoining machinery casing | 15 | 50
 
-C | Mess rooms, smoking rooms and recreation rooms (in each case above the upper or shelter deck)—
+- C | Mess rooms, smoking rooms and recreation rooms (in each case above the upper or shelter deck)—
 
-(1) | not adjoining machinery casing | 15 | 25(a)
+- (1) | not adjoining machinery casing | 15 | 25(a)
 
-(2) | adjoining machinery casing | 18 | 25(a)
+- (2) | adjoining machinery casing | 18 | 25(a)
 
-D | Passageways adjoining machinery casings | 4 | —
+- D | Passageways adjoining machinery casings | 4 | —
 
-E | Rooms in ‘tween decks (including shelter ‘tween decks) of ships propelled by internal combustion machinery—
+- E | Rooms in ‘tween decks (including shelter ‘tween decks) of ships propelled by internal combustion machinery—
 
-(1) | Rooms clear of machinery casing | 12 | 50
+- (1) | Rooms clear of machinery casing | 12 | 50
 
-(2) | Rooms abreast of but not adjoining machinery casing | 12 | 50
+- (2) | Rooms abreast of but not adjoining machinery casing | 12 | 50
 
-(3) | Rooms adjoining machinery casing (other than mess rooms, smoking rooms and recreation rooms) | 15 | 60
+- (3) | Rooms adjoining machinery casing (other than mess rooms, smoking rooms and recreation rooms) | 15 | 60
 
-(4) | Mess rooms, smoking rooms and recreation rooms (in each case adjoining machinery casing) | 18 | 25
+- (4) | Mess rooms, smoking rooms and recreation rooms (in each case adjoining machinery casing) | 18 | 25
 
-F | Rooms in ‘tween decks (including shelter ‘tween decks) of steamships—
+- F | Rooms in ‘tween decks (including shelter ‘tween decks) of steamships—
 
-(1) | Rooms clear of machinery casing | 12 | 50
+- (1) | Rooms clear of machinery casing | 12 | 50
 
-(2) | Rooms abreast of but not adjoining machinery casing | 15 | 60
+- (2) | Rooms abreast of but not adjoining machinery casing | 15 | 60
 
-(3) | Rooms immediately above machinery casing or abreast of and adjoining machinery casing (other than mess rooms, smoking rooms and recreation rooms) | 18 | 60
+- (3) | Rooms immediately above machinery casing or abreast of and adjoining machinery casing (other than mess rooms, smoking rooms and recreation rooms) | 18 | 60
 
-(4) | Mess rooms, smoking rooms and recreation rooms (in each case adjoining machinery casing) | 20 | 30(b)
+- (4) | Mess rooms, smoking rooms and recreation rooms (in each case adjoining machinery casing) | 20 | 30(b)
 
-(a) | Whatever the number of seafarers likely to use the room at any one time, the total volume of fresh air per minute shall not be required to be such as would result in more than 20 fresh air changes per hour.
+- (a) | Whatever the number of seafarers likely to use the room at any one time, the total volume of fresh air per minute shall not be required to be such as would result in more than 20 fresh air changes per hour.
 
-(b) | Whatever the number of seafarers likely to use the room at any one time, the total volume of fresh air per minute shall not be required to be such as would result in more than 25 fresh air changes per hour.
+- (b) | Whatever the number of seafarers likely to use the room at any one time, the total volume of fresh air per minute shall not be required to be such as would result in more than 25 fresh air changes per hour.
 
-TABLE II
+- Table II
 
-1 Cate-gory | 2 Space | 3 | 4
+- 1 Cate-gory | 2 Space | 3 | 4
 
-Fresh air changes per hour
+- Fresh air changes per hour
 
-Supply | Exhaust
+- Supply | Exhaust
 
-G | Galleys | 20(c) | 40
+- G | Galleys | 20(c) | 40
 
-H | Sanitary accommodation, drying rooms and pantries | 10 | —
+- H | Sanitary accommodation, drying rooms and pantries | 10 | —
 
-J | Wards in permanent hospitals | 12 or such greater number as would result in the supply of not less than 50 cubic feet of fresh air per minute for each bed in the room | —
+- J | Wards in permanent hospitals | 12 or such greater number as would result in the supply of not less than 50 cubic feet of fresh air per minute for each bed in the room | —
 
-K | Dry provisions store rooms | Not less than 10(d) and not more than 20 | —
+- K | Dry provisions store rooms | Not less than 10(d) and not more than 20 | —
 
-(c) | 15, if at least 2 sides of the galley are exposed to the weather.
+- (c) | 15, if at least 2 sides of the galley are exposed to the weather.
 
-(d) | Subject to the provisions of section 26(4) of this Schedule.
+- (d) | Subject to the provisions of section 26(4) of this Schedule.
 
-APPENDIX 3
+- Appendix 3
 
-[s. 12]
+- [s. 12]
 
-MARKING PART I MARKINGS FOR SLEEPING ROOMS
+- Marking Part I Marking for Sleeping Rooms
 
-Certified for (*) seafarers
+- Certified for (*) seafarers
 
-Certified for A (†) seafarers
+- Certified for A (†) seafarers
 
-Certified for (*) seafarers or A (†) seafarers
+- Certified for (*) seafarers or A (†) seafarers
 
-(*) There shall be inserted here the maximum number of seafarers who may be accommodated in the room in accordance with this Schedule when it is not appropriated for use solely by special ratings.
+- (*) There shall be inserted here the maximum number of seafarers who may be accommodated in the room in accordance with this Schedule when it is not appropriated for use solely by special ratings.
 
-(†) There shall be inserted here the maximum number of seafarers who may be accommodated in the room in accordance with this Schedule when it is appropriated for use solely by special ratings.
+- (†) There shall be inserted here the maximum number of seafarers who may be accommodated in the room in accordance with this Schedule when it is appropriated for use solely by special ratings.
 
-PART II MARKINGS FOR SPACES OTHER THAN SLEEPING ROOMS
+- Part II Marking for Spaces other than Sleeping Rooms
 
-Certified for Chief Officer (‡)
+- Certified for Chief Officer (‡)
 
-Certified for Officers
+- Certified for Officers
 
-Certified for Petty Officers
+- Certified for Petty Officers
 
-Certified for Apprentices
+- Certified for Apprentices
 
-Certified for Crew
+- Certified for Crew
 
-(‡) In the case of a room intended for the sole use of any other Officer the rank of that Officer shall here be substituted.
+- (‡) In the case of a room intended for the sole use of any other Officer the rank of that Officer shall here be substituted.
