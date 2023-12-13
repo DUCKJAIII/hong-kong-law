@@ -62,4 +62,8 @@ Item | Area Name | Description
 
 29. | Tung Lung Chau fish culture zone | An area of water delineated and coloured pink on Plan No. FC1066E deposited in the office of the Director of Agriculture, Fisheries and Conservation. (L.N. 180 of 1991; L.N. 357 of 1991)
 
+30. | Wong Chuk Kok Hoi fish culture zone | An area of water delineated and coloured pink on Plan No. FC1067A deposited in the office of the Director of Agriculture, Fisheries and Conservation. (L.N. 141 of 2023)
+
+31. | Mirs Bay fish culture zone | An area of water delineated and coloured pink on Plan No. FC1068A deposited in the office of the Director of Agriculture, Fisheries and Conservation. (L.N. 141 of 2023)
+
 (L.N. 286 of 1986; L.N. 331 of 1999)
