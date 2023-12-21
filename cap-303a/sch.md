@@ -1,9 +1,9 @@
-# SCHEDULE
+# Schedule
 
 [reg. 6]
 
-LABEL A
+Label A
 
-LABEL B
+Label B
 
-(L.N. 410 of 1982; L.N. 228 of 1985)
+(L.N. 410 of 1982; L.N. 228 of 1985; E.R. 4 of 2023)

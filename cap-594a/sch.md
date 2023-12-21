@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [ss. 2, 3, 7, 18 & 30] (29 of 2021 s. 72)
 
@@ -8,15 +8,11 @@ Figure No. 1 Toll Area
 
 This sign indicates the start of the toll area.
 
-Figure No. 2
-
-Tunnel Area
+Figure No. 2 Tunnel Area
 
 This sign indicates the start of the tunnel area.
 
-Figure No. 3
-
-Tunnel Area End
+Figure No. 3 Tunnel Area End
 
 This sign indicates the end of the tunnel area.
 
@@ -44,15 +40,11 @@ When this sign is used in conjunction with the sign in Figure No. 6, it indicate
 
   - (d) Class 3A indicates Class 3A dangerous goods (as defined by that section).
 
-(29 of 2021 s. 72) Figure No. 8
-
-Stop, Pay Toll
+(29 of 2021 s. 72) Figure No. 8 Stop, Pay Toll
 
 This sign indicates that a driver of a vehicle must stop the vehicle and pay the toll payable in respect of the vehicle.
 
-Figure No. 9
-
-Keep in Traffic Lane
+Figure No. 9 Keep in Traffic Lane
 
 This sign indicates that vehicles must keep in their traffic lanes.
 
@@ -68,9 +60,7 @@ This sign indicates that buses must keep to the nearside lane.
 
 The word and characters “BUSES” and “巴士” may be replaced by any description of motor vehicles to indicate that such vehicles must keep to the nearside lane.
 
-Figure No. 12
-
-Traffic Lane
+Figure No. 12 Traffic Lane
 
 (Autotoll Only)
 
