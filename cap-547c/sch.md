@@ -55,7 +55,3 @@ Signed
 * Delete whichever is inapplicable.
 
 (Schedule replaced 19 of 2023 s. 92)
-
-Editorial Note:
-
-See section 1 of the District Councils (Amendment) Ordinance 2023 (19 of 2023) for details of the commencement arrangement for the amendment by 19 of 2023 to this Schedule.
