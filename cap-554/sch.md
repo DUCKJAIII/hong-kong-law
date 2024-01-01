@@ -33,7 +33,3 @@ Item | Election | Limit
 9. | An election to elect a Rural Representative (Amended 5 of 2014 s. 73) | $600
 
 (Amended 11 of 2019 s. 16)
-
-Editorial Note:
-
-See section 1 of the District Councils (Amendment) Ordinance 2023 (19 of 2023) for details of the commencement arrangement for the amendment by 19 of 2023 to this Schedule.
