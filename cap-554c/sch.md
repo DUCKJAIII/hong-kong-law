@@ -99,7 +99,3 @@ $
 44. | Islands | 732,000
 
 (Schedule added 19 of 2023 s. 186)
-
-Editorial Note:
-
-See section 1 of the District Councils (Amendment) Ordinance 2023 (19 of 2023) for details of the commencement arrangement for the addition of this Schedule by 19 of 2023.
