@@ -4,8 +4,6 @@
 
 Forms of Ballot Papers for an Ordinary Election/By-election
 
-(See Special Remarks)
-
 Form 1 Ballot Paper for District Committees Constituency
 
 \# | A code will be assigned to each District Committees constituency. Only the appropriate code will be printed.

@@ -4,8 +4,6 @@
 
 Form for the Notice of Election Result under Section 46 of the District Councils Ordinance (Cap. 547)
 
-(See Special Remarks)
-
 《選舉管理委員會(選舉程序) (區議會) 規例》 ELECTORAL AFFAIRS COMMISSION (ELECTORAL PROCEDURE) (DISTRICT COUNCILS) REGULATION
 
 選舉結果公告 NOTICE OF RESULT OF ELECTION
