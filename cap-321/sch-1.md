@@ -6,7 +6,7 @@ Scheduled Groups
 
 Item | No. of Group | Description of Group
 
-1. | 1 | Chemicals, pharmaceuticals and non-metallic mineral products
+1. | 1 | Chemicals and non-metallic mineral products (Amended L.N. 151 of 2023)
 
 2. | 2 | Building materials
 
@@ -69,5 +69,7 @@ Item | No. of Group | Description of Group
 31. | 31 | Design (Added L.N. 41 of 2015)
 
 32. | 32 | Automation solutions (Added L.N. 41 of 2015)
+
+33. | 33 | Biotechnology and healthcare (Added L.N. 151 of 2023)
 
 (Replaced 79 of 1994 s. 27)
