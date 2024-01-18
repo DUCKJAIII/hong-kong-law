@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [reg. 2]
 
-EXCLUDED SPACES AS DEFINED IN REGULATION 2
+Excluded Spaces as Defined in Regulation 2
 
 In the following figures: | O | = | excluded space
 

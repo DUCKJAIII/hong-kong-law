@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [regs. 6, 7 & 8]
 
-COEFFICIENTS K1 AND K2 REFERRED TO IN REGULATIONS 6, 7 AND 8
+Coefficients K1 and K2 referred to in Regulations 6, 7 and 8
 
 V or Vc = Volume in cubic metres
 

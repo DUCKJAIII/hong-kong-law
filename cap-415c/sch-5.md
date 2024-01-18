@@ -1,18 +1,18 @@
-# SCHEDULE 5
+# Schedule 5
 
 [regs. 12, 13, 16, 17 & 18]
 
-TONNAGE REGULATIONS APPLICABLE TO SHIPS REFERRED TO IN PARTS III, IV, V AND VI
+Tonnage Regulations Applicable to Ships referred to in Parts III, IV, V and VI
 
 Definitions In addition to the definitions prescribed in regulation 2, in this Schedule and Appendices 1 to 5 inclusive, unless the context otherwise requires—
 
-- “crew accommodation” (船員艙房) includes sleeping rooms, mess rooms, sanitary accommodation, hospital accommodation, recreation accommodation, store rooms and catering accommodation provided for the use of the crew but does not include any accommodation which is also used by or provided for the use of passengers; (74 of 1990 Sch. 5)
+- crew accommodation (船員艙房) includes sleeping rooms, mess rooms, sanitary accommodation, hospital accommodation, recreation accommodation, store rooms and catering accommodation provided for the use of the crew but does not include any accommodation which is also used by or provided for the use of passengers; (74 of 1990 s. 104)
 
-- “dry cargo space” (乾貨艙) means space appropriated for the carriage of cargo other than liquid or gaseous matter in bulk;
+- dry cargo space (乾貨艙) means space appropriated for the carriage of cargo other than liquid or gaseous matter in bulk;
 
-- “overall length” (整體長度) in relation to a pleasure vessel to which Part IV of this Schedule applies means the distance between the foreside of the foremost fixed permanent structure and the aftside of the aftermost fixed permanent structure of the vessel;
+- overall length (整體長度) in relation to a pleasure vessel to which Part IV of this Schedule applies means the distance between the foreside of the foremost fixed permanent structure and the aftside of the aftermost fixed permanent structure of the vessel;
 
-- “propelling machinery space” (推進機械艙) means space below the upper deck appropriated for the main or auxiliary propelling machinery of a ship, and includes—
+- propelling machinery space (推進機械艙) means space below the upper deck appropriated for the main or auxiliary propelling machinery of a ship, and includes—
 
   - (a) ventilation, light or escape trunks serving any such space;
 
@@ -20,13 +20,13 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
   - (c) shaft tunnels;
 
-  - (d) engineers’ storerooms and workshops not exceeding in total tonnage 3 4 of 1 per cent of the gross tonnage of the ship;
+  - (d) engineers’ storerooms and workshops not exceeding in total tonnage 3/4 of 1 per cent of the gross tonnage of the ship;
 
   - (e) oil fuel settling tanks serving the main or auxiliary propelling machinery, having a total capacity sufficient to provide not less than 24 or more than 96 hours steaming for the ship at maximum speed,
 
 - and shall also include framed-in spaces on or above the upper deck described in paragraph 4(1)(e) and included in the gross tonnage of the ship in accordance with that provision;
 
-- “second deck” (第二層甲板) means the deck next below the upper deck, being a deck—
+- second deck (第二層甲板) means the deck next below the upper deck, being a deck—
 
   - (a) which is fitted as an integral part of the ship’s structure;
 
@@ -44,29 +44,29 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
   - (iv) a break or breaks the aggregate height of which above the line of continuation of the deck does not exceed 4 feet;
 
-- “surveyor” (驗船師) (except in proviso (i) to paragraph 10 of this Schedule) means a surveyor appointed by a Certifying Authority;
+- surveyor (驗船師) (except in proviso (i) to paragraph 10 of this Schedule) means a surveyor appointed by a Certifying Authority;
 
-- “tonnage deck” (量噸甲板) means the second deck except in the case of single deck ships, in which case it means the upper deck;
+- tonnage deck (量噸甲板) means the second deck except in the case of single deck ships, in which case it means the upper deck;
 
-- “upper deck” (上甲板) means the uppermost complete deck exposed to sea and weather fitted as an integral part of the ship’s structure, being a deck all openings in the weather portions of which are fitted with permanent means of closing and below which all openings in the sides of the ship are fitted with permanent means of watertight closing, but shall in the case of an open ship be taken to be the upper edge of the upper strake of the gunwale.
+- upper deck (上甲板) means the uppermost complete deck exposed to sea and weather fitted as an integral part of the ship’s structure, being a deck all openings in the weather portions of which are fitted with permanent means of closing and below which all openings in the sides of the ship are fitted with permanent means of watertight closing, but shall in the case of an open ship be taken to be the upper edge of the upper strake of the gunwale.
 
-- PART I
+- Part I
 
   - 1. Ascertainment of tonnage The tonnage of any ship to which Parts III and IV of these regulations and this Schedule applies and which is to be registered in Hong Kong shall be ascertained in accordance with this Schedule:
 
     - Provided that in the case of novel types of craft with constructional features which render the application of the provisions of this Schedule unreasonable or impracticable, the tonnage shall be determined as required by the Director.
 
-  - (74 of 1990 Sch. 5)
+  - (74 of 1990 s. 104)
 
   - 2. Method of measurement
 
     - (1) The owner and the master of a ship to be measured shall upon payment of the appropriate fee make it available for measurement by a surveyor and afford all necessary facilities for its inspection and measurement and shall produce for the surveyor’s use and retention if required such plans, drawings, specifications and other documents relating to the ship as he may require.
 
-    - (2) Subject to sub-paragraph (3) of this paragraph, the tonnage of a ship shall be measured in the manner specified in Rule I of Appendix 1 and in Appendix 2 to this Schedule.
+    - (2) Subject to subparagraph (3) of this paragraph, the tonnage of a ship shall be measured in the manner specified in Rule I of Appendix 1 and in Appendix 2 to this Schedule.
 
-    - (3) In any case in which the surveyor is satisfied that by reason of the ship’s being laden or otherwise measurement of the tonnage of the ship below the upper deck in accordance with sub-paragraph (2) of this paragraph is not reasonably practicable, such tonnage shall be measured in the manner specified in Rule II of Appendix 1 and in the case of a ship so measured the provisions of paragraphs 12 and 13 shall not apply.
+    - (3) In any case in which the surveyor is satisfied that by reason of the ship’s being laden or otherwise measurement of the tonnage of the ship below the upper deck in accordance with subparagraph (2) of this paragraph is not reasonably practicable, such tonnage shall be measured in the manner specified in Rule II of Appendix 1 and in the case of a ship so measured the provisions of paragraphs 12 and 13 shall not apply.
 
-    - (4) The Certifying Authority may on the application of the owner of any ship the tonnage of which below the upper deck has been measured in accordance with sub-paragraph (3) direct such tonnage to be measured in accordance with sub-paragraph (2) and furnish the particulars of such measurement to the Registrar who shall alter the particulars relating to the registered tonnage of the ship accordingly. (74 of 1990 Sch. 5)
+    - (4) The Certifying Authority may on the application of the owner of any ship the tonnage of which below the upper deck has been measured in accordance with subparagraph (3) direct such tonnage to be measured in accordance with subparagraph (2) and furnish the particulars of such measurement to the Registrar who shall alter the particulars relating to the registered tonnage of the ship accordingly. (74 of 1990 s. 104)
 
     - (5) All measurements required by this Schedule shall be taken and expressed in feet and fractions of a foot, and such fractions shall be expressed in decimals.
 
@@ -92,9 +92,9 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
     - (3) On remeasurement of a ship any certificate of Hong Kong tonnage in force in relation to that ship shall be delivered up to the Certifying Authority and the Certifying Authority shall issue a new certificate in place thereof.
 
-  - (74 of 1990 Sch. 5)
+  - (74 of 1990 s. 104)
 
-- PART II A. GROSS TONNAGE
+- Part II A. Gross tonnage
 
   - 4. Components of gross tonnage
 
@@ -122,11 +122,11 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
         - (iii) they are certified by a surveyor as safe and seaworthy and properly constructed for their purpose, as reasonable in extent for that purpose, and as being such that they cannot be used for any other purpose.
 
-    - (2) In the case of a ship the tonnage of which below the upper deck has been measured in accordance with Rule II of Appendix 1, that tonnage shall be included instead of the tonnages specified at (a) and (b) in sub-paragraph (1).
+    - (2) In the case of a ship the tonnage of which below the upper deck has been measured in accordance with Rule II of Appendix 1, that tonnage shall be included instead of the tonnages specified at (a) and (b) in subparagraph (1).
 
     - (3)
 
-      - For the purpose of this Schedule and Appendices 1 to 5 the expression “permanently closed-in spaces on or above the upper deck” (上甲板或以上的永久封閉艙位) shall include—
+      - For the purpose of this Schedule and Appendices 1 to 5 the expression permanently closed-in spaces on or above the upper deck (上甲板或以上的永久封閉艙位) shall include—
 
         - (a) a poop, bridge or forecastle notwithstanding the presence of an opening in the end transverse bulkhead thereof, unless the opening extends from deck to deck for one half or more of the breadth of the deck in way of the bulkhead;
 
@@ -152,7 +152,7 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
     - (b) the tonnage of shaft bossings and any other appendages forming part of the hull of the ship below the tonnage deck whether or not they project beyond the extreme points of measurement of that deck.
 
-  - 6. Tonnage of hatchways The tonnage of all hatchways leading to space included in the gross tonnage of the ship other than internal hatchways totally enclosed within such space shall be measured in accordance with paragraph 5 of Rule I of Appendix 1 to this Schedule and from the aggregate thereof there shall be deducted 1 2 of 1 per cent of the ship’s gross tonnage excluding such aggregate. The remainder (if any) shall be the tonnage of hatchways, customarily referred to as “excess of hatchways” (艙口超額噸位), to be included in the gross tonnage of the ship.
+  - 6. Tonnage of hatchways The tonnage of all hatchways leading to space included in the gross tonnage of the ship other than internal hatchways totally enclosed within such space shall be measured in accordance with paragraph 5 of Rule I of Appendix 1 to this Schedule and from the aggregate thereof there shall be deducted 1/2 of 1 per cent of the ship’s gross tonnage excluding such aggregate. The remainder (if any) shall be the tonnage of hatchways, customarily referred to as excess of hatchways (艙口超額噸位), to be included in the gross tonnage of the ship.
 
   - 7. Closed-in spaces on or above the upper deck not to be included in gross tonnage Permanently closed-in spaces of the following kinds situated on or above the upper deck shall not be included in the gross tonnage of the ship—
 
@@ -182,31 +182,31 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
     - (m) sheltered promenade space, glassed in and unfurnished except for deckchairs or similar light portable seating, in ships intended for use on international voyages:
 
-    - Provided that this paragraph shall not apply in any case other than that specified at sub-paragraph (a) unless the space is certified by a surveyor as being reasonable in extent, and properly constructed, for its purpose and is permanently marked by a notice stating that purpose.
+    - Provided that this paragraph shall not apply in any case other than that specified at sub-subparagraph (a) unless the space is certified by a surveyor as being reasonable in extent, and properly constructed, for its purpose and is permanently marked by a notice stating that purpose. (E.R. 1 of 2024)
 
   - 8. Application
 
-    - (1) Sub-paragraph (2) of this paragraph applies—
+    - (1) Subparagraph (2) of this paragraph applies—
 
       - (a) to ships registered in Hong Kong before 1 March 1968 the tonnage of which is to be measured under this Schedule; and
 
       - (b) to ships previously registered elsewhere than in Hong Kong which are to be so registered; and
 
-      - (c) to ships registered elsewhere than in Hong Kong in respect of which application is made for a certificate of Hong Kong tonnage pursuant to paragraph 3(2). (74 of 1990 Sch. 5)
+      - (c) to ships registered elsewhere than in Hong Kong in respect of which application is made for a certificate of Hong Kong tonnage pursuant to paragraph 3(2). (74 of 1990 s. 104)
 
     - (2) Without prejudice to the provisions of paragraph 7, space situated on or above the upper deck of a ship to which this paragraph applies, being space—
 
-      - (a) which, in the case of a ship described in sub-paragraph (1)(a), was by virtue of openings in it not included in the gross tonnage of the ship under the law in force immediately prior to 1 March 1968; or
+      - (a) which, in the case of a ship described in subparagraph (1)(a), was by virtue of openings in it not included in the gross tonnage of the ship under the law in force immediately prior to 1 March 1968; or
 
-      - (b) which, in the case of a ship described in sub-paragraph (1)(b) or (c), was by virtue of there being or having been openings in it not included in the gross tonnage of the ship specified in the national certificate of registry in force in respect of the ship immediately prior to her registry in Hong Kong, or the said application as the case may be,
+      - (b) which, in the case of a ship described in subparagraph (1)(b) or (c), was by virtue of there being or having been openings in it not included in the gross tonnage of the ship specified in the national certificate of registry in force in respect of the ship immediately prior to her registry in Hong Kong, or the said application as the case may be,
 
     - shall not be included in the gross tonnage of the ship irrespective of whether such openings have been closed or not, if—
 
       - (i) there has been no change since the date on which the tonnage of the ship was last measured in the purpose for which the space is used; and
 
-      - (ii) in the case of a ship described in sub-paragraph (1)(b) or (c), the space is such that it would not, had the ship been registered in Hong Kong prior to 1 March 1968 with the openings unclosed, have been included in her gross tonnage.
+      - (ii) in the case of a ship described in subparagraph (1)(b) or (c), the space is such that it would not, had the ship been registered in Hong Kong prior to 1 March 1968 with the openings unclosed, have been included in her gross tonnage.
 
-- B. REGISTER TONNAGE
+- B. Register tonnage
 
   - 9. Ascertainment of register tonnage Subject to the provisions of Part III of this Schedule, the register tonnage of a ship shall be the tonnage obtained by deducting from its gross tonnage—
 
@@ -242,15 +242,15 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
     - (h) space occupied by the main pumps of the ship if they are outside the propelling machinery space;
 
-    - (i) in the case of ships wholly propelled by sails, space appropriated for the storage of sails, so however that the total tonnage of such space does not exceed 2 1 2 per cent of the ship’s gross tonnage; and
+    - (i) in the case of ships wholly propelled by sails, space appropriated for the storage of sails, so however that the total tonnage of such space does not exceed 2 1/2 per cent of the ship’s gross tonnage; and
 
     - (j) water ballast tanks not appropriated for use for any other purpose, so however that the total tonnage so to be deducted, when added to the tonnage of spaces appropriated for water ballast not included in the gross tonnage of the ship consisting of double bottom space, space below bottom floor level or space above the upper deck, does not exceed 19 per cent of the ship’s gross tonnage:
 
     - Provided that no deductions shall be made—
 
-      - (i) in respect of any space specified in sub-paragraph (b) unless it is certified by a Marine Department surveyor as complying with all applicable provisions as to crew accommodation contained in the relevant legislation; and (74 of 1990 Sch. 5)
+      - (i) in respect of any space specified in sub-subparagraph (b) unless it is certified by a Marine Department surveyor as complying with all applicable provisions as to crew accommodation contained in the relevant legislation; and (74 of 1990 s. 104; E.R. 1 of 2024)
 
-      - (ii) in respect of any space specified in sub-paragraphs (a) or (c) to (j) unless it is certified by a surveyor to be reasonable in extent, and properly constructed, for its purpose and is permanently marked by a notice stating that purpose.
+      - (ii) in respect of any space specified in sub-subparagraphs (a) or (c) to (j) unless it is certified by a surveyor to be reasonable in extent, and properly constructed, for its purpose and is permanently marked by a notice stating that purpose. (E.R. 1 of 2024)
 
   - 11. Allowance for propelling machinery space The tonnage allowance for propelling machinery space to be deducted pursuant to paragraph 9(b) shall be determined as follows—
 
@@ -258,19 +258,19 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
       - (i) if the tonnage of the propelling machinery space is 13 per cent or over but less than 20 per cent of the gross tonnage the allowance shall be 32 per cent of the gross tonnage;
 
-      - (ii) if the tonnage of the propelling machinery space is less than 13 per cent of the gross tonnage the allowance shall be that lesser percentage of the gross tonnage multiplied by 32 13 ;
+      - (ii) if the tonnage of the propelling machinery space is less than 13 per cent of the gross tonnage the allowance shall be that lesser percentage of the gross tonnage multiplied by 32/13;
 
     - (b) in the case of ships propelled by paddle wheels—
 
       - (i) if the tonnage of the propelling machinery space is 20 per cent or over but less than 30 per cent of the gross tonnage the allowance shall be 37 per cent of the gross tonnage;
 
-      - (ii) if the tonnage of the propelling machinery space is less than 20 per cent of the gross tonnage the allowance shall be that lesser percentage of the gross tonnage multiplied by 37 20 ;
+      - (ii) if the tonnage of the propelling machinery space is less than 20 per cent of the gross tonnage the allowance shall be that lesser percentage of the gross tonnage multiplied by 37/20;
 
-    - (c) in the case of ships to which sub-paragraphs (a) and (b) do not apply, the allowance shall be—
+    - (c) in the case of ships to which subparagraphs (a) and (b) do not apply, the allowance shall be—
 
-      - (i) in the case of ships propelled by screws, 1 3 4 times the tonnage of the propelling machinery space;
+      - (i) in the case of ships propelled by screws, 1 3/4 times the tonnage of the propelling machinery space;
 
-      - (ii) in the case of ships propelled by paddle wheels, 1 1 2 times the tonnage of the propelling machinery space:
+      - (ii) in the case of ships propelled by paddle wheels, 1 1/2 times the tonnage of the propelling machinery space:
 
     - Provided that—
 
@@ -278,7 +278,7 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
       - (ii) such deductions shall be subject to the propelling machinery space and space appropriated for its lighting and ventilation being certified as adequate by a surveyor and being permanently marked by notices stating their purpose.
 
-- PART III MODIFIED AND ALTERNATIVE TONNAGES AND TONNAGE MARKS
+- Part III Modified and Alternative Tonnages and Tonnage Marks
 
   - 12. Modified gross and register tonnage of ships with certain freeboards
 
@@ -288,7 +288,7 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
       - (b) are such that the uppermost load line is not higher than the position of the tonnage mark determined in accordance with Appendix 4 to this Schedule.
 
-    - (2) The Certifying Authority may, on the application of the owner of a ship to which this paragraph applies, assign to the ship as its gross tonnage and register tonnage a modified gross tonnage and modified register tonnage ascertained in accordance with sub-paragraph (3) of this paragraph instead of the gross tonnage and register tonnage ascertained in accordance with Part II of this Schedule.
+    - (2) The Certifying Authority may, on the application of the owner of a ship to which this paragraph applies, assign to the ship as its gross tonnage and register tonnage a modified gross tonnage and modified register tonnage ascertained in accordance with subparagraph (3) of this paragraph instead of the gross tonnage and register tonnage ascertained in accordance with Part II of this Schedule.
 
     - (3) The modified gross tonnage and modified register tonnage so to be assigned shall be ascertained in accordance with Part II of this Schedule subject to the following modifications—
 
@@ -302,7 +302,7 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
       - paragraph 10(j);
 
-      - the definition of “propelling machinery space” in the definitions at the beginning of this Schedule and Appendix 1, paragraphs 3, 5 and 6, there shall be substituted references to the second deck; and
+      - the definition of propelling machinery space in the definitions at the beginning of this Schedule and Appendix 1, paragraphs 3, 5 and 6, there shall be substituted references to the second deck; and
 
       - (b) paragraph 4(1)(b) and paragraph 2 of Rule I of Appendix 1 shall be omitted.
 
@@ -310,25 +310,29 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
   - 13. Alternative tonnages
 
-    - (1) The Certifying Authority may, on the application of the owner of a ship, assign to the ship, as an alternative to its gross tonnage and register tonnage ascertained in accordance with Part II of this Schedule, the modified gross tonnage and modified register tonnage ascertained in accordance with the provisions of sub-paragraph (3) of paragraph 12.
+    - (1) The Certifying Authority may, on the application of the owner of a ship, assign to the ship, as an alternative to its gross tonnage and register tonnage ascertained in accordance with Part II of this Schedule, the modified gross tonnage and modified register tonnage ascertained in accordance with the provisions of subparagraph (3) of paragraph 12.
 
     - (2) Where alternative tonnages have been assigned to a ship there shall be placed on each side of that ship a tonnage mark in the form described in Appendix 3 to this Schedule in a position determined in accordance with the provisions of Appendix 4.
 
     - (3) The gross tonnage and register tonnage of the ship shall be taken to be respectively the modified gross tonnage and modified register tonnage when the ship is so loaded that the tonnage mark is not submerged. At all other times the gross and register tonnages of the ship shall be those ascertained in accordance with Part II of this Schedule.
 
-- PART IV PLEASURE VESSELS UNDER 45 FEET IN LENGTH
+- Part IV Pleasure Vessels under 45 Feet in Length
 
   - 14.
 
     - (1) This Part of this Schedule applies only in relation to pleasure vessels under 45 feet (13.7 metres) in overall length which either—
 
-      - (a) are to be registered in Hong Kong on or after the coming into operation of these regulations; or
+      - (a) are to be registered in Hong Kong on or after the coming into operation* of these regulations; or
 
       - (b) being so registered before that date fall to be re-measured thereafter pursuant to section 13 of the Ordinance.
 
     - (2) Parts I to III of this Schedule shall not apply in relation to pleasure vessels to which this Part of this Schedule applies.
 
-  - (74 of 1990 Sch. 5)
+  - (74 of 1990 s. 104)
+
+  - Editorial Note:
+
+  - * Date of coming into operation: 2 September 1983.
 
   - 15. The tonnage of a pleasure vessel to which this Part of this Schedule applies shall be ascertained in accordance with paragraph 16 and the tonnage so ascertained shall be taken to be its gross and register tonnage.
 
@@ -338,13 +342,13 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
     - (2) The tonnage of a pleasure vessel to which this Part of this Schedule applies shall be measured in the manner specified in Appendix 5 to this Schedule.
 
-  - (74 of 1990 Sch. 5)
+  - (74 of 1990 s. 104)
 
-- PART V SPACE TO BE TAKEN INTO ACCOUNT FOR THE PURPOSES OF DETERMINING THE DUES PAYABLE ON GOODS CARRIED IN SPACES NOT FORMING PART OF THE REGISTERED TONNAGE
+- Part V Space to be Taken into Account for the purposes of Determining the Dues Payable on Goods Carried in Spaces not Forming Part of the Registered Tonnage
 
   - 17.
 
-    - (1) Space to be taken into account for the purpose of determining the dues payable where goods are carried in spaces not forming part of the registered tonnage shall, subject to sub-paragraph (2) of this paragraph, be ascertained in accordance with the provisions of paragraph 5 of Rule I of Appendix 1 to this Schedule.
+    - (1) Space to be taken into account for the purpose of determining the dues payable where goods are carried in spaces not forming part of the registered tonnage shall, subject to subparagraph (2) of this paragraph, be ascertained in accordance with the provisions of paragraph 5 of Rule I of Appendix 1 to this Schedule.
 
     - (2) Where—
 
@@ -352,7 +356,7 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
       - (b) the tonnages applicable to the ship are the modified tonnages ascertained in accordance with paragraph 12(3),
 
-    - no account shall be taken for the purpose referred to in sub-paragraph (1) of any space, which is included in the register tonnage ascertained in accordance with Part II of this Schedule but which is not included in the modified register tonnage to the extent that the tonnage of such space exceeds the difference between those register tonnages.
+    - no account shall be taken for the purpose referred to in subparagraph (1) of any space, which is included in the register tonnage ascertained in accordance with Part II of this Schedule but which is not included in the modified register tonnage to the extent that the tonnage of such space exceeds the difference between those register tonnages.
 
     - (3) Goods or stores shall not be carried in any permanently closed-in space on board the ship which has not been included in the registered tonnage of the ship other than—
 
@@ -364,21 +368,19 @@ Definitions In addition to the definitions prescribed in regulation 2, in this S
 
       - (d) double bottom tanks.
 
-  - (74 of 1990 Sch. 5)
+  - (74 of 1990 s. 104)
 
-APPENDIX 1 TO SCHEDULE 5 MEASUREMENT OF TONNAGE
-
-RULE I
+Appendix 1 to Schedule 5 Measurement of Tonnage Rule I
 
 Paragraph 2 of Schedule 5
 
 - 1. Underdeck tonnage
 
-  - (1) The length of the tonnage deck shall be measured in a straight line in a middle plane of the ship between the points at the forward and after ends of the deck where the underside of the deck, or the line of continuation thereof in way of breaks or discontinuations of the deck, meets the inner face of the frames, timbers, ceiling or sparring as the case may be. Such length so measured is hereafter referred to in this Appendix and in Appendix 2 to this Schedule as the “tonnage length”.
+  - (1) The length of the tonnage deck shall be measured in a straight line in a middle plane of the ship between the points at the forward and after ends of the deck where the underside of the deck, or the line of continuation thereof in way of breaks or discontinuations of the deck, meets the inner face of the frames, timbers, ceiling or sparring as the case may be. Such length so measured is hereafter referred to in this Appendix and in Appendix 2 to this Schedule as the tonnage length.
 
   - (2) In ships which have a break, or breaks, in a double bottom the tonnage length shall be measured in parts corresponding to the number and position of such break or breaks.
 
-  - (3) The tonnage length, or the length of each of the several parts thereof obtained in accordance with sub-paragraph (2), shall be divided into equal parts as shown in the following table—
+  - (3) The tonnage length, or the length of each of the several parts thereof obtained in accordance with subparagraph (2), shall be divided into equal parts as shown in the following table—
 
   - length 50 feet or under, into 4 equal parts;
 
@@ -390,7 +392,7 @@ Paragraph 2 of Schedule 5
 
   - length above 225 feet, into 12 equal parts:
 
-    - Provided that the length of any of the several parts obtained in accordance with sub-paragraph (2) may be divided into 2 equal parts if such length is 30 feet or under.
+    - Provided that the length of any of the several parts obtained in accordance with subparagraph (2) may be divided into 2 equal parts if such length is 30 feet or under.
 
   - (4) The transverse area of the ship at each point of division of the tonnage length, or of parts of that length as aforesaid, shall be calculated as follows—
 
@@ -398,7 +400,7 @@ Paragraph 2 of Schedule 5
 
     - (b) If the depth so obtained does not exceed 16 feet at the amidship division of the total tonnage length, the depth at each point of division of the tonnage length, or of parts of that length as aforesaid, shall be divided into 4 equal parts; depths in excess of 16 feet shall be divided into 6 equal parts.
 
-    - (c) At the point of division between each of the parts obtained in accordance with sub-paragraph (b) the horizontal breadths to the inner face of the timber, frame or sparring as the case may be shall be measured. Numbering these breadths from the tonnage deck, the even numbered breadths shall be multiplied by 4 and the others, with the exception of the first and last, by 2; these products shall be added together, and to the sum there shall be added the first and last breadths; the quantity thus obtained shall be multiplied by one-third of the common interval between the breadths and the product shall be the transverse area in square feet.
+    - (c) At the point of division between each of the parts obtained in accordance with subparagraph (b) the horizontal breadths to the inner face of the timber, frame or sparring as the case may be shall be measured. Numbering these breadths from the tonnage deck, the even numbered breadths shall be multiplied by 4 and the others, with the exception of the first and last, by 2; these products shall be added together, and to the sum there shall be added the first and last breadths; the quantity thus obtained shall be multiplied by one-third of the common interval between the breadths and the product shall be the transverse area in square feet.
 
   - (5) The transverse areas so obtained shall be numbered from the extreme forward point of measurement of the tonnage length, or of the parts thereof as the case may be; the even numbered areas shall be multiplied by 4 and the odd numbered areas, other than the first and last, by 2; these products shall be added together and to the sum there shall be added the area (if any) of the first and last; the quantity thus obtained shall be multiplied by one-third of the common interval between the areas; the product so obtained divided by 100 shall be the underdeck tonnage of the ship exclusive of the tonnage of spaces to be included therein pursuant to paragraph 5(b) of Schedule 2 (appendages).
 
@@ -432,17 +434,13 @@ Paragraph 2 of Schedule 5
 
 - 7. Shaft bossings and appendages The tonnage of shaft bossings and other appendages referred to in paragraph 5(b) of Schedule 5 shall be ascertained by measuring the internal cubic capacity of the space as accurately as practicable and dividing the result by 100.
 
-RULE II MEASUREMENT OF TONNAGE BELOW THE UPPER
-
-DECK WHERE MEASUREMENT IN ACCORDANCE
-
-WITH RULE I IS IMPRACTICABLE
+Rule II Measurement of Tonnage below the Upper Deck where Measurement in accordance with Rule I is Impracticable
 
 - 1. The length of the ship shall be measured on the upper side of the upper deck from the inside of the outer plate or plank at the stem to the aft side of the stern-post, or to the fore side of the rudder stock where no stern-post is fitted. The extreme breadth of the ship shall be measured, excluding rubbers or fenders. The girth, from the upper edge of the upper deck at side on one side of the ship to the same point at the other side, shall be measured on the outside of the ship at the greatest breadth. To half the girth thus measured there shall be added half the aforesaid breadth. The square of the sum shall be multiplied by the aforesaid length. This product multiplied by 0017 in the case of ships built of wood and by 0018 in the case of other ships shall be the tonnage of the ship below the upper deck.
 
 - 2. In any case in which the surveyor is satisfied that by reason of the size of the ship it is not reasonably practicable to measure its girth as provided in paragraph 1, such girth shall be ascertained by adding the aforesaid breadth of the ship to twice the depth of the ship from the top of the upper deck at the side of the ship to the bottom of the keel and multiplying this sum by 0.98.
 
-APPENDIX 2 TO SCHEDULE 5 LIMITATION OF HEIGHT OF OPEN FLOORS AND DOUBLE BOTTOMS, AND OF DEPTHS OF FRAMES AND SIDE BRACKETS, FOR PURPOSES OF MEASUREMENT OF UNDERDECK TONNAGE
+Appendix 2 to Schedule 5 Limitation of Height of Open Floors and Double Bottoms, and of Depths of Frames and Side Brackets, for purposes of Measurement of Underdeck Tonnage
 
 Paragraph 5 of Schedule 5
 
@@ -472,7 +470,7 @@ The provisions of this Appendix shall have effect for the purposes of the measur
 
 - 5. Depth of frames
 
-  - (1) Subject to sub-paragraph (2), the extent to which the depth of transverse or longitudinal ship side framing in the case of any ship, measured from its shell, exceeds the maximum depth of frame applicable to a ship of the registered breadth of the ship undergoing measurement ascertained by reference to Table II shall be disregarded and underdeck tonnage shall be measured accordingly by reference to the maximum depth of frame so ascertained.
+  - (1) Subject to subparagraph (2), the extent to which the depth of transverse or longitudinal ship side framing in the case of any ship, measured from its shell, exceeds the maximum depth of frame applicable to a ship of the registered breadth of the ship undergoing measurement ascertained by reference to Table II shall be disregarded and underdeck tonnage shall be measured accordingly by reference to the maximum depth of frame so ascertained.
 
   - (2) In the case of a ship in which alternate deep and shallow frames are fitted, the depth of frame used for purposes of measurement, measured from the shell of the ship, shall not exceed whichever is the lesser of the following dimensions—
 
@@ -480,9 +478,9 @@ The provisions of this Appendix shall have effect for the purposes of the measur
 
     - (b) the maximum depth of frame applicable to the ship ascertained as aforesaid.
 
-  - (3) The limitations imposed by sub-paragraphs (1) and (2) are exclusive of an allowance for sparring fitted on the toe of the frames.
+  - (3) The limitations imposed by subparagraphs (1) and (2) are exclusive of an allowance for sparring fitted on the toe of the frames.
 
-TABLE I
+Table I
 
 A Tonnage Length of Ship | B Maximum Height of Open Floors | C Maximum Height of Double Bottom
 
@@ -558,7 +556,7 @@ Not exceeding 60 | 23 | 34.5
 
 In the case of ships of intermediate length, the maximum height of floors or double bottoms shall be obtained by interpolation, and in the case of ships exceeding 700 feet, by linear extrapolation.
 
-TABLE II
+Table II
 
 Registered Breadth in feet | Maximum Depth of Frame in inches
 
@@ -582,7 +580,7 @@ Not exceeding 20 | 14
 
 In the case of ships of intermediate breadths, the maximum depth of frame shall be obtained by interpolation.
 
-APPENDIX 3 TO SCHEDULE 5 TONNAGE MARK
+Appendix 3 to Schedule 5 Tonnage Mark
 
 Paragraphs 12 and 13
 
@@ -594,7 +592,9 @@ of Schedule 5
 
 - 3. The lines and triangle above mentioned shall be painted in white or yellow on a dark ground or in black on a light ground, and carefully cut in, centre punched or welded on the sides of the ship. They shall be so kept and maintained as to be plainly visible at all times save when submerged.
 
-APPENDIX 4 TO SCHEDULE 5 POSITION OF TONNAGE MARKS
+- Figure 1
+
+Appendix 4 to Schedule 5 Position of Tonnage Marks
 
 Paragraphs 12 and 13
 
@@ -614,11 +614,9 @@ of Schedule 5
 
 - 4. The effective relevant distance calculated by reference to the Tonnage Mark Table to be applied in the case of any ship shall be corrected to the nearest half-inch.
 
-- FIGURE 2 THIS SKETCH ILLUSTRATES HOW THE EQUIVALENT
+- Figure 2
 
-- SECOND DECK SHOULD BE DETERMINED, BASED
-
-- ON EQUAL LONGITUDINAL AREAS
+- This sketch illustrates how the equivalent second deck should be determined, based on equal longitudinal areas. (E.R. 1 of 2024)
 
 - 5. In the case of a ship to which load lines have been assigned the tonnage marks shall, subject to the provisions of paragraph 12 of Schedule 5 be placed in a position ascertained in accordance with the foregoing provisions of this Appendix with the apex of the identification triangle at a distance of 21 inches horizontally aft of the centre line of the load line disc:
 
@@ -626,7 +624,7 @@ of Schedule 5
 
 - 6. In the case of a ship to which load lines have not been assigned the tonnage marks shall be placed in a position ascertained in accordance with the foregoing provisions of this Appendix with the apex of the identification triangle at the middle of the length Lt. In every such case the line of the upper deck shall be shown by a deck line corresponding in form to that required by the Load Line Rules and placed centrally to a vertical line bisecting the identification triangle of the tonnage mark.
 
-TONNAGE MARK TABLE
+Tonnage Mark Table
 
 A | B | C | D | E | F | G | H | I | J
 
@@ -752,9 +750,7 @@ Length Lt in feet | Distances in inches
 
 800 | 167.5 | 152.1 | 138.9 | 127.4 | 117.4 | 108.6 | 100.8 | 93.8 | 87.4
 
-APPENDIX 5 TO SCHEDULE 5 PLEASURE VESSELS UNDER 45 FEET IN LENGTH—
-
-ASCERTAINMENT OF TONNAGE
+Appendix 5 to Schedule 5 Pleasure Vessels under 45 Feet in Length—Ascertainment of Tonnage
 
 - 1. Tonnage in relation to any pleasure vessel to which Part IV of this Schedule applies shall be measured in terms of cubic capacity.
 

@@ -1,14 +1,10 @@
-# SCHEDULE 4
+# Schedule 4
 
 [reg. 9]
 
 International Tonnage Certificate (1969)
 
-Issued under the provisions of the
-
-INTERNATIONAL CONVENTION ON TONNAGE MEASUREMENT OF SHIPS (1969)
-
-under the authority of the Government of Hong Kong
+Issued under the provisions of the INTERNATIONAL CONVENTION ON TONNAGE MEASUREMENT OF SHIPS (1969) under the authority of the Government of Hong Kong
 
 Name of Ship | Official Number | Port of Registry | Date*
 
@@ -28,7 +24,7 @@ THIS IS TO CERTIFY
 
 that the tonnages of this ship have been determined in accordance with the provisions of the International Convention on Tonnage Measurement of Ships 1969.
 
-Issued at. | . 19
+Issued at . | . 19
 
 (place of issue of certificate) | (date of issue)
 
