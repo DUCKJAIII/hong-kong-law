@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 7]
 
-Conditions of a supervision order
+Conditions of a Supervision Order
 
 Conditions in a supervision order may include conditions relating to the applicant’s—
 

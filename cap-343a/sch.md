@@ -1,6 +1,8 @@
-# SCHEDULE
+# Schedule
 
-Form 1 | [reg. 2]
+Form 1
+
+[reg. 2]
 
 Register of Clinics
 
@@ -14,9 +16,11 @@ in English | in Chinese | in English | in Chinese
 
 Reference to Conditions of Registration | Whether exempted from sections 6 and 7 | Reference to Conditions of Exemption from sections 6 and 7
 
-_
+__________
 
-Form 2 | [reg. 3]
+Form 2
+
+[reg. 3]
 
 Certificate of Registration of clinic not exempted from section 7 of the Ordinance Medical Clinics Ordinance
 
@@ -64,9 +68,11 @@ Registrar of Clinics
 
 (L.N. 47 of 1967)
 
-_
+__________
 
-Form 3 | [reg. 3]
+Form 3
+
+[reg. 3]
 
 Certificate of Registration of clinic exempted from section 7 of the Ordinance Medical Clinics Ordinance
 

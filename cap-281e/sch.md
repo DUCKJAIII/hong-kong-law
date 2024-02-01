@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [reg. 2]
 
@@ -8,7 +8,9 @@ Merchant Shipping Ordinance
 
 (Chapter 281)
 
-Section 34B(2) SUMMONS TO CLAIMANT ON APPLICATION FOR FORFEITURE
+Section 34B(2)
+
+SUMMONS TO CLAIMANT ON APPLICATION FOR FORFEITURE
 
 In the Magistrate’s Court AT .
 
@@ -28,7 +30,7 @@ Shipping Ordinance for the forfeiture of
 
 This summons requires you to appear on the . day of .
 
-19 . at . o’clock in the . noon, at the Magistrate’s Court at . in Hong Kong before a magistrate on the hearing of the said application.
+.19 . at . o’clock in the . noon, at the Magistrate’s Court at . in Hong Kong before a magistrate on the hearing of the said application.
 
 Dated this . day of . 19 .
 
@@ -36,9 +38,7 @@ Magistrate
 
 (Back)
 
-CERTIFICATE OF SERVICE
-
-(To be completed at the time of service)
+CERTIFICATE OF SERVICE (To be completed at the time of service)
 
 Served upon the within named
 

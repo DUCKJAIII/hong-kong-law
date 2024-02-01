@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [reg. 6]
 
-Matters to be considered by the Board
+Matters to be Considered by the Board
 
 - 1. No applicant shall be recommended for release from imprisonment under the Ordinance unless the Board has had the opportunity to examine the following—
 
