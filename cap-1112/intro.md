@@ -1,12 +1,12 @@
-(Adaptation amendments retroactively made - see 4 of 2000 s. 3)
-
 To give statutory recognition to and to regulate the provision of permanent cemeteries for persons of Chinese race permanently resident in Hong Kong and their relatives, and to provide for the proper maintenance and administration thereof, and for purposes connected therewith.
 
 (Amended 4 of 2000 s. 3; 11 of 2016 s. 3)
 
 [4 December 1964]
 
-Preamble Whereas—
+(Format changes—E.R. 1 of 2024)
+
+Preamble WHEREAS—
 
 - (a) by 3 deeds of appropriation dated respectively 16 June 1913, 22 August 1929 and 31 May 1963 (hereinafter referred to as the Deeds of Appropriation) certain parcels of land were thereby appropriated for use as cemeteries for persons of Chinese race who were permanent residents of Hong Kong although the title to the said land remained vested in the Crown; (Amended 31 of 1994 s. 5)
 

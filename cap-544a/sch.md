@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-NOTICE REQUIRED TO BE DISPLAYED UNDER SECTION 31E OF THE ORDINANCE
+Notice Required to be Displayed under Section 31E of the Ordinance
 
 警告 WARNING
 
