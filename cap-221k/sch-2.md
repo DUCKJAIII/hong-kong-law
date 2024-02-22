@@ -1,10 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
 [r. 5]
 
-CRIMINAL PROCEDURE ORDINANCE
+Criminal Procedure Ordinance
 
-(CHAPTER 221)
+(Chapter 221)
 
 Notice of Intention to Make an Oral Application
 
@@ -12,7 +12,7 @@ under section 79G for Dismissal of Charges
 
 Contained in a Notice of Transfer
 
-To: | the Registrar, High Court, Hong Kong
+To: the Registrar, High Court, Hong Kong
 
 the Secretary for Justice
 
@@ -22,9 +22,7 @@ I, , having been committed for trial for the offence of | (Here state the offenc
 
 on at
 
-and now being a prisoner in the Prison
-
-at
+and now being a prisoner in the Prison at
 
 or* now living at | (*Where applicant is not in custody.)
 
