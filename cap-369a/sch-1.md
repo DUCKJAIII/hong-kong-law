@@ -1,8 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [reg. 18]
 
-Form 1 | [reg. 2]
+Form 1
+
+[reg. 2]
 
 Notice of Appeal
 
@@ -22,7 +24,9 @@ Dated this day of , .
 
 (10 of 2009 s. 40) __________
 
-Form 2 | [reg. 4]
+Form 2
+
+[reg. 4]
 
 Summons to Court
 
@@ -48,7 +52,9 @@ I will attend as summoned.
 
 (10 of 2009 s. 40) __________
 
-Form 3 | [reg. 17]
+Form 3
+
+[reg. 17]
 
 Order of Court for Release or Detention of Ship The Court of Survey for Hong Kong
 
@@ -68,7 +74,9 @@ Members of the Court of Survey.
 
 (10 of 2009 s. 40) __________
 
-Form 4 | [reg. 17]
+Form 4
+
+[reg. 17]
 
 Report of Members of Court The Court of Survey for Hong Kong
 
