@@ -48,4 +48,6 @@
 
 - 23. Lung Fu Shan Country Park Those areas delineated and coloured pink on map CP/LFSB approved on 10 November 1998 by the Chief Executive in Council and deposited in the Land Registry. (L.N. 383 of 1998)
 
-- 24. Lantau North (Extension) Country Park Those areas delineated and coloured pink on Plan No. CP/LN(E)A approved on 3 June 2008 by the Chief Executive in Council and deposited in the Land Registry. (L.N. 190 of 2008) (8 of 1993 s. 30)
+- 24. Lantau North (Extension) Country Park Those areas delineated and coloured pink on Plan No. CP/LN(E)A approved on 3 June 2008 by the Chief Executive in Council and deposited in the Land Registry. (L.N. 190 of 2008)
+
+- 25. Robin’s Nest Country Park That area delineated and coloured pink on Plan No. CP/RNA approved on 27 June 2023 by the Chief Executive in Council and deposited in the Land Registry. (L.N. 159 of 2023) (8 of 1993 s. 30)
