@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [reg. 4]
 
@@ -32,7 +32,7 @@ corresponding to a mean draught† of | millimetres
 
 (equal to | feet | inches).
 
-(4) | Winter North Altantic freeboard | millimetres
+(4) | Winter North Atlantic freeboard | millimetres
 
 corresponding to a mean draught† of | millimetres
 
@@ -60,7 +60,7 @@ corresponding to a mean draught† of | millimetres
 
 (equal to | feet | inches).
 
-(9) | Timber winter North Altantic freeboard | millimetres
+(9) | Timber winter North Atlantic freeboard | millimetres
 
 corresponding to a mean draught† of | millimetres
 
@@ -72,7 +72,7 @@ The particulars to be given above of freeboards and allowances for fresh water a
 
 * In the case of a ship having alternative gross tonnages, both must be given.
 
-†1. | The mean draught to be given above is the mean of the draughts which would be shown on the scales of measurement on the stem and on the stern post of the ship if it were so loaded that the upper edge of the load line on each side of the ship appropriate to the particular freeboard were on the surface of the water.
+† 1. | The mean draught to be given above is the mean of the draughts which would be shown on the scales of measurement on the stem and on the stern post of the ship if it were so loaded that the upper edge of the load line on each side of the ship appropriate to the particular freeboard were on the surface of the water.
 
 2. | Where the draught is shown on the scales of measurement on the stem and on the stern post of the ship in feet the mean draught must be given in both millimetres and feet and inches using an equivalent of 25.4 millimetres to one inch.
 
@@ -91,3 +91,5 @@ Notes
 2. | If the actual mean freeboard is less than the appropriate minimum salt water freeboard as shown on the load line certificate there must be entered in Column 7 the corrected freeboard arrived at after making any allowances for density of water, rubbish to be discharged overboard and fuel, water and stores to be consumed on any stretch of river or inland water, being allowances duly entered in the ship’s official log-book.
 
 3. | If the actual mean freeboard is greater than the appropriate salt water freeboard, Column 7 need not be filled in.
+
+(E.R. 1 of 2024)
