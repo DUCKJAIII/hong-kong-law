@@ -1,6 +1,8 @@
 # Schedule
 
-[ss. 1 & 2]
+[s. 2]
+
+(E.R. 2 of 2024)
 
 Scheduled Persons
 

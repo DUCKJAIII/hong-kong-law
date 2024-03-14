@@ -1,5 +1,9 @@
-MERCHANT SHIPPING (SAFETY) (FIRE APPLIANCES) (SHIPS BUILT ON OR AFTER 25 MAY 1980 BUT BEFORE 1 SEPTEMBER 1984) REGULATIONS
+Merchant Shipping (Safety) (Fire Appliances) (Ships Built On or After 25 May 1980 but Before 1 September 1984) Regulations
 
 (Cap. 369, sections 99, 107, 112 and 112B)
 
+(Enacting provision omitted—E.R. 2 of 2024)
+
 [2 August 1991]
+
+(Format changes—E.R. 2 of 2024)

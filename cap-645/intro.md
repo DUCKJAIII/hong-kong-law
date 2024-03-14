@@ -2,4 +2,4 @@ An Ordinance to make provisions for the enforcement in Hong Kong of judgments in
 
 [29 January 2024] L.N. 153 of 2023
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 2 of 2024)

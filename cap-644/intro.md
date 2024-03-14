@@ -2,4 +2,4 @@ An Ordinance to provide for temporary protection measures for business tenants a
 
 [1 May 2022]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 2 of 2024)

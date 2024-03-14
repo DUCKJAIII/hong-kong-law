@@ -1,20 +1,20 @@
-# SCHEDULE 10
+# Schedule 10
 
 [regs. 7(1)(c) & 34(1)(c)]
 
-FIXED HALOGENATED HYDROCARBON FIRE EXTINGUISHING INSTALLATION FOR MACHINERY SPACES AND CARGO PUMP ROOMS
+Fixed Halogenated Hydrocarbon Fire Extinguishing Installation for Machinery Spaces and Cargo Pump Rooms
 
-- (1) A halogenated hydrocarbon medium which, in the opinion of the Director, either by itself or under expected conditions of use gives off toxic gases in such quantities as to endanger persons shall not be used in a fixed halogenated hydrocarbon fire extinguishing system.
+(1) A halogenated hydrocarbon medium which, in the opinion of the Director, either by itself or under expected conditions of use gives off toxic gases in such quantities as to endanger persons shall not be used in a fixed halogenated hydrocarbon fire extinguishing system.
 
-- (2) Means of control shall be provided and shall be clearly marked to indicate the compartment into which the medium can be admitted. Suitable provisions shall be made to prevent inadvertent admission of the medium into any compartment.
+(2) Means of control shall be provided and shall be clearly marked to indicate the compartment into which the medium can be admitted. Suitable provisions shall be made to prevent inadvertent admission of the medium into any compartment.
 
-- (3) Discharge nozzles shall be so positioned that a uniform distribution of fire extinguishing medium is obtained and the discharge does not endanger personnel engaged on maintenance of machinery or equipment or using the normal access ladders and escapes serving the compartment.
+(3) Discharge nozzles shall be so positioned that a uniform distribution of fire extinguishing medium is obtained and the discharge does not endanger personnel engaged on maintenance of machinery or equipment or using the normal access ladders and escapes serving the compartment.
 
-- (4) The system shall be arranged for the manual initiation of release of the medium and such means shall be located outside the space protected. Automatic initiation of release shall not be permitted except as allowed for by paragraph (14)(e) and in respect of local automatically operated units referred to in paragraphs (15) and (16).
+(4) The system shall be arranged for the manual initiation of release of the medium and such means shall be located outside the space protected. Automatic initiation of release shall not be permitted except as allowed for by paragraph (14)(e) and in respect of local automatically operated units referred to in paragraphs (15) and (16).
 
-- (5) The means of manual initiation of release shall be simple to operate and shall be so located in as few positions as possible where they will be easily accessible and not readily cut off from use by the outbreak of fire within the protected space or spaces.
+(5) The means of manual initiation of release shall be simple to operate and shall be so located in as few positions as possible where they will be easily accessible and not readily cut off from use by the outbreak of fire within the protected space or spaces.
 
-- (6) When the quantity of medium provided is required for use in more than one space, the arrangements for its storage and release shall be such that compliance with paragraphs (7) and (8) in each such space is obtained. The quantity available need only be sufficient for the largest compartment.
+(6) When the quantity of medium provided is required for use in more than one space, the arrangements for its storage and release shall be such that compliance with paragraphs (7) and (8) in each such space is obtained. The quantity available need only be sufficient for the largest compartment.
 
 - (7)
 
@@ -24,9 +24,9 @@ FIXED HALOGENATED HYDROCARBON FIRE EXTINGUISHING INSTALLATION FOR MACHINERY SPAC
 
   - (c) Where the volume of free air contained in air receivers in any machinery space is such that, if released in such a space in the event of a fire, it seriously affects the efficiency of the installation, the Director shall require the provision of an additional quantity of the medium.
 
-- (8) The arrangements shall be such that the liquid phase of the minimum quantity of medium required by paragraph (7) when applied to the space concerned can be discharged into that space within 20 seconds or less.
+(8) The arrangements shall be such that the liquid phase of the minimum quantity of medium required by paragraph (7) when applied to the space concerned can be discharged into that space within 20 seconds or less.
 
-- (9) Means shall be provided for giving audible warning to persons within the space when the medium is about to be released into any working space. The alarm shall operate for a suitable period before the medium is released.
+(9) Means shall be provided for giving audible warning to persons within the space when the medium is about to be released into any working space. The alarm shall operate for a suitable period before the medium is released.
 
 - (10) Means shall be provided for automatically stopping all ventilation fans serving the protected space before the medium is released.
 
@@ -46,7 +46,7 @@ FIXED HALOGENATED HYDROCARBON FIRE EXTINGUISHING INSTALLATION FOR MACHINERY SPAC
 
   - (d) Within the protected space, electrical circuits essential for the release of the medium shall be mineral insulated cable or other equivalent material. Hydraulic and pneumatic piping systems essential for the release of the medium shall be of steel or other equivalent material.
 
-  - (e) Each container shall be fitted with an automatic overpressure release device which will safely vent the contents of the container into the protected space in the event of overpressure caused by the container being exposed to a fire and inoperation or failure of the power.
+  - (e) Each container shall be fitted with an automatic overpressure release device which will safely vent the contents of the container into the protected space in the event of overpressure caused by the container being exposed to a fire and in operation or failure of the power. (E.R. 2 of 2024)
 
   - (f) The arrangements of the containers and the power circuits essential for the release of the medium shall be such that in the event of damage at any one location in a circuit through fire or explosion, i.e. a single fault concept, at least two-thirds of the quantity of medium required for that space in accordance with paragraph (7) can still be discharged at will, having regard to the requirement for uniform distribution of medium throughout the space. In small compartments, the Director may permit only one or two containers if he is satisfied with the storage and release arrangements.
 

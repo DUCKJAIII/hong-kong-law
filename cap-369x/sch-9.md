@@ -1,14 +1,14 @@
-# SCHEDULE 9
+# Schedule 9
 
 [regs. 5(1), 6(2), 7(1)(b), 33(1) & (2) & 34(1)(b)]
 
-FIXED GAS FIRE EXTINGUISHING INSTALLATIONS
+Fixed Gas Fire Extinguishing Installations
 
-- (1) Fire extinguishing installations provided for use in any ship to which these regulations apply shall not contain an extinguishing medium which either itself or under expected conditions of use gives off toxic gases in such quantities as to endanger personnel.
+(1) Fire extinguishing installations provided for use in any ship to which these regulations apply shall not contain an extinguishing medium which either itself or under expected conditions of use gives off toxic gases in such quantities as to endanger personnel.
 
-- (2) In every such installation provided for the injection of gas into any compartment for fire extinguishing purposes, the pipes for conveying the gas shall be provided with control valves or cocks which shall be so placed that they will be easily accessible and not readily cut-off from use by an outbreak of fire within the protected compartment. Such control valves or cocks shall be permanently marked to indicate clearly the compartments to which the pipes are led. Suitable provisions shall be made to prevent inadvertent admission of gas to any compartment. Where cargo spaces fitted with a gas extinguishing system for fire protection are used as passenger spaces the extinguishing connection shall be blanked during service as a passenger space.
+(2) In every such installation provided for the injection of gas into any compartment for fire extinguishing purposes, the pipes for conveying the gas shall be provided with control valves or cocks which shall be so placed that they will be easily accessible and not readily cut-off from use by an outbreak of fire within the protected compartment. Such control valves or cocks shall be permanently marked to indicate clearly the compartments to which the pipes are led. Suitable provisions shall be made to prevent inadvertent admission of gas to any compartment. Where cargo spaces fitted with a gas extinguishing system for fire protection are used as passenger spaces the extinguishing connection shall be blanked during service as a passenger space.
 
-- (3) The piping shall be so arranged as to provide effective distribution of the fire extinguishing gas.
+(3) The piping shall be so arranged as to provide effective distribution of the fire extinguishing gas.
 
 - (4)
 
@@ -38,10 +38,10 @@ FIXED GAS FIRE EXTINGUISHING INSTALLATIONS
 
   - (h) Means shall be provided for giving audible warning to persons within the space when carbon dioxide is about to be released into any working space. The warning shall operate for a suitable period before the gas is released.
 
-- (5) Where gas other than carbon dioxide is produced on the ship and is used as an extinguishing medium, it shall be a gaseous product of fuel combustion in which the oxygen content, the carbon monoxide content, the corrosive elements and any solid combustible elements have been reduced to a permissible minimum. Any installation using such gas shall afford equivalent protection to that provided by a fixed carbon dioxide system.
+(5) Where gas other than carbon dioxide is produced on the ship and is used as an extinguishing medium, it shall be a gaseous product of fuel combustion in which the oxygen content, the carbon monoxide content, the corrosive elements and any solid combustible elements have been reduced to a permissible minimum. Any installation using such gas shall afford equivalent protection to that provided by a fixed carbon dioxide system.
 
-- (6) When a system producing inert gas is used to provide extinguishing gas in a fixed fire extinguishing installation for cargo spaces, except cargo oil tanks, in compliance with these regulations it shall be capable of producing hourly a volume of free gas at least equal to 25% of the gross volume of the largest compartment protected in this way for a period of 72 hours.
+(6) When a system producing inert gas is used to provide extinguishing gas in a fixed fire extinguishing installation for cargo spaces, except cargo oil tanks, in compliance with these regulations it shall be capable of producing hourly a volume of free gas at least equal to 25% of the gross volume of the largest compartment protected in this way for a period of 72 hours.
 
-- (7) No part of the control, storage or generating arrangement of any fixed fire extinguishing installation shall be situated forward of the collision bulkhead in any passenger ship.
+(7) No part of the control, storage or generating arrangement of any fixed fire extinguishing installation shall be situated forward of the collision bulkhead in any passenger ship.
 
-- (8) Operating instructions in clear and permanent lettering shall be affixed to every fixed fire extinguishing gas installation or in a position adjacent thereto.
+(8) Operating instructions in clear and permanent lettering shall be affixed to every fixed fire extinguishing gas installation or in a position adjacent thereto.
