@@ -1,4 +1,6 @@
-Note 1: Please also see the Resolution of the Legislative Council in L.N. 219 of 1990. “Resolution made and passed by the Legislative Council under sections 2 and 18(1) of the Rating Ordinance on 4 July 1990. RESOLVED that with effect form 1 April 1990 the percentage prescribed for the purposes of section 18(1) of the Rating Ordinance shall in respect of every tenement—
+Editorial Note:
+
+1. Please also see the Resolution of the Legislative Council in L.N. 219 of 1990. “Resolution made and passed by the Legislative Council under sections 2 and 18(1) of the Rating Ordinance on 4 July 1990. Resolved that with effect form 1 April 1990 the percentage prescribed for the purposes of section 18(1) of the Rating Ordinance shall in respect of every tenement—
 
 (a) | in the Urban Council area be—
 
@@ -12,7 +14,7 @@ Note 1: Please also see the Resolution of the Legislative Council in L.N. 219 of
 
 (ii) | Regional Council rates | 6.0%.”.
 
-Note 2: Please also see the Resolution of the Legislative Council in L.N. 196 of 1991. “Resolution made and passed by the Legislative Council under sections 18(1), 19(1)(b) and 36(1)(l) of the Rating Ordinance on 15 May 1991. RESOLVED that—
+2. Please also see the Resolution of the Legislative Council in L.N. 196 of 1991. “Resolution made and passed by the Legislative Council under sections 18(1), 19(1)(b) and 36(1)(l) of the Rating Ordinance on 15 May 1991. Resolved that—
 
 (a) | with effect from 1 April 1991 the percentage prescribed for the purposes of section 18(1) of the Rating Ordinance is in respect of every tenement—
 
@@ -32,7 +34,7 @@ Note 2: Please also see the Resolution of the Legislative Council in L.N. 196 of
 
 (c) | with effect from 1 April 1991 the amount prescribed for the purposes of section 36(1)(l) of the Rating Ordinance is $2,000.”.
 
-Note 3: Please also see the Resolution of the Legislative Council in L.N. 288 of 1994. “Resolution made and passed by the Legislative Council under sections 2, 18(1), 19(1)(b) and 36(1)(l) of the Rating Ordinance (Cap. 116) on 18 May 1994. RESOLVED that—
+3. Please also see the Resolution of the Legislative Council in L.N. 288 of 1994. “Resolution made and passed by the Legislative Council under sections 2, 18(1), 19(1)(b) and 36(1)(l) of the Rating Ordinance (Cap. 116) on 18 May 1994. Resolved that—
 
 (a) | with effect from 1 April 1994 the percentage prescribed for the purposes of section 18(1) of the Rating Ordinance is in respect of every tenement—
 
@@ -52,7 +54,7 @@ Note 3: Please also see the Resolution of the Legislative Council in L.N. 288 of
 
 (c) | with effect from 1 April 1994 the amount prescribed for the purpose of section 36(1)(l) of the Rating Ordinance is $2,600.”.
 
-Note 4: Please also see the Resolution of the Legislative Council in L.N. 236 of 1997. “Resolution made and passed by the Legislative Council under sections 18(1), 19(1)(b) and 36(1)(l) of the Rating Ordinance (Cap. 116) on 14 May 1997. RESOLVED that—
+4. Please also see the Resolution of the Legislative Council in L.N. 236 of 1997. “Resolution made and passed by the Legislative Council under sections 18(1), 19(1)(b) and 36(1)(l) of the Rating Ordinance (Cap. 116) on 14 May 1997. Resolved that—
 
 (a) | with effect from 1 April 1997, the percentage prescribed for the purposes of section 18(1) of the Rating Ordinance is in respect of every tenement—
 
@@ -72,7 +74,9 @@ Note 4: Please also see the Resolution of the Legislative Council in L.N. 236 of
 
 (c) | with effect from 1 April 1997, the amount prescribed for the purposes of section 36(1)(l) of the Rating Ordinance is $3,000.”.
 
-Note 5: Please also see the Resolution of the Provisional Legislative Council in L.N. 195 of 1998. “Resolution made and passed by the Provisional Legislative Council under section 18(1) of the Rating Ordinance (Cap. 116) on 25 March 1998. RESOLVED that—
+5. Please also see the Resolution of the Provisional Legislative Council in L.N. 195 of 1998.
+
+“Resolution made and passed by the Provisional Legislative Council under section 18(1) of the Rating Ordinance (Cap. 116) on 25 March 1998. Resolved that—
 
 (a) | the percentage prescribed for the purposes of section 18(1) of the Rating Ordinance for the period from 1 April 1998 to 31 March 1999 shall be—
 
