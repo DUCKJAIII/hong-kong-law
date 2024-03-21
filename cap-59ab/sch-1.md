@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [regs. 2, 6, 7 & 8]
 
-LISTED SUBSTANCES
+Listed Substances
 
 A reference in this Schedule to a concentration range of a substance is a reference to that substance in aqueous solution, the concentration being calculated on a weight to weight basis. An entry that refers to a salt without specifying a particular form of the salt refers to both the hydrated and anhydrous forms of that salt, if any.
 
@@ -10,9 +10,9 @@ A reference in this Schedule to a concentration range of a substance is a refere
 
 Name of Substance 名稱 | Classification 危險分類 | Particular Risks 危險情況 | Safety Precautions 安全措施
 
-Acetaldehyde | 乙醛 | Flammable and Irritant | 易燃及刺激性 | 12, 36/37 | 2/6/8, 13, 25,27
+Acetaldehyde | 乙醛 | Flammable and Irritant | 易燃及刺激性 | 12, 36/37 | 2/6/8, 13, 25, 27
 
-Acetic Acid, more than 90% | 醋酸，超過90% | Flammable and Corrosive | 易燃及腐蝕性 | 10, 35 | 13,19, 22, 30/31/33
+Acetic Acid, more than 90% | 醋酸，超過90% | Flammable and Corrosive | 易燃及腐蝕性 | 10, 35 | 13, 19, 22, 30/31/33
 
 Acetic Acid, 25% or more but not more than 90% | 醋酸，25%或以上，但不超過90% | Corrosive | 腐蝕性 | 34 | 19, 20/21, 22
 
@@ -20,13 +20,13 @@ Acetic Anhydride | 醋酸酐 | Flammable and Corrosive | 易燃及腐蝕性 | 10
 
 Acetone | 丙酮 | Flammable | 易燃 | 11 | 6/8, 13, 19, 27
 
-Acetyl Chloride | 乙醯氯 | Flammable and Corrosive | 易燃及腐蝕性 | 11, 14, 34 | 6/7,8, 13, 20/21, 22
+Acetyl Chloride | 乙醯氯 | Flammable and Corrosive | 易燃及腐蝕性 | 11, 14, 34 | 6/7, 8, 13, 20/21, 22
 
 Acetylene; Ethyne | 乙炔 | Flammable | 易燃 | 5, 6, 11 | 8, 13, 27
 
 Alcohol, Denatured (see Ethyl Alcohol) | 變性酒精
 
-Allyl Alcohol; 2-Propen-1-ol | 烯丙醇；2-丙烯-1-醇 | Flammable and Toxic | 易燃及有毒 | 11, 26, 36/37/38 | 6/8,13,16, 19, 33, 39
+Allyl Alcohol; 2-Propen-1-ol | 烯丙醇；2-丙烯-1-醇 | Flammable and Toxic | 易燃及有毒 | 11, 26, 36/37/38 | 6/8, 13, 16, 19, 33, 39
 
 Ammonia, Anhydrous | 氨，無水的 | Flammable and Toxic | 易燃及有毒 | 10, 23 | 6/8, 13, 21, 32
 
@@ -42,7 +42,7 @@ Amyl Acetate; Pentyl Acetate | 乙酸戊酯 | Flammable | 易燃 | 10 | 13, 19
 
 Amyl Alcohol, Mixed Isomers, with the exception of tert-Pentanol; Pentanol | 戊醇，異構體混合物，叔戊醇除外 | Flammable and Harmful | 易燃及有害 | 10, 20 | 13, 20/21
 
-Aniline | 苯胺 | Toxic | 有毒 | 23/24/25, 33 | 10,24, 30/31, 38
+Aniline | 苯胺 | Toxic | 有毒 | 23/24/25, 33 | 10, 24, 30/31, 38
 
 Aniline, Salts of | 苯胺鹽 | Toxic | 有毒 | 23/24/25, 33 | 10, 24, 30/31, 38
 
@@ -56,7 +56,7 @@ Arsine | 胂 | Toxic | 有毒 | 23/25 | 1, 16/17, 19, 24, 38
 
 Barium Peroxide | 過氧化鋇 | Oxidizing and Harmful | 助燃及有害 | 8, 20/22 | 10, 23
 
-Benzal Chloride; Benzylidene Chloride; α, α-Dichloro-toluene | 苄叉二氯；亞苄基二氯；α, α-二氯甲苯 | Irritant | 刺激性 | 36/37/38 | 33
+Benzal Chloride; Benzylidene Chloride;α, α-Dichloro-toluene | 苄叉二氯；亞苄基二氯；α, α-二氯甲苯 | Irritant | 刺激性 | 36/37/38 | 33
 
 Benzaldehyde | 苯甲醛 | Flammable and Harmful | 易燃及有害 | 10, 22 | 13, 20
 
@@ -72,11 +72,11 @@ Benzyl Alcohol | 苄醇 | Harmful | 有害 | 20, 22 | 22
 
 Benzyl Benzoate | 苯甲酸苄酯 | Harmful | 有害 | 22 | 21
 
-Benzyl Chloride; α-Chlorotoluene | 苄基氯；α-氯甲苯 | Flammable and Irritant | 易燃及刺激性 | 10,36/37/38 | 13,33
+Benzyl Chloride; α-Chlorotoluene | 苄基氯；α-氯甲苯 | Flammable and Irritant | 易燃及刺激性 | 10, 36/37/38 | 13, 33
 
 Benzylidene Chloride (see Benzal Chloride) | 亞苄基二氯
 
-Beryllium | 鈹 | Toxic | 有毒 | 26/27,37, 39 | 10, 18, 22, 24, 39
+Beryllium | 鈹 | Toxic | 有毒 | 26/27, 37, 39 | 10, 18, 22, 24, 39
 
 Beryllium Compounds with the exception of Aluminium Beryllium Silicates | 鈹化合物，鋁鈹硅酸鹽除外 | Toxic | 有毒 | 26/27, 37, 39 | 10, 18, 22, 24, 39
 
@@ -140,7 +140,7 @@ Chromium Trioxide | 三氧化鉻 | Oxidizing and Corrosive | 助燃及腐蝕性 
 
 Cresol, all Isomers | 甲酚，所有異構體 | Toxic | 有毒 | 24/25, 34 | 16/17, 20/21, 24, 38
 
-Cumene; Isopropyl Benzene | 枯烯；異丙基苯 | Flammable and Irritant | 易燃及刺激性 | 10, 37 | 13,20
+Cumene; Isopropyl Benzene | 枯烯；異丙基苯 | Flammable and Irritant | 易燃及刺激性 | 10, 37 | 13, 20
 
 Cumene Hydroperoxide; α, α-Dimethyl-benzyl Hydroperoxide | 氫過氧化枯烯；α, α-二甲苄基過氧化氫 | Oxidizing and Corrosive | 助燃及腐蝕性 | 11, 35 | 2/6/8, 11, 13, 23, 31/33
 
@@ -148,7 +148,7 @@ Cyclohexane | 環己烷 | Flammable | 易燃 | 11 | 6/8, 13, 27
 
 Cyclohexanol | 環己醇 | Harmful | 有害 | 20/22, 37/38 | 20/21
 
-Cyclohexanone | 環己酮 | Flammable and Harmful | 易燃及有害 | 10,20 | 13,21
+Cyclohexanone | 環己酮 | Flammable and Harmful | 易燃及有害 | 10, 20 | 13, 21
 
 Cyclohexanone Hydroperoxide | 氫過氧化環己酮 | Explosive and Corrosive | 爆炸性及腐蝕性 | 3, 35 | 2/6/8, 11, 13, 23, 28, 31/33
 
@@ -170,7 +170,7 @@ p-Dichloro-benzene; 1, 4-Dichloro-benzene | 對二氯苯；1, 4-二氯苯 | Harm
 
 1, 2-Dichloro-ethane; Ethylene Dichloride | 1, 2-二氯乙烷；二氯化乙烯 | Flammable and Harmful | 易燃及有害 | 11, 20 | 6/8, 13, 25, 27
 
-Dichloroiso-cyanuric Acid; Dichloro-1,3, 5-triazine-trione | 二氯異氰脲酸；二氯-1, 3, 5-三嗪三酮 | Oxidizing and Harmful | 助燃及有害 | 8, 22, 31, 36/37 | 7, 22, 35
+Dichloroiso-cyanuric Acid; Dichloro-1, 3, 5-triazine-trione | 二氯異氰脲酸；二氯-1, 3, 5-三嗪三酮 | Oxidizing and Harmful | 助燃及有害 | 8, 22, 31, 36/37 | 7, 22, 35
 
 Dichloro-methane; Methylene Dichloride | 二氯甲烷；亞甲基二氯 | Harmful | 有害 | 20 | 20
 
@@ -298,7 +298,7 @@ Hydrogen Chloride, Anhydrous | 無水氯化氫 | Corrosive | 腐蝕性 | 35, 37 
 
 Hydrogen Cyanide | 氰化氫 | Flammable and Toxic | 易燃及有毒 | 12, 26/27/28 | 2/6/8, 10, 13, 19, 39
 
-Hydrogen Cyanide, Salts of, with the exception of complex Cyanides such as Ferro-cyanides, Ferricyanides and Mercuric Oxycyanide | 氰化氫鹽(氰亞鐵酸鹽、氰鐵酸鹽及氧氰化汞等絡合氰化物除外) | Toxic | 有毒 | 26/27/28, 32 | 1, 6, 16/17, 24, 25, 39
+Hydrogen Cyanide, Salts of, with the exception of Complex Cyanides such as Ferro-cyanides, Ferricyanides and Mercuric Oxycyanide | 氰化氫鹽(氰亞鐵酸鹽、氰鐵酸鹽及氧氰化汞等絡合氰化物除外) | Toxic | 有毒 | 26/27/28, 32 | 1, 6, 16/17, 24, 25, 39
 
 Hydrogen Fluoride, Anhydrous | 無水氟化氫 | Toxic and Corrosive | 有毒及腐蝕性 | 26/27/28, 35 | 6/8, 19, 22, 30/31/33, 39
 
@@ -314,7 +314,7 @@ Isophorone; 3, 5, 5-Trimethyl-cyclohex-2-enone | 異佛爾酮；3, 5, 5-三甲�
 
 Isoprene; 2-Methylbuta-1, 3-diene | 異戊二烯；2-甲基-1，3-丁二烯 | Flammable | 易燃 | 12 | 2/6/8, 13, 25, 27
 
-Isopropyl Acetate | 醋酸異丙酯 | Flammable | 易燃 | 11 | 6/8,13, 19, 25, 27
+Isopropyl Acetate | 醋酸異丙酯 | Flammable | 易燃 | 11 | 6/8, 13, 19, 25, 27
 
 Isopropyl Alcohol (see Propanol) | 異丙醇
 
@@ -344,7 +344,7 @@ Mercury, Organic Compounds of, with the exception of those specified elsewhere i
 
 Methane | 甲烷 | Flammable | 易燃 | 11 | 6/8, 13, 27
 
-Methanol(see Methyl Alcohol) | 甲醇
+Methanol (see Methyl Alcohol) | 甲醇
 
 2-Methoxy-ethanol; Ethylene Glycol Monomethyl Ether | 2-甲氧基乙醇；乙二醇甲醚 | Flammable and Harmful | 易燃及有害 | 10, 20/21/22, 37 | 13, 20/21
 
@@ -354,11 +354,11 @@ Methyl Acetate | 醋酸甲酯 | Flammable | 易燃 | 11 | 6/8, 13, 19, 25, 27
 
 Methyl Acrylate | 丙烯酸甲酯 | Flammable and Irritant | 易燃及刺激性 | 11, 20/22, 36/37/38 | 6/8, 13, 27
 
-Methyl Alcohol; Methanol | 甲醇 | Flammable and Toxic | 易燃及有毒 | 11, 23/25 | 6/8, 13, 16,20
+Methyl Alcohol; Methanol | 甲醇 | Flammable and Toxic | 易燃及有毒 | 11, 23/25 | 6/8, 13, 16, 20
 
 Methylamine | 甲胺 | Flammable and Irritant | 易燃及刺激性 | 13, 36/37 | 8, 13, 22, 25
 
-Methyl Bromide(see Bromo-methane) | 甲基溴
+Methyl Bromide (see Bromo-methane) | 甲基溴
 
 2-Methyl-buta-1, 3-diene (see Isoprene) | 2-甲基-1, 3-丁二烯
 
@@ -366,7 +366,7 @@ Methyl Bromide(see Bromo-methane) | 甲基溴
 
 Methyl Chloride (see Chloro-methane) | 甲基氯
 
-Methyl Chloroform (see 1,1, 1-Trichloro-ethane) | 甲基氯仿
+Methyl Chloroform (see 1, 1, 1-Trichloro-ethane) | 甲基氯仿
 
 Methylene Dichloride (see Dichloro-methane) | 亞甲基二氯
 
@@ -380,9 +380,9 @@ Methyl Methacrylate | 甲基丙烯酸甲酯 | Flammable and Irritant | 易燃及
 
 2-Methyl-propan-2-ol (see tert-Butyl Alcohol) | 2-甲基丙-2-醇
 
-Methyl-trichloro-silane; Trichloro-(methyl) silane | 甲基三氯硅烷；三氯(甲基)硅烷 | Flammable and Irritant | 易燃及刺激性 | 11, 14, 36/37/38 | 6/7, 13, 22,33
+Methyl-trichloro-silane; Trichloro-(methyl) silane | 甲基三氯硅烷；三氯(甲基)硅烷 | Flammable and Irritant | 易燃及刺激性 | 11, 14, 36/37/38 | 6/7, 13, 22, 33
 
-1,5-Naphtha-lene Diisocyanate | 1, 5-萘二異氰酸酯 | Harmful | 有害 | 20, 36/37/38, 42 | 22, 24, 32, 39
+1, 5-Naphtha-lene Diisocyanate | 1, 5-萘二異氰酸酯 | Harmful | 有害 | 20, 36/37/38, 42 | 22, 24, 32, 39
 
 β-Naphthol; 2-Naphthol | β-萘酚；2-萘酚 | Harmful | 有害 | 20/22 | 20/21
 
@@ -400,7 +400,7 @@ Nitrocellulose (see Cellulose Nitrate) | 硝化纖維素
 
 Octane, all Isomers | 辛烷，所有異構體 | Flammable | 易燃 | 11 | 6/8, 13, 25, 27
 
-Oleum, containing at least 20% but not more than 65% SO3 | 發煙硫酸，含SO3不少於20%但不超過65% | Corrosive | 腐蝕性 | 14, 35, 37 | 22,26, 30/31/33
+Oleum, containing at least 20% but not more than 65% SO3 | 發煙硫酸，含SO3不少於20%但不超過65% | Corrosive | 腐蝕性 | 14, 35, 37 | 22, 26, 30/31/33
 
 Ortho-phosphoric Acid, more than 25% acid; Phosphoric Acid | 正磷酸，含酸超過25%；磷酸 | Corrosive | 腐蝕性 | 34 | 20/21, 22
 
@@ -542,7 +542,7 @@ Tetrachloro-ethylene (see Perchloro-ethylene) | 四氯乙烯
 
 Tetrachloro-methane (see Carbon Tetrachloride) | 四氯甲烷
 
-Tetrahydro-furan | 四氫呋喃 | Flammable and Irritant | 易燃及刺激性 | 11, 19,36/37 | 6/8, 13, 25, 27
+Tetrahydro-furan | 四氫呋喃 | Flammable and Irritant | 易燃及刺激性 | 11, 19, 36/37 | 6/8, 13, 25, 27
 
 Thionyl Chloride | 亞硫醯氯 | Corrosive | 腐蝕性 | 14, 34, 37 | 20/21, 22, 26
 
@@ -584,7 +584,7 @@ Xylene, all Isomers | 二甲苯，所有異構體 | Flammable and Harmful | 易�
 
 Xylenol, all Isomers | 二甲苯酚，所有異構體 | Toxic | 有毒 | 24/25, 34 | 16/17, 24, 38
 
-Zinc Chloride | 氯化鋅 | Corrosive | 腐蝕性 | 34 | 6/7, 20/ 21, 24
+Zinc Chloride | 氯化鋅 | Corrosive | 腐蝕性 | 34 | 6/7, 20/21, 24
 
 Zinc Dust; Zinc Powder | 鋅粉末 | Flammable | 易燃 | 10, 15 | 6/7, 13, 37
 

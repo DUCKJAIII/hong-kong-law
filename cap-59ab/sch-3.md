@@ -1,8 +1,10 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [reg. 8]
 
-LIST OF PARTICULAR RISKS 危險情況列表
+List of Particular Risks
+
+危險情況列表
 
 Single risks | 危險情況
 

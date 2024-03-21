@@ -1,8 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [regs. 8 & 9]
 
-SYMBOLS 符 號
+Symbols
+
+符號
 
 Classification 危險分類 | Symbol 符號
 
@@ -20,6 +22,6 @@ Corrosive 腐蝕性
 
 Irritant 刺激性
 
-PRESCRIBED FORM OF LABEL
+Prescribed Form of Label
 
 限定標籤格式
