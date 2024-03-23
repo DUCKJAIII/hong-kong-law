@@ -146,4 +146,8 @@ section 28(1), (2) | causing a bomb hoax
 
 section 33 | possession of offensive weapon in a public place
 
-* Note: The short description of offences in this Schedule is for ease of reference only.
+Others
+
+8. | An offence endangering national security (6 of 2024 s. 164)
+
+* Note: | The short description of offences in this Schedule is for ease of reference only.
