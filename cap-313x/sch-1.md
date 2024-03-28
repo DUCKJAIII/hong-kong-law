@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2, 30, 32, 35, 37, 39 & 72]
 
-PROCEDURE FOR TESTING AND EXAMINING LIFTING APPLIANCES AND LIFTING GEAR
+Procedure for Testing and Examining Lifting Appliances and Lifting Gear
 
 - 1.
 
@@ -50,7 +50,7 @@ PROCEDURE FOR TESTING AND EXAMINING LIFTING APPLIANCES AND LIFTING GEAR
 
   - (d) if the item is a multiple sheave pulley block with a safe working load of more than 20 t but not more than 40 t, the proof load shall exceed the safe working load by at least 20 t;
 
-  - (e) if the item is a multiple sheave pulley block with a safe working load of more than 40 t, the proof load shall be at least 1½ times the safe working load.
+  - (e) if the item is a multiple sheave pulley block with a safe working load of more than 40 t, the proof load shall be at least 1 1/2 times the safe working load.
 
 - 4. After being tested in accordance with section 1, 2 or 3, the lifting appliance (including its accessories) or lifting gear shall be examined so as to ensure that no part of it has been damaged during the test.
 
