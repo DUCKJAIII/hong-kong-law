@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 2, 30, 32, 35, 37, 39 & 73]
 
-PROCEDURE FOR TESTING AND EXAMINING LIFTING APPLIANCES AND LIFTING GEAR
+Procedure for Testing and Examining Lifting Appliances and Lifting Gear
 
 - 1.
 
