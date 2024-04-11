@@ -1,6 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
-Form I | [reg. 3]
+Form I
+
+[reg. 3]
 
 Mining (General) Regulations Application for a Prospecting Licence
 
@@ -36,7 +38,9 @@ Dated the day of 19 .
 
 _
 
-Form II | [reg. 3]
+Form II
+
+[reg. 3]
 
 Mining (General) Regulations Application for a Mining Licence
 
@@ -80,11 +84,15 @@ Number of application
 
 Dated the day of 19 .
 
-(Signature of Applicant). (28 of 2012 ss. 912 & 920)
+(Signature of Applicant).
+
+(28 of 2012 ss. 912 & 920)
 
 _
 
-Form III | [reg. 3]
+Form III
+
+[reg. 3]
 
 Mining (General) Regulations Application for a Mining Lease
 
@@ -120,17 +128,19 @@ Dated the day of 19 .
 
 _
 
-Form IV | [reg. 10]
+Form IV
+
+[reg. 10]
 
 Mining (General) Regulations Prospecting Licence
 
 Serial No.
 
-LICENCE is hereby granted to (1)
+LICENCE is hereby granted to (1)...................................................................
 
-(hereinafter called the licensee(s)) to prospect for (2)
+(hereinafter called the licensee(s)) to prospect for (2)......................................
 
-within the following area (hereinafter called the prospecting area) (3)
+within the following area (hereinafter called the prospecting area) (3)...........
 
 . as delineated approximately on the plan attached hereto and edged red.
 
@@ -162,25 +172,27 @@ Notes:
 
 (3) | Insert description of boundaries of area.
 
-(4) | “Government land” (政府土地) is defined by section 2 of the Ordinance to mean all land other than private land.
+(4) | Government land (政府土地) is defined by section 2 of the Ordinance to mean all land other than private land.
 
-(5) | “Private land” (私人土地) is defined by section 2 of the Ordinance to mean land held under lease, agreement for lease, tenancy agreement, licence, permit, deed of appropriation, or other valid title from the Government, and also land occupied by the Hong Kong Garrison under lease, licence, permit, requisition or other permanent or temporary title.
+(5) | Private land (私人土地) is defined by section 2 of the Ordinance to mean land held under lease, agreement for lease, tenancy agreement, licence, permit, deed of appropriation, or other valid title from the Government, and also land occupied by the Hong Kong Garrison under lease, licence, permit, requisition or other permanent or temporary title.
 
 (29 of 1998 s. 105; 2 of 2012 s. 3)
 
 _
 
-Form V | [reg. 17]
+Form V
+
+[reg. 17]
 
 Mining (General) Regulations Mining Licence
 
 Serial No.
 
-LICENCE is hereby granted to (1)
+LICENCE is hereby granted to (1)...................................................................
 
-(hereinafter called the licensee(s)) to mine for (2)
+(hereinafter called the licensee(s)) to mine for (2)...........................................
 
-within the following area (hereinafter called the mining area) (3)
+within the following area (hereinafter called the mining area) (3)...................
 
 .as delineated approximately on the plan attached hereto and edged red.
 
@@ -214,15 +226,17 @@ Notes:
 
 (3) | Insert description of boundaries of area.
 
-(4) | “Government land” (政府土地) is defined by section 2 of the Ordinance to mean all land other than private land.
+(4) | Government land (政府土地) is defined by section 2 of the Ordinance to mean all land other than private land.
 
-(5) | “Private land” (私人土地) is defined by section 2 of the Ordinance to mean land held under lease, agreement for lease, tenancy agreement, licence, permit, deed of appropriation, or other valid title from the Government, and also land occupied by the Hong Kong Garrison under lease, licence, permit, requisition or other permanent or temporary title.
+(5) | Private land (私人土地) is defined by section 2 of the Ordinance to mean land held under lease, agreement for lease, tenancy agreement, licence, permit, deed of appropriation, or other valid title from the Government, and also land occupied by the Hong Kong Garrison under lease, licence, permit, requisition or other permanent or temporary title.
 
 (29 of 1998 s. 105; 57 of 1999 s. 3; 2 of 2012 s. 3)
 
 _
 
-Form VI | [reg. 24]
+Form VI
+
+[reg. 24]
 
 Mining (General) Regulations Mineral Removal Permit
 
@@ -234,7 +248,7 @@ Permission is hereby granted to
 
 on behalf of
 
-to remove (a) . of (b) | (a) | Quantity
+to remove (a) . of (b) . | (a) | Quantity
 
 from | (b) | Mineral
 
@@ -248,7 +262,9 @@ This permit is valid only for twenty-four hours from date of issue.
 
 _
 
-Form VII | [reg. 25]
+Form VII
+
+[reg. 25]
 
 Mining (General) Regulations Authorized Buyer’s Removal Permit
 
@@ -260,7 +276,7 @@ Permission is hereby granted to
 
 on behalf of
 
-to remove (a) . of (b) | (a) | Quantity
+to remove (a) . of (b) . | (a) | Quantity
 
 from | (b) | Mineral
 
@@ -274,17 +290,19 @@ This permit is valid only for twenty-four hours from date of issue.
 
 _
 
-Form VIII | [reg. 23]
+Form VIII
+
+[reg. 23]
 
 Mining (General) Regulations Authorized Buyer’s Licence
 
 Serial No.
 
-Licence is hereby granted to (a) | (a) | Name
+Licence is hereby granted to (a) .............................................. | (a) | Name
 
-of (b) | (b) | Address
+of (b) ........................................................................................ | (b) | Address
 
-to purchase (c) | (c) | Mineral
+to purchase (c) ......................................................................... | (c) | Mineral
 
 for a period of one year from .
 

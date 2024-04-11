@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 3]
 
-FORM
+Form
 
 《中醫藥條例》
 

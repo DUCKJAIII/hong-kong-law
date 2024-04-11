@@ -1,8 +1,8 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [reg. 29]
 
-PREMIUMS AND FEES
+Premiums and Fees
 
 Premiums | $
 

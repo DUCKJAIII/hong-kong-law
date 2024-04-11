@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 Form 1
 
@@ -56,7 +56,7 @@ Registrar
 
 Dated this day of , .
 
-(25 of 1998 s. 2; L.N. 148 of 2015)
+(25 of 1998 s. 2; L.N. 148 of 2015; E.R. 2 of 2024)
 
 _
 
