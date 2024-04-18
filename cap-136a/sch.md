@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [reg. 2]
 
-FORM 1
+Form 1
 
-MENTAL HEALTH ORDINANCE (Chapter 136) (Section 35A(1)) APPLICATION UNDER SECTION 31 (1) FOR REMOVAL OF A PATIENT TO A MENTAL HOSPITAL FOR THE PURPOSE OF DETENTION AND OBSERVATION
+MENTAL HEALTH ORDINANCE (Chapter 136) (Section 35A(1)) Application under section 31(1) for removal of a patient to a mental hospital for the purpose of detention and observation
 
 I, [name and address of applicant]
 
@@ -40,7 +40,9 @@ I apply for an order in accordance with the provisions of section 31(1B) of the 
 
 This application is founded on the attached written opinion of a registered medical practitioner in the prescribed form.
 
-I last saw the patient on [date] .(See Note 3).
+I last saw the patient on [date] .
+
+(See Note 3).
 
 Signed
 
@@ -54,7 +56,9 @@ Notes: | 1. | Delete (i) or (ii) unless both apply.
 
 3. | The applicant must have seen the patient within the previous 14 days.
 
-FORM 2 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 31(1A)) CERTIFICATE OF A MEDICAL PRACTITIONER IN SUPPORT OF APPLICATION FOR REMOVAL OF A PATIENT TO A MENTAL HOSPITAL FOR THE PURPOSE OF DETENTION AND OBSERVATION
+__________
+
+Form 2 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 31(1A)) Certificate of a medical practitioner in support of application for removal of a patient to a mental hospital for the purpose of detention and observation
 
 I, [name and address of medical practitioner]
 
@@ -90,7 +94,9 @@ Notes: | 1. | The medical practitioner who gives this certificate must have exam
 
 2. | Delete (i) or (ii) unless both apply.
 
-FORM 3 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 31(1B)) ORDER BY A DISTRICT JUDGE OR MAGISTRATE AUTHORIZING THE REMOVAL OF A PATIENT TO A MENTAL HOSPITAL FOR THE PURPOSE OF DETENTION AND OBSERVATION
+__________
+
+Form 3 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 31(1B)) Order by a District Judge or magistrate authorizing the removal of a patient to a mental hospital for the purpose of detention and observation
 
 I, [name and address]
 
@@ -116,9 +122,11 @@ Date
 
 * Delete as appropriate.
 
-FORM 4 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 32(1)) CERTIFICATE OF MEDICAL PRACTITIONERS FOR EXTENSION
+__________
 
-OF PERIOD OF DETENTION FOR OBSERVATION
+Form 4 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 32(1)) Certificate of medical practitioners for extension
+
+of period of detention for observation
 
 To: The Medical Superintendent,
 
@@ -166,15 +174,13 @@ Notes: | 1. | At least one of the registered medical practitioners who signs thi
 
 2. | Only one extension of not more than 21 days from the expiry of the order under section 31(1B) of the Mental Health Ordinance is permitted.
 
-(68 of 1990 s. 24)
+(68 of 1990 s. 24) __________
 
-FORM 5 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 35A(1)) APPLICATION FOR ADMISSION INTO GUARDIANSHIP
+Form 5 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 35A(1)) Application for admission into guardianship
 
-UNDER SECTION 33(1)
+under section 33(1)
 
-To: The Director of Social Welfare.
-
-PART I
+To: The Director of Social Welfare. PART I
 
 I, [name and address of applicant]
 
@@ -248,11 +254,11 @@ Notes: | 1. | Delete (i) or (ii) unless both apply.
 
 6. | Part II to be completed only if proposed guardian is not the Director of Social Welfare.
 
-(L.N. 184 of 1992)
+(L.N. 184 of 1992) __________
 
-FORM 6 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 33(3)) CERTIFICATE OF MEDICAL PRACTITIONERS IN SUPPORT
+Form 6 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 33(3)) Certificate of medical practitioners in support
 
-OF APPLICATION FOR GUARDIANSHIP
+of application for guardianship
 
 We, [names and addresses of two medical practitioners]
 
@@ -314,9 +320,9 @@ Notes: | 1. | At least one of the registered medical practitioners who signs thi
 
 2. | Delete (a) or (b) unless both apply.
 
-(68 of 1990 s. 24)
+(68 of 1990 s. 24) __________
 
-FORM 7 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 36) CERTIFICATE OF MEDICAL PRACTITIONERS AS TO MENTAL DISORDER
+Form 7 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 36) Certificate of medical practitioners as to mental disorder
 
 To: | *The Medical Superintendent,
 
@@ -388,7 +394,7 @@ This opinion is founded on the following—
 
 (b) | for the protection of other persons,
 
-that the patient should receive such treatment and it cannot be provided unless he is detained under section 36 of the Mental Health Ordinance for the following reasons—
+that the patient should receive such treatment and it cannot be provided unless *he/she is detained under section 36 of the Mental Health Ordinance for the following reasons—
 
 [Reasons should state why patient cannot appropriately be treated without being detained in hospital]
 
@@ -416,15 +422,15 @@ Notes: | 1. | Where the patient is detained under a hospital order or sentence o
 
 4. | A patient who is neither suffering from mental illness nor psychopathic disorder may not be certified under section 36 of the Mental Health Ordinance unless he or she is abnormally aggressive or his or her conduct is seriously irresponsible.
 
-(L.N. 76 of 1989; 68 of 1990 s. 24; L.N. 184 of 1992)
+(L.N. 76 of 1989; 68 of 1990 s. 24; L.N. 184 of 1992; E.R. 2 of 2024) __________
 
-FORM 8 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 39(3)) NOTICE OF REVOCATION OF PERMISSION TO BE ABSENT ON TRIAL
+Form 8 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 39(3)) Notice of revocation of permission to be absent on trial
 
 To: [name of patient, and, if known, identity card number and address]
 
-In pursuance of section 39(3) of the Mental Health Ordinance I, | ,
+In pursuance of section 39(3) of the Mental Health Ordinance I,
 
-Medical Superintendent of
+., Medical Superintendent of
 
 Hospital, give you notice that permission for you to be absent on trial from [date]
 
@@ -452,9 +458,11 @@ Notes: | 1. | A patient may not be recalled in pursuance of section 39(3) of the
 
 3. | Delete words in square brackets if the patient is liable to detention under a hospital order other than one endorsed under section 45(1A) of the Mental Health Ordinance.
 
-FORM 9 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 39(4)) CERTIFICATE THAT A PATIENT WHO IS ABSENT
+__________
 
-ON TRIAL NEED NOT BE FURTHER DETAINED
+Form 9 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 39(4)) Certificate that a patient who is absent
+
+on trial need not be further detained
 
 I, . , Medical
 
@@ -472,7 +480,9 @@ Date
 
 * Delete as appropriate.
 
-FORM 10 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 42) APPLICATION FOR DISCHARGE OF A PATIENT BEFORE RECOVERY
+__________
+
+Form 10 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 42) Application for discharge of a patient before recovery
 
 To: The Medical Superintendent,
 
@@ -506,11 +516,11 @@ Date
 
 Note: | The patient must be discharged within 48 hours unless the Medical Superintendent completes Form 11.
 
-FORM 11 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 42) CERTIFICATE OF REFUSAL TO DISCHARGE A PATIENT
+__________
 
-I, ., Medical Superintendent
+Form 11 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 42) Certificate of refusal to discharge a patient
 
-of
+I, ., Medical Superintendent of
 
 Hospital, in pursuance of section 42(1) of the Mental Health Ordinance certify that I refuse to discharge [name of patient, and, if known, identity card number]
 
@@ -530,7 +540,9 @@ Date
 
 * Delete as appropriate.
 
-FORM 12 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 42B(3)) NOTICE OF RECALL OF A CONDITIONALLY DISCHARGED PATIENT
+__________
+
+Form 12 MENTAL HEALTH ORDINANCE (Chapter 136) (Section 42B(3)) Notice of recall of a conditionally discharged patient
 
 To: [name of patient, and, if known, identity card number and address]
 
@@ -558,13 +570,11 @@ AND
 
 Please note that if you do not attend at
 
-. Hospital as required by this notice, then (See Note 3) [for a period of 28 days from the date of service of this notice] you may be detained and taken into custody and removed to
-
-. Hospital by any officer or servant of the Hospital or any person authorized by me.
+. Hospital as required by this notice, then (See Note 3) [for a period of 28 days from the date of service of this notice] you may be detained and taken into custody and removed to . Hospital by any officer or servant of the Hospital or any person authorized by me.
 
 Signed
 
-Medical Superintendent/ Medical Officer
+Medical Superintendent/Medical Officer
 
 Date
 

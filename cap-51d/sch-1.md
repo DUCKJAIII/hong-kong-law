@@ -1,24 +1,24 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 2]
 
-CLASSES OF GAS INSTALLATION WORK
+Classes of Gas Installation Work
 
-- PART 1
+- Part 1
 
   - 1. In this Schedule—
 
-    - “domestic gas appliance” (住宅式氣體用具) means domestic gas appliance within the meaning of the Gas Safety (Installation and Use) Regulations (Cap. 51 sub. leg. C);
+    - domestic gas appliance (住宅式氣體用具) means domestic gas appliance within the meaning of the Gas Safety (Installation and Use) Regulations (Cap. 51 sub. leg. C); (E.R. 2 of 2024)
 
-    - “gas flow control” (氣體供應控制器件) means any gas fitting which controls the supply of gas through a gas pipe;
+    - gas flow control (氣體供應控制器件) means any gas fitting which controls the supply of gas through a gas pipe;
 
-    - “gas supply point” (氣體供應點) means any point on an installation pipe at which a gas appliance is connected;
+    - gas supply point (氣體供應點) means any point on an installation pipe at which a gas appliance is connected;
 
-    - “industrial process” (工業工序) means any industry in which articles are manufactured, altered, cleansed, repaired, ornamented, finished, adapted for sale, broken up or demolished, or in which materials are transformed;
+    - industrial process (工業工序) means any industry in which articles are manufactured, altered, cleansed, repaired, ornamented, finished, adapted for sale, broken up or demolished, or in which materials are transformed;
 
-    - “non-domestic gas appliance” (非住宅式氣體用具) means a gas appliance which is constructed or intended to be used primarily in non-domestic premises, whether or not it is so used. _
+    - non-domestic gas appliance (非住宅式氣體用具) means a gas appliance which is constructed or intended to be used primarily in non-domestic premises, whether or not it is so used.
 
-- PART 2
+- Part 2
 
   - 1. Class 1 Installation, commissioning and routine maintenance of a domestic gas appliance which is a hotplate supplied by not more than one cylinder.
 
