@@ -4,6 +4,8 @@
 
 - (a) this Ordinance;
 
+- (ab) regulation 47, 47A, 47B or 47C of the Waterworks Regulations (Cap. 102 sub. leg. A); (Added 7 of 2024 s. 8)
+
 - (b) the Rating Ordinance (Cap. 116); or
 
 - (c) the Government Rent (Assessment and Collection) Ordinance (Cap. 515).
