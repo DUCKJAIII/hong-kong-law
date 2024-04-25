@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 7] (9 of 2002 s. 3)
 
-CERTIFICATE OF REGISTRATION
+Certificate of Registration
 
 香港助產士管理局
 

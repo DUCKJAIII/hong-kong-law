@@ -1,8 +1,8 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 36]
 
-SUMMONS TO WITNESS
+Summons to Witness
 
 Midwives Registration Ordinance
 
