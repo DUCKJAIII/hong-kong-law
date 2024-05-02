@@ -1,10 +1,12 @@
-# SCHEDULE
+# Schedule
 
 [reg. 2]
 
 International Regulations
 
-(L.N. 135 of 1991; L.N. 53 of 2016) PART A. GENERAL Rule 1 Application
+(L.N. 135 of 1991; L.N. 53 of 2016)
+
+PART A. GENERAL Rule 1 Application
 
   - (a) These Rules shall apply to all vessels upon the high seas and in all waters connected therewith navigable by seagoing vessels.
 
@@ -694,9 +696,7 @@ Any vessel (or class of vessels) provided that she complies with the requirement
 
 Annex I Positioning and technical details of lights and shapes
 
-- 1. Definition
-
-  - The term “height above the hull” (船體以上高度) means height above the uppermost continuous deck. This height shall be measured from the position vertically beneath the location of the light.
+- 1. Definition The term “height above the hull” (船體以上高度) means height above the uppermost continuous deck. This height shall be measured from the position vertically beneath the location of the light.
 
 - 2. Vertical positioning and spacing of lights
 
@@ -800,13 +800,13 @@ Annex I Positioning and technical details of lights and shapes
 
   - (a) The minimum luminous intensity of lights shall be calculated by using the formula: I = 3.43 × 106 × T × D2 × K-D
 
-  - Where | I is luminous intensity in candelas under service conditions,
+  - Where | I | is luminous intensity in candelas under service conditions,
 
-  - T is threshold factor 2 × 10-7 lux,
+  - T | is threshold factor 2 × 10-7 lux,
 
-  - D is range of visibility (luminous range) of the light in nautical miles,
+  - D | is range of visibility (luminous range) of the light in nautical miles,
 
-  - K is atmospheric transmissivity.
+  - K | is atmospheric transmissivity.
 
   - For prescribed lights the value of K shall be 0.8, corresponding to a meteorological visibility of approximately 13 nautical miles.
 
@@ -868,11 +868,15 @@ Annex I Positioning and technical details of lights and shapes
 
   - (a) The masthead light of high-speed craft may be placed at a height related to the breadth of the craft lower than that prescribed in paragraph 2(a)(i) of this annex, provided that the base angle of the isosceles triangles formed by the sidelights and masthead light, when seen in end elevation, is not less than 27°.
 
-  - (b) On high-speed craft of 50 metres or more in length, the vertical separation between foremast and mainmast light of 4.5 metres required by paragraph 2(a)(ii) of this annex may be modified provided that such distance shall not be less than the value determined by the following formula: y= (a+17Ψ)C 1000 + 2
+  - (b) On high-speed craft of 50 metres or more in length, the vertical separation between foremast and mainmast light of 4.5 metres required by paragraph 2(a)(ii) of this annex may be modified provided that such distance shall not be less than the value determined by the following formula:
+
+  - y= | (a+17Ψ)C | + 2
+
+  - 1000
 
   - where: | y | is the height of the mainmast light above the fore mast light in metres;
 
-  - a | is the height of the foremast light above the water surface in service condition in metres;
+  - a | is the height of the fore mast light above the water surface in service condition in metres;
 
   - Ψ | is the trim in service condition in degrees;
 
@@ -946,7 +950,7 @@ Annex III Technical details of sound signal appliances
 
 - The range of audibility in the table above is for information and is approximately the range at which a whistle may be heard on its forward axis with 90% probability in conditions of still air on board a vessel having average background noise level at the listening posts (taken to be 68 dB in the octave band centred on 250 Hz and 63 dB in the octave band centred on 500 Hz). In practice the range at which a whistle may be heard is extremely variable and depends critically on weather conditions; the values given can be regarded as typical but under conditions of strong wind or high ambient noise level at the listening post the range may be much reduced. (L.N. 53 of 2016)
 
-- (d) Directional properties The sound pressure level of a directional whistle shall be not more than 4 dB below the prescribed sound pressure level on the axis at any direction in the horizontal plane within ±45o of the axis. The sound pressure level at any other direction in the horizontal plane shall be not more than 10 dB below the prescribed sound pressure level on the axis, so that the range in any direction will be at least half the range on the forward axis. The sound pressure level shall be measured in that 1/3rd-octave band which determines the audibility range.
+- (d) Directional properties The sound pressure level of a directional whistle shall be not more than 4 dB below the prescribed sound pressure level on the axis at any direction in the horizontal plane within ±45° of the axis. The sound pressure level at any other direction in the horizontal plane shall be not more than 10 dB below the prescribed sound pressure level on the axis, so that the range in any direction will be at least half the range on the forward axis. The sound pressure level shall be measured in that 1/3rd-octave band which determines the audibility range.
 
 - (e) Positioning of whistles When a directional whistle is to be used as the only whistle on a vessel, it shall be installed with its maximum intensity directed straight ahead. A whistle shall be placed as high as practicable on a vessel, in order to reduce interception of the emitted sound by obstructions and also to minimize hearing damage risk to personnel. The sound pressure level of the vessel’s own signal at listening posts shall not exceed 110 dB(A) and so far as practicable should not exceed 100 dB(A).
 
