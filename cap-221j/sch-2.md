@@ -1,12 +1,10 @@
-# SCHEDULE 2
+# Schedule 2
 
-[rule 4(3)]
+[r. 4(3)]
 
-CRIMINAL PROCEDURE ORDINANCE
+Criminal Procedure Ordinance
 
-(Cap. 221)
-
-Notice of Application for Leave to Tender in Evidence
+(Cap. 221) Notice of Application for Leave to Tender in Evidence
 
 a Video Recording under Section 79C
 
