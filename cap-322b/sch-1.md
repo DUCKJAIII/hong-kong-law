@@ -8,6 +8,6 @@ For the purposes of section 2 of the Ordinance, Senior Officer (高級隊員) me
 
 Officer
 
-For the purposes of section 2 of the Ordinance, Officer (普通隊員) means members holding the following positions— Officer—Engineering Aircraft Engineer Chief Aircraft Technician Senior Aircraft Technician Aircraft Technician Officer—Flying Air Crewman Officer I Pilot I—Aeroplane Pilot I—Helicopter Pilot II—Aeroplane Pilot II—Helicopter Air Crewman Officer II Air Crewman Officer III Cadet Pilot Officer—Auxiliary Administration Officer—Auxiliary Air Crewman Officer—Auxiliary Air Traffic Controller—Auxiliary Air Medical Officer—Auxiliary Air Medical Nursing Officer—Auxiliary Operations Officer—Auxiliary Pilot—Aeroplane—Auxiliary Pilot—Helicopter—Auxiliary
+For the purposes of section 2 of the Ordinance, Officer (普通隊員) means members holding the following positions— Officer—Engineering Aircraft Engineer Chief Aircraft Technical Officer (L.N. 27 of 2024) Senior Aircraft Technical Officer (L.N. 27 of 2024) Aircraft Technical Officer (L.N. 27 of 2024) Officer—Flying Air Crewman Officer I Pilot I—Aeroplane Pilot I—Helicopter Pilot II—Aeroplane Pilot II—Helicopter Air Crewman Officer II Air Crewman Officer III Cadet Pilot Officer—Auxiliary Administration Officer—Auxiliary Air Crewman Officer—Auxiliary Air Traffic Controller—Auxiliary Air Medical Officer—Auxiliary Air Medical Nursing Officer—Auxiliary Operations Officer—Auxiliary Pilot—Aeroplane—Auxiliary Pilot—Helicopter—Auxiliary
 
 (L.N. 110 of 2000)
