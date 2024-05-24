@@ -28,7 +28,13 @@ Resolved that with effect from the establishment of the Government of the Hong K
 
 - (b) all the obligations of the Financial Secretary to indemnify the Trustees and each of them and each of their personal representatives and estates from and against all actions, proceedings, claims and demands and all costs and expenses in respect of or arising out of the administration of the Hong Kong Special Administrative Region Government Land Fund Trust, in accordance with the covenant clause 9 of a Vesting Deed executed on 1 July 1997;
 
-7. the Financial Secretary may, in his discretion, authorize and direct the investment of any assets of the Land Fund which are not immediately required to meet expenses in respect of the Land Fund at any time in such manner as he may determine.
+7. the Financial Secretary may, in his discretion, authorize and direct the investment of any assets of the Land Fund which are not immediately required to meet expenses in respect of the Land Fund at any time in such manner as he may determine; (L.N. 88 of 2024)
+
+8. the Financial Secretary may from time to time transfer from the Land Fund to the general revenue any amount of the cumulative investment revenue—
+
+- (a) that is generated from the assets of the Land Fund held in a notional savings account within the fiscal reserves called the Future Fund; and
+
+- (b) that is brought back from the Future Fund to the Land Fund. (L.N. 88 of 2024)
 
 Editorial Note:
 
