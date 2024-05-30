@@ -1,21 +1,23 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-PROTECTED MARINE AND COASTAL SPECIES
+Protected Marine and Coastal Species
 
-1. Dolphins, whales and porpoises.
+1. Dolphins, whales and porpoises
 
-2. Bats.
+2. Bats
 
-3. Wild birds.
+3. Wild birds
 
-4. Sea turtles, terrapins, tortoises.
+4. Sea turtles, terrapins, tortoises
 
-5. Stony corals, true corals and black corals.
+5. Stony corals, true corals and black corals
 
-6. Marine grasses.
+6. Marine grasses
 
-7. Sea horses.
+7. Sea horses
 
-8. Horseshoe crabs.
+8. Horseshoe crabs
+
+(E.R. 3 of 2024)

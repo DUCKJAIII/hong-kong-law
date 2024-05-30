@@ -1,8 +1,8 @@
-# SCHEDULE 4
+# Schedule 4
 
 [s. 17]
 
-FEES
+Fees
 
 Section | Description | Fee $
 

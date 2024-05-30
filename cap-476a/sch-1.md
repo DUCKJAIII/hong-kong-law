@@ -1,10 +1,10 @@
-# SCHEDULE 1
+# Schedule 1
 
 [ss. 3, 5 & 18]
 
-SPECIAL ZONES
+Special Zones
 
-- PART 1 Special Zones Specified for the Purposes of Section 3(1A)(b)
+- Part 1 Special Zones Specified for the Purposes of Section 3(1A)(b)
 
 - Item | Special zone | Conditions
 
@@ -12,7 +12,7 @@ SPECIAL ZONES
 
 - (Part 1 added L.N. 182 of 2002)
 
-- PART 2 Special Zones Specified for the Purposes of Section 5(2)
+- Part 2 Special Zones Specified for the Purposes of Section 5(2)
 
 - Item | Special zone | Conditions
 

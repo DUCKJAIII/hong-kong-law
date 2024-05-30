@@ -1,4 +1,4 @@
-# SCHEDULE
+# Schedule
 
 [regs. 3, 4, 8, 9 & 13]
 
