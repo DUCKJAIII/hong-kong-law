@@ -23,3 +23,9 @@ Item | Class of regulated electrical equipment | Amount of recycling levy per it
 7. | Scanner | $15
 
 8. | Monitor | $45
+
+9. | Tumble dryer | $125
+
+10. | Dehumidifier | $125
+
+(27 of 2023 s. 11)
