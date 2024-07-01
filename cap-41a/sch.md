@@ -2,16 +2,20 @@
 
 [s. 2]
 
-(L.N. 56 of 2017)
+Qualifications for Appointment as Actuary of Authorized Insurer
 
-Qualifications for Appointment as Actuary
+- Part 1 Local Qualification
 
-(Format changes—E.R. 4 of 2017)
+- 1. | Fellow Member of The Actuarial Society of Hong Kong
 
-- 1. Fellow of the Institute and Faculty of Actuaries of the United Kingdom. (L.N. 56 of 2017)
+- Part 2 Overseas Qualification
 
-- 2. (Repealed L.N. 56 of 2017)
+- 1. | Fellow of the Institute and Faculty of Actuaries of the United Kingdom
 
-- 3. Fellow of the Institute of Actuaries of Australia.
+- 2. | Fellow of The Institute of Actuaries of Australia
 
-- 4. Fellow of the Society of Actuaries of the United States of America.
+- 3. | Fellow of the Society of Actuaries of the United States of America
+
+- 4. | Fellow of the Casualty Actuarial Society of the United States of America
+
+(Schedule replaced L.N. 54 of 2024)
