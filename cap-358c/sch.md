@@ -1,10 +1,10 @@
-# SCHEDULE
-
-(For the saving and transitional provisions relating to the amendments made by the Resolution of the Legislative Council (L.N. 130 of 2007), see paragraph (12) of that Resolution.)
+# Schedule
 
 [regs. 3, 4 & 5]
 
-FORM 1 | [reg. 3]
+Form 1
+
+[reg. 3]
 
 NOTICE OF APPEAL
 
@@ -42,7 +42,9 @@ Dated . 19.
 
 (L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022) __________
 
-FORM 2 | [reg. 4]
+Form 2
+
+[reg. 4]
 
 NOTICE OF TIME AND PLACE FIXED FOR HEARING OF AN APPEAL
 
@@ -84,7 +86,9 @@ Recipient of notice. | Process server.
 
 __________
 
-FORM 3 | [reg. 5]
+Form 3
+
+[reg. 5]
 
 SUMMONS TO WITNESS
 

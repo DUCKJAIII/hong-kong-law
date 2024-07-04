@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [regs. 3 & 4]
 
-FORM 1 BIRTH Return for the purposes of section 2 of the Civil Aviation
+Form 1 Birth Return for the purposes of section 2 of the Civil Aviation
 
 (Births, Deaths and Missing Persons) Ordinance
 
@@ -50,7 +50,9 @@ Notes:
 
 (L.N. 373 of 1984; 17 of 1993 s. 19)
 
-FORM 2 DEATH Return for the purposes of section 2 of the Civil Aviation
+__________
+
+Form 2 Death Return for the purposes of section 2 of the Civil Aviation
 
 (Births, Deaths and Missing Persons) Ordinance
 
@@ -100,29 +102,31 @@ Notes:
 
 (L.N. 373 of 1984)
 
-FORM 3
+__________
 
-BIRTHS IN AIRCRAFT REGISTERED IN HONG KONG
+Form 3
+
+Births in aircraft registered in Hong Kong
 
 No. | Registration marking of aircraft. | Date and place of birth. | Name. | Sex. | Name, surname, usual residence and nationality of father. | Name, surname, maiden surname, usual residence and nationality of mother. | (Repealed 17 of 1993 s. 19) | Name, description and home address of informant. | When registered. | Signature of registrar. | Baptismal or given name if added after registration of birth.
 
 (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10) | (11)
 
-(8 of 2006 s. 8)
+(8 of 2006 s. 8) __________
 
-FORM 4
+Form 4
 
-DEATHS IN AIRCRAFT REGISTERED IN HONG KONG
+Deaths in aircraft registered in Hong Kong
 
 No. | Registration marking of aircraft. | Date and place of death. | Name, surname, and usual residence at time of death. | Sex. | Age. | Profession or occupation, rank or title (if any), and nationality. | Cause of death. | Name, description and home address of informant. | When registered. | Signature of registrar.
 
 (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) | (10)
 
-(8 of 2006 s. 8)
+(8 of 2006 s. 8) __________
 
-FORM 5
+Form 5
 
-PERSONS MISSING AND BELIEVED TO HAVE DIED IN CONSEQUENCE OF ACCIDENTS TO AIRCRAFT REGISTERED IN HONG KONG
+Persons missing and believed to have died in consequence of accidents to aircraft registered in Hong Kong
 
 No. | Registration marking of aircraft. | Name, surname and usual residence of missing person. | Sex. | Age. | Profession or occupation, rank or title (if any), and nationality. | Date and place of accident and grounds for presumption of deaths. | When registered. | Signature of registrar.
 
