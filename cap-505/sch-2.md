@@ -2,7 +2,9 @@
 
 [ss. 17(4)(b) & 39(2)]
 
-Description of Offences which Disentitle Persons from Being or Continuing to be Registered Social Workers
+Offences Specified for Purposes of Section 17(4)(b)(i)(A)
+
+(Amended 18 of 2024 s. 27)
 
 - 1. An offence under the following section of the #Affiliation Proceedings Ordinance (Cap. 183)—
 
@@ -170,6 +172,6 @@ Description of Offences which Disentitle Persons from Being or Continuing to be 
 
 - 42 | assisting escape of child or juvenile from custody or control
 
-- 5. An offence endangering national security (Added L.N. 109 of 2022)
+- 5. (Repealed 18 of 2024 s. 27)
 
 * Note: The short description of offences in this Schedule is for ease of reference only.
