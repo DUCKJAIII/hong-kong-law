@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
 [reg. 2] (L.N. 132 of 1969)
 
-DANGEROUS OCCURRENCES
+Dangerous Occurrences
 
 - 1. Bursting of a revolving vessel, wheel, grindstone or grinding wheel moved by mechanical power.
 

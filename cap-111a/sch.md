@@ -1,12 +1,10 @@
-# SCHEDULE
-
-(Adaptation amendments retroactively made - see 23 of 1998 s. 2)
+# Schedule
 
 [para. 2]
 
-(Page 1) | FORM 1 | I.R.E.D. 1
+(Page 1) | Form 1 | I.R.E.D. 1
 
-AFFIDAVIT FOR THE COMMISSIONER (Estate Duty Ordinance, Cap. 111, Section 3)
+AFFIDAVIT FOR THE COMMISSIONER (Estate Duty Ordinance, Cap. 111, Section 3) __________
 
 For use to disclose all property passing on the death (whether it devolves on the personal representative or not) and property of which the deceased was a trustee for another person.
 
@@ -26,11 +24,13 @@ of the above named deceased who died on
 
 aged . at
 
-(5) Executor, attorney for executor, the person entitled to administration, guardian etc. | 2. I am* We are applying for the grant in my* our capacity of (5)
+(5) Executor, attorney for executor, the person entitled to administration, guardian etc. | 2. I am* We are applying for the grant in my* our capacity of (5) . .
 
 3. The Statement “X” hereto annexed is a true and complete statement of (i) the names, ages and relationship to the deceased of all persons surviving the deceased who, under the intestacy or partial intestacy, are entitled in distribution to the estate, (ii) the names and addresses of the personal representatives of all such as have since died and the dates of such deaths, (iii) the names, ages, dates of death and the names and addresses of their personal representatives of all persons being beneficiaries under the will of the deceased who either survived the deceased and have since died or predeceased the deceased in such circumstances that their benefits under the will did not lapse on their deaths.
 
-(Page 2) | 4. The Statement “Y” hereto annexed is a true and complete statement; as regards Part I thereof, of all the names including “tong” (堂 ) or family names in which the deceased personally owned property in Hong Kong and of the circumstances in which he/she* came by and the purposes for which he/she* used those names, and as regards Part II thereof, of all the names including “tong” (堂) or family names (other than those falling under Part I) by virtue of which he/she* was entitled on the date of death to any share or interest (whether in possession or expectancy) in any property in Hong Kong; and of the name and relationship, if any, to the deceased of the person entitled (whether as owner, trustee, manager or otherwise) to use such name, and of the property held in such name and the extent of the deceased’s interest therein.
+(Page 2) | 4. The Statement “Y” hereto annexed is a true and complete statement; as regards Part I thereof, of all the names including “tong” (堂) or family names in which the deceased personally owned property in Hong Kong and of the circumstances in which he/she* came by and the purposes for which he/she* used those names, and as regards Part II thereof, of all the names including “tong”
+
+(堂) or family names (other than those falling under Part I) by virtue of which he/she* was entitled on the date of death to any share or interest (whether in possession or expectancy) in any property in Hong Kong; and of the name and relationship, if any, to the deceased of the person entitled (whether as owner, trustee, manager or otherwise) to use such name, and of the property held in such name and the extent of the deceased’s interest therein.
 
 To the best of my/our* knowledge and belief the deceased held no other property in Hong Kong nor had any interest in any property in Hong Kong under any other “tong” (堂) or family name or under any other name whatsoever.
 
@@ -58,7 +58,7 @@ AFFIRMED* SWORN by the above named | ｝
 
 .dialect of the Chinese language by .
 
-SWORN INTERPRETER
+Sworn Interpreter
 
 Before me, . A Commissioner, etc.
 
@@ -68,11 +68,9 @@ AFFIRMED* SWORN by the above named | ｝
 
 .dialect of the Chinese language by .
 
-SWORN INTERPRETER
+Sworn Interpreter
 
 Before me, . A Commissioner, etc.
-
-* Delete whichever is inapplicable.
 
 AFFIRMED* SWORN by the above named | ｝
 
@@ -80,7 +78,7 @@ AFFIRMED* SWORN by the above named | ｝
 
 .dialect of the Chinese language by .
 
-SWORN INTERPRETER
+Sworn Interpreter
 
 Before me, . A Commissioner, etc.
 
@@ -88,7 +86,7 @@ Before me, . A Commissioner, etc.
 
 (Page 4)
 
-QUESTIONAIRE
+QUESTIONNAIRE
 
 QUESTIONS | ANSWERS
 
@@ -110,7 +108,7 @@ If estate duty is payable on any property mentioned such property should be incl
 
 2. | TRANSFERS
 
-What shares in private company or interest in a partnership did the deceased, at any time, transfer to another person :—
+What shares in private company or interest in a partnership did the deceased, at any time, transfer to another person:—
 
 (a) | reserving to himself a life or other interest therein?
 
@@ -118,7 +116,7 @@ What shares in private company or interest in a partnership did the deceased, at
 
 (c) | not to his entire exclusion?
 
-(In respect of each such transfer state :—
+(In respect of each such transfer state:—
 
 (i) | the name of the company or the partnership;
 
@@ -128,7 +126,7 @@ What shares in private company or interest in a partnership did the deceased, at
 
 (iv) | the consideration for the transfer;
 
-QUESTIONAIRE—continued
+QUESTIONNAIRE—Continued
 
 QUESTIONS | ANSWERS
 
@@ -162,7 +160,7 @@ If so, please state the full name of the testator or intestate and the date of g
 
 4. | INTERESTS IN EXPECTANCY
 
-Had the deceased any Interest expectant upon the death of any person or persons under a will or settlement? If so, please furnish particulars of such interest.
+Had the deceased any interest expectant upon the death of any person or persons under a will or settlement? If so, please furnish particulars of such interest.
 
 5. | INTEREST IN OTHER ESTATES
 
@@ -192,19 +190,19 @@ Had the deceased any interest as a beneficiary in an estate in course of adminis
 
 (3) | If (2) applies:—
 
-(i) | If the property was acquired under a will or intestacy state the name of the deceased and the date of the grant of representation;
+(i) | if the property was acquired under a will or intestacy state the name of the deceased and the date of the grant of representation;
 
-(ii) | If the property was acquired by purchase state:—
+(ii) | if the property was acquired by purchase state:—
 
-(a) | The date of purchase;
+(a) | the date of purchase;
 
-(b) | By whom and in what shares the purchase money was provided; and, if any part was provided by the deceased’s wife out of her own property, the exact source from which her contribution was derived;
+(b) | by whom and in what shares the purchase money was provided; and, if any part was provided by the deceased’s wife out of her own property, the exact source from which her contribution was derived;
 
 (Page 6)
 
-(iii) | If there is money on joint deposit or joint current account at a bank state the date of the opening of the account and similar particulars in (2)(b) above;
+(iii) | if there is money on joint deposit or joint current account at a bank state the date of the opening of the account and similar particulars in (2)(b) above;
 
-(iv) | State the names and addresses of the surviving beneficiaries and of their solicitors (if any).
+(iv) | state the names and addresses of the surviving beneficiaries and of their solicitors (if any).
 
 7. | POLICIES OF INSURANCE OTHER THAN THOSE INCLUDED IN ACCOUNT 1 OF THIS AFFIDAVIT
 
@@ -230,9 +228,7 @@ If so, please give full particulars.
 
 Had the deceased any interest in land or buildings? If so, please complete E.D. Form No. 30 in duplicate in respect of each property and attach hereto.
 
-(Page 7)
-
-ACCOUNT 1
+(Page 7) | ACCOUNT 1
 
 Property situate in Hong Kong which devolves on the personal representative of the deceased.
 
@@ -252,9 +248,9 @@ Notes
 
 CLASS OF PROPERTY
 
-Particulars | Omit if included in Schedules Annexed | Gross Prin- cipal Value
+Instructions | Item | Particulars | Omit if included in Schedules Annexed | Gross Principal Value
 
-Instructions | Item | Prin- cipal Value | Interest, Dividend, Rent, etc. Accrued
+Principal Value | Interest, Dividend, Rent, etc. Accrued
 
 1. | CASH (other than Cash at Banks).
 
@@ -266,19 +262,19 @@ Instructions | Item | Prin- cipal Value | Interest, Dividend, Rent, etc. Accrued
 
 (see Instruction (a)).
 
-Carried forward
-
-ACCOUNT 1—continued
-
-Particulars | Omit if included in Schedules Annexed | Gross Prin- cipal Value
-
-Instructions | Item | Prin- cipal Value | Interest, Dividend, Rent, etc. Accrued
-
-Brought forward
-
 (b) Give name and address of firm or business undertaking. | 3. | DEPOSITS in any firm or business undertaking within Hong Kong other than a bank.
 
 (see Instruction (b)).
+
+Carried forward
+
+ACCOUNT 1—Continued
+
+Instructions | Item | Particulars | Omit if included in Schedules Annexed | Gross Principal Value
+
+Principal Value | Interest, Dividend, Rent, etc. Accrued
+
+Brought forward
 
 (Page 8)
 
@@ -288,15 +284,15 @@ Brought forward
 
 5. | MONEY OUT on bonds, bills, promissory notes.
 
-6. | OTHER DEBTS due to the deceased not included under 8 below.
-
-Carried forward
+6. | OTHER DEBTS due to the deceased not included under item 8 below.
 
 7. | STOCKS AND SHARES.
 
 (d) Describe holdings fully, giving value at date of death and market price where available. | (i) | In public companies in Hong Kong.
 
 (ii) | In private companies in Hong Kong.
+
+Carried forward
 
 (iii) | In companies incorporated outside Hong Kong if deposited in Hong Kong at date of death and transferable in Hong Kong.
 
@@ -308,15 +304,17 @@ Carried forward
 
 (see Instruction (e)).
 
-Carried forward
-
 (f) Balance Sheet signed by surviving partner(s) to be annexed. | (ii) | In partnership
 
 (see Instruction (f)).
 
-(Page 9) | 9. | HOUSEHOLD GOODS etc., including:
+(Page 9)
+
+9. | HOUSEHOLD GOODS etc., including:
 
 (i) | Clothing and personal effects.
+
+Carried forward
 
 (ii) | Books.
 
@@ -332,9 +330,9 @@ Carried forward
 
 (viii) | Linen.
 
-Carried forward
+(g) Exclude if included elsewhere, e.g. under item 8 or 9. | 10. | SHIPS, or share in ships, registered in Hong Kong.
 
-(g) Exclude if included elsewhere, e.g. under item 8 or 9. | 10. | SHIPS, or share in ships, registered in Hong Kong. (see Instruction (g)).
+(see Instruction (g)).
 
 (h) Give name and address of insurance company and sum assured. | 11. | POLICIES OF INSURANCE and bonuses (if any) thereon.
 
@@ -344,21 +342,17 @@ Carried forward
 
 (see Instruction (h)).
 
-(j) Annex schedule to show: | 12. | LAND AND BUILDINGS.
-
-(i) Annual rent, if let. | (see Instruction (j)).
-
-(ii) Annual rateable value. | Rents accrued thereon to date of death.
-
 Carried forward
 
-(iii) Annual deductions. | 13. | Income due or accrued on any property of which deceased was a life tenant.
+(j) Annex schedule to show: (i) Annual rent, if let. (ii) Annual rateable value. (iii) Annual deductions. (iv) Net Value. (v) Date of purchase. (vi) Estimated value at date of death. | 12. | LAND AND BUILDINGS.
 
-(iv) Net Value.
+(see Instruction (j)).
 
-(v) Date of purchase.
+Rents accrued thereon to date of death.
 
-(vi) Estimated value at date of death. | (see Instruction (k)).
+13. | Income due or accrued on any property of which deceased was a life tenant.
+
+(see Instruction (k)).
 
 (Page 10)
 
@@ -366,11 +360,11 @@ Carried forward
 
 (see Instruction (k)).
 
+Carried forward
+
 15. | Property over which deceased had and exercised by will a general power of appointment.
 
 (see Instruction (k)).
-
-Carried forward
 
 16. | Property over which deceased had but did not exercise by will a general power of appointment and which in default of such exercise belonged to deceased absolutely.
 
@@ -382,7 +376,7 @@ Carried forward
 
 Carried forward
 
-(m) e.g. accrued salary, director’s fees, uncashed dividends and interest received, commission, amounts due from provident funds etc. etc. | 18. | Other property not comprised under above heads devolving upon the personal representative.
+(m) e.g. accrued salary, director’s fees, uncashed dividends and interest received, commission, amounts due from provident funds etc. | 18. | Other property not comprised under above heads devolving upon the personal representative.
 
 (see Instruction (m)).
 
@@ -406,7 +400,7 @@ Name and address of creditor | Description of debt | Amount
 
 Total of Part I . $
 
-ACCOUNT 1—continued Part II
+ACCOUNT 1—Continued Part II
 
 Account of the funeral expenses of the deceased
 
@@ -428,7 +422,7 @@ Total of Account 2 . $ Less Deductions in Schedule 2 below .
 
 Net value (carried to Summary, P. 18) . $
 
-ACCOUNT 2—continued
+ACCOUNT 2—Continued
 
 SCHEDULE 2 Debts
 
@@ -444,9 +438,9 @@ ACCOUNT 3 REMAINDER OF THE PROPERTY IN HONG KONG IN RESPECT
 
 OF WHICH ESTATE DUTY IS PAYABLE ON THE
 
-DEATH OF THE DECEASED (Questionaire para. 1)
+DEATH OF THE DECEASED (Questionnaire para. 1)
 
-Part I - Whereon the estate duty is ELECTED TO BE PAID on the delivery of this Affidavit.
+Part I—Whereon the estate duty is ELECTED TO BE PAID on the delivery of this Affidavit.
 
 Item | Particulars | Principal value at date of death
 
@@ -454,9 +448,9 @@ Total of Account 3, Part I (carried to Summary, P. 18) . $
 
 (Page 14)
 
-ACCOUNT 3—continued
+ACCOUNT 3—Continued
 
-Part II - Whereon the estate duty is NOT to be paid on the delivery of this Affidavit.
+Part II—Whereon the estate duty is NOT to be paid on the delivery of this Affidavit.
 
 Item | Particulars | Principal value at date of death
 
@@ -498,7 +492,7 @@ Name | How did he come by the name (e.g. was it given to him, adopted by him, or
 
 Part II
 
-Name (including “tong”(堂) or family names) other than those falling under Part I, by virtue of which the deceased had an interest in property in Hong Kong.
+Name (including “tong” (堂) or family names) other than those falling under Part I, by virtue of which the deceased had an interest in property in Hong Kong.
 
 Name | Name of the person entitled to use the name; relationship to the deceased | Particulars of the property | Extent of deceased’s interest
 
@@ -510,7 +504,7 @@ SECTION 1—Deceased’s Free Estate and property aggregable therewith | As swor
 
 A. | Rate of Duty
 
-Account 1 — Account 2 — Account 3, Part I—
+Account 1 — Account 2 — Account 3, Part I —
 
 (a) Total | $
 
@@ -526,7 +520,7 @@ Deduct Value of interests in expectancy on which payment of duty is to be deferr
 
 Value of property remaining | $ | _ | _
 
-SECTION 2-Computation of Duty | On Sworn Value | On Assessed Value
+SECTION 2—Computation of Duty | On Sworn Value | On Assessed Value
 
 (This calculation will, if preferred, be made in Estate Duty Office)
 
@@ -534,7 +528,7 @@ Appropriate rate on value as at Section 1A(b) is .%
 
 Section 1B
 
-$ .@ .% ——
+$ .@ .% —
 
 Interest thereon at 4% from date of death
 
@@ -548,11 +542,13 @@ Name of Solicitor (if any)
 
 If communications are to be sent to the Solicitor, the executor shall sign here.
 
-(L.N. 113 of 1970; 31 of 1990 s. 10; 23 of 1998 s. 2)
+(L.N. 113 of 1970; 31 of 1990 s. 10; 23 of 1998 s. 2; E.R. 4 of 2024)
+
+__________
 
 (Page 1)
 
-FORM 2 | I.R.E.D. 12
+Form 2 | I.R.E.D. 12
 
 ACCOUNT FOR THE COMMISSIONER (Estate Duty Ordinance, Cap. 111, section 3)
 
@@ -564,9 +560,11 @@ Note:—The Chinese characters should be given (in addition to any romanized equ
 
 of (2)
 
-. deceased. I/We* (3)
+. deceased.
 
-(2) Insert address, occupation or personal description. | ...make oath/do solemnly and sincerely affirm* and say as follows:—
+(2) Insert address, occupation or personal description. | I/We* (3)
+
+...make oath/do solemnly and sincerely affirm* and say as follows:—
 
 (3) Insert the name, address, description of each person who joins in the affidavit or affirmation.
 
@@ -576,9 +574,9 @@ and as such I am/we are* accountable for the duty in respect of certain of the p
 
 . deceased who died on
 
-aged . at(5)
+(5) State place of death. | aged . at (5)
 
-(5) State place of death. | 2. The Statement 1 hereto annexed is a true and accurate statement of the particulars and value of the property for which I am/we are* accountable.
+2. The Statement 1 hereto annexed is a true and accurate statement of the particulars and value of the property for which I am/we are* accountable.
 
 3. The Statement 2 hereto annexed is a true and accurate statement of the particulars and value, so far as I am/we are* aware, of all the property passing at the death for which I am/we are* not accountable.
 
@@ -624,9 +622,7 @@ Before me,
 
 (Signature) | A Commissioner, etc.
 
-(Page 3)
-
-STATEMENT 1
+(Page 3) | STATEMENT 1
 
 Property passing on the death for which the person(s) making the affidavit/affirmation* is/are* accountable.
 
@@ -634,7 +630,7 @@ Particulars of title. e.g. Date, material particulars of and names of parties to
 
 (a) Value of property for which the present deponent(s) is/are* accountable.
 
-_
+__________
 
 (Page 4)
 
@@ -642,7 +638,7 @@ STATEMENT 2
 
 Other property of the deceased known to exist but for which the person(s) making the affidavit/affirmation* is/are* not accountable.
 
-_ Note
+__________ Note
 
 If the executor has delivered or is about to deliver an affidavit for the Commissioner it is sufficient to say so here.
 
@@ -656,7 +652,9 @@ If communications are to be sent to the Solicitor, the deponent(s) must sign her
 
 .
 
-* Strike out the alternative which does not apply. (Page 5)
+* Strike out the alternative which does not apply.
+
+(Page 5)
 
 RECEIPT FOR DUTY AND INTEREST
 

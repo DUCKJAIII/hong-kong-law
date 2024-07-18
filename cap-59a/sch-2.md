@@ -1,8 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
-FORM 1 | [reg. 16B]
+Form 1
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS REGULATIONS REGISTER OF PERSONS EMPLOYED TO WORK UNDERGROUND IN INDUSTRIAL UNDERTAKINGS
+[reg. 16B]
+
+Factories and Industrial Undertakings Regulations REGISTER OF PERSONS EMPLOYED TO WORK UNDERGROUND IN INDUSTRIAL UNDERTAKINGS
 
 1. | Name of industrial undertaking:
 
@@ -24,9 +26,13 @@ FACTORIES AND INDUSTRIAL UNDERTAKINGS REGULATIONS REGISTER OF PERSONS EMPLOYED T
 
 (c)
 
-FORM 2 | [reg. 16C(3)]
+__________
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS REGULATIONS MEDICAL EXAMINATION REPORT
+Form 2
+
+[reg. 16C(3)]
+
+Factories and Industrial Undertakings Regulations MEDICAL EXAMINATION REPORT
 
 Part I. (To be completed in duplicate by the proprietor of the industrial undertaking).
 
@@ -96,7 +102,7 @@ Date:
 
 Signature of Employee/proposed Employee*:
 
-Part III. (To be completed in duplicate by examining medical practitioner).
+Part III. | (To be completed in duplicate by examining medical practitioner).
 
 A. | General Nutrition
 
@@ -148,17 +154,19 @@ Address:
 
 Telephone Number:
 
-Notes: | (a) | One copy of this completed form should be sent by the examining medical practitioner under confidential cover to the senior occupational health officer, Occupational Health Division, Labour Department. The other copy is to be retained by the examining medical partitioner.
+Notes: | (a) | One copy of this completed form should be sent by the examining medical practitioner under confidential cover to the senior occupational health officer, Occupational Health Division, Labour Department. The other copy is to be retained by the examining medical practitioner.
 
 (b) | * Delete whichever is inapplicable.
 
-(L.N. 248 of 1982; L.N. 238 of 1984)
+(L.N. 248 of 1982; L.N. 238 of 1984; E.R. 4 of 2024)
 
 _
 
-FORM 3 | [reg. 16C(4)]
+Form 3
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS REGULATIONS CERTIFICATE AS TO FITNESS OF EMPLOYEE/PROPOSED EMPLOYEE*
+[reg. 16C(4)]
+
+Factories and Industrial Undertakings Regulations CERTIFICATE AS TO FITNESS OF EMPLOYEE/PROPOSED EMPLOYEE*
 
 To:
 
