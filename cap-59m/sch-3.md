@@ -1,22 +1,22 @@
-# THIRD SCHEDULE
+# Third Schedule
 
 [regs. 3, 8, 11(1), 16 & 17]
 
-DECOMPRESSION PROCEDURE
+Decompression Procedure
 
 (Regulation 11(1))
 
-- PART I General
+- Part I General
 
   - 1. The decompression of persons who have been employed in compressed air at a pressure exceeding 14 pounds per square inch shall be according to the Decompression Tables in this Schedule.
 
   - 2. For the purposes of this Schedule—
 
-    - “basic pressure” (基本氣壓) means the highest pressure at which a person has been employed in compressed air during a working period;
+    - basic pressure (基本氣壓) means the highest pressure at which a person has been employed in compressed air during a working period;
 
-    - “working period” (工作時間) means the period, or the sum of the periods, during which, since last subject to ordinary atmospheric pressure for not less than 12 hours, a person is exposed to pressure.
+    - working period (工作時間) means the period, or the sum of the periods, during which, since last subject to ordinary atmospheric pressure for not less than 12 hours, a person is exposed to pressure.
 
-- PART II Normal Decompression
+- Part II Normal Decompression
 
   - 3. Except where decanting under Part III is carried out, the procedure for the decompression of a single person, or 2 or more persons whose working periods and basic pressures fall within the same range, shall be as follows—
 
@@ -26,19 +26,19 @@ DECOMPRESSION PROCEDURE
 
     - (3) The pressure shall be reduced at the rate of approximately 5 pounds per square inch per minute to, but not lower than, the first stage according to the appropriate Decompression Table.
 
-    - (4) The pressure under sub-paragraph (3) shall be maintained for the number of minutes prescribed in the Decompression Table.
+    - (4) The pressure under subparagraph (3) shall be maintained for the number of minutes prescribed in the Decompression Table.
 
-    - (5) The pressure maintained under sub-paragraph (4) shall then be reduced at the rate of approximately 5 pounds per square inch per minute to the next stage of the Decompression Table.
+    - (5) The pressure maintained under subparagraph (4) shall then be reduced at the rate of approximately 5 pounds per square inch per minute to the next stage of the Decompression Table.
 
-    - (6) The procedure in sub-paragraphs (4) and (5) shall be followed until decompression is completed.
+    - (6) The procedure in subparagraphs (4) and (5) shall be followed until decompression is completed.
 
     - (7) If an automatic apparatus is used to control the decompression, the lock attendant shall ensure that the decompression procedure is accurate. If the automatic apparatus fails in any way, the lock attendant shall control the decompression manually according to the procedure in this paragraph and shall inform the person appointed under regulation 5(1).
 
-  - 4. When 2 or more persons, whose working periods or basic pressures do not fall within the same range, are being decompressed in the man-lock, the procedure for decompression shall be that prescribed in paragraph 3 except that for the purposes of sub-paragraph (2) of that paragraph the longest working period and the highest basic pressure of any one of such persons shall be taken for the application of the appropriate Decompression Table.
+  - 4. When 2 or more persons, whose working periods or basic pressures do not fall within the same range, are being decompressed in the man-lock, the procedure for decompression shall be that prescribed in paragraph 3 except that for the purposes of subparagraph (2) of that paragraph the longest working period and the highest basic pressure of any one of such persons shall be taken for the application of the appropriate Decompression Table.
 
   - 5. Where a person in a man-lock collapses or is taken ill during decompression, the lock attendant in charge shall raise the pressure in the man-lock to the pressure in the working chamber and shall report the matter immediately to the medical lock attendant on duty. The lock attendant shall then follow the instructions of the medical lock attendant or the appointed medical practitioner on duty. (80 of 1997 s. 102)
 
-- PART III Decanting
+- Part III Decanting
 
   - 6. The procedure for the decanting of persons shall be as follows—
 
@@ -48,15 +48,15 @@ DECOMPRESSION PROCEDURE
 
     - (3) The persons shall be recompressed to a pressure of 1 pound per square inch above the basic pressure.
 
-    - (4) The pressure under sub-paragraph (3) shall be maintained for 5 minutes.
+    - (4) The pressure under subparagraph (3) shall be maintained for 5 minutes.
 
-    - (5) Decompression shall then be carried out according to the appropriate Decompression Table based on the pressure under sub-paragraph (3).
+    - (5) Decompression shall then be carried out according to the appropriate Decompression Table based on the pressure under subparagraph (3).
 
   - 7. The rate of recompression in the decant lock may be at a speed faster than that recommended for normal compression but at a speed that does not cause discomfort to the persons in the lock.
 
-  - 8. If during recompression in the decant lock a person develops ‘ear block’, compression shall be stopped. If the affected person cannot clear his ears within 3 minutes, the decant lock shall be reduced to atmospheric pressure and that person shall be removed from the decant lock. The remaining persons in the decant lock shall be recompressed immediately. The affected person shall be transferred rapidly back to the man-lock where he shall be given a careful recompression followed by the requisite decompression. If the man-lock is not available, the procedure shall be carried out in the medical lock. In any event, the medical lock attendant shall be informed at the first possible opportunity.
+  - 8. If during recompression in the decant lock a person develops “ear block”, compression shall be stopped. If the affected person cannot clear his ears within 3 minutes, the decant lock shall be reduced to atmospheric pressure and that person shall be removed from the decant lock. The remaining persons in the decant lock shall be recompressed immediately. The affected person shall be transferred rapidly back to the man-lock where he shall be given a careful recompression followed by the requisite decompression. If the man-lock is not available, the procedure shall be carried out in the medical lock. In any event, the medical lock attendant shall be informed at the first possible opportunity. (E.R. 4 of 2024)
 
-- DECOMPRESSION TABLES TABLE 1 WHERE THE WORKING PERIOD IS NOT OVER 1/2 HOUR
+- Decompression Tables Table 1 Where the Working Period is not over 1/2 Hour
 
 - Basic pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -108,7 +108,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 2 WHERE THE WORKING PERIOD IS OVER 1/2 HOUR BUT UP TO AND INCLUDING 1 HOUR
+- Table 2 Where the Working Period is over 1/2 Hour but up to and including 1 Hour
 
 - Basic pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -160,7 +160,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 3 WHERE THE WORKING PERIOD IS OVER 1 HOUR BUT UP TO AND INCLUDING 1 1/2 HOURS
+- Table 3 Where the Working Period is over 1 Hour but up to and including 1 1/2 Hours
 
 - Maximum working pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -212,7 +212,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 4 WHERE THE WORKING PERIOD IS OVER 1 1/2 HOURS BUT UP TO AND INCLUDING 2 HOURS
+- Table 4 Where the Working Period is over 1 1/2 Hours but up to and including 2 Hours
 
 - Maximum working pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -264,7 +264,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 5 WHERE THE WORKING PERIOD IS OVER 2 HOURS BUT UP TO AND INCLUDING 2 1/2 HOURS
+- Table 5 Where the Working Period is over 2 Hours but up to and including 2 1/2 Hours
 
 - Maximum working pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -316,7 +316,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 6 WHERE THE WORKING PERIOD IS OVER 2 1/2 HOURS BUT UP TO AND INCLUDING 3 HOURS
+- Table 6 Where the Working Period is over 2 1/2 Hours but up to and including 3 Hours
 
 - Maximum working pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -368,7 +368,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 7 WHERE THE WORKING PERIOD IS OVER 3 HOURS BUT UP TO AND INCLUDING 4 HOURS
+- Table 7 Where the Working Period is over 3 Hours but up to and including 4 Hours
 
 - Maximum working pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 
@@ -420,7 +420,7 @@ DECOMPRESSION PROCEDURE
 
 - 4. | Where alternative decompression procedures are given (e.g. 46 pounds per square inch) the longer decompression procedure should always be chosen.
 
-- TABLE 8 WHERE THE WORKING PERIOD IS OVER 4 HOURS BUT UP TO AND INCLUDING 8 HOURS
+- Table 8 Where the Working Period is over 4 Hours but up to and including 8 Hours
 
 - Maximum working pressure (Pounds per square inch) | Stage pressure (Pounds per square inch) (see Note 2) | Total time- (minutes) (See Note 3)
 

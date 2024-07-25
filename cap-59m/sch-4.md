@@ -1,8 +1,10 @@
-# FOURTH SCHEDULE
+# Fourth Schedule
 
-FORM 1 | [regs. 11 & 14]
+Form 1
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+[regs. 11 & 14]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 LOCK ATTENDANT’S REGISTER
 
@@ -24,9 +26,11 @@ Note: | The times recorded on this Form must be taken from the clock provided fo
 
 (L.N. 307 of 1998)
 
-FORM 2 | [reg. 11(3)]
+Form 2
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+[reg. 11(3)]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 COMPRESSED AIR WORKER’S TRANSFER RECORD
 
@@ -42,9 +46,11 @@ hrs. | mins. | hrs. | mins. | hrs. | mins.
 
 (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9)
 
-FORM 3 | [regs. 24, 27 & 28]
+Form 3
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+[regs. 24, 27 & 28]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 COMPRESSED AIR WORKER’S MEDICAL CARD
 
@@ -106,9 +112,11 @@ Add any further notes:
 
 _
 
-FORM 4 | [regs. 24 & 27]
+Form 4
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+[regs. 24 & 27]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 COMPRESSED AIR WORKER’S DECOMPRESSION SICKNESS CASE SHEET
 
@@ -134,7 +142,7 @@ Shift if new starter: 1st, 2nd, 3rd, 4th, 5th
 
 Shift if after absence of 7 days: 1st, 2nd, 3rd, 4th, 5th
 
-‘Cold’ infection: head or chest Yes/No
+“Cold” infection: head or chest Yes/No
 
 Type 1 (bends)
 
@@ -170,11 +178,15 @@ Fit for employment in compressed air again: Yes/No (if in doubt, refer to the ap
 
 Evidence of recurrence after leaving medical centre: Yes/No
 
+(E.R. 4 of 2024)
+
 _
 
-FORM 5 | [regs. 24 & 27]
+Form 5
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+[regs. 24 & 27]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 COMPRESSED AIR WORKER’S INDIVIDUAL AIR RECORD
 
@@ -202,9 +214,11 @@ N = Night
 
 _
 
-FORM 6 | [regs. 26 & 27]
+Form 6
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+[regs. 26 & 27]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 COMPRESSED AIR HEALTH REGISTER
 
@@ -238,9 +252,13 @@ Date of examination | Name of employer and construction site address | Result of
 
 (1) | (2) | (3) | (4)
 
-FORM 7 | [reg. 30]
+_
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS
+Form 7
+
+[reg. 30]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations
 
 NOTIFICATION OF COMMENCEMENT OF WORK IN COMPRESSED AIR
 
@@ -282,9 +300,11 @@ Date
 
 _
 
-FORM 8 | [reg. 32]
+Form 8
 
-FACTORIES AND INDUSTRIAL UNDERTAKINGS (WORK IN COMPRESSED AIR) REGULATIONS (Regulation 32)
+[reg. 32]
+
+Factories and Industrial Undertakings (Work in Compressed Air) Regulations (Regulation 32)
 
 ADVISORY LEAFLET FOR ISSUE TO PERSONS WHO WORK IN OR ENTER COMPRESSED AIR
 
@@ -302,10 +322,10 @@ If you get an attack of “bends” get back to the construction site as quickly
 
 TO REDUCE THE RISK OF “BENDS” DECOMPRESSION MUST BE CARRIED OUT STRICTLY ACCORDING TO THE RULES
 
-Decompression is usually in 2 stages, the first quick and the second very slow, though other methods can be allowed under the Regulations. The lock attendant must control all decompressions. Do not try to interfere with his control. You can get in touch with him by means of the speaking tube, the telephone or the observation window. Attacks of “bends” usually start within 1 1/2 hours after decompression. If the working pressure is over 40 pounds per square inch you should stay near the medical lock for at least 1 1/2 hours. If it is less than this you should stay near the medical lock for at least an hour.
+Decompression is usually in 2 stages, the first quick and the second very slow, though other methods can be allowed under these regulations. The lock attendant must control all decompressions. Do not try to interfere with his control. You can get in touch with him by means of the speaking tube, the telephone or the observation window. Attacks of “bends” usually start within 1 1/2 hours after decompression. If the working pressure is over 40 pounds per square inch you should stay near the medical lock for at least 1 1/2 hours. If it is less than this you should stay near the medical lock for at least an hour.
 
 IN THE INTERESTS OF YOUR HEALTH OBEY THESE RULES IF YOU DO NOT—YOU MAY BECOME SERIOUSLY ILL
 
 Labour Department, Hong Kong.
 
-(L.N. 570 of 1995)
+(L.N. 570 of 1995; E.R. 4 of 2024)
