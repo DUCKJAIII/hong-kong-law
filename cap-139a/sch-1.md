@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 14]
 
-FORMS
+Forms
 
 Importation of animals, Hong Kong
 

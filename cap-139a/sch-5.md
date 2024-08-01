@@ -1,8 +1,8 @@
-# SCHEDULE 5
+# Schedule 5
 
 [regs. 1A & 7B]
 
-DESIGNATED POINTS OF ENTRY
+Designated Points of Entry
 
 - 1. If the birds intended to be slaughtered for food are brought into Hong Kong by land, the Man Kam To Control Point.
 

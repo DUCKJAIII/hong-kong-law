@@ -1,8 +1,8 @@
-# SCHEDULE 6
+# Schedule 6
 
 [regs. 1A & 9A]
 
-DESIGNATED PLACE
+Designated Place
 
 - 1. In the case of water birds which are brought into Hong Kong for the purpose of being slaughtered for food, the poultry market section in the Western Wholesale Food Market.
 

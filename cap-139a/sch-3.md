@@ -1,14 +1,10 @@
-# SCHEDULE 3
+# Schedule 3
 
 [reg. 57A]
 
-FEE FOR PERMIT/SPECIAL PERMIT TO REMOVE ANIMAL OR BIRD FROM VESSEL OR AIRCRAFT
+Fee for Permit/Special Permit to Remove Animal or Bird from Vessel or Aircraft
 
-(Fees are calculated according to the category of
-
-animal or bird and the number of units of each
-
-category sought to be removed from a vessel or aircraft)
+(Fees are calculated according to the category of animal or bird and the number of units of each category sought to be removed from a vessel or aircraft)
 
 Category of animal or bird | Size of unit | Fee for one unit (or part thereof) | Fee for each additional unit (or part thereof)
 
