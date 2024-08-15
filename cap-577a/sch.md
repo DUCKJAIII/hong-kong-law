@@ -1,8 +1,8 @@
-# SCHEDULE
+# Schedule
 
 [s. 52]
 
-PENALTIES
+Penalties
 
 Column 1 Section | Column 2 Summary of offence | Column 3 Maximum penalty
 
