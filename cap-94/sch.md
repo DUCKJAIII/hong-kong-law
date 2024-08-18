@@ -1452,7 +1452,9 @@
 
 - Pensions to orphan children are regulated by sections 21, 22, 24, 25 and 28 of the Ordinance.
 
-- Section E— | Contributor transferred to the service of another colony.
+- Section E— | Contributor transferred to the service of an office outside Hong Kong that is under the administration of the United Kingdom.
+
+- (Amended 21 of 2024 s. 67)
 
 - Throughout these Instructions and the examples given the calculations depend, not on the official income of the contributor, but on the amount of his contribution so that the transfer of an officer to another service does not affect his registered pension unless the amount of his current annual contribution is varied, in which case the proper adjustment is to be made in accordance with the preceding rules.
 

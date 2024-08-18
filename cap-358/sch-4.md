@@ -10,6 +10,6 @@ Public Cleansing and Prevention of Nuisances Regulation (Cap. 132 sub. leg. BK) 
 
 (b) in section 14, by deleting subsection (2) and substituting the following— “(2) No person shall discharge, deposit, or place any pigwash in or into a public place.”. (Replaced 78 of 1999 s. 7)
 
-Summary Offences Ordinance (Cap. 228) | The Ordinance shall have effect as if it were amended as follows— (a) in section 4(1), by deleting the words “, or into the waters of the Colony”, the words “, stream, watercourse, ford or reservoir, or into any drain or sewer” and the words “, stream or watercourse”; (b) in section 5(1), by deleting paragraph (c).
+Summary Offences Ordinance (Cap. 228) | The Ordinance shall have effect as if it were amended as follows— (a) in section 4(1), by deleting the words “, stream, watercourse, ford or reservoir, or into any drain or sewer” and the words “, stream or watercourse”; (Amended 21 of 2024 s. 78) (b) in section 5(1), by deleting paragraph (c).
 
 (Amended 68 of 1995 s. 2; 78 of 1999 s. 7)

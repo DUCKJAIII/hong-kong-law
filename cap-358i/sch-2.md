@@ -6,11 +6,11 @@ In this Statement— (E.R. 5 of 2019)
 
   - (a) a bathing beach that is specified in the Fourth Schedule to the Public Health and Municipal Services Ordinance (Cap. 132) and situated in the Southern Water Control Zone; and
 
-  - (b) the bathing beach at Discovery Bay, which is delineated and coloured in blue on a plan marked SWCZ/DB, signed by the Secretary for Health and Welfare and deposited in the Land Registry, Victoria; (8 of 1993 s. 30)
+  - (b) the bathing beach at Discovery Bay, which is delineated and coloured in blue on a plan marked SWCZ/DB, signed by the Secretary for Health and Welfare and deposited in the Land Registry; (8 of 1993 s. 30; 21 of 2024 s. 78)
 
 - fish culture subzone (魚類養殖分區) means a fish culture zone that is designated in the Fish Culture Zone (Designation) Order (Cap. 353 sub. leg. B); (E.R. 5 of 2019)
 
-- Map (地圖) means the map comprising 7 sheets and marked from SWCZ/Sheet 1 of 7 to SWCZ/Sheet 7 of 7, signed by the Secretary for Health and Welfare on 18 July 1988 and deposited in the Land Registry, Victoria; (8 of 1993 s. 30; E.R. 5 of 2019)
+- Map (地圖) means the map comprising 7 sheets and marked from SWCZ/Sheet 1 of 7 to SWCZ/Sheet 7 of 7, signed by the Secretary for Health and Welfare on 18 July 1988 and deposited in the Land Registry; (8 of 1993 s. 30; E.R. 5 of 2019; 21 of 2024 s. 78)
 
 - marine waters (海洋水域) means waters within the Southern Water Control Zone boundary below the high water mark;
 

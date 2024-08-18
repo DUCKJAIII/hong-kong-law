@@ -8,7 +8,7 @@ In this Statement— (E.R. 6 of 2019)
 
 - Ho Chung (A) subzone (蠔涌(A)分區) means that part of the catchment of the Ho Chung River delineated on the Map and which delineated part is marked HC(A);
 
-- Map (地圖) means a 1:25 000 map marked PSWCZ signed by the Secretary for Lands and Works, Lands and Works Branch, on 6 July 1989 and deposited in the Land Registry, Victoria; (8 of 1993 s. 30)
+- Map (地圖) means a 1:25 000 map marked PSWCZ signed by the Secretary for Lands and Works, Lands and Works Branch, on 6 July 1989 and deposited in the Land Registry; (8 of 1993 s. 30; 21 of 2024 s. 78)
 
 - marine waters (海洋水域) means the waters within the Port Shelter Water Control Zone boundary below the high water mark;
 

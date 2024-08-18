@@ -1,5 +1,3 @@
-CORRIDOR BULKHEADS SERVING ACCOMMODATION SPACES AND CONTROL STATIONS
+Corridor Bulkheads Serving Accommodation Spaces and Control Stations
 
-(Cap. 369, section 111(2))
-
-[6 April 1984]
+(Repealed 21 of 2024 s. 77)

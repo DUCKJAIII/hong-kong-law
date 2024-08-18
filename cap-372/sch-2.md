@@ -10,7 +10,7 @@
 
     - (b) in the case of land situated in the New Territories, on 30 June 2047, (Amended L.N. 325 of 1993)
 
-  - all the Government land (in this Schedule called the said land) described in the said paragraphs by reference to plans (in this Schedule called the said plans), certified under the hand of the Director of Lands as being the plans referred to in this Schedule, one set of which shall be deposited in the offices of the Land Registry, Victoria. (Amended 8 of 1993 s. 2; 29 of 1998 s. 105)
+  - all the Government land (in this Schedule called the said land) described in the said paragraphs by reference to plans (in this Schedule called the said plans), certified under the hand of the Director of Lands as being the plans referred to in this Schedule, one set of which shall be deposited in the offices of the Land Registry. (Amended 8 of 1993 s. 2; 29 of 1998 s. 105; 21 of 2024 s. 78)
 
   - 2. All that land bounded by a bold continuous black line on the said plans shall be vested absolutely:
 
@@ -104,7 +104,7 @@
 
   - 13. There shall be reserved to the Government in respect of all land within the said land occupied by the Mass Transit Railway Corporation immediately prior to the appointed day the right to lease such land or any part thereof to the Mass Transit Railway Corporation upon such terms and conditions as the Government may determine, so however that nothing in any such lease shall affect the right of the Corporation established under this Ordinance to use the surface of such land for railway or other purposes and to have reasonable support for such use.
 
-  - 14. The Corporation shall not withdraw or vary the terms of any licence granted prior to the appointed day by the Government to the Mass Transit Railway Corporation or to the Government of the United Kingdom entitling the Mass Transit Railway Corporation or the Government of the United Kingdom to use any part of the said land, or any arrangement made to that effect, without the written approval of the Secretary for Transport and Logistics. (Amended L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022)
+  - 14. The Corporation shall not withdraw or vary the terms of any licence granted prior to the appointed day by the Government to the Mass Transit Railway Corporation entitling the Mass Transit Railway Corporation to use any part of the said land, or any arrangement made to that effect, without the written approval of the Secretary for Transport and Logistics. (Amended L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022; 21 of 2024 s. 78)
 
   - 15. The Corporation may—
 
@@ -134,11 +134,11 @@
 
       - (c) concrete platform referred to in paragraph 10 and coloured grey on the said plans or an access used exclusively in connexion therewith save to the extent that the Corporation has any interest in the top of the platform, and then only to the extent of that interest.
 
-  - 18. The Government may at any time enter upon any cutting, embankment or retaining wall on the said land which, by reason of its condition, injuriously affects or is likely to affect any Crown land and execute such work thereon as may be reasonably necessary to prevent such injurious affection. The reasonable costs so incurred shall be a debt owing by the Corporation to the Government.
+  - 18. The Government may at any time enter upon any cutting, embankment or retaining wall on the said land which, by reason of its condition, injuriously affects or is likely to affect any Government land and execute such work thereon as may be reasonably necessary to prevent such injurious affection. The reasonable costs so incurred shall be a debt owing by the Corporation to the Government. (Amended 21 of 2024 s. 78)
 
   - 19. The Corporation shall maintain in good and substantial repair fences erected on the said land to prevent access to the railway by members of the public or livestock and, in places where such fences are required for the protection of the public or livestock and were not in existence immediately prior to the appointed day, shall construct fences adequate for such purpose and so maintain them.
 
-  - 20. Subject to the proviso to paragraph 17 the Corporation shall be liable to pay a reasonable portion of all expenses incurred by the Government, and the Government a reasonable portion of all expenses incurred by the Corporation, in repairing and rebuilding and cleansing all party walls, fences, sewers, drains, roads, pavements and other things the use of which is common to the said land and to any adjoining land held by the Crown. In the absence of agreement on the sum the Government or the Corporation shall pay, this shall be determined in accordance with the Arbitration Ordinance (Cap. 609) by arbitration with 2 arbitrators, one to be appointed by each party. (Amended 17 of 2010 s. 112)
+  - 20. Subject to the proviso to paragraph 17 the Corporation shall be liable to pay a reasonable portion of all expenses incurred by the Government, and the Government a reasonable portion of all expenses incurred by the Corporation, in repairing and rebuilding and cleansing all party walls, fences, sewers, drains, roads, pavements and other things the use of which is common to the said land and to any adjoining land held by the Government. In the absence of agreement on the sum the Government or the Corporation shall pay, this shall be determined in accordance with the Arbitration Ordinance (Cap. 609) by arbitration with 2 arbitrators, one to be appointed by each party. (Amended 17 of 2010 s. 112; 21 of 2024 s. 78)
 
   - 21. The Government shall have the right to such facilities as it may reasonably require for police, immigration or customs purposes on railway premises:
 

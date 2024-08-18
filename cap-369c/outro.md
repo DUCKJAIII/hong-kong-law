@@ -8,7 +8,7 @@ The size and shape of a flooding curve depend principally on the freeboard ratio
 
 Paragraph 9 requires that, in determining the floodable length, a uniform permeability shall be assumed throughout the machinery space, another for the fore and outside that space, and a third for the after end, all up to the margin line. It will be seen therefore that; for a given vessel, three flooding curves must in general be drawn more or less completely, corresponding to the three different permeabilities, the significant part of each depending on the positions of the machinery bulkheads.
 
-In order to determine curves of floodable length for any ship having prescribed permeability, block coefficient, freeboard ratio and sheer ratios, the Standard Diagrams* should be used. These give floodable lengths (for the two permeabilities 60 per cent and 100 per cent), for a definite standard family of ship forms of differing block coefficients, freeboard ratios and sheer ratios. The floodable lengths obtained are in every case to be set off at right angles to the base line of the floodable length curve. For the two permeabilities mentioned, the curves of floodable length for any vessel of the standard form can be obtained directly from the cross curves given in the Plates, by the method indicated on Plate II*; whilst for any other permeability the appropriate curve may be obtained (including terminal points) as follows—
+In order to determine curves of floodable length for any ship having prescribed permeability, block coefficient, freeboard ratio and sheer ratios, the Standard Diagrams should be used. These give floodable lengths (for the two permeabilities 60 per cent and 100 per cent), for a definite standard family of ship forms of differing block coefficients, freeboard ratios and sheer ratios. The floodable lengths obtained are in every case to be set off at right angles to the base line of the floodable length curve. For the two permeabilities mentioned, the curves of floodable length for any vessel of the standard form can be obtained directly from the cross curves given in the Plates, by the method indicated on Plate II; whilst for any other permeability the appropriate curve may be obtained (including terminal points) as follows—
 
 If l1 be the floodable length at the point considered for permeability 100 per cent and l2 be the floodable length at that point considered for permeability 60 per cent, then the floodable length (l3) at that point for a permeability μ will be given by:
 
@@ -17,10 +17,6 @@ l3 = | l1 + | 3 | [ l2 - l1 ] | 100 | - ]
 2 | μ
 
 A convenient method of arranging the work to obtain the required curves is indicated in Table 2 of this Appendix.
-
-Editorial Note:
-
-* | The Standard Diagrams of Floodable Lengths, etc., are published separately by the Ministry of Shipping, London.
 
 If the vessel under consideration conforms to standard type, that is to say, if the coefficients (see Table 1 of this Appendix) closely approximate to those given on *† Plates XXVI and XXVII for the standard form, the floodable length curve determined as above will hold good for the vessel under consideration. If, however, there are differences in these respects the curve obtained as above should be modified as follows—
 
@@ -1320,7 +1316,7 @@ Astern Power. (Availability of) | 294
 
 Authority and application of regulations | 118(a)
 
-Authority of Governor to modify bilge pumping arrangements | 118(c)
+Authority of Chief Executive to modify bilge pumping arrangements | 118(c)
 
 Automatic feed systems | 244(b)
 
@@ -3444,4 +3440,4 @@ Working pressure Boiler shells | 187
 
 Wrought Iron, used in construction of ships | 98
 
-(Amended E.R. 2 of 2021)
+(E.R. 2 of 2021; 21 of 2024 s. 78)

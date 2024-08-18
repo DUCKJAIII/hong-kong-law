@@ -18,7 +18,7 @@ Compensation Rights and Assessment
 
 - (b) | Disturbance resulting from the structural damage mentioned in paragraph (a). | A disturbance payment. | Same as in paragraph (a). | Same as in paragraph (a).
 
-- 2. | The resumption of land under section 13 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). | As if the claim were made under the Crown Lands Resumption Ordinance (Cap. 124) for land resumed under that Ordinance. | Any person who would be entitled to claim compensation for land resumed under the Crown Lands Resumption Ordinance (Cap. 124) if the land had been resumed under that Ordinance. | Before the expiration of 1 year from the date of resumption.
+- 2. | The resumption of land under section 13 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). | As if the claim were made under the Lands Resumption Ordinance (Cap. 124) for land resumed under that Ordinance. (21 of 2024 s. 78) | Any person who would be entitled to claim compensation for land resumed under the Lands Resumption Ordinance (Cap. 124) if the land had been resumed under that Ordinance. (21 of 2024 s. 78) | Before the expiration of 1 year from the date of resumption.
 
 - 3. | (a) | The creation of an easement or other permanent right or a right of temporary occupation under section 15 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). | (i) | In the case of an easement or other permanent right, the amount by which the open market value of the claimant’s interest in the land is diminished. | Any person owning a compensatable interest in the land. | Before the expiration of 1 year from the date on which the easement or right is created.
 
@@ -34,7 +34,7 @@ Compensation Rights and Assessment
 
 - (b) | A disturbance payment.
 
-- 6. | (a) | The extinction, modification or restriction of any private right over Crown foreshore or sea-bed under section 17 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). | The amount which is fairly and reasonably assessed to be the open market value of the right and, where the claimant has a compensatable interest in adjacent or contiguous land, any diminution in the open market value of that interest. | Any person in whom the private right is vested. | Before the expiration of 1 year from the date of extinction, modification or restriction.
+- 6. | (a) | The extinction, modification or restriction of any private right over Government foreshore or sea-bed under section 17 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). (21 of 2024 s. 78) | The amount which is fairly and reasonably assessed to be the open market value of the right and, where the claimant has a compensatable interest in adjacent or contiguous land, any diminution in the open market value of that interest. | Any person in whom the private right is vested. | Before the expiration of 1 year from the date of extinction, modification or restriction.
 
 - (b) | Disturbance resulting from that extinction, modification or restriction. | A disturbance payment. | Same as in paragraph (a). | Same as in paragraph (a).
 
@@ -42,11 +42,11 @@ Compensation Rights and Assessment
 
 - (b) | Disturbance resulting from the exercise of any power contained in section 19 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). | A disturbance payment. | Same as in paragraph (a). | Same as in paragraph (a).
 
-- 8. | (a) | The removal, under section 21 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370), of any object or structure which was erected and maintained without the contravention of any Ordinance or Crown lease. | Any diminution in the open market value of the claimant’s interest in the land or building; and the expense which is fairly and reasonably incurred in moving the object or structure and making good that part of the building from which it is removed. | Any person owning a compensatable interest in the land or building. | Before the expiration of 1 year from the date of removal.
+- 8. | (a) | The removal, under section 21 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370), of any object or structure which was erected and maintained without the contravention of any Ordinance or Government lease. (21 of 2024 s. 78) | Any diminution in the open market value of the claimant’s interest in the land or building; and the expense which is fairly and reasonably incurred in moving the object or structure and making good that part of the building from which it is removed. | Any person owning a compensatable interest in the land or building. | Before the expiration of 1 year from the date of removal.
 
 - (b) | Reinstating an object or structure described in paragraph (a) or of replacing the same with a similar object or structure. | The expense fairly and reasonably incurred in so doing in so far as that expense is not taken into account under paragraph (a). | Same as in paragraph (a). | Before the expiration of 1 year from the date of reinstatement or replacement.
 
-- (c) | The loss sustained in respect of an object or structure which was erected and maintained without the contravention of any Ordinance or Crown lease and is not to be reinstated or replaced with a similar object or structure. | The amount which is fairly and reasonably estimated as the value of the object or structure. | Any person owning a share or interest in the object or structure. | Before the expiration of 1 year from the date of removal.
+- (c) | The loss sustained in respect of an object or structure which was erected and maintained without the contravention of any Ordinance or Government lease and is not to be reinstated or replaced with a similar object or structure. (21 of 2024 s. 78) | The amount which is fairly and reasonably estimated as the value of the object or structure. | Any person owning a share or interest in the object or structure. | Before the expiration of 1 year from the date of removal.
 
 - (d) | Disturbance resulting from the exercise of any power contained in section 21 of the Roads (Works, Use and Compensation) Ordinance (Cap. 370). | A disturbance payment. | Same as in paragraph (a). | Same as in paragraph (a).
 
@@ -132,4 +132,4 @@ Compensation Rights and Assessment
 
     - (2) In assessing compensation under this Regulation, no account shall be taken of any amount recovered by the claimant under a policy of insurance.
 
-  - 14. Crown may undertake certain operations Where, under this Regulation, a person is entitled to claim compensation and that compensation is to be assessed on the basis of an expense incurred, the Crown may, on written notice to that person, carry out the operations in respect of which the expense would otherwise be claimable.
+  - 14. Government may undertake certain operations (21 of 2024 s. 78) Where, under this Regulation, a person is entitled to claim compensation and that compensation is to be assessed on the basis of an expense incurred, the Government may, on written notice to that person, carry out the operations in respect of which the expense would otherwise be claimable. (21 of 2024 s. 78)

@@ -1,5 +1,3 @@
-MERCHANT SHIPPING (SAFETY) ORDINANCE (EXEMPTION) NOTICE
+Merchant Shipping (Safety) Ordinance (Exemption) Notice
 
-(Cap. 369, section 114)
-
-[19 January 1990]
+(Repealed 21 of 2024 s. 77)
