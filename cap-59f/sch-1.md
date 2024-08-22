@@ -1,8 +1,8 @@
-# FIRST SCHEDULE
+# First Schedule
 
-FORM 1 | [regs. 3(1) & 5(1)]
+Form 1 | [regs. 3(1) & 5(1)]
 
-QUARRIES (SAFETY) REGULATIONS APPLICATION FOR APPROVAL AS A SUPERVISOR/DEPUTY
+Quarries (Safety) Regulations APPLICATION FOR APPROVAL AS A SUPERVISOR/DEPUTY
 
 SUPERVISOR(1) OF A QUARRY
 
@@ -46,25 +46,27 @@ Notes: | (1) | Delete whichever is inapplicable.
 
 (4) | Date specified must not be more than 3 months later than date of application.
 
-_
+__________
 
-FORM 2 | [regs. 14(2), 40(1) & 49(1)]
+Form 2 | [regs. 14(2), 40(1) & 49(1)]
 
-QUARRIES (SAFETY) REGULATIONS EQUIPMENT REGISTER
+Quarries (Safety) Regulations EQUIPMENT REGISTER
 
 Date and time of inspection | Equipment inspected | Report | Supervisor on duty by whom inspected | Signature of supervisor on duty by whom inspected
 
-_
+__________
 
-FORM 3 | [regs. 14(2), 30(1) & 34(1)]
+Form 3 | [regs. 14(2), 30(1) & 34(1)]
 
-QUARRIES (SAFETY) REGULATIONS QUARRY INSPECTION REGISTER
+Quarries (Safety) Regulations QUARRY INSPECTION REGISTER
 
 Date and time of inspection | Place inspected | Report | Supervisor on duty by whom inspected | Signature of supervisor on duty by whom inspected
 
-FORM 4 | [regs. 14(2) & 26(1)]
+__________
 
-QUARRIES (SAFETY) REGULATIONS TIME REGISTER
+Form 4 | [regs. 14(2) & 26(1)]
+
+Quarries (Safety) Regulations TIME REGISTER
 
 Date | Hours during which work carried on in quarry | Supervisor on duty | Signature of supervisor on duty
 

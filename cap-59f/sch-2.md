@@ -1,8 +1,8 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [reg. 21(1)]
 
-- PART I FIRST AID EQUIPMENT REQUIRED WHERE THE NUMBER OF PERSONS EMPLOYED OR ENGAGED TO WORK IN A QUARRY DOES NOT EXCEED 50
+- Part I First Aid Equipment Required where the Number of Persons Employed or Engaged to Work in a Quarry does not Exceed 50
 
   - (a) A copy of the leaflet issued by the Commissioner giving advice on first aid treatment.
 
@@ -28,9 +28,7 @@
 
 - (L.N. 238 of 1984)
 
-- _
-
-- PART II FIRST AID EQUIPMENT REQUIRED WHERE THE NUMBER OF PERSONS EMPLOYED OR ENGAGED TO WORK IN A QUARRY EXCEEDS 50
+- Part II First Aid Equipment Required where the Number of Persons Employed or Engaged to Work in a Quarry Exceeds 50
 
   - (a) A copy of the leaflet issued by the Commissioner giving advice on first aid treatment.
 
