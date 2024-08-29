@@ -1,14 +1,14 @@
-# SCHEDULE
+# Schedule
 
 [s. 2(3)]
 
-FORMS
+Forms
 
-FORM 1 | [s. 3]
+Form 1 | [s. 3]
 
-GUARDIANSHIP APPLICATION UNDER SECTION 59M(1) OF THE
+Guardianship Application under Section 59M(1) of the
 
-MENTAL HEALTH ORDINANCE (CAP. 136)
+Mental Health Ordinance (Cap. 136)
 
 To: Guardianship Board
 
@@ -108,9 +108,7 @@ Signature of the applicant . Date .
 
 PART II
 
-Information on proposed guardian where the proposed
-
-guardian is not the Director of Social Welfare
+Information on proposed guardian where the proposed guardian is not the Director of Social Welfare
 
 Name: . Sex: (M/F)
 
@@ -122,11 +120,7 @@ Address:
 
 PART III
 
-Declaration by proposed guardian where the proposed
-
-guardian is not the Director of Social Welfare
-
-I, the proposed guardian, am willing to act as the guardian of [name of the mentally incapacitated person] . in accordance with section 59O of the Mental Health Ordinance.
+Declaration by proposed guardian where the proposed guardian is not the Director of Social Welfare I, the proposed guardian, am willing to act as the guardian of [name of the mentally incapacitated person] . in accordance with section 59O of the Mental Health Ordinance.
 
 I (the proposed guardian) am the [state relationship] . of the mentally incapacitated person.
 
@@ -142,15 +136,19 @@ Notes: | 1. | Delete this paragraph if the applicant is a relative of the mental
 
 _
 
-FORM 2 | [s. 8]
+Form 2 | [s. 8]
 
-REQUEST UNDER SECTION 59U(4) OF THE MENTAL
+Request under Section 59U(4) of the Mental
 
-HEALTH ORDINANCE (CAP. 136) FOR REVIEW OF
+Health Ordinance (Cap. 136) for Review of
 
-GUARDIANSHIP ORDER
+Guardianship Order
 
-To: Guardianship Board Information on applicant Name: . Sex: (M/F)
+To: Guardianship Board
+
+Information on applicant
+
+Name: . Sex: (M/F)
 
 Relationship with the mentally incapacitated person:
 
@@ -212,11 +210,13 @@ Signature of the applicant . Date .
 
 * Delete as appropriate.
 
-FORM 3 | [s. 11]
+_
 
-DIRECTIONS APPLICATION UNDER SECTION 59K(1)(d) OF THE
+Form 3 | [s. 11]
 
-MENTAL HEALTH ORDINANCE (CAP. 136)
+Directions Application under Section 59K(1)(d) of the
+
+Mental Health Ordinance (Cap. 136)
 
 To: Guardianship Board Information on applicant
 

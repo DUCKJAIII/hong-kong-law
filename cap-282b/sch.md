@@ -1,22 +1,22 @@
-# SCHEDULE
+# Schedule
 
 [rule 3]
 
-FORM 1 | [rule 16]
+Form 1 | [rule 16]
 
 Employees’ Compensation (Rules of Court) Rules Application by Injured Employee in respect of Compensation Payable to him
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 _
 
@@ -72,21 +72,21 @@ Applicant/Solicitor for the Applicant
 
 _
 
-FORM 2 | [rule 16]
+Form 2 | [rule 16]
 
 Employees’ Compensation (Rules of Court) Rules Application on behalf of Members of the Family in respect of Compensation Payable where death has resulted from injury to the Employee
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 1. | (a) | On the . day of . 19., personal injury causing death by accident arising out of and in the course of employment was caused to . deceased, an employee employed by the respondent/*1st respondent.
 
@@ -142,21 +142,21 @@ Applicant/Solicitor for the Applicant
 
 _
 
-FORM 3 | [rule 16]
+Form 3 | [rule 16]
 
 Employees’ Compensation (Rules of Court) Rules General Application
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 Application is hereby made by (1)
 
@@ -192,21 +192,21 @@ Note.—Where the application is made by an employer, and any question of his li
 
 _
 
-FORM 4 | [rule 17]
+Form 4 | [rule 17]
 
 Employees’ Compensation (Rules of Court) Rules Notice to Respondent as to Application
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 To .
 
@@ -222,21 +222,21 @@ Registrar of the Court
 
 _
 
-FORM 5 | [rule 17]
+Form 5 | [rule 17]
 
 Employees’ Compensation (Rules of Court) Rules Respondent’s answer to Notice
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 To the Registrar of the Court,
 
@@ -254,21 +254,21 @@ Place
 
 _
 
-FORM 6 | [rule 18]
+Form 6 | [rule 18]
 
 Employees’ Compensation (Rules of Court) Rules Request for Particulars
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 To (1)
 
@@ -286,21 +286,21 @@ Dated this . day of . 19 .
 
 _
 
-FORM 7 | [rule 26]
+Form 7 | [rule 26]
 
 Employees’ Compensation (Rules of Court) Rules Order for Periodical Payments
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 It is ordered that (1)
 
@@ -308,7 +308,7 @@ do forthwith pay to (2)
 
 at (3) . the taxed or assessed costs of an application heard on the . day of . 19 ., and the sum of $ . being the amount now due from the said (1) .to the said (2)
 
-in respect of a monthly payment of . from the . day of . 19 . being the date of the injury, to the date of order; and do further pay at the same place on every . day from the date of this order until otherwise ordered, the sum of
+in respect of a monthly payment of . from the . day of . 19 . being the date of the injury, to the date of order; and do further pay at the same place on every day from the date of this order until otherwise ordered, the sum of
 
 Dated this . day of . 19 .
 
@@ -322,21 +322,21 @@ Registrar of the Court
 
 _
 
-FORM 8 | [rule 28]
+Form 8 | [rule 28]
 
 Employees’ Compensation (Rules of Court) Rules Application for the Revision of a Periodical Payment
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 An application is hereby made by . against . with respect to the revision of the order made by the Court on the . day of . 19 ., (or the agreement arrived at between the said parties on the . day of . 19 .) and for the termination (or suspension, diminution, or increase, as the case may be) of the monthly payment payable to the said . under the said order (or agreement) in respect of personal injury which arose out of and in the course of his employment.
 
@@ -372,21 +372,21 @@ Applicant (or his Counsel or Solicitor)
 
 _
 
-FORM 9 | [rule 28]
+Form 9 | [rule 28]
 
 Employees’ Compensation (Rules of Court) Rules Order on Revision of Order/Agreement for Periodical Payments
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 Before
 
@@ -410,21 +410,21 @@ Registrar of the Court
 
 _
 
-FORM 10 | [rule 22]
+Form 10 | [rule 22]
 
 Employees’ Compensation (Rules of Court) Rules Notice by Principal Contractor to Sub-Contractor
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 To (1)
 
@@ -448,21 +448,21 @@ Dated this . day of . 19 .
 
 _
 
-FORM 11 | [rule 22]
+Form 11 | [rule 22]
 
 Employees’ Compensation (Rules of Court) Rules Notice of Intervention by Sub-Contractor
 
-The | Court of
+The . Court of .
 
 Case No.
 
 In the matter of an Application between—
 
-, applicant,
+., applicant,
 
 and
 
-, respondent.
+., respondent.
 
 To the Registrar of the Court
 
@@ -494,7 +494,7 @@ Dated this . day of . 19 .
 
 _
 
-FORM 12 | [rule 7]
+Form 12 | [rule 7]
 
 Employees’ Compensation (Rules of Court) Rules Application Record Book
 
