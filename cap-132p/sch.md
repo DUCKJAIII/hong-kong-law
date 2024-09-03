@@ -28,7 +28,7 @@ Museums
 
 - 12. Hong Kong Heritage Museum (excluding the Theatre, the Seminar Room, the Education Studio, the Function Place, the Courtyard and the Main Foyer (including the Grand Staircase) set aside for use as a civic centre under section 105M of the Ordinance), 1 Man Lam Road, Sha Tin.
 
-- 13. Hong Kong Museum of Coastal Defence, Shau Kei Wan.
+- 13. Hong Kong Museum of the War of Resistance and Coastal Defence, Shau Kei Wan. (L.N. 76 of 2024)
 
 - 14. Hong Kong Film Archive (excluding Cinema and Exhibition Hall set aside for use as a civic centre under section 105M of the Ordinance), 50 Lei King Road, Sai Wan Ho.
 
