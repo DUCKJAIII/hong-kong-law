@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
 [reg. 2]
 
-AMENDMENTS TO 1983 IGC CODE (Resolution MSC. 5(48))
+Amendments to 1983 IGC Code (Resolution MSC. 5(48))
 
 (Paragraph numbers and amended text refer to the IMO’s
 
