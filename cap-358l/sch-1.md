@@ -1,4 +1,4 @@
-# SCHEDULE 1
+# Schedule 1
 
 Water Quality Objective | Part or parts of Zone
 
@@ -22,7 +22,7 @@ B. | BACTERIA
 
 (b) | (Repealed L.N. 451 of 1991)
 
-(c) | The level of Escherichia coli should not exceed 1 000 per 100 ml, calculated as the running median of the most recent 5 consecutive samples taken at intervals of between 7 and 21 days. | Inland waters
+(c) | The level of Escherichia coli should not exceed 1 000 per 100 mL, calculated as the running median of the most recent 5 consecutive samples taken at intervals of between 7 and 21 days. (E.R. 5 of 2024) | Inland waters
 
 C. | COLOUR
 

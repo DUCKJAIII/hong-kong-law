@@ -1,5 +1,7 @@
-JUNK BAY WATER CONTROL ZONE STATEMENT OF WATER QUALITY OBJECTIVES
+Junk Bay Water Control Zone Statement of Water Quality Objectives
 
 (Cap. 358, section 5)
 
 [28 July 1989]
+
+(Format changes—E.R. 5 of 2024)
