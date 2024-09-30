@@ -122,13 +122,15 @@ CRC 129 | 表格 FORM | 編號 SERIAL NUMBER | 金額 AMOUNT
 
 (f) | 透過郵政局櫃位繳款 你可在任何郵政局(流動郵政局除外)的櫃位繳付款項。請保持本通知書完整並於繳款時出示。繳款後本通知書會發回作收據。如欲查詢各郵政局地址及辦公時間，請致電香港郵政熱線︰2921 2222或瀏覽香港郵政網站https://www.hongkongpost.hk。 | (f) | Payment at Post Office Counters You can pay at a counter of any post office (other than a mobile post office). Please keep this notice intact and produce it at the time of payment. It will be receipted and returned to you upon payment. For addresses and opening hours of post offices, please call the Hongkong Post’s Hotline: 2921 2222 or visit the Hongkong Post’s website https://www.hongkongpost.hk.
 
-2. | 如你透過自動櫃員機、使用「繳費靈」、透過互聯網或電話理財服務繳款，請輸入本通知書下半部所示的16位數字編號。於到期日午夜前繳款會被視作準時繳交。 | 2. | If you make a payment through ATM, by “PPS”, through Internet or phone-banking service, please key in the 16-digit serial number shown at the lower portion of this notice for making payment. Payment made before midnight on the due date will be regarded as on-time payment.
+(g) | 透過「轉數快」繳款 你可透過「轉數快」繳付款項(詳情請瀏覽網站https://fpsmvio.epd.gov.hk)。 | (g) | Payment through FPS You can pay through FPS (for details, please visit the website https://fpsmvio.epd.gov.hk).
+
+2. | 如你透過自動櫃員機、使用「繳費靈」、透過互聯網、電話理財服務或「轉數快」繳款，請輸入本通知書下半部所示的16位數字編號。於到期日午夜前繳款會被視作準時繳交。 | 2. | If you make a payment through ATM, by “PPS”, through the Internet, phone-banking service or FPS, please key in the 16-digit serial number shown at the lower portion of this notice for making payment. Payment made before midnight on the due date will be regarded as on-time payment.
 
 3. | 任何支票、銀行匯票或本票均須以「香港特別行政區政府」或「香港特區政府」為收款人，並加以劃線。以支票付款，只在支票首次提交付款銀行獲得兌現的情況下，繳款方為有效。期票不予接受。 | 3. | Any cheque, bank draft or cashier order should be made payable to “The Government of the Hong Kong Special Administrative Region” or “The Government of the HKSAR” and crossed. For payment made by cheque, payment is valid only when the cheque is honoured on the first presentation to the drawee bank. Post-dated cheques will not be accepted.
 
 如就本通知書有任何查詢，請致電有關部門的查詢熱線電話。 For any enquiry about this notice, please call the enquiry hotline of the relevant department.
 
-(L.N. 80 of 2023)
+(L.N. 80 of 2023; L.N. 79 of 2024)
 
 通知書編號 Notice Serial No.
 
@@ -202,7 +204,9 @@ CRC 129 | 表格 FORM | 編號 SERIAL NUMBER | 金額 AMOUNT
 
 (f) | 透過郵政局櫃位繳款 你可在任何郵政局(流動郵政局除外)的櫃位繳付款項。請保持本通知書完整並於繳款時出示。繳款後本通知書會發回作收據。如欲查詢各郵政局地址及辦公時間，請致電香港郵政熱線︰2921 2222或瀏覽香港郵政網站https://www.hongkongpost.hk。 | (f) | Payment at Post Office Counters You can pay at a counter of any post office (other than a mobile post office). Please keep this notice intact and produce it at the time of payment. It will be receipted and returned to you upon payment. For addresses and opening hours of post offices, please call the Hongkong Post’s Hotline: 2921 2222 or visit the Hongkong Post’s website https://www.hongkongpost.hk.
 
-2. | 如你透過自動櫃員機、使用「繳費靈」、透過互聯網或電話理財服務繳款，請輸入本通知書下半部所示的16位數字編號。於到期日午夜前繳款會被視作準時繳交。 | 2. | If you make a payment through ATM, by “PPS”, through Internet or phone-banking service, please key in the 16-digit serial number shown at the lower portion of this notice for making payment. Payment made before midnight on the due date will be regarded as on-time payment.
+(g) | 透過「轉數快」繳款 你可透過「轉數快」繳付款項(詳情請瀏覽網站https://fpsmvio.epd.gov.hk)。 | (g) | Payment through FPS You can pay through FPS (for details, please visit the website https://fpsmvio.epd.gov.hk).
+
+2. | 如你透過自動櫃員機、使用「繳費靈」、透過互聯網、電話理財服務或「轉數快」繳款，請輸入本通知書下半部所示的16位數字編號。於到期日午夜前繳款會被視作準時繳交。 | 2. | If you make a payment through ATM, by “PPS”, through the Internet, phone-banking service or FPS, please key in the 16-digit serial number shown at the lower portion of this notice for making payment. Payment made before midnight on the due date will be regarded as on-time payment.
 
 3. | 任何支票、銀行匯票或本票均須以「香港特別行政區政府」或「香港特區政府」為收款人，並加以劃線。以支票付款，只在支票首次提交付款銀行獲得兌現的情況下，繳款方為有效。期票不予接受。 | 3. | Any cheque, bank draft or cashier order should be made payable to “The Government of the Hong Kong Special Administrative Region” or “The Government of the HKSAR” and crossed. For payment made by cheque, payment is valid only when the cheque is honoured on the first presentation to the drawee bank. Post-dated cheques will not be accepted.
 
@@ -216,7 +220,7 @@ CRC 129 | 表格 FORM | 編號 SERIAL NUMBER | 金額 AMOUNT
 
 如就本通知書有任何查詢，請致電有關部門的查詢熱線電話。 For any enquiry about this notice, please call the enquiry hotline of the relevant department.
 
-(L.N. 80 of 2023)
+(L.N. 80 of 2023; L.N. 79 of 2024)
 
 通知書編號 Notice Serial No.
 
