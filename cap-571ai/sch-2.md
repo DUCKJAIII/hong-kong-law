@@ -38,4 +38,6 @@ Specified Amount
 
 - 9. | Asset management | Nil
 
+- 10. | Providing depositary services for relevant CISs (L.N. 60 of 2023) | Nil
+
 Each of the regulated activities specified in column 1 of this Part shall have the meaning assigned to it by Part 2 of Schedule 5 to the Ordinance.
