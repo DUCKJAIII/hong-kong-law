@@ -1,4 +1,6 @@
-# Schedule
+# Schedule 1
+
+(L.N. 57 of 2023)
 
 [ss. 3 & 10]
 
