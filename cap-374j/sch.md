@@ -1,4 +1,4 @@
-# *SCHEDULE
+# Schedule
 
 [reg. 17]
 
@@ -42,23 +42,15 @@ Senior Police Officer | 1. | (a) | Caution; | 1. | (a) | Caution;
 
 2. | Order for payment under regulation 16. | (e) | Reduction in rank.
 
-2. | In place of, or in addition to any punishment set out in paragraph 1 above,—
+3. 4. | Suspend punishment under regulation 15. In place of, or in addition to any punishment awarded under paragraph 1 above,— | 2. | In place of, or in addition to any punishment set out in paragraph 1 above,—
 
-3. | Suspend punishment under regulation 15.
+(a) | dismissal without retirement benefits and reduction in rank before dismissal;
 
-4. | In place of, or in addition to any punishment awarded under paragraph 1 above,— | (a) | dismissal without retirement benefits and reduction in rank before dismissal;
-
-(a) | dismissal without retirement benefits; | (b) | order to resign immediately, without salary in lieu of notice; or
-
-(b) | order to resign immediately, without salary in lieu of notice; or
+(a) (b) (c) | dismissal without retirement benefits; order to resign immediately, without salary in lieu of notice; or compulsory retirement with full retirement benefits or reduced retirement benefits or without retirement benefits. | (b) | order to resign immediately, without salary in lieu of notice; or
 
 (c) | compulsory retirement with full retirement benefits or reduced retirement benefits or without retirement benefits.
 
-(c) | compulsory retirement with full retirement benefits or reduced retirement benefits or without retirement benefits.
-
-3. | Order for payment under regulation 16.
-
-4. | Suspend punishment under regulation 15.
+3. 4. | Order for payment under regulation 16. Suspend punishment under regulation 15.
 
 Commissioner of Police | 1. | (a) | Caution; | 1. | (a) | Caution;
 
@@ -74,9 +66,9 @@ Commissioner of Police | 1. | (a) | Caution; | 1. | (a) | Caution;
 
 2. | In place of, or in addition to any punishment awarded under paragraph 1 above,— | 2. | In place of, or in addition to any punishment awarded under paragraph 1 above,—
 
-(a) | dismissal without retirement benefits; | (a) | dismissal without retirement benefits and reduction in rank before dismissal;
+(a) (b) | dismissal without retirement benefits; order to resign immediately, without salary in lieu of notice; or | (a) | dismissal without retirement benefits and reduction in rank before dismissal;
 
-(b) | order to resign immediately, without salary in lieu of notice; or | (b) | order to resign immediately, without salary in lieu of notice; or
+(b) | order to resign immediately, without salary in lieu of notice; or
 
 (c) | compulsory retirement with full retirement benefits or reduced retirement benefits or without retirement benefits. | (c) | compulsory retirement with full retirement benefits or reduced retirement benefits or without retirement benefits.
 
@@ -88,6 +80,4 @@ Commissioner of Police | 1. | (a) | Caution; | 1. | (a) | Caution;
 
 Editorial Note:
 
-* This Schedule was amended by sections 20 and 28 of the Disciplined Services Legislation (Miscellaneous Amendments) Ordinance 2009 (6 of 2009). The transitional provisions contained in section 30 of that Amendment Ordinance read as follows—
-
-“30. Transitional provisions (1) If, after the commencement# of Parts 2 and 4, any public officer who is found guilty of or pleads guilty to any misconduct or offence for which that officer is punishable under any enactment amended by this Ordinance, that officer is to be punished in accordance with that enactment as amended by this Ordinance even though the misconduct or offence was committed before the commencement. (2) If, after the commencement# of Part 5, a court in criminal proceedings finds that a charge against any police officer in respect of a criminal offence has been proved, pay and allowance may cease to be payable to that officer in accordance with section 37(4) of the Police Force Ordinance (Cap. 232) as amended by this Ordinance even though the criminal offence was committed before the commencement.”. # Commencement date: 31 March 2010.
+This Schedule was amended by sections 20 and 28 of the Disciplined Services Legislation (Miscellaneous Amendments) Ordinance 2009 (6 of 2009). Please see section 30 of that Amendment Ordinance for the related transitional provisions.
