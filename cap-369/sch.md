@@ -60,6 +60,8 @@ Certificates and Log-books in Electronic Form
 
     - INF Cargo Certificate (輻照核燃料貨物證書) has the meaning given by section 2 of Cap. 369BC;
 
+    - IP Safety Certificate (IP安全證明書) has the meaning given by section 2 of the Merchant Shipping (Safety) (Ships Carrying Industrial Personnel) Regulation; (Added L.N. 103 of 2024)
+
     - Minimum Safe Manning Certificate (最低安全人手編配證明書) has the meaning given by section 1 of Cap. 369AS;
 
     - Permit to Operate High Speed Craft (營運許可證) has the meaning given by section 2(1) of Cap. 369AW;
@@ -153,6 +155,8 @@ Certificates and Log-books in Electronic Form
   - 36. | INF Cargo Certificate | Section 8(3) of Cap. 369BC
 
   - 37. | Polar Ship Certificate | Section 12(4), 13(4) or 14(4) of Cap. 369BF
+
+  - 38. | IP Safety Certificate (Added L.N. 103 of 2024) | Section 14(3) of the Merchant Shipping (Safety) (Ships Carrying Industrial Personnel) Regulation
 
   - Division 2 Listed Log-books
 
