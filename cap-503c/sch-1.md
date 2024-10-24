@@ -1,8 +1,8 @@
-# SCHEDULE 1
+# Schedule 1
 
-[s. 2] (L.N. 212 of 2007)
+(L.N. 212 of 2007) [s. 2]
 
-AGREEMENT FOR THE SURRENDER OF ACCUSED AND CONVICTED PERSONS BETWEEN THE GOVERNMENT OF HONG KONG AND THE GOVERNMENT OF AUSTRALIA
+Agreement for the Surrender of Accused and Convicted Persons between the Government of Hong Kong and the Government of Australia
 
 The Government of Hong Kong, having been duly authorised to conclude this Agreement by the sovereign government which is responsible for its foreign affairs, and the Government of Australia
 
@@ -108,7 +108,7 @@ ARTICLE 6 REFUSAL OF SURRENDER
 
 - (c) that the person might, if returned, be prejudiced at trial or punished, detained or restricted in his or her personal liberty by reason of race, religion, nationality or political opinions.
 
-(2) For the purposes of paragraph (1) , an offence of a political character does not include any offence in respect of which both Parties have an obligation in accordance with a multilateral agreement either to surrender the person sought or to submit the case to their competent authorities for decision as to prosecution.
+(2) For the purposes of paragraph (1), an offence of a political character does not include any offence in respect of which both Parties have an obligation in accordance with a multilateral agreement either to surrender the person sought or to submit the case to their competent authorities for decision as to prosecution.
 
 (3) Surrender for an offence shall be refused if the person whose surrender is sought cannot under the law of either Party be prosecuted or punished for that offence.
 

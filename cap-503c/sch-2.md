@@ -1,8 +1,8 @@
-# SCHEDULE 2
+# Schedule 2
 
 [s. 2]
 
-PROTOCOL BETWEEN THE GOVERNMENT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION OF THE PEOPLE’S REPUBLIC OF CHINA AND THE GOVERNMENT OF AUSTRALIA AMENDING THE AGREEMENT FOR THE SURRENDER OF ACCUSED AND CONVICTED PERSONS, DONE AT HONG KONG ON 15 NOVEMBER 1993
+Protocol between the Government of the Hong Kong Special Administrative Region of the People’s Republic of China and the Government of Australia Amending the Agreement for the Surrender of Accused and Convicted Persons, Done at Hong Kong on 15 November 1993
 
 The Government of the Hong Kong Special Administrative Region of the People’s Republic of China (“Hong Kong Special Administrative Region”) having been authorised by the Central People’s Government of the People’s Republic of China to conclude this Protocol with the Government of Australia, and the Government of Australia (hereinafter referred to as “the Parties”).
 
