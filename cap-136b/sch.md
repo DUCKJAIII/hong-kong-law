@@ -6,15 +6,13 @@
 
 - 2. Kwai Chung Psychiatric Observation Unit That part of the Kwai Chung Hospital, Lai King Hill Road, Kwai Chung, known as the Kwai Chung Psychiatric Observation Unit and consisting of—
 
-  - (a) the second floor of Blocks L and M; and
+  - (a) the fifth, seventh, eighth and ninth floors of Blocks B and C;
 
-  - (b) (Repealed L.N. 106 of 2022)
+  - (b) the seventh, eighth and ninth floors of Blocks D and E; and
 
-  - (c) the fourth, sixth, ninth and tenth floors of Blocks L and M, (L.N. 185 of 2016)
+  - (c) the second, fourth, sixth, ninth and tenth floors of Blocks L and M,
 
-  - (d) (Repealed L.N. 106 of 2022)
-
-- of that hospital, but excluding the stairways and lift wells on those floors. (L.N. 104 of 2002)
+- of that hospital, but excluding the stairways and lift wells on those floors. (L.N. 108 of 2024)
 
 - 3. Pamela Youde Nethersole Eastern Psychiatric Observation Unit All those parts of the Pamela Youde Nethersole Eastern Hospital known as Wards G3, J3, H3, K3, G4, J4, H4 and K4 collectively known as the Pamela Youde Nethersole Eastern Psychiatric Observation Unit, being all the third floor and fourth floor, excluding the stairways, lift lobbies and lift wells, of the Special Block. (L.N. 41 of 1995)
 
