@@ -1,8 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 1]
 
-FORM 1 | [s. 2(1)]
+Form 1
+
+[s. 2(1)]
 
 Authority to Proceed
 
@@ -24,9 +26,11 @@ Dated thisday of19.
 
 * Delete whichever is inapplicable. ** Identify the offence(s) by reference to the description of offences specified in Schedule 1 to the Fugitive Offenders Ordinance (Cap. 503).
 
-(71 of 1999 s. 3; E.R. 1 of 2013) _
+(71 of 1999 s. 3; E.R. 1 of 2013) __________
 
-FORM 2 | [s. 7(1)(a)]
+Form 2
+
+[s. 7(1)(a)]
 
 Warrant of Arrest
 
@@ -50,9 +54,11 @@ Dated thisday of19.
 
 * Delete whichever is inapplicable. ** Recite description of offence(s) in the authority to proceed. *** Delete the words in square brackets if the person whose surrender is sought is not liable to serve a sentence of imprisonment in Hong Kong.
 
-_
+__________
 
-FORM 3 | [s. 7(1)(b)]
+Form 3
+
+[s. 7(1)(b)]
 
 Provisional Warrant of Arrest
 
@@ -76,9 +82,11 @@ Dated thisday of19.
 
 * Delete whichever is inapplicable. ** Identify the offence(s) by reference to the description of offences specified in Schedule 1 to the Fugitive Offenders Ordinance (Cap. 503). *** Delete the words in square brackets if the person who is wanted is not liable to serve a sentence of imprisonment in Hong Kong.
 
-_
+__________
 
-FORM 4 | [s. 7(2)]
+Form 4
+
+[s. 7(2)]
 
 Order for Cancellation of Provisional Warrant of Arrest
 
@@ -100,9 +108,11 @@ Dated thisday of19.
 
 * Delete paragraph (b) if the arrested person is liable to serve a sentence of imprisonment in Hong Kong.
 
-(71 of 1999 s. 3) _
+(71 of 1999 s. 3) __________
 
-FORM 5 | [s. 8(2)]
+Form 5
+
+[s. 8(2)]
 
 Search Warrant
 
@@ -144,9 +154,11 @@ Magistrate
 
 * Delete paragraph(s) which are inapplicable.
 
-_
+__________
 
-FORM 6 | [s. 10(6)]
+Form 6
+
+[s. 10(6)]
 
 Order of Committal
 
@@ -178,9 +190,11 @@ Court of Committal
 
 * Delete whichever is inapplicable. ** Identify the offence(s) by reference to the Hong Kong offence(s) falling within the description of offences specified in Schedule 1 to the Fugitive Offenders Ordinance (Cap. 503). *** Delete or add nos. as necessary to provide for offence(s).
 
-(71 of 1999 s. 3) _
+(71 of 1999 s. 3) __________
 
-FORM 7 | [s. 13(1)]
+Form 7
+
+[s. 13(1)]
 
 Order for Surrender
 
@@ -196,15 +210,27 @@ be surrendered to
 
 (name of prescribed place)
 
-in respect of the following offence/offences*— 1. ........................................................................ ; 2. ....................................................................... ; 3. ....................................................................... ; 4. ....................................................................... ** *** Given under my hand and the Public Seal of Hong Kong this day of 19 in Hong Kong.
+in respect of the following offence/offences*—
+
+1. ....................................................................... ;
+
+2. ....................................................................... ;
+
+3. ....................................................................... ;
+
+4. ......................................................................... ** ***
+
+Given under my hand and the Public Seal of Hong Kong this day of 19 in Hong Kong.
 
 ............................................ Chief Executive
 
 * Delete whichever is inapplicable. ** Identify the offence(s) by reciting the relevant wording used in the order of committal concerned. *** Delete or add nos. as necessary to provide for offence(s).
 
-(23 of 1998 s. 2; 71 of 1999 s. 3) _
+(23 of 1998 s. 2; 71 of 1999 s. 3) __________
 
-FORM 8 | [s. 19(1)(i)]
+Form 8
+
+[s. 19(1)(i)]
 
 Order for Continued Custody
 
@@ -212,13 +238,17 @@ Pursuant to section 19(1)(i) of the Fugitive Offenders Ordinance (Cap. 503), I h
 
 (name of person)
 
-shall, instead of continuing to be kept in custody for a period of 30 days as specified in that section, continue to be kept in custody for the shorter period of ..................... days. Dated thisday of19.
+shall, instead of continuing to be kept in custody for a period of 30 days as specified in that section, continue to be kept in custody for the shorter period of ..................... days.
+
+Dated thisday of19.
 
 ............................................. Chief Executive
 
-(71 of 1999 s. 3) _
+(71 of 1999 s. 3) __________
 
-FORM 9 | [s. 20(2)]
+Form 9
+
+[s. 20(2)]
 
 Order Authorizing Authorized Officer to Hold in Custody a Person being Transported in Custody through Hong Kong
 
