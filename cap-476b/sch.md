@@ -28,4 +28,10 @@
 
   - (b) certified true copies of which have been deposited in the Land Registry, the headquarters of the Agriculture, Fisheries and Conservation Department and the headquarters of the Marine Department. (L.N. 51 of 2022)
 
+- 8. North Lantau Marine Park That area delineated and coloured pink on the map (Plan No. MP/NL)—
+
+  - (a) that was approved on 5 September 2023 by the Chief Executive in Council; and
+
+  - (b) certified true copies of which have been deposited in the Land Registry, the headquarters of the Agriculture, Fisheries and Conservation Department and the headquarters of the Marine Department. (L.N. 94 of 2024)
+
 (L.N. 331 of 1999; 20 of 2002 s. 5)
