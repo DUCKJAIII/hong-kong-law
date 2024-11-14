@@ -1,10 +1,10 @@
-# SCHEDULE
+# Schedule
 
 [s. 2]
 
-FORMS
+Forms
 
-- FORM 1 PROPERTY INFORMATION FORM (for use in the sale and purchase of residential properties in Hong Kong) (Part 1 of this Form should be completed by the licensed estate agent and Part 2 should be completed by the vendor or the licensed estate agent)
+- Form 1 PROPERTY INFORMATION FORM (for use in the sale and purchase of residential properties in Hong Kong) (Part 1 of this Form should be completed by the licensed estate agent and Part 2 should be completed by the vendor or the licensed estate agent)
 
   - PART 1 PROPERTY INFORMATION
 
@@ -70,7 +70,7 @@ FORMS
 
   - 3. | The monthly management fee: | HK$
 
-  - 4. | Owners incorporation established: | □Yes □No
+  - 4. | Owners incorporation established: | □ Yes □ No
 
   - 5. | The floor area and source of information are:
 
@@ -200,7 +200,9 @@ FORMS
 
   - (L.N. 176 of 1999; L.N. 182 of 2009)
 
-- FORM 2 LEASING INFORMATION FORM (for use in the leasing of residential properties in Hong Kong) (This Form should be completed by the licensed estate agent)
+__________
+
+- Form 2 LEASING INFORMATION FORM (for use in the leasing of residential properties in Hong Kong) (This Form should be completed by the licensed estate agent)
 
 - Part A: Address of the Property
 
@@ -300,7 +302,9 @@ FORMS
 
 - (L.N. 176 of 1999; L.N. 182 of 2009)
 
-- FORM 3 ESTATE AGENCY AGREEMENT FOR SALE OF RESIDENTIAL PROPERTIES IN HONG KONG
+__________
+
+- Form 3 ESTATE AGENCY AGREEMENT FOR SALE OF RESIDENTIAL PROPERTIES IN HONG KONG
 
 - GENERAL CAUTION: Read this Agreement carefully and follow its instructions. If you do not understand any thing in this Agreement then ask for an explanation to be given. If you do not understand or agree with any explanation given then it is best to consult your solicitor before signing this Agreement. Information note: Where any thing in this Agreement is followed by a number in brackets (e.g. (1)), then immediately read the explanatory note that bears that number in Schedule 4 to this Agreement. Where any thing in this Agreement refers to a Schedule to this Agreement, then immediately read that Schedule.
 
@@ -318,7 +322,7 @@ FORMS
 
 - (c) | in the case of potentially dual agency, the Agent shall as soon as is practicable after dual agency arises disclose in writing to the Vendor such agency relationship and the amount or rate of commission to be received by the Agent from a purchaser; and
 
-- (d) | The Agent’s duties shall be as set out in Schedule 1 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
+- (d) | the Agent’s duties shall be as set out in Schedule 1 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
 
 - 3. | List Price [CAUTION: The Vendor does not confer upon the Agent, by virtue of this clause, the right to accept an offer on behalf of the Vendor. The list price is for the purpose of listing and advertising only.] The list price shall be Hong Kong Dollars _ (HK$_). The list price can only be varied with written instructions of the Vendor and such instructions shall form part of this Agreement.
 
@@ -470,15 +474,17 @@ Explanatory Notes
 
 - (8) | Tick the relevant box.
 
-- (L.N. 176 of 1999)
+- (L.N. 176 of 1999; E.R. 6 of 2024)
 
-- FORM 4 ESTATE AGENCY AGREEMENT FOR PURCHASE OF RESIDENTIAL PROPERTIES IN HONG KONG
+__________
+
+- Form 4 ESTATE AGENCY AGREEMENT FOR PURCHASE OF RESIDENTIAL PROPERTIES IN HONG KONG
 
 - GENERAL CAUTION: Read this Agreement carefully and follow its instructions. If you do not understand any thing in this Agreement then ask for an explanation to be given. If you do not understand or agree with any explanation given then it is best to consult your solicitor before signing this Agreement. Information note: Where any thing in this Agreement is followed by a number in brackets (e.g. (1)), then immediately read the explanatory note that bears that number in Schedule 5 to this Agreement. Where any thing in this Agreement refers to a Schedule to this Agreement, then immediately read that Schedule.
 
 - 1. | Appointment of Agent and Validity Period of this Agreement
 
-- I/We, _ (“Purchaser”), appoint _ (“Agent”(2)) subject to and in accordance with the terms of this Agreement to act as my/our agent in the intended purchase of the properties listed in Schedule 1 to this Agreement (“Properties”). This Agreement shall take effect on _ (D/M/Y) and expire on _ (D/M/Y) (both days inclusive) (“Validity Period”). [CAUTION: It is recommended that the Validity Period should be not more than 3 months.]
+- I/We, _ (“Purchaser”), appoint _ (“Agent” (2)) subject to and in accordance with the terms of this Agreement to act as my/our agent in the intended purchase of the properties listed in Schedule 1 to this Agreement (“Properties”). This Agreement shall take effect on _ (D/M/Y) and expire on _ (D/M/Y) (both days inclusive) (“Validity Period”). [CAUTION: It is recommended that the Validity Period should be not more than 3 months.]
 
 - 2. | Agency Relationship and Duties of Agent
 
@@ -490,7 +496,7 @@ Explanatory Notes
 
 - (c) | in the case of each potentially dual agency, the Agent shall as soon as is practicable after dual agency arises disclose in writing to the Purchaser such agency relationship and the amount or rate of commission to be received by the Agent from the relevant vendor; and
 
-- (d) | The Agent’s duties shall be as set out in Schedule 2 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
+- (d) | the Agent’s duties shall be as set out in Schedule 2 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
 
 - 3. | Commission
 
@@ -648,9 +654,11 @@ Explanatory Notes
 
 - (8) | Tick the relevant box.
 
-- (L.N. 176 of 1999)
+- (L.N. 176 of 1999; E.R. 6 of 2024)
 
-- FORM 5 ESTATE AGENCY AGREEMENT FOR LEASING OF RESIDENTIAL PROPERTIES IN HONG KONG (for use between an estate agent and a landlord)
+__________
+
+- Form 5 ESTATE AGENCY AGREEMENT FOR LEASING OF RESIDENTIAL PROPERTIES IN HONG KONG (for use between an estate agent and a landlord)
 
 - GENERAL CAUTION: Read this Agreement carefully and follow its instructions. If you do not understand any thing in this Agreement then ask for an explanation to be given. If you do not understand or agree with any explanation given then it is best to consult your solicitor before signing this Agreement. Information note: Where any thing in this Agreement is followed by a number in brackets (e.g. (1)), then immediately read the explanatory note that bears that number in Schedule 4 to this Agreement. Where any thing in this Agreement refers to a Schedule to this Agreement, then immediately read that Schedule.
 
@@ -668,7 +676,7 @@ Explanatory Notes
 
 - (c) | in the case of potentially dual agency, the Agent shall as soon as is practicable after dual agency arises disclose in writing to the Landlord such agency relationship and the amount or rate of commission to be received by the Agent from a tenant; and
 
-- (d) | The Agent’s duties shall be as set out in Schedule 1 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
+- (d) | the Agent’s duties shall be as set out in Schedule 1 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
 
 - 3. | List Rental [CAUTION: The Landlord does not confer upon the Agent, by virtue of this clause, the right to accept an offer on behalf of the Landlord. The list rental is for the purpose of listing and advertising only.] The list rental shall be Hong Kong Dollars _ (HK$_) per month inclusive/exclusive(1) of rates and management fee. The list rental can only be varied with written instructions of the Landlord and such instructions shall form part of this Agreement.
 
@@ -816,9 +824,11 @@ Explanatory Notes
 
 - (8) | Tick the relevant box.
 
-- (L.N. 176 of 1999)
+- (L.N. 176 of 1999; E.R. 6 of 2024)
 
-- FORM 6 ESTATE AGENCY AGREEMENT FOR LEASING OF RESIDENTIAL PROPERTIES IN HONG KONG (for use between an estate agent and a tenant)
+__________
+
+- Form 6 ESTATE AGENCY AGREEMENT FOR LEASING OF RESIDENTIAL PROPERTIES IN HONG KONG (for use between an estate agent and a tenant)
 
 - GENERAL CAUTION: Read this Agreement carefully and follow its instructions. If you do not understand any thing in this Agreement then ask for an explanation to be given. If you do not understand or agree with any explanation given then it is best to consult your solicitor before signing this Agreement. Information note: Where any thing in this Agreement is followed by a number in brackets (e.g. (1)), then immediately read the explanatory note that bears that number in Schedule 5 to this Agreement. Where any thing in this Agreement refers to a Schedule to this Agreement, then immediately read that Schedule.
 
@@ -836,7 +846,7 @@ Explanatory Notes
 
 - (c) | in the case of each potentially dual agency, the Agent shall as soon as is practicable after dual agency arises disclose in writing to the Tenant such agency relationship and the amount or rate of commission to be received by the Agent from the relevant landlord; and
 
-- (d) | The Agent’s duties shall be as set out in Schedule 2 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
+- (d) | the Agent’s duties shall be as set out in Schedule 2 to this Agreement, in addition to the duties placed on the Agent by this Agreement or any enactment.
 
 - 3. | Commission
 
@@ -986,9 +996,11 @@ Explanatory Notes
 
 - (8) | Tick the relevant box.
 
-- (L.N. 176 of 1999)
+- (L.N. 176 of 1999; E.R. 6 of 2024)
 
-FORM 7
+__________
+
+Form 7
 
 ESTATE AGENTS ORDINANCE
 
@@ -1024,7 +1036,9 @@ Note: | (1) | Name of the licensed estate agent or salesperson.
 
 * | Delete if inappropriate.
 
-FORM 8
+__________
+
+Form 8
 
 ESTATE AGENTS ORDINANCE
 
@@ -1062,7 +1076,9 @@ Note: | (1) | Name of the licensee.
 
 Please file this Notice with the Estate Agents Authority before the expiration of the period of 31 days beginning on the date of the cessation.
 
-FORM 9
+__________
+
+Form 9
 
 ESTATE AGENTS ORDINANCE
 
@@ -1108,7 +1124,9 @@ Note: | (1) | Name of the licensed estate agent.
 
 Please file this Notice with the Estate Agents Authority before the expiration of the period of 31 days beginning on the date of the employment or cessation of employment, as the case may be.
 
-FORM 10
+__________
+
+Form 10
 
 ESTATE AGENTS ORDINANCE
 
@@ -1158,7 +1176,9 @@ Note: | (1) | Name of the licensed estate agent.
 
 Please file this Notice with the Estate Agents Authority before the expiration of the period of 31 days beginning on the date of the appointment or termination of appointment, as the case may be.
 
-FORM 11
+__________
+
+Form 11
 
 ESTATE AGENTS ORDINANCE
 
@@ -1176,11 +1196,11 @@ of (2) | ,
 
 holder of estate agent’s licence number: (3)
 
-hereby give you notice that(4) | ,
+hereby give you notice that (4) | ,
 
 holder of estate agent’s/salesperson’s* licence number: (5)
 
-was appointed/ceased to be appointed* as a director of my/our* company on(6) . (D/M/Y)
+was appointed/ceased to be appointed* as a director of my/our* company on (6) . (D/M/Y)
 
 Date | Signed by/on behalf of*
 
@@ -1204,7 +1224,9 @@ If not, please state “N/A” which means not applicable.
 
 Please file this Notice with the Estate Agents Authority before the expiration of the period of 31 days beginning on the date of the appointment or cessation of appointment, as the case may be.
 
-FORM 12
+__________
+
+Form 12
 
 ESTATE AGENTS ORDINANCE
 

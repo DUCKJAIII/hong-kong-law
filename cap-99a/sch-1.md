@@ -138,14 +138,6 @@ Republic of Zambia
 
 Sabah
 
-St. Christopher Nevis and Anguilla
-
-St. Helena
-
-St. Lucia
-
-St. Vincent
-
 Sarawak
 
 Seychelles
@@ -157,6 +149,14 @@ Singapore
 Somali Republic, in respect of any officer appointed to service under the former Government of the Somaliland Protectorate before 26 June 1960
 
 Somaliland Protectorate
+
+St. Christopher Nevis and Anguilla
+
+St. Helena
+
+St. Lucia
+
+St. Vincent
 
 Straits Settlements
 
@@ -181,3 +181,5 @@ Virgin Islands
 Western Region of Nigeria
 
 Zanzibar
+
+(E.R. 6 of 2024)
