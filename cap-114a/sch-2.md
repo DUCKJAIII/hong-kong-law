@@ -1,4 +1,4 @@
-# SECOND SCHEDULE
+# Second Schedule Forms
 
 [reg. 18]
 
@@ -8,9 +8,7 @@ Form 1
 
 _ Form 2
 
-(Repealed 53 of 1983 s. 18)
-
-_ Form 3 & 4
+_ Forms 3 & 4
 
 (Repealed 54 of 1978 s. 3)
 
@@ -46,7 +44,7 @@ _ Form 8
 
 (Repealed 11 of 1995 s. 21)
 
-_ Form 9 & 10
+_ Forms 9 & 10
 
 (Repealed L.N. 301 of 1976)
 
