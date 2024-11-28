@@ -1,65 +1,71 @@
-# SCHEDULE 2
+# Schedule 2
 
 [ss. 17, 18 & 19]
 
-ITEMS CONTAINED IN FIRST AID FACILITY
+Items Contained in First Aid Facility
 
-- PART I WORKPLACES AT WHICH THE NUMBER OF EMPLOYEES EMPLOYED IS LESS THAN 10
+- Part I Workplaces at which the Number of Employees Employed is Less Than 10
 
-  - 1. A copy of the leaflet, issued by the Commissioner, giving advice on first aid treatment.
+  - 1. A copy of the leaflet, issued by the Commissioner, giving advice on first aid treatment
 
-  - 2. At least 1 small sterilized unmedicated dressing for injured fingers.
+  - 2. At least 1 small sterilized unmedicated dressing for injured fingers
 
-  - 3. At least 1 medium-sized sterilized unmedicated dressing for injured hands or feet.
+  - 3. At least 1 medium-sized sterilized unmedicated dressing for injured hands or feet
 
-  - 4. At least 3 adhesive wound dressings of assorted sizes.
+  - 4. At least 3 adhesive wound dressings of assorted sizes
 
-  - 5. At least 1 triangular bandages of unbleached calico, the longest side of the bandage measures not less than 1.3 m and each of the other sides not less than 900 mm.
+  - 5. At least 1 triangular bandages of unbleached calico, the longest side of the bandage measures not less than 1.3 m and each of the other sides not less than 900 mm
 
-  - 6. At least 1 roll of adhesive plaster (zinc oxide), approximately 25 mm wide and at least 2 m long.
+  - 6. At least 1 roll of adhesive plaster (zinc oxide), approximately 25 mm wide and at least 2 m long
 
-  - 7. At least 1 packet of absorbent cotton wool of 30 g.
+  - 7. At least 1 packet of absorbent cotton wool of 30 g
 
-  - 8. A pressure bandage.
+  - 8. A pressure bandage
 
-  - 9. Safety pins.
+  - 9. Safety pins
 
-- PART II WORKPLACES AT WHICH THE NUMBER OF EMPLOYEES EMPLOYED IS 10 OR MORE BUT LESS THAN 50
+- (E.R. 6 of 2024)
 
-  - 1. A copy of the leaflet, issued by the Commissioner, giving advice on first aid treatment.
+- Part II Workplaces at which the Number of Employees Employed is 10 or More but Less Than 50
 
-  - 2. At least 6 small sterilized unmedicated dressings for injured fingers.
+  - 1. A copy of the leaflet, issued by the Commissioner, giving advice on first aid treatment
 
-  - 3. At least 3 medium-sized sterilized unmedicated dressings for injured hands or feet.
+  - 2. At least 6 small sterilized unmedicated dressings for injured fingers
 
-  - 4. At least 12 adhesive wound dressings of assorted sizes.
+  - 3. At least 3 medium-sized sterilized unmedicated dressings for injured hands or feet
 
-  - 5. At least 2 triangular bandages of unbleached calico, the longest side of each bandage measures not less than 1.3 m and each of the other sides not less than 900 mm.
+  - 4. At least 12 adhesive wound dressings of assorted sizes
 
-  - 6. At least 1 roll of adhesive plaster (zinc oxide), approximately 25 mm wide and at least 4.5 m long.
+  - 5. At least 2 triangular bandages of unbleached calico, the longest side of each bandage measures not less than 1.3 m and each of the other sides not less than 900 mm
 
-  - 7. At least 3 packets of absorbent cotton wool each of 30 g.
+  - 6. At least 1 roll of adhesive plaster (zinc oxide), approximately 25 mm wide and at least 4.5 m long
 
-  - 8. A pressure bandage.
+  - 7. At least 3 packets of absorbent cotton wool each of 30 g
 
-  - 9. Safety pins.
+  - 8. A pressure bandage
 
-- PART III WORKPLACES AT WHICH THE NUMBER OF EMPLOYEES EMPLOYED IS 50 OR MORE
+  - 9. Safety pins
 
-  - 1. A copy of the leaflet, issued by the Commissioner, giving advice on first aid treatment.
+- (E.R. 6 of 2024)
 
-  - 2. At least 12 small sterilized unmedicated dressings for injured fingers.
+- Part III Workplaces at which the Number of Employees Employed is 50 or More
 
-  - 3. At least 6 medium-sized sterilized unmedicated dressings for injured hands or feet.
+  - 1. A copy of the leaflet, issued by the Commissioner, giving advice on first aid treatment
 
-  - 4. At least 24 adhesive wound dressings of assorted sizes.
+  - 2. At least 12 small sterilized unmedicated dressings for injured fingers
 
-  - 5. At least 4 triangular bandages of unbleached calico, the longest side of each bandage measures not less than 1.3 m and each of the other sides not less than 900 mm.
+  - 3. At least 6 medium-sized sterilized unmedicated dressings for injured hands or feet
 
-  - 6. At least 1 roll of adhesive plaster (zinc oxide), approximately 25 mm wide and at least 4.5 m long.
+  - 4. At least 24 adhesive wound dressings of assorted sizes
 
-  - 7. At least 6 packets of absorbent cotton wool each of 30 g.
+  - 5. At least 4 triangular bandages of unbleached calico, the longest side of each bandage measures not less than 1.3 m and each of the other sides not less than 900 mm
 
-  - 8. A pressure bandage.
+  - 6. At least 1 roll of adhesive plaster (zinc oxide), approximately 25 mm wide and at least 4.5 m long
 
-  - 9. Safety pins.
+  - 7. At least 6 packets of absorbent cotton wool each of 30 g
+
+  - 8. A pressure bandage
+
+  - 9. Safety pins
+
+- (E.R. 6 of 2024)

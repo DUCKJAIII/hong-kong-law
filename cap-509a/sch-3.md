@@ -1,14 +1,12 @@
-# SCHEDULE 3
+# Schedule 3
 
 [s. 25(1)]
 
-MATTERS AND QUESTIONS TO BE CONSIDERED WHEN MAKING ASSESSMENT OF RISKS OF UNDERTAKING MANUAL HANDLING OPERATIONS
+Matters and Questions to be Considered when Making Assessment of Risks of Undertaking Manual Handling Operations
 
 Column 1 Matter | Column 2 Question
 
 1. | The tasks | Do they involve holding or manipulating loads at distance from the body’s trunk? Do they involve unsatisfactory bodily movement or posture, especially— (a) twisting the body’s trunk? (b) stooping? (c) reaching upwards? Do they involve excessive movement of loads, especially— (a) excessive lifting or lowering distances? (b) excessive carrying distances? Do they involve— (a) excessive pushing or pulling of loads? (b) risk of sudden movement of loads? (c) frequent or prolonged physical effort? (d) insufficient rest or recovery periods? (e) a rate of work imposed by a process?
-
-Matter | Question
 
 2. | The loads | Are they— (a) heavy? (b) bulky or unwieldy? (c) difficult to grasp? (d) unstable, or with contents likely to shift? (e) sharp, hot or otherwise potentially damaging?
 
