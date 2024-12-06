@@ -1112,11 +1112,13 @@ NOTICE OF APPLICATION TO LANDS TRIBUNAL FOR AN ORDER FOR SALE UNDER LAND (COMPUL
 
 Name and address of the applicant (the majority owner) and the number (shown in brackets) of undivided shares held by the applicant in the lot mentioned below: Name and address of the respondent (the minority owner) and the number (shown in brackets) of undivided shares held by the respondent in the lot mentioned below: Description and number of all the undivided shares of the lot sought to be sold:
 
-The applicant hereby applies for an order to sell all the undivided shares in the lot for the purposes of the redevelopment of the lot on the grounds that: (a) The applicant is the person or persons who owns or own, otherwise than as a mortgagee, not less than 90% of the undivided shares in the lot (or not less than % being the percentage specified by the Chief Executive in Council on (date) (L.N. ). The exact percentage of the undivided shares owned by the applicant is . (b) A valuation report as specified in Part 1 of Schedule 1 to the Ordinance setting out the assessed market value of each property on the lot has been prepared and is attached hereto. (c) In the event that the above-mentioned application is granted, the applicant hereby applies for a further order that the following amounts of compensation be paid by the applicant/respondent to their respective tenants specified below for the termination of their tenancies upon successful sale of the lot.
+The applicant hereby applies for an order to sell all the undivided shares in the lot for the purposes of the redevelopment of the lot on the grounds that: (a) The applicant is the person or persons who owns or own, otherwise than as a mortgagee, not less than 90% of the undivided shares in the lot (or not less than % being the percentage specified by the Chief Executive in Council on (date) (L.N. ). The exact percentage of the undivided shares owned by the applicant is . * Copies of documents as required under section 3(2C) of the Ordinance are attached. (b) A valuation report with the following details as specified in Part 1A of Schedule 1 to the Ordinance has been prepared and is attached— (i) the assessed market value of each property on the lot; (ii) the following assessed market values— (A) for a single lot governed by a deed of mutual covenant—the assessed market value of the lot which takes into account the redevelopment potential of the lot on its own; and (B) for 2 or more lots governed by a single deed of mutual covenant—the assessed market value of all the lots which takes into account the joint redevelopment potential of the lots on their own.
+
+(c) In the event that the above-mentioned application is granted, the applicant hereby applies for a further order that the following amounts of compensation be paid by the applicant/respondent to their respective tenants specified below for the termination of their tenancies upon successful sale of the lot.
 
 Applicant/ Respondent No. & Name | Tenant Payee | Maximum Amount of Compensation | Duration of Tenancy | Existing Rent per month | Remarks (e.g. why no figure given or what affects the compensation)
 
-Other grounds and particulars: Dated this . day of . 19 .
+Other grounds and particulars: Dated this . day of ., .
 
 (Applicant)
 
@@ -1124,9 +1126,11 @@ Address for service of the Applicant:
 
 To: | 1. 2. 3. | The Registrar, Lands Tribunal. The Respondent. (Please add such other persons as may be required to be served)
 
+* Delete whichever is inapplicable.
+
 Note: | If you intend to oppose this application, you must personally attend at the Lands Tribunal Registry within 21 days of service of this notice and file a notice of opposition by means of Form 33.
 
-(L.N. 100 of 1999)
+(L.N. 100 of 1999; 25 of 2024 s. 27)
 
 __________
 
@@ -1159,6 +1163,46 @@ Address for service of the Respondent:
 To: | 1. 2. 3. | The Registrar, Lands Tribunal. The Applicant (majority owner). (Please add such other persons as may be required to be served)
 
 (L.N. 100 of 1999)
+
+__________
+
+Form 33A
+
+[r. 78CA]
+
+Application No. _____________
+
+Notice of No Objection under Land (Compulsory Sale for Redevelopment) Ordinance Under section 4(2A)
+
+Name and address of applicant (the majority owner): Name, address and status of respondent (the minority owner): Address and description of premises:
+
+I/We have no objection that the Tribunal does not have to consider whether the redevelopment of the lot (which is the subject of the application) is justified due to the age or state of repair of the existing development on the lot under section 4(2)(a)(i) of the Ordinance.
+
+Dated this _______ day of _______, _______.
+
+(Signature of the Respondent)
+
+(Name and No. of the Respondent)
+
+I, _________________ (the name of solicitor), have duly explained the contents of this notice and its effect to the respondent. I also confirm that the respondent signed this notice before me.
+
+(Signature of the Solicitor)
+
+(Name of the Solicitor)
+
+This notice is filed by _________________ (the name of solicitors’ firm) of _____________________ (address), solicitors for the respondent, on the _______ day of _______, _______.
+
+(Name of the solicitors’ firm)
+
+Address for service of the Respondent:
+
+To: | 1. | The Registrar, Lands Tribunal.
+
+2. | The Applicant (majority owner).
+
+3. | (Please add such other persons as may be required to be served)
+
+(25 of 2024 s. 27)
 
 __________
 
@@ -1227,6 +1271,40 @@ Address for service of the Respondent:
 To: | 1. 2. 3. 4. | The Registrar, Lands Tribunal. The Applicant tenant/Principal tenant/Sub-tenant. The Applicant (majority owner) in the main application. (Please add such other persons as may be required to be served)
 
 (L.N. 100 of 1999)
+
+__________
+
+Form 35A
+
+[r. 78FA]
+
+Application No. _____________ (related to Main Application No. _____________)
+
+Notice of Occupation under Land (Compulsory Sale for Redevelopment) Ordinance Under section 4B
+
+I/We ___________ of ___________________ (specify the premises on the lot the subject of the main application) as the respondent (the minority owner) have occupied the premises for not less than 3 months immediately before the date on which this notice of occupation is filed.
+
+2. | Copies of documents that show my/our occupation of the premises for not less than 3 months immediately before the date on which this notice of occupation is filed are attached.
+
+3. | I/We wish to continue to occupy the premises for a duration of ___________ (state the period) after the day on which the purchaser of the lot becomes the owner of the lot.
+
+4. | I/We understand that for the continued occupation of the premises as being applied for in paragraph 3, the Lands Tribunal may order an amount to be paid by me/us to the purchaser, and that amount is to be deducted from the proceeds of sale payable to me/us.
+
+Dated this _______ day of _______, _______.
+
+(Signature of the Respondent)
+
+(Name and No. of the Respondent)
+
+Address for service of the Respondent:
+
+To: | 1. | The Registrar, Lands Tribunal.
+
+2. | The Applicant (majority owner) in the main application.
+
+3. | (Please add such other persons as may be required to be served)
+
+(25 of 2024 s. 27)
 
 __________
 

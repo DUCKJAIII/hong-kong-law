@@ -24,6 +24,10 @@ Conditions in Accordance with which Lot shall be Sold by Auction
 
 - 2. The lot the subject of the auction shall be sold subject to a reserve price—
 
-  - (a) which takes into account the redevelopment potential of the lot on its own (or, where 2 or more lots are the subject of the auction, on their own); and
+  - (a) which takes into account—
+
+    - (i) for an order for sale of one lot—the redevelopment potential of the lot on its own; or
+
+    - (ii) for an order for sale of 2 or more lots—the joint redevelopment potential of the lots on their own; and (Replaced 25 of 2024 s. 13)
 
   - (b) approved by the Tribunal.

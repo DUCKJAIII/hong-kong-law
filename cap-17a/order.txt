@@ -87,9 +87,11 @@ s-078.md
 s-078A.md
 s-078B.md
 s-078C.md
+s-078CA.md
 s-078D.md
 s-078E.md
 s-078F.md
+s-078FA.md
 s-078G.md
 s-078H.md
 s-078I.md
