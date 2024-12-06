@@ -10,7 +10,7 @@ The waters enclosed within a line drawn on the west from the western extremity o
 
 Castle Peak (Tuen Mun)
 
-The waters of Castle Peak Bay enclosed in an area bounded by the shore-line of Castle Peak Bay to the north of a line drawn from position 22° 22' 27'' north, 113° 57' 30'' east to position 22° 22' 41'' north, 113° 58' 39'' east.
+The waters of Castle Peak Bay enclosed in an area bounded by the shore-line of Castle Peak Bay to the north of a line drawn from position 22°22.359´ north, 113°57.647´ east to position 22°22.592´ north, 113°58.797´ east. (L.N. 128 of 2024)
 
 Cheung Chau
 
@@ -18,11 +18,11 @@ The waters of Cheung Chau Bay to the east of a line drawn between the two wester
 
 Kat O
 
-The waters enclosed within an area bounded on the north by a line drawn due west from Chek Kok Tau (North Point) to the meridian of longitude 114° 17' 03'' east, on the west of a line drawn due north from O Shi Kok along the meridian of longitude 114° 17' 03'' east to the northern boundary and on the east and south by the shore-line contained between Chek Kok Tau (North Point) and O Shi Kok.
+The waters enclosed within an area bounded on the north by a line drawn due west from Chek Kok Tau (North Point) to the meridian of longitude 114°17.198´ east, on the west of a line drawn due north from O Shi Kok along the meridian of longitude 114°17.198´ east to the northern boundary and on the east and south by the shore-line contained between Chek Kok Tau (North Point) and O Shi Kok. (L.N. 128 of 2024)
 
 Lau Fau Shan
 
-The waters enclosed in an area bounded by a straight line drawn between position 22° 28' 28'' north, 113° 56' 45'' east and position 22° 29' 33'' north, 113° 58' 06'' east and parallel lines drawn 120° from the above two positions respectively to the coast line.
+The waters enclosed in an area bounded by a straight line drawn between position 22°28.375´ north, 113°56.897´ east and position 22°29.459´ north, 113°58.247´ east and parallel lines drawn 120° from the above two positions respectively to the coast line. (L.N. 128 of 2024)
 
 Sai Kung
 
@@ -38,11 +38,11 @@ The area of water between Ma Wan (Island) and the mainland, bounded on the east 
 
 Silver Mine Bay
 
-The waters of Silver Mine Bay enclosed in an area bounded by the shore-line of Silver Mine Bay to the northwestward of a straight line drawn from Castle Rock to position 22° 16' 02'' north, 114° 01' 18'' east.
+The waters of Silver Mine Bay enclosed in an area bounded by the shore-line of Silver Mine Bay to the northwestward of a straight line drawn from Castle Rock to position 22°15.942´ north, 114°01.447´ east. (L.N. 128 of 2024)
 
 Stanley (East)
 
-The waters enclosed by the foreshore and northwestward of a line drawn from position 22° 13' 00'' north, 114° 13' 10'' east to position 22° 13' 59'' north, 114° 14' 00'' east.
+The waters enclosed by the foreshore and northwestward of a line drawn from position 22°12.908´ north, 114°13.314´ east to position 22°13.891´ north, 114°14.147´ east. (L.N. 128 of 2024)
 
 Stanley (West)
 
@@ -58,10 +58,12 @@ The waters of Tolo Harbour and Tide Cove enclosed to the westward of a line draw
 
 Tap Mun
 
-The waters enclosed in an area bounded by a straight line drawn from Cheung Mei Kok Point to Ma Yin or Junk Rock, a straight line drawn from Ma Yin or Junk Rock to position 22° 28' 12'' north, 114° 21' 02'' east and the shore-line contained between Cheung Mei Kok Point and position 22° 28' 12'' north, 114° 21' 20'' east.
+The waters enclosed in an area bounded by a straight line drawn from Cheung Mei Kok Point to Ma Yin or Junk Rock, a straight line drawn from Ma Yin or Junk Rock to position 22°28.108´ north, 114°21.181´ east and the shore-line contained between Cheung Mei Kok Point and position 22°28.108´ north, 114°21.481´ east. (L.N. 128 of 2024)
 
 Victoria
 
 On the east—a straight line drawn from the westernmost extremity of Siu Chau Wan Point to the westernmost extremity of A Kung Ngam Point (sometimes known as Kung Am);
 
 On the west—a straight line drawn from the westernmost point of the Island of Hong Kong to the westernmost point of Green Island, thence a straight line drawn from the westernmost point of Green Island to the south-easternmost point of Tsing Yi thence along the eastern and northern coast lines of Tsing Yi to the westernmost extremity of Tsing Yi and thence a straight line drawn true north therefrom to the mainland.
+
+Note: In this Schedule, the geographical co-ordinates of a position are based on the World Geodetic System 1984 (WGS 84). (L.N. 128 of 2024)
