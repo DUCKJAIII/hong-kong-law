@@ -16,7 +16,7 @@ Item | Enactment | Provision
 
 5. | (Repealed L.N. 226 of 2021)
 
-6. | Registration of Persons Regulations (Cap. 177 sub. leg. A) | Regulation 4(1)
+6. | (Repealed L.N. 142 of 2024)
 
 7. | Marriage Ordinance (Cap. 181) | Section 6
 

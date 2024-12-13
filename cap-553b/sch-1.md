@@ -36,7 +36,7 @@ Item | Enactment | Provision
 
 29. | Births and Deaths Registration Ordinance (Cap. 174) | Sections 12(2)(b)(i) and (c)(i) and 12A(b)(i) and (c)(i) (8 of 2006 s. 50)
 
-30. | Registration of Persons Regulations (Cap. 177 sub. leg. A) | Regulation 4(1) and (1B)(a)
+30. | (Repealed L.N. 142 of 2024)
 
 31. | Marriage Reform Ordinance (Cap. 178) | Section 9(4)(a)
 
