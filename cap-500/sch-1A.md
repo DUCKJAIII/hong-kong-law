@@ -196,7 +196,7 @@ Injury of Passengers
 
 Editorial Note:
 
-*1 | Amended from 113 100 to 128 821 with effect from 28 December 2019—see L.N. 189 of 2019.
+*1 | Amended from 128 821 to 151 880 with effect from 28 December 2024—see L.N. 188 of 2024.
 
 Article 22—Limits of Liability in Relation to Delay,
 
@@ -216,11 +216,11 @@ Baggage and Cargo
 
 Editorial Note:
 
-*2 | Amended from 4 694 to 5 346 with effect from 28 December 2019—see L.N. 189 of 2019.
+*2 | Amended from 5 346 to 6 303 with effect from 28 December 2024—see L.N. 188 of 2024.
 
-*3 | Amended from 1 131 to 1 288 with effect from 28 December 2019—see L.N. 189 of 2019.
+*3 | Amended from 1 288 to 1 519 with effect from 28 December 2024—see L.N. 188 of 2024.
 
-*4 | Amended from 19 to 22 with effect from 28 December 2019—see L.N. 189 of 2019.
+*4 | Amended from 22 to 26 with effect from 28 December 2024—see L.N. 188 of 2024.
 
 Article 23—Conversion of Monetary Units
 
