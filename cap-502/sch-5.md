@@ -6,9 +6,9 @@ Fire Safety Measures to be Complied with by Owners of Specified Commercial Build
 
 - The owners of a specified commercial building may be required to—
 
-  - (a) provide or improve the following fire service installations and equipment—
+  - (a) provide or improve the following fire service installation or equipment— (Amended 32 of 2024 s. 40)
 
-    - (i) emergency lighting within the common areas of a commercial building so as to facilitate the evacuation of occupants of the building in the event of a power failure;
+    - (i) emergency lighting within the common parts of a commercial building so as to facilitate the evacuation of occupants of the building in the event of a power failure; (Amended 32 of 2024 s. 40)
 
     - (ii) an automatic cut-off device for the mechanical ventilating system to limit the spread of smoke through the ventilating system, where one is provided (only if the system forms an integral part of the commercial building and also serves other separately occupied areas or parts of that building);
 
@@ -18,9 +18,9 @@ Fire Safety Measures to be Complied with by Owners of Specified Commercial Build
 
     - (v) an automatic sprinkler system with or without a direct link to the Fire Services Department, to control the spread of fire and sound an alarm; and
 
-    - (vi) fire service installations and equipment in accordance with the requirements specified in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer,
+    - (vi) fire service installation or equipment in accordance with the requirements specified in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer, (Amended 32 of 2024 s. 40)
 
-  - and the detailed specifications and requirements of the installations and equipment under subparagraphs (i) to (v) are set out in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer. An owner of an individual unit of the commercial building may be required by the Director of Fire Services to integrate the fire service installations and equipment in his unit with those fire service installations and equipment in other parts of the commercial building;
+  - and the detailed specifications and requirements of the installation or equipment under subparagraphs (i) to (v) are set out in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer. An owner of an individual unit of the commercial building may be required by the Director of Fire Services to integrate the fire service installation or equipment in his unit with the fire service installation or equipment in other parts of the commercial building; (Amended 32 of 2024 s. 40)
 
   - (b) ensure that the following construction requirements are met—
 

@@ -1,18 +1,18 @@
 # Schedule 2
 
-[ss. 5(1), (2), (10) & (13) & 25]
+[ss. 5(1) & (2) & 25] (Amended 32 of 2024 s. 29)
 
 Fire Safety Measures to be Complied with by Owners of Composite Buildings in Respect of Parts Intended for Domestic Purposes and by Owners of Domestic Buildings
 
-- 1. Provision of fire service installations and equipment In relation to the provision of fire service installations and equipment, requirements with which an owner of a composite building, in respect of a part intended for domestic purposes, and an owner of a domestic building can be directed to comply under section 5(1) and (2) of this Ordinance are the following—
+- 1. Provision of fire service installation or equipment (Amended 32 of 2024 s. 29) In relation to the provision of fire service installation or equipment, requirements with which an owner of a composite building, in respect of a part intended for domestic purposes, and an owner of a domestic building can be directed to comply under section 5(1) and (2) of this Ordinance are the following— (Amended 32 of 2024 s. 29)
 
   - (a) a requirement to provide or improve a fire hydrant and hose reel system as a source of water supply for fire fighting; (Amended 21 of 2024 s. 115)
 
   - (b) a requirement to provide or improve a manual fire alarm system to alert occupants of the building in the event of fire; and
 
-  - (c) a requirement to provide or improve emergency lighting within the common areas so as to facilitate the evacuation of occupants of the building in the event of a power failure.
+  - (c) a requirement to provide or improve emergency lighting within the common parts so as to facilitate the evacuation of occupants of the building in the event of a power failure. (Amended 32 of 2024 s. 29)
 
-- The detailed specifications and requirements of the installations and equipment under paragraphs (a) to (c) are set out in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer.
+- The detailed specifications and requirements of the installation or equipment under paragraphs (a) to (c) are set out in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer. (Amended 32 of 2024 s. 29)
 
 - 2. Fire safety construction In relation to fire safety construction, requirements with which an owner of a composite building, in respect of a part intended for domestic purposes, and an owner of a domestic building can be directed to comply under section 5(1) and (2) of this Ordinance are the following—
 

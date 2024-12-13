@@ -6,7 +6,7 @@ Fire Safety Measures to be Complied with by Owners of Prescribed Commercial Prem
 
 (Replaced 15 of 1998 s. 19)
 
-- 1. Provision of fire service installations and equipment In relation to the provision of fire service installations and equipment, requirements with which an owner of prescribed commercial premises can be directed to comply under section 5(1) of this Ordinance are the following— (Amended 15 of 1998 s. 19)
+- 1. Provision of fire service installation or equipment (Amended 32 of 2024 s. 38) In relation to the provision of fire service installation or equipment, requirements with which an owner of prescribed commercial premises can be directed to comply under section 5(1) of this Ordinance are the following— (Amended 15 of 1998 s. 19; 32 of 2024 s. 38)
 
   - (a) a requirement to install an automatic sprinkler system on the premises;
 
@@ -16,7 +16,7 @@ Fire Safety Measures to be Complied with by Owners of Prescribed Commercial Prem
 
     - (ii) also serves other premises located within that building;
 
-  - (c) in the case of prescribed commercial premises that are a shopping arcade—a requirement to install emergency lighting within the common areas of the arcade so as to facilitate the evacuation of the premises if the supply of electricity to the premises should fail;
+  - (c) in the case of prescribed commercial premises that are a shopping arcade—a requirement to install emergency lighting within the common parts of the arcade so as to facilitate the evacuation of the premises if the supply of electricity to the premises should fail; (Amended 32 of 2024 s. 38)
 
   - (d) a requirement to install on the premises one or more manual fire alarm so as to alert occupants, visitors and others in the event of a fire;
 

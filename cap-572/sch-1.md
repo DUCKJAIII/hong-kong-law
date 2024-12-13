@@ -1,10 +1,10 @@
 # Schedule 1
 
-[ss. 5(1), (2), (10) & (13) & 25]
+[ss. 5(1) & (2) & 25] (Amended 32 of 2024 s. 28)
 
 Fire Safety Measures to be Complied with by Owners of Composite Buildings in Respect of Parts Intended for Non-Domestic Purposes
 
-- 1. Provision of fire service installations and equipment In relation to the provision of fire service installations and equipment, requirements with which an owner of a composite building, in respect of a part intended for non-domestic purposes, can be directed to comply under section 5(1) and (2) of this Ordinance are the following—
+- 1. Provision of fire service installation or equipment (Amended 32 of 2024 s. 28) In relation to the provision of fire service installation or equipment, requirements with which an owner of a composite building, in respect of a part intended for non-domestic purposes, can be directed to comply under section 5(1) and (2) of this Ordinance are the following— (Amended 32 of 2024 s. 28)
 
   - (a) a requirement to provide or improve an automatic sprinkler system, with or without a direct link to the Fire Services Department, to control the spread of fire and sound an alarm;
 
@@ -12,13 +12,13 @@ Fire Safety Measures to be Complied with by Owners of Composite Buildings in Res
 
   - (c) a requirement to provide or improve a manual fire alarm system to alert occupants of the building in the event of fire;
 
-  - (d) a requirement to provide or improve emergency lighting within the common areas so as to facilitate the evacuation of occupants of the building in the event of a power failure;
+  - (d) a requirement to provide or improve emergency lighting within the common parts so as to facilitate the evacuation of occupants of the building in the event of a power failure; (Amended 32 of 2024 s. 28)
 
   - (e) a requirement to provide or improve an automatic cut-off device for the mechanical ventilating system to limit the spread of smoke through the ventilating system, where one is provided, but only if the system forms an integral part of the part of the building intended for non-domestic purposes and also serves other separately occupied areas or parts intended for non-domestic purposes; and
 
-  - (f) a requirement to provide or improve other fire service installations and equipment in accordance with the requirements specified in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer.
+  - (f) a requirement to provide or improve other fire service installation or equipment in accordance with the requirements specified in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer. (Amended 32 of 2024 s. 28)
 
-- The detailed specifications and requirements of the installations and equipment under paragraphs (a) to (e) are set out in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer.
+- The detailed specifications and requirements of the installation or equipment under paragraphs (a) to (e) are set out in the Code of Practice for Minimum Fire Service Installations and Equipment 1994, as published by the Director of Fire Services and printed by the Government Printer. (Amended 32 of 2024 s. 28)
 
 - 2. Fire safety construction In relation to fire safety construction, requirements with which an owner of a composite building, in respect of a part intended for non-domestic purposes, can be directed to comply under section 5(1) and (2) of this Ordinance are the following—
 

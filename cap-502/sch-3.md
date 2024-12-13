@@ -1,14 +1,16 @@
 # Schedule 3
 
-[ss. 5(2) & 25]
+[ss. 5(2) & 25 & Sch. 6]
+
+(Amended 32 of 2024 s. 39)
 
 Fire Safety Measures to be Complied with by Occupiers of Prescribed Commercial Premises
 
 (Replaced 15 of 1998 s. 20)
 
-- 1. Provision of fire service installations and equipment
+- 1. Provision of fire service installation or equipment (Amended 32 of 2024 s. 39)
 
-  - (1) In relation to the provision of fire service installations and equipment, requirements with which an occupier of prescribed commercial premises can be directed to comply under section 5(2) of this Ordinance are the following— (Amended 15 of 1998 s. 20)
+  - (1) In relation to the provision of fire service installation or equipment, requirements with which an occupier of prescribed commercial premises can be directed to comply under section 5(2) of this Ordinance are the following— (Amended 15 of 1998 s. 20; 32 of 2024 s. 39)
 
     - (a) a requirement to install an automatic cut-off device for a mechanical ventilating system installed on the premises, but only if the system does not serve other premises within the building where the premises are located and the system—
 

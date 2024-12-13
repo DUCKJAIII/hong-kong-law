@@ -4,7 +4,7 @@
 
 Fire Safety Measures to be Complied with by Occupiers of Composite Buildings in Respect of Parts Intended for Non-Domestic Purposes
 
-- 1. Provision of fire service installations and equipment In relation to the provision of fire service installations and equipment, requirements with which an occupier of a composite building, in respect of a part intended for non-domestic purposes can be directed to comply under section 5(3) of this Ordinance are the following—
+- 1. Provision of fire service installation or equipment (Amended 32 of 2024 s. 30) In relation to the provision of fire service installation or equipment, requirements with which an occupier of a composite building, in respect of a part intended for non-domestic purposes can be directed to comply under section 5(3) of this Ordinance are the following— (Amended 32 of 2024 s. 30)
 
   - (a) a requirement to provide or improve emergency lighting within the area he occupies so as to facilitate the evacuation of the area in the event of a power failure;
 
