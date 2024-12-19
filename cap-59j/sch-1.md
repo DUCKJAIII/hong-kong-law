@@ -1,8 +1,10 @@
-# FIRST SCHEDULE
+# First Schedule
 
-[regs. 5(1) & 18(1)(d)]
+[regs. 5 & 18]
 
-PROCEDURE FOR TESTING AND EXAMINING LIFTING APPLIANCES AND LIFTING GEAR
+(E.R. 6 of 2024)
+
+Procedure for Testing and Examining Lifting Appliances and Lifting Gear
 
 - 1.
 
@@ -20,11 +22,11 @@ PROCEDURE FOR TESTING AND EXAMINING LIFTING APPLIANCES AND LIFTING GEAR
 
     - (b) by means of a spring or hydraulic balance or a similar appliance, with a derrick at an angle to the horizontal which shall be specified in the certificate of the test.
 
-  - (3) In the case of a proof load applied under sub-paragraph (2)(a), after the movable weights have been hoisted, or in the case of a proof load applied under sub-paragraph (2)(b), after the proof load has been applied, the derrick shall be swung as far as practicable first in one direction and then in the other.
+  - (3) In the case of a proof load applied under subparagraph (2)(a), after the movable weights have been hoisted, or in the case of a proof load applied under subparagraph (2)(b), after the proof load has been applied, the derrick shall be swung as far as practicable first in one direction and then in the other.
 
 - 2.
 
-  - (1) Every crane and every lifting appliance, together with its accessories, other than a lifting appliance referred to in sub-paragraph (1), shall be tested with a proof load which shall exceed the safe working load as follows—
+  - (1) Every crane and every lifting appliance, together with its accessories, other than a lifting appliance referred to in subparagraph (1), shall be tested with a proof load which shall exceed the safe working load as follows—
 
     - (a) if the safe working load is less than 20 tonnes, the proof load shall exceed the safe working load by at least 25 per cent;
 
@@ -34,7 +36,7 @@ PROCEDURE FOR TESTING AND EXAMINING LIFTING APPLIANCES AND LIFTING GEAR
 
   - (2) The proof load shall be hoisted and then swung as far as is practicable first in one direction and then in the other.
 
-  - (3) Where a crane with a jib which has a variable vertical operating radius is to be tested, the test shall be carried out by applying a proof load in accordance with sub-paragraph (1) at both the maximum radius and the minimum radius of the jib.
+  - (3) Where a crane with a jib which has a variable vertical operating radius is to be tested, the test shall be carried out by applying a proof load in accordance with subparagraph (1) at both the maximum radius and the minimum radius of the jib.
 
   - (4) Where in testing a hydraulic crane it is, because of the limitation of pressure, impossible to hoist a load which exceeds the safe working load by 25 per cent, it is sufficient compliance with this paragraph if the crane has the greatest possible load applied to it.
 
