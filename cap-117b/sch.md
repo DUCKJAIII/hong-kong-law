@@ -14,7 +14,7 @@ Specification of Instruments
 
 - 3. | Lease chargeable with stamp duty under head 1(2)(b) in the First Schedule to the Ordinance and, if included in the same application for stamping under section 18F(1) of the Ordinance as the lease, its duplicate or counterpart chargeable with stamp duty under head 4 in that Schedule
 
-- 4. | Contract note of Hong Kong stock chargeable with stamp duty under head 2(1) or (2) in the First Schedule to the Ordinance and, if included in the same application for stamping under section 18F(1) of the Ordinance as the note, its duplicate or counterpart chargeable with stamp duty under head 4 in that Schedule (L.N. 92 of 2019)
+- 4. | Contract note of Hong Kong stock chargeable with stamp duty under head 2(1) in the First Schedule to the Ordinance and, if included in the same application for stamping under section 18F(1) of the Ordinance as the note, its duplicate or counterpart chargeable with stamp duty under head 4 in that Schedule (L.N. 92 of 2019; 33 of 2024 s. 10)
 
 - 5. | Instrument of transfer chargeable with stamp duty under head 2(3) or (4) in the First Schedule to the Ordinance and, if included in the same application for stamping under section 18F(1) of the Ordinance as the instrument, its duplicate or counterpart chargeable with stamp duty under head 4 in that Schedule (L.N. 92 of 2019)
 
