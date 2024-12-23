@@ -36,7 +36,7 @@ Requirements for Employment Agreement
 
 - 2. The employment agreement must not contain any provision that seeks to forgo the seafarer’s entitlement to paid leave.
 
-- 3. The employment agreement must contain provisions regarding the employer’s liability for the seafarer’s sickness or injury to the effect that—
+- 3. The employment agreement must contain provisions regarding the employer’s liability for the seafarer’s sickness or injury and related matters to the effect that— (L.N. 21 of 2024)
 
   - (a) the employer must bear the costs in respect of any sickness or injury of the seafarer—
 
@@ -62,7 +62,11 @@ Requirements for Employment Agreement
 
     - (ii) the expiry of 16 weeks from the commencement of sickness or the date of injury;
 
-  - (f) if the seafarer dies on board the ship or ashore in the course of employment, the employer must pay the burial or cremation expenses; and
+  - (f) if the seafarer dies on board the ship or ashore in the course of employment, the employer must— (L.N. 21 of 2024)
+
+    - (i) make arrangements for delivering the body or ashes of the seafarer in accordance with section 46A of the Merchant Shipping (Seafarers) (Working and Living Conditions) Regulation (Cap. 478 sub. leg. AF); and
+
+    - (ii) bear the burial or cremation expenses and the costs of the delivery; and (L.N. 21 of 2024)
 
   - (g) if the seafarer leaves any property on board the ship following the seafarer’s sickness, injury or death, the employer must take measures for safeguarding the property, and for returning the property to the seafarer or to the seafarer’s next of kin.
 
