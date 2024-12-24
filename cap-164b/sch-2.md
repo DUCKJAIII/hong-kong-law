@@ -1,10 +1,10 @@
-# SECOND SCHEDULE
+# Second Schedule
 
 [regs. 5B, 6, 7, 14 & 14A]
 
 (L.N. 197 of 2002; 24 of 2024 s. 89)
 
-FEES
+Fees
 
 Item | Particular | Fee $
 
