@@ -38,7 +38,7 @@ The Republic of Botswana
 
 The Federative Republic of Brazil
 
-Brunei Darussalam
+Negara Brunei Darussalam
 
 The Republic of Bulgaria
 
@@ -64,13 +64,15 @@ The People’s Republic of China
 
 The Republic of Colombia
 
-The Democratic Republic of Congo
+Union of the Comoros
 
-The Republic of Congo
+The Democratic Republic of the Congo
+
+The Republic of the Congo
 
 The Republic of Costa Rica
 
-The Republic of Cote d’Ivoire
+The Republic of Côte d’Ivoire
 
 The Republic of Croatia
 
@@ -95,6 +97,8 @@ The Arab Republic of Egypt
 The Republic of El Salvador
 
 Republic of Estonia
+
+The Kingdom of Eswatini
 
 European Union
 
@@ -122,7 +126,7 @@ The Republic of Guinea
 
 The Republic of Guinea-Bissau
 
-The Republic of Guyana
+The Cooperative Republic of Guyana
 
 The Republic of Haiti
 
@@ -132,11 +136,11 @@ The Republic of Honduras
 
 Hungary
 
-The Republic of Iceland
+Iceland
 
 The Republic of India
 
-The Republic of Indonesia
+Republic of Indonesia
 
 Ireland
 
@@ -176,8 +180,6 @@ The Grand Duchy of Luxembourg
 
 The Macao Special Administrative Region
 
-The Republic of Macedonia
-
 The Republic of Madagascar
 
 The Republic of Malawi
@@ -208,7 +210,7 @@ The Republic of the Union of Myanmar
 
 The Republic of Namibia
 
-The Federal Democratic Republic of Nepal
+Nepal
 
 The Kingdom of the Netherlands
 
@@ -219,6 +221,8 @@ The Republic of Nicaragua
 The Republic of Niger
 
 The Federal Republic of Nigeria
+
+The Republic of North Macedonia
 
 The Kingdom of Norway
 
@@ -256,7 +260,7 @@ Saint Vincent and the Grenadines
 
 The Independent State of Samoa
 
-The Kingdom of Saudi Arabia
+Kingdom of Saudi Arabia
 
 The Republic of Senegal
 
@@ -282,15 +286,15 @@ The Democratic Socialist Republic of Sri Lanka
 
 The Republic of Suriname
 
-The Kingdom of Swaziland
-
-The Kingdom of Sweden
+Sweden
 
 Swiss Confederation
 
 The Republic of Tajikistan
 
 The Kingdom of Thailand
+
+Democratic Republic of Timor-Leste
 
 The Republic of Togo
 
@@ -300,7 +304,7 @@ The Republic of Trinidad and Tobago
 
 The Republic of Tunisia
 
-The Republic of Turkey
+Republic of Türkiye
 
 The Republic of Uganda
 
@@ -320,14 +324,14 @@ Oriental Republic of Uruguay
 
 The Republic of Vanuatu
 
-The Bolivarian Republic of Venezuela
+Bolivarian Republic of Venezuela
 
 The Socialist Republic of Viet Nam
 
-The Republic of Yemen
+Republic of Yemen
 
 The Republic of Zambia
 
 The Republic of Zimbabwe
 
-(L.N. 218 of 2005; L.N. 255 of 2009; L.N. 65 of 2013; L.N. 71 of 2014; L.N. 124 of 2015; L.N. 19 of 2017)
+(L.N. 218 of 2005; L.N. 255 of 2009; L.N. 65 of 2013; L.N. 71 of 2014; L.N. 124 of 2015; L.N. 19 of 2017; L.N. 172 of 2024)
