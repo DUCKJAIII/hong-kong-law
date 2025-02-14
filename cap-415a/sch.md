@@ -1,6 +1,8 @@
 # Schedule
 
-[regs. 3, 4, 6, 7, 8, 9, 11 & 14]
+[regs. 3, 4, 4A, 6, 7, 8, 9, 11 & 14]
+
+(L.N. 176 of 2024)
 
 - Part 1 Fees for Registry of Shipping and Related Matters (other than tonnage measurement and marking of ships)
 
