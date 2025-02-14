@@ -6,6 +6,8 @@ Paris Convention Countries and WTO Members
 
 (Format changes—E.R. 2 of 2014) Countries which have acceded to the Paris Convention
 
+The Islamic Republic of Afghanistan
+
 The Republic of Albania
 
 The People’s Democratic Republic of Algeria
@@ -52,13 +54,15 @@ The Republic of Botswana
 
 The Federative Republic of Brazil
 
-Brunei Darussalam
+Negara Brunei Darussalam
 
 The Republic of Bulgaria
 
 The Burkina Faso
 
 The Republic of Burundi
+
+The Republic of Cabo Verde
 
 Kingdom of Cambodia
 
@@ -78,13 +82,13 @@ The Republic of Colombia
 
 Union of the Comoros
 
-The Democratic Republic of Congo
+The Democratic Republic of the Congo
 
-The Republic of Congo
+The Republic of the Congo
 
 The Republic of Costa Rica
 
-The Republic of Cote d’Ivoire
+The Republic of Côte d’Ivoire
 
 The Republic of Croatia
 
@@ -112,6 +116,10 @@ The Republic of Equatorial Guinea
 
 Republic of Estonia
 
+The Kingdom of Eswatini
+
+The Republic of Fiji
+
 The Republic of Finland
 
 The French Republic
@@ -134,7 +142,7 @@ The Republic of Guinea
 
 The Republic of Guinea-Bissau
 
-The Republic of Guyana
+The Cooperative Republic of Guyana
 
 The Republic of Haiti
 
@@ -146,11 +154,11 @@ The Republic of Honduras
 
 Hungary
 
-The Republic of Iceland
+Iceland
 
 The Republic of India
 
-The Republic of Indonesia
+Republic of Indonesia
 
 The Islamic Republic of Iran
 
@@ -172,6 +180,8 @@ The Republic of Kazakhstan
 
 The Republic of Kenya
 
+The Republic of Kiribati
+
 The Democratic People’s Republic of Korea
 
 Republic of Korea
@@ -184,21 +194,19 @@ The Lao People’s Democratic Republic
 
 Republic of Latvia
 
-The Republic of Lebanon
+The Lebanese Republic
 
 The Kingdom of Lesotho
 
 The Republic of Liberia
 
-Libya
+State of Libya
 
 The Principality of Liechtenstein
 
 The Republic of Lithuania
 
 The Grand Duchy of Luxembourg
-
-The Republic of Macedonia
 
 The Republic of Madagascar
 
@@ -228,7 +236,7 @@ The Republic of Mozambique
 
 The Republic of Namibia
 
-The Federal Democratic Republic of Nepal
+Nepal
 
 The Kingdom of the Netherlands
 
@@ -239,6 +247,8 @@ The Republic of Nicaragua
 The Republic of Niger
 
 The Federal Republic of Nigeria
+
+The Republic of North Macedonia
 
 The Kingdom of Norway
 
@@ -280,7 +290,7 @@ The Republic of San Marino
 
 The Democratic Republic of Sao Tome and Principe
 
-The Kingdom of Saudi Arabia
+Kingdom of Saudi Arabia
 
 The Republic of Senegal
 
@@ -306,9 +316,7 @@ The Republic of the Sudan
 
 The Republic of Suriname
 
-The Kingdom of Swaziland
-
-The Kingdom of Sweden
+Sweden
 
 Swiss Confederation
 
@@ -326,7 +334,7 @@ The Republic of Trinidad and Tobago
 
 The Republic of Tunisia
 
-The Republic of Turkey
+Republic of Türkiye
 
 Turkmenistan
 
@@ -348,11 +356,11 @@ Oriental Republic of Uruguay
 
 The Republic of Uzbekistan
 
-The Bolivarian Republic of Venezuela
+Bolivarian Republic of Venezuela
 
 The Socialist Republic of Viet Nam
 
-The Republic of Yemen
+Republic of Yemen
 
 The Republic of Zambia
 
@@ -394,7 +402,7 @@ The Republic of Botswana
 
 The Federative Republic of Brazil
 
-Brunei Darussalam
+Negara Brunei Darussalam
 
 The Republic of Bulgaria
 
@@ -420,13 +428,15 @@ The People’s Republic of China
 
 The Republic of Colombia
 
-The Democratic Republic of Congo
+Union of the Comoros
 
-The Republic of Congo
+The Democratic Republic of the Congo
+
+The Republic of the Congo
 
 The Republic of Costa Rica
 
-The Republic of Cote d’Ivoire
+The Republic of Côte d’Ivoire
 
 The Republic of Croatia
 
@@ -451,6 +461,8 @@ The Arab Republic of Egypt
 The Republic of El Salvador
 
 Republic of Estonia
+
+The Kingdom of Eswatini
 
 European Union
 
@@ -478,7 +490,7 @@ The Republic of Guinea
 
 The Republic of Guinea-Bissau
 
-The Republic of Guyana
+The Cooperative Republic of Guyana
 
 The Republic of Haiti
 
@@ -488,11 +500,11 @@ The Republic of Honduras
 
 Hungary
 
-The Republic of Iceland
+Iceland
 
 The Republic of India
 
-The Republic of Indonesia
+Republic of Indonesia
 
 Ireland
 
@@ -532,8 +544,6 @@ The Grand Duchy of Luxembourg
 
 The Macao Special Administrative Region
 
-The Republic of Macedonia
-
 The Republic of Madagascar
 
 The Republic of Malawi
@@ -564,7 +574,7 @@ The Republic of the Union of Myanmar
 
 The Republic of Namibia
 
-The Federal Democratic Republic of Nepal
+Nepal
 
 The Kingdom of the Netherlands
 
@@ -575,6 +585,8 @@ The Republic of Nicaragua
 The Republic of Niger
 
 The Federal Republic of Nigeria
+
+The Republic of North Macedonia
 
 The Kingdom of Norway
 
@@ -612,7 +624,7 @@ Saint Vincent and the Grenadines
 
 The Independent State of Samoa
 
-The Kingdom of Saudi Arabia
+Kingdom of Saudi Arabia
 
 The Republic of Senegal
 
@@ -638,15 +650,15 @@ The Democratic Socialist Republic of Sri Lanka
 
 The Republic of Suriname
 
-The Kingdom of Swaziland
-
-The Kingdom of Sweden
+Sweden
 
 Swiss Confederation
 
 The Republic of Tajikistan
 
 The Kingdom of Thailand
+
+Democratic Republic of Timor-Leste
 
 The Republic of Togo
 
@@ -656,7 +668,7 @@ The Republic of Trinidad and Tobago
 
 The Republic of Tunisia
 
-The Republic of Turkey
+Republic of Türkiye
 
 The Republic of Uganda
 
@@ -676,14 +688,14 @@ Oriental Republic of Uruguay
 
 The Republic of Vanuatu
 
-The Bolivarian Republic of Venezuela
+Bolivarian Republic of Venezuela
 
 The Socialist Republic of Viet Nam
 
-The Republic of Yemen
+Republic of Yemen
 
 The Republic of Zambia
 
 The Republic of Zimbabwe
 
-(Schedule 1 amended L.N. 181 of 2002; L.N. 216 of 2005; L.N. 254 of 2009; L.N. 64 of 2013; L.N. 70 of 2014; L.N. 123 of 2015; L.N. 18 of 2017)
+(Schedule 1 amended L.N. 181 of 2002; L.N. 216 of 2005; L.N. 254 of 2009; L.N. 64 of 2013; L.N. 70 of 2014; L.N. 123 of 2015; L.N. 18 of 2017; L.N. 171 of 2024)
