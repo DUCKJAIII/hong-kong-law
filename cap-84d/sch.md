@@ -44,9 +44,9 @@
 
   - 5C. An additional pilotage due of $4,605 is payable for any pilotage service performed if a pilot is required to board, or disembark from, a ship in Tolo Harbour. (L.N. 146 of 2019; 12 of 2022 s. 16)
 
-  - 5D. An additional pilotage due of $10,350 is payable for any pilotage service performed if a pilot is required to board, or disembark from, a ship at the pilot boarding station described in item 6 of Schedule 2 to the Ordinance (area off Ping Chau in Mirs Bay). (L.N. 146 of 2019)
+  - 5D. An additional pilotage due of $4,230 is payable for any pilotage service performed if a pilot is required to board, or disembark from, a ship at the pilot boarding station described in item 6 of Schedule 2 to the Ordinance (area off Ping Chau in Mirs Bay). (L.N. 146 of 2019; L.N. 1 of 2025)
 
-  - 5E. An additional pilotage due of $12,150 is payable for any pilotage service performed if a pilot is required to board, or disembark from, a ship at—
+  - 5E. An additional pilotage due of $7,400 is payable for any pilotage service performed if a pilot is required to board, or disembark from, a ship at— (L.N. 1 of 2025)
 
     - (a) the pilot boarding station described in item 7 of Schedule 2 to the Ordinance (area off Crooked Island in Mirs Bay); or
 
