@@ -46,9 +46,7 @@ Item | Substance
 
 21. | Alpha-phenylacetoacetamide (α-乙酰乙酰苯胺) (*) (Added L.N. 91 of 2020)
 
-22. | 3,4-MDP-2-P methyl glycidate (3,4-亞甲基二氧苯基-2-丙酮甲基縮水甘油) (*) (Added L.N. 91 of 2020)
-
-23. | 3,4-MDP-2-P methyl glycidic acid (3,4-亞甲基二氧苯基-2-丙酮甲基縮水甘油酸) (*) (Added L.N. 91 of 2020)
+22-23. | (Repealed L.N. 23 of 2025)
 
 24. | Methyl alpha-phenylacetoacetate (α-苯乙酰乙酸甲酯) (*) (Added L.N. 91 of 2021)
 
@@ -57,6 +55,14 @@ Item | Substance
 26. | Norfentanyl (去甲芬太尼) (*) (Added L.N. 198 of 2022)
 
 27. | Tert-butyl 4-(phenylamino)piperidine-1-carboxylate (4- 苯胺基哌啶 -1- 羧酸叔丁酯) (*) (Added L.N. 198 of 2022)
+
+28. | 1-boc-4-piperidone (1-boc-4-哌啶酮) (*) (Added L.N. 23 of 2025)
+
+29. | 3,4-MDP-2-P methyl glycidic acid and its methyl, ethyl, propyl, isopropyl, butyl, isobutyl, sec-buty1 and tert-butyl esters (3,4-亞甲基二氧苯基-2-丙酮甲基縮水甘油酸及其甲酯、乙酯、丙酯、異丙酯、丁酯、異丁酯、仲丁酯及叔丁酯) (*) (Added L.N. 23 of 2025)
+
+30. | 4-piperidone (4-哌啶酮) (*) (Added L.N. 23 of 2025)
+
+31. | P-2-P methyl glycidic acid and its methyl, ethyl, propyl, isopropyl, butyl, isobutyl, sec-buty1 and tert-butyl esters (1-苯基-2-丙酮甲基縮水甘油酸及其甲酯、乙酯、丙酯、異丙酯、丁酯、異丁酯、仲丁酯及叔丁酯) (*) (Added L.N. 23 of 2025)
 
 (*) | Including the salts of these substances whenever the existence of such salts is possible.
 
