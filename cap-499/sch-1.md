@@ -8,6 +8,8 @@ In this Ordinance, unless the context otherwise requires—
 
 - abattoir (屠場) means premises or a place habitually used for the slaughter of animals for human consumption;
 
+- air quality objective (空氣質素指標) means the air quality objectives prescribed in Schedule 5 to the Air Pollution Control Ordinance (Cap. 311); (Added 5 of 2025 s. 24)
+
 - aircraft maintenance and repair plant (飛機維修與修理廠) means a place, building or structure where aircraft or its parts are stored, repaired, washed or greased;
 
 - Appeal Board (上訴委員會) means the appeal board constituted under section 19;

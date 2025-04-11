@@ -14,7 +14,7 @@ I/We* enclose the application fee of $. as prescribed in the Third Schedule to t
 
 This application, including plans and specifications, comprises . pages.
 
-Dated this . day of . 19 . .
+Dated this . day of . .
 
 Signature of Applicant
 
@@ -36,7 +36,7 @@ Name of Qualified Engineer/Authorized Person (Surname First) | Correspondence Ad
 
 4. Premises where the specified process is to be conducted
 
-Name of the Premises (if any) | Address | Telephone Number
+Name of the Premises (if any) | Address or Location of the Premises | Telephone Number
 
 English | Chinese
 
@@ -52,7 +52,7 @@ Nature of Tenure | Name of Air Control Zone in which the Premises are Located
 
 5. Nature of Work
 
-Classification of Specified Process under Application | Mode of Operation (Continuous/Batch) | Installed/Processing* Capacity | Silo Capacity (for Cement Works only) | Total No. of Emission Points
+Classification of Specified Process under Application | Mode of Operation (Continuous/Batch) | Installed/Processing* Capacity | Total Bulk Storage Capacity (for Cement Works only) | Total No. of Emission Points
 
 6. Noxious or Offensive Emissions
 
@@ -96,7 +96,7 @@ Please provide (1) A block plan, drawn to a scale of 1:500 and prepared by an au
 
 (2) This application is subject to public notification provision pursuant to section 14 of the Air Pollution Control Ordinance. The applicant, however, may apply to withhold any information contained in this application from public notification to the extent as permitted under section 40 of the Ordinance. (3) The expense in public notification in causing a notice to be published in an English language and a Chinese language newspaper shall be met by the applicant himself. (4) The Authority may, not earlier than 40 days after the last notice is published in the newspaper, either grant or refuse to grant the licence. (5) The prescribed fee for application is NOT refundable. (6) Any person who provides information which he knows to be incorrect in a material respect or recklessly makes any statement which is incorrect in a material respect or knowingly omits any material particular commits an offence and is liable to a fine at level 5.
 
-(L.N. 311 of 1993; L.N. 212 of 1996; L.N. 577 of 1997; E.R. 4 of 2021)
+(L.N. 311 of 1993; L.N. 212 of 1996; L.N. 577 of 1997; E.R. 4 of 2021; 5 of 2025 s. 19)
 
 _
 
@@ -108,7 +108,7 @@ To: The Authority
 
 1. I/We* the undersigned, being the licence holder of the undermentioned licence, hereby apply under Section 16 of the Air Pollution Control Ordinance for the renewal of a licence for the conduct of the undermentioned specified process. I/We* hereby declare that the particulars of the undermentioned specified process, including any chimney and relevant plant, nature and emission of any air pollutant, the fuel usage, raw materials and products are substantially unchanged and that the following particulars provided are correct.
 
-Dated this . day of . 19 . .
+Dated this . day of . .
 
 Signature of Applicant
 
@@ -126,7 +126,7 @@ English | Chinese
 
 3. Premises where the specified process is conducted
 
-Name of the Premises (if any) | Address | Telephone Number
+Name of the Premises (if any) | Address or Location of the Premises | Telephone Number
 
 English | Chinese
 
@@ -140,7 +140,7 @@ Nature of Tenure | Name of Air Control Zone in which the Premises are Located
 
 4. Nature of Work
 
-Existing Licence No. | Expiry Date | Classification of Specified Process under Application | Mode of Operation (Continuous/Batch) | Installed/ Processing* Capacity | Silo Capacity (for Cement Works Only) | Total No. of Emission Points
+Existing Licence No. | Expiry Date | Classification of Specified Process under Application | Mode of Operation (Continuous/Batch) | Installed/ Processing* Capacity | Total Bulk Storage Capacity (for Cement Works Only) | Total No. of Emission Points
 
 5. Notes
 
@@ -148,7 +148,7 @@ Any person who provides information which he knows to be incorrect in a material
 
 * Delete if not applicable.
 
-(L.N. 311 of 1993; L.N. 212 of 1996; E.R. 4 of 2021)
+(L.N. 311 of 1993; L.N. 212 of 1996; E.R. 4 of 2021; 5 of 2025 s. 19)
 
 _
 
@@ -164,7 +164,7 @@ I/We* enclose the application fee of $. as prescribed in the Third Schedule to t
 
 This application, including plans and specifications, comprises . pages.
 
-Dated this . day of . 19 . .
+Dated this . day of . .
 
 Signature of Applicant
 
@@ -186,7 +186,7 @@ Name of Qualified Engineer/Authorized Person (Surname First) | Correspondence Ad
 
 4. Premises where the specified process is conducted
 
-Name of the Premises (if any) | Address | Telephone Number
+Name of the Premises (if any) | Address or Location of the Premises | Telephone Number
 
 English | Chinese
 
@@ -208,7 +208,7 @@ Existing Licence/ Exemption* No. | Expiry Date (if applicable) | Classification 
 
 Existing Licence/ Exemption* | Proposed Variation | Existing Licence/ Exemption* | Proposed Variation
 
-Silo Capacity (for Cement Works Only) | Total No. of Emission Points
+Total Bulk Storage Capacity (for Cement Works Only) | Total No. of Emission Points
 
 Existing Licence/Exemption* | Proposed Variation | Existing Licence/Exemption* | Proposed Variation
 
@@ -270,7 +270,7 @@ Please provide, wherever applicable, (1) A block plan, drawn to a scale of 1:500
 
 (3) The expense in public notification in causing a notice to be published in an English language and a Chinese language newspaper shall be met by the applicant himself. (4) The Authority may grant the application, with or without modification, or refuse to grant it but shall not do so earlier than 30 or 40 days, respectively for variation or cancellation of any term or condition of exemption and variation of a licence, after the last notice is published in a newspaper. (5) The prescribed fee for application is NOT refundable. (6) Any person who provides information which he knows to be incorrect in a material respect or recklessly makes any statement which is incorrect in a material respect or knowingly omits any material particular commits an offence and is liable to a fine at level 5.
 
-(L.N. 311 of 1993; L.N. 212 of 1996; L.N. 577 of 1997; E.R. 4 of 2021)
+(L.N. 311 of 1993; L.N. 212 of 1996; L.N. 577 of 1997; E.R. 4 of 2021; 5 of 2025 s. 19)
 
 _
 
@@ -284,7 +284,7 @@ To: The Authority
 
 We enclose the application fee of $. as prescribed in the Third Schedule to these regulations.
 
-Dated this . day of . 19 . .
+Dated this . day of . .
 
 Signature of Applicant | (i)
 
@@ -306,7 +306,7 @@ English | Chinese
 
 3. Premises where the specified process is conducted
 
-Name of the Premises (if any) | Address | Telephone Number
+Name of the Premises (if any) | Address or Location of the Premises | Telephone Number
 
 English | Chinese
 
@@ -320,7 +320,7 @@ Nature of Tenure | Name of Air Control Zone in which the Premises are Located
 
 4. Nature of Work
 
-Existing Licence No. | Expiry Date | Classification of Specified Process under Application | Mode of Operation (Continuous/Batch) | Installed/ Processing* Capacity | Silo Capacity (for Cement Works Only) | Total No. of Emission Points
+Existing Licence No. | Expiry Date | Classification of Specified Process under Application | Mode of Operation (Continuous/Batch) | Installed/ Processing* Capacity | Total Bulk Storage Capacity (for Cement Works Only) | Total No. of Emission Points
 
 5. Notes
 
@@ -328,7 +328,7 @@ Existing Licence No. | Expiry Date | Classification of Specified Process under A
 
 * Delete if not applicable.
 
-(L.N. 311 of 1993; L.N. 212 of 1996; L.N. 577 of 1997; E.R. 4 of 2021)
+(L.N. 311 of 1993; L.N. 212 of 1996; L.N. 577 of 1997; E.R. 4 of 2021; 5 of 2025 s. 19)
 
 _
 
@@ -356,7 +356,7 @@ Name of Applicant:
 
 Purpose of the Application:
 
-Address of the Premises Where the Specified Process Is To Be Conducted:
+Address or Location of the Premises Where the Specified Process Is To Be Conducted:
 
 4. | Relevant Air Quality Objective(s) being Threatened:
 
@@ -364,11 +364,11 @@ Address of the Premises Where the Specified Process Is To Be Conducted:
 
 (Signature) Objector
 
-Dated this . day of . 19 .
+Dated this . day of .
 
 Copy to the Secretary for Environment and Ecology * Delete if not applicable.
 
-(L.N. 244 of 1989; L.N. 212 of 1996; 78 of 1999 s. 7; L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022)
+(L.N. 244 of 1989; L.N. 212 of 1996; 78 of 1999 s. 7; L.N. 106 of 2002; L.N. 130 of 2007; L.N. 144 of 2022; 5 of 2025 s. 19)
 
 _
 
@@ -386,21 +386,21 @@ Full Name of Licence Holder
 
 to use or permit to be used the premises at
 
-Full Address of the premises at which the specified process is to be conducted
+Full Address or Location of the premises at which the specified process is to be conducted
 
 for the conduct of the specified process described in Part B subject to the terms and conditions described in or attached to Part C of this licence.
 
-This licence shall be effective from the . day of . 19 . and expire on the . day of . 19 .
+This licence shall be effective from the . day of . and expire on the . day of .
 
 for Authority
 
-Dated this . day of . 19 .
+Dated this . day of .
 
 NOTE: | (a) | This licence consists of three parts, respectively Part A (Main Licence), Part B (Process Description) and Part C (Terms and Conditions).
 
 (b) | If any variation of this licence is required, the licence holder shall apply for the variation of the licence in accordance with section 18 of the Air Pollution Control Ordinance.
 
-(c) | Application for renewal of licence must be made not earlier than 120 days before and not later than 60 days after the date of expiry of this licence.
+(c) | Application for renewal of licence must be made not earlier than 120 days before but not later than 1 day before the date of expiry of this licence.
 
 (d) | A licence holder who contravenes any term or condition of this licence and who is convicted of an offence under section 30A of the Ordinance is liable to a fine at level 6 on conviction for a first offence and $200,000 and imprisonment for 6 months for a second or subsequent offence and, in addition, to a daily fine of $20,000 for a continuing offence.
 
@@ -408,13 +408,13 @@ NOTE: | (a) | This licence consists of three parts, respectively Part A (Main Li
 
 PART B (Process Description):
 
-Hereunder is the brief description of the process to be conducted in the premises mentioned in Part A of this licence. A more exact description of the process is contained in application of registration no. .dated the . day of . 19 .
+Hereunder is the brief description of the process to be conducted in the premises mentioned in Part A of this licence. A more exact description of the process is contained in application of registration no. .dated the . day of .
 
 1. | Classification of specified process:
 
 2. | Installed/Processing* Capacity:
 
-3. | Silo Capacity (for Cement Works only):
+3. | Total Bulk Storage Capacity (for Cement Works only):
 
 4. | Fuel Usage:
 
@@ -438,7 +438,7 @@ The Authority grants this licence to the licence holder to use or permit to be u
 
 (Hereunder insert the terms and conditions to be imposed to this licence—sections 15(4) and 16(5) of the Air Pollution Control Ordinance)
 
-* Delete if not applicable. (L.N. 311 of 1993; L.N. 212 of 1996; E.R. 4 of 2021)
+* Delete if not applicable. (L.N. 311 of 1993; L.N. 212 of 1996; E.R. 4 of 2021; 5 of 2025 s. 19)
 
 _
 
@@ -456,13 +456,13 @@ Full name of exemption holder
 
 from the operation of section 13 in respect of the premises at
 
-Full address of the premises at which the specified process is to be conducted
+Full address or location of the premises at which the specified process is to be conducted
 
 which are being used or being developed for use for the conduct of the specified process as described in Part B of this exemption.
 
 for Authority
 
-Dated this . day of . 19 .
+Dated this . day of .
 
 NOTE: | (a) | This exemption consists of three parts, respectively Part A (Main Exemption), Part B (Process Description) and Part C (Terms and Conditions).
 
@@ -482,7 +482,7 @@ Hereunder is the brief description of the process to be conducted in the premise
 
 2. | Installed/Processing* Capacity:
 
-3. | Silo Capacity (for Cement Works only):
+3. | Total Bulk Storage Capacity (for Cement Works only):
 
 4. | Fuel Usage:
 
@@ -502,10 +502,10 @@ Normal | Maximum | Normal | Maximum
 
 PART C (Terms and Conditions):
 
-The Authority has imposed by notice in writing to the exemption holder on the . day of . 19 . in relation to this exemption terms and conditions in accordance with section 22 of the Ordinance. This exemption shall continue in force subject to the observance of the terms and conditions which are contained in the said notice and reproduced below:
+The Authority has imposed by notice in writing to the exemption holder on the . day of . in relation to this exemption terms and conditions in accordance with section 22 of the Ordinance. This exemption shall continue in force subject to the observance of the terms and conditions which are contained in the said notice and reproduced below:
 
 (Hereunder insert the terms and conditions in relation to this exemption—section 22 of the Air Pollution Control Ordinance)
 
 * Delete if not applicable.
 
-(L.N. 311 of 1993; L.N. 212 of 1996; E.R. 4 of 2021)
+(L.N. 311 of 1993; L.N. 212 of 1996; E.R. 4 of 2021; 5 of 2025 s. 19)
