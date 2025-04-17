@@ -1358,7 +1358,7 @@ Division 2—Administrative Arrangements
 
     - 80. Means of communication to be used
 
-      - (1) Subject to these articles, anything sent or supplied by or to the company under these articles may be sent or supplied in any way in which Part 18 of the Ordinance provides for documents or information to be sent or supplied by or to the company for the purposes of the Ordinance.
+      - (1) Subject to these articles, anything sent or supplied by or to the company may be sent or supplied in any way in which Part 18 of the Ordinance provides for documents or information to be sent or supplied by or to the company for the purposes of the Ordinance. (1 of 2025 s. 24)
 
       - (2) Subject to these articles, any notice or document to be sent or supplied to a director in connection with the taking of decisions by directors may also be sent or supplied by the means by which that director has asked to be sent or supplied with such a notice or document for the time being.
 
