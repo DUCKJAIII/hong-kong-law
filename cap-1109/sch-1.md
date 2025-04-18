@@ -948,17 +948,7 @@ Honorary and Emeritus Professors
 
 - 2. An Honorary or Emeritus Professor shall not ex officio be a member of the Senate or of any Faculty, Department or School of Studies. (Amended L.N. 452 of 1994; L.N. 174 of 2010)
 
-STATUTE 22
-
-Retirement of Certain Officers and Academic Staff
-
-- All salaried officers (other than the Vice-Chancellor and the Provost) and teachers— (Amended 28 of 2023 s. 17)
-
-  - (a) shall vacate their offices or appointments by 31 July following the date on which they attain the age of 60 years unless the Council by a vote of at least two-thirds of the number of members present shall request any such person to continue in his office or appointment for such period thereafter as it shall from time to time determine; or
-
-  - (b) may retire, or upon the direction of the Council shall retire, at any time after attaining the age of 55 and before attaining the age of 60.
-
-STATUTE 23
+STATUTE 22 (Repealed L.N. 31 of 2025) STATUTE 23
 
 Resignations
 
@@ -1090,11 +1080,7 @@ Degree and Other Awards
 
   - (b) submitted a thesis which is certified by examiners to make a distinct contribution to the knowledge or understanding of the subject and to afford evidence of originality shown either by the discovery of new facts or by the exercise of independent critical power.
 
-- 8. Save as provided in paragraphs 10 and 11, the degree of Doctor of Literature, Doctor of Science, Doctor of Social Science, Doctor of Business Administration or Doctor of Medicine shall not be conferred upon any person unless— (Amended L.N. 31 of 1981)
-
-  - (a) he shall be a graduate of the University of not less than 7 years standing; and
-
-  - (b) he shall have made in the opinion of the examiners a sustained contribution of distinction to the advancement of his subject.
+- 8. (Repealed L.N. 31 of 2025)
 
 - 9.
 
