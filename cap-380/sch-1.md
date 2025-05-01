@@ -1,8 +1,10 @@
-# Schedule
+# Schedule 1
 
 [ss. 3 & 28]
 
 Protection of Wages on Insolvency Fund Board
+
+(Renumbered 4 of 2022 s. 30)
 
 - 1. Status of Board The Board shall not be the servant or agent of the Government nor shall it enjoy any status, immunity or privilege of the Government. (Amended 23 of 2002 s. 32)
 
