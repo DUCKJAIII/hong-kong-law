@@ -54,6 +54,36 @@ Ballot Paper for Functional Constituency
 
 _
 
+Form 3(c)
+
+Ballot Paper for Functional Constituency
+
+- # A code will be assigned to the functional constituency concerned. Only the appropriate code will be printed.
+
+- * Only the appropriate information will be printed.
+
+- @ The code assigned for the relevant functional constituency will precede the number allocated to each candidate.
+
+(8 of 2025 s. 24)
+
+_
+
+Form 3(d)
+
+Ballot Paper for Functional Constituency
+
+(More than One Vacancy)
+
+- # A code will be assigned to the functional constituency concerned. Only the appropriate code will be printed.
+
+- * Only the appropriate information will be printed.
+
+- @ The code assigned for the relevant functional constituency will precede the number allocated to each candidate.
+
+(8 of 2025 s. 24)
+
+_
+
 Form 4 (Repealed L.N. 84 of 2004)
 
 _
