@@ -1,5 +1,7 @@
 Marine Safety (Alcohol and Drugs) (Approved Instrument Types and Specified Tests) Notice
 
-(Made by the Director of Marine under section 46 of the Marine Safety (Alcohol and Drugs) Ordinance (Cap. 649))
+(Cap. 649, section 46)
+
+(Enacting provision omitted—E.R. 1 of 2025)
 
 [1 January 2025] L.N. 147 of 2024

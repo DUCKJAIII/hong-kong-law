@@ -436,11 +436,11 @@ Fees
 
   - 23. | Section 128(1)(a)(ii) | For requesting the Authority to relax rules under section 130(1) of the Ordinance | 30,000
 
-  - 24. | Section 128(1)(a)(ii) | For requesting the Authority to extend under rule 8 of the Insurance (Submission of Statements, Reports and Information) Rules the specified period referred to in rule 3(2), 4(1), (2), (3) or (4), 6(1) or 7(1) of those Rules | 2,000
+  - 24. | Section 128(1)(a)(ii) | For requesting the Authority to extend under rule 8 of the Insurance (Submission of Statements, Reports and Information) Rules (Cap. 41 sub. leg. S) the specified period referred to in rule 3(2), 4(1), (2), (3) or (4), 6(1) or 7(1) of those Rules | 2,000
 
-  - (L.N. 57 of 2017; L.N. 43 of 2019; L.N. 263 of 2020; L.N. 55 of 2024)
+  - (L.N. 57 of 2017; L.N. 43 of 2019; L.N. 263 of 2020; L.N. 55 of 2024; E.R. 1 of 2025)
 
-- Part 2 Fees Payable under Insurance (Valuation and Capital) Rules
+- Part 2 Fees Payable under Insurance (Valuation and Capital) Rules (Cap. 41 sub. leg. R) (E.R. 1 of 2025)
 
 - Column 1 | Column 2 | Column 3 | Column 4
 

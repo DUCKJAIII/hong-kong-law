@@ -2,4 +2,4 @@ An Ordinance to provide for the extension of certain Government leases of land; 
 
 [5 July 2024]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2025)

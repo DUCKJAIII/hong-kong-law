@@ -2,4 +2,4 @@ An Ordinance to make provision for the incorporation of the Hong Kong Institute 
 
 [8 November 2024]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2025)

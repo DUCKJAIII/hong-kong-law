@@ -1,5 +1,7 @@
 Court Proceedings (Electronic Technology) (Small Claims Tribunal) Rules
 
-(Made by the Chief Justice under section 26 of the Court Proceedings (Electronic Technology) Ordinance (Cap. 638))
+(Cap. 638, section 26)
+
+(Enacting provision omitted—E.R. 1 of 2025)
 
 [31 October 2024]

@@ -36,7 +36,7 @@ Copies, Translation, Transcription, Authentication and Searches
 
 5. | Copy of a document made in the registry of the tribunal, per page (L.N. 112 of 2024) | 4
 
-Note (with no legislative effect)— No fee is payable for the copy if it is an electronic copy obtained from a designated information system: see rule 4 of the Court Proceedings (Electronic Technology) (Small Claims Tribunal) (Electronic Fees) Rules.
+Note (with no legislative effect)— No fee is payable for the copy if it is an electronic copy obtained from a designated information system: see rule 4 of the Court Proceedings (Electronic Technology) (Small Claims Tribunal) (Electronic Fees) Rules (Cap. 638 sub. leg. I). (E.R. 1 of 2025)
 
 6. | Copy of a document made in the registry of the tribunal and certification— (L.N. 112 of 2024)
 

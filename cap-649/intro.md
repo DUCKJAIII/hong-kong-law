@@ -2,4 +2,4 @@ An Ordinance to provide for restrictions in connection with operating vessels, a
 
 [1 January 2025] L.N. 147 of 2024
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2025)

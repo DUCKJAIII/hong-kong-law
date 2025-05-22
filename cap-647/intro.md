@@ -2,4 +2,4 @@ An Ordinance to provide for the incurrence of points for various taxi-driver-rel
 
 [22 September 2024]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2025)
