@@ -15,3 +15,5 @@ Addiction Treatment Centres
 - 5. Those parts of the buildings situated on the island of Hei Ling Chau, known as the Nei Kwu Correctional Institution
 
 - 6. The place and buildings situated at 163 Ho Sheung Heung Road, Sheung Shui, New Territories, known as the Lo Wu Correctional Institution
+
+- 7. The place and buildings situated at 399 Clear Water Bay Road, Sai Kung, New Territories, known as the Pik Uk Correctional Institution (L.N. 48 of 2025)
