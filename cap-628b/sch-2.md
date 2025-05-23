@@ -96,7 +96,7 @@ Qualifying Criteria to be Met to be Internal LAC Debt Instrument
 
       - (ii) an explanation of why such a conversion method would help to ensure or maintain the viability of the material subsidiary; and
 
-    - (d) for an instrument issued directly to a group company of the material subsidiary that is established or incorporated in a non-Hong Kong jurisdiction, the terms and conditions of the instrument identify—
+    - (d) for an instrument issued directly to a group company of the material subsidiary that is established or incorporated in a non-Hong Kong jurisdiction and is not a re-domiciled entity, the terms and conditions of the instrument identify— (14 of 2025 s. 282)
 
       - (i) the jurisdiction of incorporation of the group company to which it is issued; and
 
@@ -110,7 +110,7 @@ Qualifying Criteria to be Met to be Internal LAC Debt Instrument
 
       - (ii) if the material subsidiary is an HK holding company or HK affiliated operational entity—a relevant authorized institution has ceased, or is likely to cease, to be viable and there is no reasonable prospect that private sector action (outside of resolution) would result in it again becoming viable within a reasonable period (in both cases, without taking into account the write-down or conversion into ordinary shares of any LAC debt instruments); and
 
-    - (b) for an instrument issued directly to a group company established or incorporated in a non-Hong Kong jurisdiction, the resolution authority notifying the material subsidiary in writing that—
+    - (b) for an instrument issued directly to a group company established or incorporated in a non-Hong Kong jurisdiction that is not a re-domiciled entity, the resolution authority notifying the material subsidiary in writing that— (14 of 2025 s. 282)
 
       - (i) the resolution authority has notified the home authority of the resolution authority’s intention to notify the material subsidiary under paragraph (a); and
 

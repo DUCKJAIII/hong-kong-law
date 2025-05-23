@@ -40,6 +40,8 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
   - (L.N. 170 of 2023)
 
+    - (3) For the purposes of sections 2 and 3 of Part 3 of this Schedule, a category 1 institution that is a re-domiciled entity is to be regarded as being incorporated in Hong Kong. (14 of 2025 s. 191)
+
 - Part 2 Classes of Assets which may be Included in HQLA for
 
 - Calculating LCR
@@ -106,7 +108,17 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
   - 2. Qualifying criteria—marketable debt securities (level 1 assets) under section 1(d) of Part 2 of this Schedule
 
-    - (1) A marketable debt security issued by the sovereign or central bank of a country does not fall within section 1(d) of Part 2 of this Schedule, unless the category 1 institution holding the debt security is incorporated in that country or carries on a banking business, through a branch or subsidiary, in that country.
+    - (1) A marketable debt security does not fall within section 1(d) of Part 2 of this Schedule, unless it is issued by—
+
+      - (a) the sovereign or central bank of the country in which the category 1 institution holding the debt security is incorporated; or
+
+      - (b) the sovereign or central bank of the country in which that institution carries on a banking business through a branch or subsidiary. (14 of 2025 s. 191)
+
+    - (1A) To avoid doubt—
+
+      - (a) in relation to a category 1 institution incorporated in a place that is part of a country (Country B), the reference in subsection (1)(a) to “the sovereign or central bank of the country in which the category 1 institution holding the debt security is incorporated” includes the sovereign or central bank of Country B; and
+
+      - (b) in relation to a category 1 institution that carries on, in a place that is part of Country B, a banking business through a branch or subsidiary, the reference in subsection (1)(b) to “the sovereign or central bank of the country in which that institution carries on a banking business through a branch or subsidiary” includes the sovereign or central bank of Country B. (14 of 2025 s. 191)
 
     - (2) To avoid doubt, if a marketable debt security, issued by a sovereign or central bank and with a risk-weight of 20% under the standardized (credit risk) approach, falls within both sections 1(d) and 2(a) of Part 2 of this Schedule, it may, at the discretion of the category 1 institution, be treated as falling within section 1(d) of that Part.
 
@@ -116,9 +128,19 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
     - (1) A marketable debt security does not fall within section 1(e) of Part 2 of this Schedule unless—
 
-      - (a) it is issued by the sovereign or central bank of a country in which the category 1 institution holding the debt security is incorporated or carries on a banking business through a branch or subsidiary; and
+      - (a) it is issued by—
+
+        - (i) the sovereign or central bank of the country in which the category 1 institution holding the debt security is incorporated; or
+
+        - (ii) the sovereign or central bank of the country in which that institution carries on a banking business through a branch or subsidiary; and (14 of 2025 s. 191)
 
       - (b) the amount of the category 1 institution’s holding in the debt security that may be eligible for inclusion in the institution’s HQLA does not exceed the amount of total net cash outflows in the currency of the debt security arising from the institution’s banking business in the country in which the debt security is issued.
+
+    - (1A) To avoid doubt—
+
+      - (a) in relation to a category 1 institution incorporated in a place that is part of a country (Country C), the reference in subsection (1)(a)(i) to “the sovereign or central bank of the country in which the category 1 institution holding the debt security is incorporated” includes the sovereign or central bank of Country C; and
+
+      - (b) in relation to a category 1 institution that carries on, in a place that is part of Country C, a banking business through a branch or subsidiary, the reference in subsection (1)(a)(ii) to “the sovereign or central bank of the country in which that institution carries on a banking business through a branch or subsidiary” includes the sovereign or central bank of Country C. (14 of 2025 s. 191)
 
     - (2) To avoid doubt, if a marketable debt security, issued by a sovereign or central bank and with a risk-weight of 20% under the standardized (credit risk) approach, falls within both sections 1(e) and 2(a) of Part 2 of this Schedule, it may, at the discretion of the category 1 institution, be treated as falling within section 1(e) of that Part.
 
@@ -164,7 +186,7 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
         - (iii) if mapped to the scale of credit quality grades in accordance with the LT ECAI rating mapping table for Type B ECAIs (for a long-term ECAI issue specific rating assigned by that Type B ECAI) or the ST ECAI rating mapping table for Type B ECAIs (for a short-term ECAI issue specific rating assigned by that Type B ECAI), would result in the debt security being assigned a credit quality grade of 1; (L.N. 170 of 2023)
 
-      - (c) if the debt security does not have an ECAI issue specific rating and the category 1 institution holding the debt security has the Monetary Authority’s approval to use the IRB approach under section 8 of the Capital Rules (or, if the institution is incorporated outside Hong Kong, it has the approval of the relevant banking supervisory authority to use an internal ratings-based approach that reflects the standards issued by the Basel Committee for calculation of its regulatory capital for credit risk), it is internally rated by the institution as having a probability of default corresponding to the credit quality grade required under paragraph (a) or (b);
+      - (c) if the debt security does not have an ECAI issue specific rating and the category 1 institution holding the debt security has the Monetary Authority’s approval to use the IRB approach under section 8 of the Capital Rules (or, if the institution is incorporated outside Hong Kong and is not a re-domiciled entity, it has the approval of the relevant banking supervisory authority to use an internal ratings-based approach that reflects the standards issued by the Basel Committee for calculation of its regulatory capital for credit risk), it is internally rated by the institution as having a probability of default corresponding to the credit quality grade required under paragraph (a) or (b); (14 of 2025 s. 191)
 
       - (d) it is traded in large, deep and active markets, characterized by a low level of concentration, and where debt securities of that type can be monetized through direct sale or repo-style transactions;
 
@@ -194,7 +216,7 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
         - (ii) if mapped to the scale of credit quality grades in accordance with the ST ECAI rating mapping table for Type A ECAIs (for a short-term ECAI issue specific rating assigned by a Type A ECAI), would result in the covered bond being assigned a credit quality grade of 1; (L.N. 170 of 2023)
 
-      - (c) if the covered bond does not have an ECAI issue specific rating and the category 1 institution holding the covered bond has the Monetary Authority’s approval to use the IRB approach under section 8 of the Capital Rules (or, if the institution is incorporated outside Hong Kong, it has the approval of the relevant banking supervisory authority to use an internal ratings-based approach that reflects the standards issued by the Basel Committee for calculation of its regulatory capital for credit risk), it is internally rated by the institution as having a probability of default corresponding to the credit quality grade required under paragraph (b);
+      - (c) if the covered bond does not have an ECAI issue specific rating and the category 1 institution holding the covered bond has the Monetary Authority’s approval to use the IRB approach under section 8 of the Capital Rules (or, if the institution is incorporated outside Hong Kong and is not a re-domiciled entity, it has the approval of the relevant banking supervisory authority to use an internal ratings-based approach that reflects the standards issued by the Basel Committee for calculation of its regulatory capital for credit risk), it is internally rated by the institution as having a probability of default corresponding to the credit quality grade required under paragraph (b); (14 of 2025 s. 191)
 
       - (d) it is traded in large, deep and active markets, characterized by a low level of concentration, and where covered bonds of that type can be monetized through direct sale or repo-style transactions; and
 
@@ -234,7 +256,7 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
         - (ii) if mapped to the scale of credit quality grades in accordance with the ST ECAI rating mapping table for Type A ECAIs (for a short-term ECAI issue specific rating), would result in the debt security being assigned a credit quality grade of 1, 2 or 3; (L.N. 170 of 2023)
 
-      - (c) if the debt security does not have an ECAI issue specific rating and the category 1 institution holding the debt security has the Monetary Authority’s approval to use the IRB approach under section 8 of the Capital Rules (or, if the institution is incorporated outside Hong Kong, it has the approval of the relevant banking supervisory authority to use an internal ratings-based approach that reflects the standards issued by the Basel Committee for calculation of its regulatory capital for credit risk), it is internally rated by the institution as having a probability of default corresponding to the credit quality grade required under paragraph (a), (b), (ba) or (bb);
+      - (c) if the debt security does not have an ECAI issue specific rating and the category 1 institution holding the debt security has the Monetary Authority’s approval to use the IRB approach under section 8 of the Capital Rules (or, if the institution is incorporated outside Hong Kong and is not a re-domiciled entity, it has the approval of the relevant banking supervisory authority to use an internal ratings-based approach that reflects the standards issued by the Basel Committee for calculation of its regulatory capital for credit risk), it is internally rated by the institution as having a probability of default corresponding to the credit quality grade required under paragraph (a), (b), (ba) or (bb); (14 of 2025 s. 191)
 
       - (d) it is traded in large, deep and active markets, characterized by a low level of concentration, and where debt securities of that type can be monetized through direct sale or repo-style transactions;
 
@@ -330,11 +352,15 @@ Classes of Assets which may be Included in HQLA for Calculating LCR and Qualifyi
 
         - (ii) a stock index specified by the relevant banking supervisory authority of a country outside Hong Kong, where the following conditions are met—
 
-          - (A) the category 1 institution holding the share is incorporated in that country or carries on a banking business through a branch or subsidiary in that country; and
+          - (A) the category 1 institution holding the share is incorporated in that country and is not a re-domiciled entity, or the category 1 institution carries on a banking business through a branch or subsidiary in that country; and (14 of 2025 s. 191)
 
           - (B) the supervisory authority’s liquidity requirements on level 2B assets are consistent with, and no less stringent than, the relevant requirements referred to in paragraph 54(c) of the Basel III LCR document;
 
-      - (d) it is denominated in Hong Kong dollars or in the local currency of the country in which the category 1 institution holding the share is incorporated or carries on a banking business through a branch or subsidiary;
+      - (d) it is denominated— (14 of 2025 s. 191)
+
+        - (i) (if the category 1 institution is not a re-domiciled entity) in Hong Kong dollars or in the local currency of the country in which the institution holding the share is incorporated or carries on a banking business through a branch or subsidiary; or
+
+        - (ii) (if the category 1 institution is a re-domiciled entity) in Hong Kong dollars or in the local currency of the country in which the institution holding the share carries on a banking business through a branch or subsidiary; (14 of 2025 s. 191)
 
       - (e) it is traded in large, deep and active markets, characterized by a low level of concentration, and where a share of that type can be monetized through direct sale or repo-style transactions; and
 

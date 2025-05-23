@@ -8,7 +8,11 @@ Specified Qualifying Conditions for Sections 361 to 366A
 
 - 1A. Interpretation In this Schedule—
 
-  - non-Hong Kong body corporate (非香港法人團體) means a body corporate incorporated outside Hong Kong.
+  - non-Hong Kong body corporate (非香港法人團體)— (Amended 14 of 2025 s. 74)
+
+    - (a) means a body corporate incorporated outside Hong Kong; but
+
+    - (b) does not include a re-domiciled company. (Amended 14 of 2025 s. 74)
 
 - (Added 35 of 2018 s. 86)
 

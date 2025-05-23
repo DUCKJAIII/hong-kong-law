@@ -34,7 +34,7 @@ Item | Particular | Fee $
 
 10. | Fee payable on a notice of change of the administrator of a registered scheme under section 22(1)(b) or 67(2)(ge) of the Ordinance (L.N. 362 of 1998) | Nil
 
-11. | Fee payable on a notice of change of name or address of the administrator or designated person under section 22(2) of the Ordinance given in respect of a registered scheme or 2 or more registered schemes having the same administrator or designated person (as the case may be) (L.N. 362 of 1998) | Nil
+11. | Fee payable on a notice of change of name, address or domicile of the administrator or designated person under section 22(2) of the Ordinance given in respect of a registered scheme or 2 or more registered schemes having the same administrator or designated person (as the case may be) (L.N. 362 of 1998; 14 of 2025 s. 228) | Nil
 
 12. | Fee payable on a notice of change of domicile of a registered scheme under section 37 of the Ordinance (L.N. 362 of 1998) | Nil
 

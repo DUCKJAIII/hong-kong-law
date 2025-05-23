@@ -56,6 +56,8 @@ Fees for Inspecting or Obtaining Documents or Information
 
 - (b) | each incorporation form | $18 | $16 | Not applicable
 
+- (ba) | each re-domiciliation form (14 of 2025 s. 91) | $18 | $16 | Not applicable
+
 - (c) | the articles of a company | $23 | $21 | Not applicable
 
 - (d) | the memorandum or memorandum and articles of a company registered under a former Companies Ordinance | $23 | $21 | Not applicable
@@ -68,7 +70,7 @@ Fees for Inspecting or Obtaining Documents or Information
 
 - (h) | each annual return of a company (but excluding those documents described in paragraph (g)) | $18 | $16 | Not applicable
 
-- (i) | the instrument creating or evidencing a charge and related documents delivered under section 335, 336, 338, 339 or 340 of the Ordinance | $23 | $21 | Not applicable
+- (i) | the instrument creating or evidencing a charge and related documents delivered under section 335, 336, 338, 338A, 339 or 340 of the Ordinance (14 of 2025 s. 91) | $23 | $21 | Not applicable
 
 - (j) | the instrument accompanying a notification delivered under section 345(3) of the Ordinance | $23 | $21 | Not applicable
 
@@ -90,6 +92,8 @@ Fees for Inspecting or Obtaining Documents or Information
 
 - (b) | each incorporation form | Not applicable | Not applicable | $30
 
+- (ba) | each re-domiciliation form (14 of 2025 s. 91) | Not applicable | Not applicable | $30
+
 - (c) | the articles of a company | Not applicable | Not applicable | $35
 
 - (d) | the memorandum or memorandum and articles of a company registered under a former Companies Ordinance | Not applicable | Not applicable | $35
@@ -102,7 +106,7 @@ Fees for Inspecting or Obtaining Documents or Information
 
 - (h) | each annual return of a company (but excluding those documents described in paragraph (g)) | Not applicable | Not applicable | $30
 
-- (i) | the instrument creating or evidencing a charge and related documents delivered under section 335, 336, 338, 339 or 340 of the Ordinance | Not applicable | Not applicable | $35
+- (i) | the instrument creating or evidencing a charge and related documents delivered under section 335, 336, 338, 338A, 339 or 340 of the Ordinance (14 of 2025 s. 91) | Not applicable | Not applicable | $35
 
 - (j) | the instrument accompanying a notification delivered under section 345(3) of the Ordinance | Not applicable | Not applicable | $35
 
@@ -124,6 +128,8 @@ Fees for Inspecting or Obtaining Documents or Information
 
 - (b) | each incorporation form | $23 | $21 | Not applicable
 
+- (ba) | each re-domiciliation form (14 of 2025 s. 91) | $23 | $21 | Not applicable
+
 - (c) | the articles of a company | $29 | $26 | Not applicable
 
 - (d) | the memorandum or memorandum and articles of a company registered under a former Companies Ordinance | $29 | $26 | Not applicable
@@ -136,7 +142,7 @@ Fees for Inspecting or Obtaining Documents or Information
 
 - (h) | each annual return of a company (but excluding those documents described in paragraph (g)) | $23 | $21 | Not applicable
 
-- (i) | the instrument creating or evidencing a charge and related documents delivered under section 335, 336, 338, 339 or 340 of the Ordinance | $29 | $26 | Not applicable
+- (i) | the instrument creating or evidencing a charge and related documents delivered under section 335, 336, 338, 338A, 339 or 340 of the Ordinance (14 of 2025 s. 91) | $29 | $26 | Not applicable
 
 - (j) | the instrument accompanying a notification delivered under section 345(3) of the Ordinance | $29 | $26 | Not applicable
 

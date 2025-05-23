@@ -98,23 +98,23 @@ Minimum Standards Applicable to Trustees, etc. of Schemes
 
 - 5. Trustee standards
 
-  - (1) Any trustee of a scheme appointed on or after the relevant date (and whether or not the trustee is described as an alternate trustee, emergency trustee or co-trustee in the governing rules of the scheme) shall—
+  - (1) Any trustee of a scheme appointed on or after the relevant date (and whether or not the trustee is described as an alternate trustee, emergency trustee or co-trustee in the governing rules of the scheme)— (14 of 2025 s. 240)
 
-    - (a) in the case of a trustee which is a company incorporated in Hong Kong, be a registered trust company;
+    - (a) in the case of a trustee which is a company incorporated in Hong Kong or a re-domiciled company, must be a registered trust company;
 
-    - (b) in the case of a trustee which is a company incorporated outside Hong Kong, satisfy the Authority that—
+    - (b) in the case of a trustee which is a company incorporated outside Hong Kong but is not a re-domiciled company, must satisfy the Authority that— (14 of 2025 s. 240)
 
       - (i) it is comparable to a registered trust company;
 
       - (ii) it has a significant presence and control in Hong Kong;
 
-    - (c) in the case of a non-employer trustee who is an individual, satisfy the Authority that—
+    - (c) in the case of a non-employer trustee who is an individual, must satisfy the Authority that— (14 of 2025 s. 240)
 
-      - (i) he is a person of good reputation and character and, in particular, has not been found guilty, whether in Hong Kong or elsewhere, of an offence involving fraud or dishonesty;
+      - (i) the non-employer trustee is a person of good reputation and character and, in particular, has not been found guilty, whether in Hong Kong or elsewhere, of an offence involving fraud or dishonesty;
 
-      - (ii) he has the skill, knowledge, experience and qualifications that are, in the opinion of the Authority, necessary for the successful operation of the scheme;
+      - (ii) the non-employer trustee has the skill, knowledge, experience and qualifications that are, in the opinion of the Authority, necessary for the successful operation of the scheme;
 
-      - (iii) he has no past or present association (financial or otherwise) with—
+      - (iii) the non-employer trustee has no past or present association (financial or otherwise) with— (14 of 2025 s. 240)
 
         - (A) the employer of the scheme otherwise than as—
 
@@ -130,11 +130,11 @@ Minimum Standards Applicable to Trustees, etc. of Schemes
 
       - that could affect the impartiality of the trustee’s independent judgment;
 
-      - (iv) he is not the auditor, investment manager or actuary of the scheme; and
+      - (iv) the non-employer trustee is not the auditor, investment manager or actuary of the scheme; and
 
-      - (v) he is ordinarily resident in Hong Kong;
+      - (v) the non-employer trustee is ordinarily resident in Hong Kong;
 
-    - (d) in the case of an employer trustee who is an individual, satisfy the Authority that he is a person of good reputation and character and, in particular, has not been found guilty, whether in Hong Kong or elsewhere, of an offence involving fraud or dishonesty.
+    - (d) in the case of an employer trustee who is an individual, must satisfy the Authority that the employer trustee is a person of good reputation and character and, in particular, has not been found guilty, whether in Hong Kong or elsewhere, of an offence involving fraud or dishonesty. (14 of 2025 s. 240)
 
   - (2) Any director (and whether or not the director is described as a replacement director of qualified director) of a company which is a trustee of a scheme, other than a trustee to which subsection (1)(a) or (b) applies, appointed on or after the relevant date shall satisfy the Authority—
 

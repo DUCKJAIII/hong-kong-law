@@ -6,7 +6,13 @@
 
 - (b) an authorized insurer described in section 21B(4) or (7) must appoint a qualified actuary as its actuary for its long term business carried on in or from Hong Kong;
 
-- (c) an authorized insurer described in section 25AA(1), or an HK insurer that carries on general business only, must appoint a qualified actuary as its actuary for its general business; and
+- (c) an authorized insurer must appoint a qualified actuary as its actuary for its general business if it is—
+
+  - (i) an HK insurer that carries on general business;
+
+  - (ii) a designated insurer that carries on general business; or
+
+  - (iii) a non-HK insurer that carries on general business and in relation to which a permission under section 25AAC(1) is in effect; and (Replaced 14 of 2025 s. 130)
 
 - (d) an authorized insurer described in section 25AA(3) or (5) must appoint a qualified actuary as its actuary for its general business carried on in or from Hong Kong.
 

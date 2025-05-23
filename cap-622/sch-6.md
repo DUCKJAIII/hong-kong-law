@@ -62,7 +62,11 @@ Information to be Contained in Annual Return and Documents by which Annual Retur
 
       - (i) since the date of the last return; or
 
-      - (ii) in the case of a first return, since the date of the incorporation of the company,
+      - (ii) in the case of a first return—
+
+        - (A) if the company is not a re-domiciled company—since the date of the incorporation of the company; and
+
+        - (B) if the company is a re-domiciled company—since the re-domiciliation date, (Replaced 14 of 2025 s. 76)
 
     - issued any invitation to the public to subscribe for any shares or debentures of the company; and
 

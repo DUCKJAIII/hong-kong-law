@@ -32,6 +32,16 @@ Information Required in Application for Registration as Limited Partnership Fund
 
   - (d) the signature of a director or company secretary of the company.
 
+- 5A. If the proposed general partner is a private company limited by shares that is a re-domiciled company—
+
+  - (a) the full name of the company;
+
+  - (b) the address of the company’s registered office;
+
+  - (c) the number of the company’s business registration certificate; and
+
+  - (d) the signature of a director or company secretary of the company. (Added 14 of 2025 s. 289)
+
 - 6. If the proposed general partner is a registered non-Hong Kong company—
 
   - (a) the full name of the company;

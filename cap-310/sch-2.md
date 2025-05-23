@@ -2,7 +2,7 @@
 
 [ss. 2, 11 & 18] (Amended 13 of 2010 s. 18)
 
-- 1. The Table in this Schedule sets out the penalty payable under section 11, the prescribed branch registration fee payable under section 7 and regulations made under section 14, and the levy payable under sections 5A, 5B, 5BA and 7 and regulations made under section 14. (Added 13 of 2010 s. 18. Amended 34 of 2021 s. 24)
+- 1. The Table in this Schedule sets out the penalty payable under section 11, the prescribed branch registration fee payable under section 7 and regulations made under section 14, and the levy payable under sections 5A, 5B, 5BA, 5BB and 7 and regulations made under section 14. (Added 13 of 2010 s. 18. Amended 34 of 2021 s. 24; 14 of 2025 s. 205)
 
 - 2. In respect of item 2 of the Table, the prescribed branch registration fee payable in relation to the registration of a branch of a business is the sum specified in column 2 of that item corresponding to the period specified in column 1 of that item within which the following date falls—
 
@@ -40,9 +40,11 @@
 
       - (A) if the related company registration application is made within 1 year of the date of establishment of the non-Hong Kong company’s place of business in Hong Kong, that date; or
 
-      - (B) otherwise, the last anniversary of that date; or (Amended 34 of 2021 s. 24)
+      - (B) otherwise, the last anniversary of that date; (Amended 34 of 2021 s. 24; 14 of 2025 s. 205)
 
-    - (iii) in the case of a levy payable under section 5BA(1)(a), the date on which the related LPF registration application is made; (Added 34 of 2021 s. 24)
+    - (iii) in the case of a levy payable under section 5BA(1)(a), the date on which the related LPF registration application is made; or (Added 34 of 2021 s. 24. Amended 14 of 2025 s. 205)
+
+    - (iv) in the case of a levy payable under section 5BB(1)(a), the date on which the related re-domiciliation application is made; (Added 14 of 2025 s. 205)
 
   - (c) in relation to the issue of a further business registration certificate on the expiry of a business registration certificate, the date of the day following the date of that expiry.
 

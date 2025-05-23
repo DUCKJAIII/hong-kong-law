@@ -1,6 +1,8 @@
 # Schedule 2
 
-[ss. 68, 74, 85, 114 & 911]
+[ss. 68, 74, 85, 114, 474 & 911]
+
+(Amended 14 of 2025 s. 73)
 
 Content of Incorporation Form
 

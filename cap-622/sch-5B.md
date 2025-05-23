@@ -80,17 +80,31 @@ Required Particulars of Significant Controllers
 
       - (a) the entity’s name;
 
-      - (b) if the entity is a company—
+      - (b) if the entity is a company as defined by section 2(1) but is not a re-domiciled company— (Amended 14 of 2025 s. 75)
 
         - (i) the company’s registration number as stated in its certificate of incorporation; and
 
         - (ii) the address of its registered office;
 
-      - (c) if the entity is not a company—
+      - (ba) if the entity is a re-domiciled company—
 
-        - (i) (if applicable) its registration number (or the equivalent) in the place of its incorporation or formation; and
+        - (i) the company’s registration number as stated in its certificate of re-domiciliation; and
 
-        - (ii) the address of its registered or principal office;
+        - (ii) the address of its registered office; (Added 14 of 2025 s. 75)
+
+      - (c) if the entity is not a company as defined by section 2(1)—
+
+        - (i) if the entity has not transferred its domicile to any other jurisdiction after its incorporation or formation—
+
+          - (A) the entity’s registration number (or the equivalent) as stated in its certificate of incorporation or formation (or the equivalent); and
+
+          - (B) the address of its registered or principal office; and
+
+        - (ii) if the entity has transferred its domicile to any other jurisdiction after its incorporation or formation—
+
+          - (A) the entity’s registration number (or the equivalent) as stated in the certificate of registration (or the equivalent) issued in the latest domicile certifying that the entity is registered under the law of its latest place of domicile; and
+
+          - (B) the address of its registered or principal office; (Replaced 14 of 2025 s. 75)
 
       - (d) the entity’s legal form, and the law that governs it;
 

@@ -10,7 +10,9 @@
 
   - (iii) a permission given to the insurer under section 22A takes effect;
 
-  - (iv) a permission given to the insurer under section 22A ceases to have effect; and
+  - (iv) a permission given to the insurer under section 22A ceases to have effect; (Amended 14 of 2025 s. 131)
+
+  - (v) the insurer becoming a re-domiciled insurer under section 3BA(1); and (Added 14 of 2025 s. 131)
 
 - (b) immediately before the occurrence of the relevant event, a person is an actuary appointed by the insurer under section 15AAA(1)(a) or (b) in compliance with section 15AAAB(1).
 

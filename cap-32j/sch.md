@@ -66,6 +66,8 @@ ANNEX A FURTHER DETAILS OF THE COMPANY NAME OF COMPANY
 
 3. | Date of incorporation
 
+3A. | Re-domiciliation date (for a re-domiciled company)
+
 4. | Period of trading | From _To _
 
 5. | Estimated distribution(s) to creditors ‧preferential: ‧unsecured:
@@ -97,6 +99,8 @@ The above is correct to the best of my knowledge, information and belief.
 Date _
 
 A separate Annex B is to be completed for each director to be reported upon.
+
+(14 of 2025 s. 116)
 
 _
 

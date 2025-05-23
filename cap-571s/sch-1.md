@@ -1,6 +1,8 @@
 # Schedule 1
 
-[s. 2]
+[ss. 2 & 5A]
+
+(14 of 2025 s. 255)
 
 Meaning of Terms Basic Information and Relevant Information
 
@@ -30,9 +32,13 @@ Meaning of Terms Basic Information and Relevant Information
 
     - (c) the date and place of incorporation;
 
+    - (ca) its place of domicile, and the date beginning on which that place has been its place of domicile; (14 of 2025 s. 255)
+
+    - (cb) each of its former places of domicile, and the period during which that place was its place of domicile; (14 of 2025 s. 255)
+
     - (d) the number of its valid business registration certificate;
 
-    - (e) in the case of a corporation incorporated outside Hong Kong, the date of the certificate of registration issued in respect of the corporation under— (28 of 2012 ss. 912 & 920)
+    - (e) in the case of a corporation incorporated outside Hong Kong that is not a re-domiciled company, the date of the certificate of registration issued in respect of the corporation under— (28 of 2012 ss. 912 & 920; 14 of 2025 s. 255)
 
       - (i) Part XI of the relevant Ordinance; or
 

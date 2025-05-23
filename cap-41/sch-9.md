@@ -12,6 +12,8 @@ Specified Decisions
 
 - Item | Description of decision | Provision
 
+- 1AA. | Objection to a non-HK insurer to become a re-domiciled insurer (Added 14 of 2025 s. 141) | Section 3BA(6)
+
 - 1. | Refusal to grant an authorization to carry on insurance business on the grounds that section 8(2) or (3) or 8A(2) applies | Section 8(1)(b)(i) or 8A(1)(b)(i)
 
 - 2. | Refusal to grant an authorization to carry on insurance business | Section 8(1)(b)(ii) or 8A(1)(b)(ii)

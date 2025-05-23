@@ -46,6 +46,18 @@ Fees Payable in relation to Registration of Companies or for Registration of Doc
 
 - (b) | if those documents are delivered in hard copy form | $295
 
+- 6A. | For lodging of a re-domiciliation form delivered under section 820B(2)(a) of the Ordinance and the other documents delivered under section 820B(2)(b) and (3)(c) of the Ordinance—
+
+- (a) | if the re-domiciliation form and the other documents are delivered in electronic form | $1,030
+
+- (b) | if the re-domiciliation form and the other documents are delivered in hard copy form (14 of 2025 s. 90) | $1,145
+
+- 6B. | For registration of a body corporate under section 820C(1) of the Ordinance—
+
+- (a) | if the documents required for the purpose, as referred to in section 820B(2) and (3)(c) of the Ordinance, are delivered in electronic form | $5,020
+
+- (b) | if those documents are delivered in hard copy form (14 of 2025 s. 90) | $5,580
+
 - 7. | Annual registration fee of an annual return of a private company delivered under section 662(1) of the Ordinance—
 
 - (a) | if the annual return is delivered within 42 days after the company’s return date | $105

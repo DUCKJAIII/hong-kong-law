@@ -10,7 +10,9 @@
 
   - (iii) a permission given to the insurer under section 25AAC takes effect;
 
-  - (iv) a permission given to the insurer under section 25AAC ceases to have effect; and
+  - (iv) a permission given to the insurer under section 25AAC ceases to have effect; (Amended 14 of 2025 s. 132)
+
+  - (v) the insurer becoming a re-domiciled insurer under section 3BA(1); and (Added 14 of 2025 s. 132)
 
 - (b) immediately before the occurrence of the relevant event, a person is an actuary appointed by the insurer under section 15AAA(1)(c) or (d) in compliance with section 15AAAB(1).
 

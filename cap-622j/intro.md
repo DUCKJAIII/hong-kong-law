@@ -1,4 +1,6 @@
-Companies (Non-Hong Kong Companies) Regulation
+Companies (Non-Hong Kong Companies and Other Companies to which Part 16 of Ordinance Applies) Regulation
+
+(14 of 2025 s. 83)
 
 (Cap. 622, sections 804 and 805)
 

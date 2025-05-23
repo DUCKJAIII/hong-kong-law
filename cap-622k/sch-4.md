@@ -14,7 +14,7 @@ Miscellaneous Fees Payable under Ordinance
 
 - 3. | For registering—
 
-- (a) | under Part 8 of the Ordinance any specified charge described in section 334 of the Ordinance created by, or a charge existing on property acquired by, a company or a registered non-Hong Kong company | $340
+- (a) | under Part 8 of the Ordinance a charge created by, or a charge existing on property acquired by, a company or a registered non-Hong Kong company (14 of 2025 s. 92) | $340
 
 - (b) | a notification under section 345(4) of the Ordinance | $190
 

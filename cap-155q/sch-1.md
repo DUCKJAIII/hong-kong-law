@@ -1,6 +1,8 @@
 # Schedule 1
 
-[rr. 3 & 15]
+[rr. 2, 3 & 15]
+
+(14 of 2025 s. 190)
 
 Grounds for Designating Authorized Institution as Category 1 Institution and Exceptions to those Grounds
 
