@@ -206,11 +206,13 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
     - 2. For Aircraft Missile Protection Systems (AMPS), see ML4(c). (L.N. 254 of 2008)
 
-    - (a) Bombs, torpedoes, grenades, smoke canisters, rockets, mines, missiles, depth charges, demolition-charges, demolition-devices and demolition-kits, “pyrotechnic” devices, cartridges and simulators (i.e. equipment simulating the characteristics of any of these items) specially designed for military use; (L.N. 132 of 2001; L.N. 65 of 2004; L.N. 254 of 2008) Note: ML4(a) includes:
+    - (a) Bombs, torpedoes, grenades, smoke canisters, rockets, mines, missiles, depth charges, demolition-charges, demolition-devices and demolition-kits, “pyrotechnic” devices, cartridges, submunitions and simulators (i.e. equipment simulating the characteristics of any of these items) specially designed for military use; (L.N. 132 of 2001; L.N. 65 of 2004; L.N. 254 of 2008; L.N. 6 of 2025) Note: ML4(a) includes:
 
       - (1) Smoke grenades, fire bombs, incendiary bombs and explosive devices;
 
       - (2) Missile or rocket nozzles and re-entry vehicle nosetips. (L.N. 89 of 2021)
+
+    - N.B.: For grenade or canister ammunition for weapons or projectors specified in ML1 or ML2 and submunitions specially designed for ammunition, see ML3. (L.N. 6 of 2025)
 
     - (b) Equipment having all of the following characteristics:
 
@@ -230,7 +232,7 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
       - 1. ML4(b) includes:
 
-        - (a) Mobile gas liquefying equipment capable of producing 1 000 kg or more per day of gas in liquid form; and
+        - (a) Mobile gas liquefying equipment; and (L.N. 6 of 2025)
 
         - (b) Buoyant electric conducting cable suitable for sweeping magnetic mines.
 
@@ -544,13 +546,11 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
 - ML8
 
-  - “Energetic materials”, and related substances, as follows: N.B.: See also 1C011 of the Dual-use Goods List. For charges and devices, see ML4 and 1A008 of the Dual-use Goods List. Technical Notes:
+  - “Energetic materials”, and related substances, as follows: N.B.: See also 1C011 of the Dual-use Goods List. For charges and devices, see ML4 and 1A008 of the Dual-use Goods List. Note: Any substance listed in the ML8 sub-items is subject to this list, even when utilized in an application other than that indicated (e.g. TAGN is predominantly used as an explosive but can also be used either as a fuel or an oxidizer.) (L.N. 6 of 2025) Technical Notes:
 
-    - 1. For the purposes of ML8, excluding ML8(c)(11) or ML8(c)(12), ‘mixture’ refers to a composition of two or more substances with at least one substance being listed in the ML8 sub-items. (L.N. 89 of 2021)
+    - 1. For the purposes of ML8, excluding ML8(c)(11) or ML8(c)(12), ‘mixture’ refers to a composition of two or more substances with at least one substance being listed in the ML8 sub-items.
 
-    - 2. Any substance listed in the ML8 sub-items is subject to this list, even when utilized in an application other than that indicated. (e.g. TAGN is predominantly used as an explosive but can also be used either as a fuel or an oxidizer.)
-
-    - 3. For the purposes of ML8, particle size is the mean particle diameter on a weight or volume basis. International or equivalent national standards are to be used in sampling and determining particle size. (L.N. 42 of 2017)
+    - 2. For the purposes of ML8, particle size is the mean particle diameter on a weight or volume basis. International or equivalent national standards are to be used in sampling and determining particle size. (L.N. 6 of 2025)
 
     - (a) “Explosives”, as follows, and mixtures thereof:
 
@@ -849,6 +849,8 @@ MUNITIONS LIST (L.N. 95 of 2006)
         - 1. ML8(d)(3) does not apply to chlorine trifluoride (CAS 7790-91-2). (L.N. 161 of 2011)
 
         - 2. ML8(d)(3) does not apply to nitrogen trifluoride (CAS 7783-54-2) in its gaseous state. (L.N. 161 of 2011)
+
+        - 3. ML8(d)(3) does not apply to iodine pentafluoride (CAS 7783-66-6). (L.N. 6 of 2025)
 
       - (4) DNAD (1,3-dinitro-1,3-diazetidine) (CAS 78246-06-7);
 
@@ -1174,6 +1176,10 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
           - (2) ‘Pre-wet or wash down system’ designed for decontamination purposes;
 
+        - Technical Notes:
+
+        - For the purposes of ML9(a)(2)(c)(2), ‘pre-wet or wash down system’ is a seawater spray system capable of simultaneously wetting the exterior superstructure and decks of a vessel. (L.N. 6 of 2025)
+
         - (d) Active weapon countermeasure systems specified in ML4(b), ML5(c) or ML11(a) and having any of the following:
 
           - (1) ‘Chemical, Biological, Radiological and Nuclear (CBRN) protection’;
@@ -1186,9 +1192,7 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
       - Technical Notes:
 
-        - 1. The term ‘Chemical, Biological, Radiological and Nuclear (CBRN) protection’ means a self-contained interior space containing features such as over-pressurization, isolation of ventilation systems, limited ventilation openings with Chemical, Biological, Radiological and Nuclear (CBRN) filters and limited personnel access points incorporating air-locks.
-
-        - 2. The term ‘pre-wet or wash down system’ means a seawater spray system capable of simultaneously wetting the exterior superstructure and decks of a vessel. (L.N. 226 of 2009)
+      - For the purposes of ML9(a)(2)(c)(1) and ML9(a)(2)(d)(1), ‘CBRN protection’ is a self-contained interior space containing features such as over-pressurization, isolation of ventilation systems, limited ventilation openings with CBRN filters and limited personnel access points incorporating air-locks. (L.N. 6 of 2025)
 
     - (b) Engines and propulsion systems, as follows, specially designed for military use and components for the system specially designed for military use: (L.N. 89 of 2021)
 
@@ -1214,7 +1218,7 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
       - For the purposes of ML9(b)(3), ‘non-magnetic’ means the relative permeability is less than 2. (L.N. 89 of 2021)
 
-      - (4) ‘Air Independent Propulsion’ (AIP) systems specially designed for submarines; Technical Note: ‘Air Independent Propulsion’ (AIP) allows a submerged submarine to operate its propulsion system, without access to atmospheric oxygen, for a longer time than the batteries would have otherwise allowed. For the purposes of ML9(b)(4), AIP does not include nuclear power. (L.N. 254 of 2008)
+      - (4) ‘Air Independent Propulsion’ (AIP) systems specially designed for submarines; Note: ML9(b)(4) does not apply to nuclear power. (L.N. 6 of 2025) Technical Note: ‘Air Independent Propulsion’ (‘AIP’) allows a submerged submarine to operate its propulsion system, without access to atmospheric oxygen, for a longer time than the batteries would have otherwise allowed. (L.N. 254 of 2008; L.N. 6 of 2025) N.B.: See ML9(h) for nuclear power propulsion equipment. (L.N. 6 of 2025)
 
     - (c) Underwater detection devices specially designed for military use and controls of those devices, and components for the devices specially designed for military use; (L.N. 89 of 2021; L.N. 85 of 2023)
 
@@ -1222,7 +1226,11 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
     - (e) Deleted; (L.N. 65 of 2004)
 
-    - (f) Hull penetrators and connectors specially designed for military use that enable interaction with equipment external to a vessel, and components for the system specially designed for military use; (L.N. 89 of 2021) Note: ML9(f) includes connectors for vessels which are of the single-conductor, multi-conductor, coaxial or waveguide type, and hull penetrators for vessels, both of which are capable of remaining impervious to leakage from without and of retaining required characteristics at marine depths exceeding 100 m; and fibre-optic connectors and optical hull penetrators specially designed for “laser” beam transmission regardless of depth. ML9(f) does not include ordinary propulsive shaft and hydrodynamic control-rod hull penetrators. (L.N. 254 of 2008)
+    - (f) Hull penetrators and connectors specially designed for military use that enable interaction with equipment external to a vessel, and components for the system specially designed for military use; (L.N. 89 of 2021) Notes: (L.N. 6 of 2025)
+
+      - 1. ML9(f) includes connectors for vessels which are of the single-conductor, multi-conductor, coaxial or waveguide type, and hull penetrators for vessels, both of which are capable of remaining impervious to leakage from without and of retaining required characteristics at marine depths exceeding 100 m; and fibre-optic connectors and optical hull penetrators specially designed for “laser” beam transmission regardless of depth. (L.N. 254 of 2008; L.N. 6 of 2025)
+
+      - 2. ML9(f) does not include ordinary propulsive shaft and hydrodynamic control-rod hull penetrators. (L.N. 6 of 2025)
 
     - (g) Silent bearings having any of the following characteristics, and components for the silent bearings and equipment containing those bearings, specially designed for military use:
 
@@ -1258,9 +1266,21 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
       - (2) Unmanned “aircraft” specified by ML10(c); (L.N. 85 of 2023)
 
-    - (f) Ground equipment specially designed for “aircraft” specified in ML10(a) or aero-engines specified in ML10(d); Note: ML10(f) includes pressure refuelling equipment and equipment designed to facilitate operations in confined areas, including equipment located on board a ship. (L.N. 85 of 2023)
+    - (f) Ground equipment specially designed for “aircraft” specified in ML10(a) or aero-engines specified in ML10(d); Notes: (L.N. 6 of 2025)
 
-    - (g) Aircrew life support equipment, aircrew safety equipment and other devices for emergency escape, not specified in ML10(a), designed for “aircraft” specified in ML10(a); Note: ML10(g) does not control aircrew helmets that do not incorporate, or have mountings or fittings for, equipment specified in the Munitions List. N.B.: For helmets see also ML13(c). (L.N. 42 of 2017)
+      - 1. ML10(f) includes pressure refuelling equipment and equipment designed to facilitate operations in confined areas, including equipment located on board a ship. (L.N. 85 of 2023; L.N. 6 of 2025)
+
+      - 2. ML10(f) does not apply to:
+
+        - 1. Towbars;
+
+        - 2. Protective mats and covers;
+
+        - 3. Ladders, steps and platforms;
+
+        - 4. Chocks, lashings and tie-down equipment. (L.N. 6 of 2025)
+
+    - (g) Aircrew life support equipment, aircrew safety equipment and other devices for emergency escape, not specified in ML10(a), designed for “aircraft” specified in ML10(a); Note: ML10(g) does not apply to aircrew helmets that do not incorporate, or have mountings or fittings for, equipment specified in the Munitions List. (L.N. 6 of 2025) N.B.: For helmets see also ML13(c). (L.N. 42 of 2017)
 
     - (h) Parachutes, paragliders and related equipment, as follows, and specially designed components for the parachutes, paragliders and related equipment:
 
@@ -1314,11 +1334,11 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
       - 2. Frequency agile tubes;
 
-      - 3. Electronic systems or equipment designed either for surveillance and monitoring of the electro-magnetic spectrum for military intelligence or security purposes, or for counteracting such surveillance and monitoring;
+      - 3. Electronic systems or equipment designed either for surveillance and monitoring of the electromagnetic spectrum for military intelligence or security purposes, or for counteracting such surveillance and monitoring; (L.N. 6 of 2025)
 
       - 4. Underwater countermeasures (including acoustic and magnetic jamming and decoy) equipment designed to introduce extraneous or erroneous signals into sonar receivers; (L.N. 85 of 2023)
 
-      - 5. Data processing security equipment, data security equipment and transmission and signalling line security equipment, using ciphering processes;
+      - 5. Data processing security equipment, data security equipment and transmission and signalling line security equipment, using cryptographic functionality; (L.N. 6 of 2025)
 
       - 6. Identification, authentification and keyloader equipment and key management, manufacturing and distribution equipment;
 
@@ -1334,7 +1354,7 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
     - For “software” associated with military “Software” Defined Radio (SDR), see ML21. (L.N. 161 of 2011)
 
-    - (b) “Satellite navigation system” jamming equipment and specially designed components for the jamming equipment; (L.N. 89 of 2021)
+    - (b) Jamming equipment designed or modified to hinder the reception, operation or effectiveness of positioning, navigation or timing services provided by “satellite navigation systems”, and specially designed components for the jamming equipment; (L.N. 89 of 2021; L.N. 6 of 2025)
 
     - (c) “Spacecraft” specially designed or modified for military use, and “spacecraft” components specially designed for military use; (L.N. 42 of 2017)
 
@@ -1426,6 +1446,8 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
     - 4. For helmets specially designed for bomb disposal personnel, those helmets are included in ML13(c) only if they are specially designed for military use. (L.N. 85 of 2023)
 
+    - 5. ML13(d)(1) does not apply to protective eyewear. N.B. For “laser” protective eyewear, see ML17(o). (L.N. 6 of 2025)
+
   - N.B.:
 
     - 1. See also 1A005 of the Dual-use Goods List.
@@ -1434,11 +1456,13 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
 - ML14
 
-  - ‘Specialized equipment for military training’ or for simulating military scenarios, simulators specially designed for training in the use of any firearm or weapon controlled by ML1 or ML2, and specially designed components and accessories therefor; (L.N. 65 of 2004; L.N. 89 of 2021) Technical Note: The term ‘specialized equipment for military training’ includes military types of attack trainers, operational flight trainers, radar target trainers, radar target generators, gunnery training devices, anti-submarine warfare trainers, flight simulators (including human-rated centrifuges for pilot/astronaut training), radar trainers, instrument flight trainers, navigation trainers, missile launch trainers, target equipment, drone “aircraft”, armament trainers, pilotless “aircraft” trainers, mobile training units and training equipment for ground military operations. (L.N. 65 of 2004; L.N. 89 of 2021) Notes:
+  - ‘Specialized equipment for military training’ or for simulating military scenarios, simulators specially designed for training in the use of any firearm or weapon controlled by ML1 or ML2, and specially designed components and accessories therefor; (L.N. 65 of 2004; L.N. 89 of 2021) Technical Note: (Repealed L.N. 6 of 2025) Notes:
 
     - 1. ML14 includes image generating and interactive environment systems for simulators when specially designed or modified for military use.
 
-    - 2. ML14 does not control equipment specially designed for training in the use of hunting or sporting weapons. (L.N. 65 of 2004)
+    - 2. ML14 does not apply to equipment specially designed for training in the use of hunting or sporting weapons. (L.N. 65 of 2004; L.N. 6 of 2025)
+
+    - 3. ‘Specialized equipment for military training’ includes military types of attack trainers, operational flight trainers, radar target trainers, radar target generators, gunnery training devices, anti-submarine warfare trainers, flight simulators (including human-rated centrifuges for pilot/astronaut training), radar trainers, instrument flight trainers, navigation trainers, missile launch trainers, target equipment, drone “aircraft”, armament trainers, pilotless “aircraft” trainers, mobile training units and training equipment for ground military operations. (L.N. 6 of 2025)
 
 - ML15
 
@@ -1462,7 +1486,7 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
   - N.B.:
 
-  - See also 6A002(a)(2) and 6A002(b) of the Dual-use Goods List.
+  - See also 6A002(a), 6A002(b) and 6A003(b) of the Dual-use Goods List. (L.N. 6 of 2025)
 
 - ML16
 
@@ -1496,7 +1520,7 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
       - (2) Incorporating means of protecting hydraulic lines against externally induced punctures caused by ballistic fragments (e.g. incorporating self-sealing lines) and designed to use hydraulic fluids with flash points higher than 839 K (566°C); or (E.R. 6 of 2020)
 
-      - (3) Specially designed or rated for operating in an electro-magnetic pulse (EMP) environment; Technical Note: Electro-magnetic pulse does not refer to unintentional interference caused by electromagnetic radiation from nearby equipment (e.g. machinery, appliances or electronics) or lightning. (L.N. 226 of 2009)
+      - (3) Specially designed or rated for operating in an ‘Electromagnetic Pulse’ (‘EMP’) environment; (L.N. 6 of 2025) Technical Note: For the purposes of ML17(e)(3), ‘EMP’ does not refer to unintentional interference caused by electromagnetic radiation from nearby equipment (e.g. machinery, appliances or electronics) or lightning. (L.N. 226 of 2009; L.N. 6 of 2025)
 
     - (f) “Libraries” specially designed or modified for military use with systems, equipment or components, specified in the Munitions List; (L.N. 42 of 2017)
 
@@ -1526,9 +1550,9 @@ MUNITIONS LIST (L.N. 95 of 2006)
 
   - ‘Production’ equipment and environmental test facilities, and components for the equipment and facilities, as follows: (L.N. 42 of 2017; L.N. 85 of 2023)
 
-    - (a) Specially designed or modified ‘production’ equipment for the ‘production’ of products controlled by the Munitions List, and specially designed components therefor; (L.N. 42 of 2017)
+    - (a) Equipment specially designed or modified for the ‘production’ of items specified in the Munitions List, and specially designed components for ‘production’ equipment; (L.N. 42 of 2017; L.N. 6 of 2025)
 
-    - (b) Specially designed environmental test facilities and specially designed equipment therefor, not specified elsewhere in the Munitions List, for the certification, qualification, or testing of products controlled by the Munitions List; (L.N. 85 of 2023)
+    - (b) Environmental test facilities specially designed for the certification, qualification, or testing of items specified in the Munitions List, and specially designed equipment for environmental test facilities, not specified elsewhere; (L.N. 6 of 2025)
 
   - Technical Note:
 
@@ -2320,7 +2344,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
     - (b) Coated or laminated with carbon, graphite, metals or magnetic substances;
 
-  - Note: 1A003 does not control manufactures when coated or laminated with copper and designed for the production of electronic printed circuit boards. N.B.: For “fusible” aromatic polyimides in any form, see 1C008(a)(3). (L.N. 226 of 2009)
+  - Note: 1A003 does not control manufactures when coated or laminated with copper and designed for the “production” of electronic printed circuit boards. (L.N. 6 of 2025) N.B.: For “fusible” aromatic polyimides in any form, see 1C008(a)(3). (L.N. 226 of 2009)
 
 - 1A004
 
@@ -2548,7 +2572,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
 - 1B001
 
-  - Equipment for the production or inspection of “composite” structures or laminates specified by 1A002 or “fibrous or filamentary materials” specified by 1C010, as follows, and specially designed components and accessories therefor: (L.N. 161 of 2011) N.B.: See also 1B101 and 1B201.
+  - Equipment designed for the “production” of “composite” structures or laminates or “fibrous or filamentary materials”, as follows, and specially designed components and accessories therefor: (L.N. 161 of 2011; L.N. 6 of 2025) N.B.: See also 1B101 and 1B201.
 
     - (a) Filament winding machines, of which the motions for positioning, wrapping and winding fibres are coordinated and programmed in three or more ‘primary servo positioning’ axes, specially designed for the manufacture of “composite” structures or laminates from “fibrous or filamentary materials”; (L.N. 161 of 2011)
 
@@ -2556,7 +2580,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
     - (c) Multidirectional, multidimensional weaving machines or interlacing machines, including adapters and modification kits, specially designed or modified for weaving, interlacing or braiding fibres for “composite” structures; (L.N. 85 of 2023) Technical Note: For the purpose of 1B001(c) the technique of interlacing includes knitting. (L.N. 65 of 2004; L.N. 161 of 2011)
 
-    - (d) Equipment specially designed or adapted for the production of reinforcement fibres, as follows:
+    - (d) Equipment specially designed or modified for the “production” of “fibrous or filamentary materials” specified in 1C010, as follows: (L.N. 6 of 2025)
 
       - (1) Equipment for converting polymeric fibres (such as polyacrylonitrile, rayon, pitch or polycarbosilane) into carbon fibres or silicon carbide fibres, including special equipment to strain the fibre during heating;
 
@@ -2566,7 +2590,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
       - (4) Equipment for converting aluminium containing precursor fibres into alumina fibres by heat treatment;
 
-    - (e) Equipment for producing prepregs controlled by 1C010(e) by the hot melt method;
+    - (e) Equipment specially designed or modified for the “production” of prepregs by the ‘hot melt method’; Technical Note: For the purposes of 1B001(e), the ‘hot melt method’ is the process of applying pressure and heat to impregnate “fibrous or filamentary materials” with resin that has been pre-laminated onto a carrier substrate, such as film or paper. (L.N. 6 of 2025)
 
     - (f) Non-destructive inspection equipment specially designed for “composite” materials, as follows:
 
@@ -2578,7 +2602,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
   - Technical Notes: (L.N. 42 of 2017)
 
-    - 1. For the purposes of 1B001, ‘primary servo positioning’ axes control, under computer program direction, the position of the end effector (i.e. head) in space relative to the work piece at the correct orientation and direction to achieve the desired process. (L.N. 161 of 2011; L.N. 42 of 2017)
+    - 1. For the purposes of 1B001, ‘primary servo positioning’ axes control, under computer “program” direction, the position of the end effector (i.e. head) in space relative to the work piece at the correct orientation and direction to achieve the desired process. (L.N. 161 of 2011; L.N. 42 of 2017; L.N. 6 of 2025)
 
     - 2. For the purposes of 1B001, ‘filament band’ is a single continuous width of fully or partially resin-impregnated tape, tow or fibre. Fully or partially resin-impregnated ‘filament bands’ include those coated with dry powder that tacks on heating. (L.N. 42 of 2017; L.N. 89 of 2021; L.N. 85 of 2023)
 
@@ -2912,13 +2936,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
 - 1C002
 
-  - Metal alloys, metal alloy powder and alloyed materials, as follows: N.B.: See also 1C202. Note: 1C002 does not control metal alloys, metal alloy powder and alloyed materials, specially formulated for coating purposes. (L.N. 85 of 2023) Technical Notes:
-
-    - 1. The metal alloys in 1C002 are those containing a higher percentage by weight of the stated metal than of any other element.
-
-    - 2. ‘Stress-rupture life’ should be measured in accordance with ASTM standard E-139 or national equivalents.
-
-    - 3. ‘Low cycle fatigue life’ should be measured in accordance with ASTM standard E-606 ‘Recommended Practice for Constant-Amplitude Low-Cycle Fatigue Testing’ or national equivalents. Testing should be axial with an average stress ratio equal to 1 and a stress-concentration factor (Kt) equal to 1. The average stress ratio is defined as maximum stress minus minimum stress divided by maximum stress. (L.N. 85 of 2023)
+  - Metal alloys, metal alloy powder and alloyed materials, as follows: N.B.: See also 1C202. Note: 1C002 does not control metal alloys, metal alloy powder and alloyed materials, specially formulated for coating purposes. (L.N. 85 of 2023) Technical Note: The metal alloys in 1C002 are those containing a higher percentage by weight of the stated metal than of any other element. (L.N. 6 of 2025)
 
     - (a) Aluminides, as follows:
 
@@ -2957,6 +2975,12 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
         - (a) A tensile strength of 345 MPa or more; and
 
         - (b) A corrosion rate of less than 1 mm/year in 3% sodium chloride aqueous solution measured in accordance with ASTM standard G-31 or national equivalents; (L.N. 85 of 2023)
+
+    - Technical Notes:
+
+      - 1. ‘Stress-rupture life’ should be measured in accordance with ASTM standard E-139 or national equivalents.
+
+      - 2. ‘Low cycle fatigue life’ should be measured in accordance with ASTM Standard E-606 ‘Recommended Practice for Constant-Amplitude Low-Cycle Fatigue Testing’ or national equivalents. Testing should be axial with an average stress ratio equal to 1 and a stress-concentration factor (Kt) equal to 1. The average stress ratio is defined as maximum stress minus minimum stress divided by maximum stress. (L.N. 6 of 2025)
 
     - (c) Metal alloy powder or particulate material, having all of the following characteristics:
 
@@ -3361,6 +3385,8 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
     - (c) Guanidine nitrate (CAS 506-93-4); (L.N. 161 of 2011)
 
     - (d) Nitroguanidine (NQ) (CAS 556-88-7); (L.N. 132 of 2001)
+
+    - (e) Iodine pentafluoride (CAS 7783-66-6). (L.N. 6 of 2025)
 
 - 1C012
 
@@ -4090,9 +4116,11 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
     - (89) N,N-Dipropylisobutanamidine (CAS 1342700-45-1);
 
+    - (90) Dipropylamine (CAS 142-84-7); (L.N. 6 of 2025)
+
   - Notes:
 
-    - 1. 1C350 does not control “chemical mixtures” containing one or more of the chemicals specified in entries 1C350(2), (6), (7), (8), (9), (10), (14), (15), (16), (19), (20), (24), (25), (30), (37), (38), (39), (40), (41), (42), (43), (44), (45), (46), (47), (48), (49), (50), (51), (52), (53), (58), (59), (60), (61), (62), (64), (66), (67), (68), (69), (70), (71), (72), (73), (74), (75), (76), (77), (78), (79), (80), (81), (82), (83), (84), (85), (86), (87), (88) and (89) in which no individually specified chemical constitutes more than 30% by the weight of the mixture.
+    - 1. 1C350 does not control “chemical mixtures” containing one or more of the chemicals specified in entries 1C350(2), (6), (7), (8), (9), (10), (14), (15), (16), (19), (20), (24), (25), (30), (37), (38), (39), (40), (41), (42), (43), (44), (45), (46), (47), (48), (49), (50), (51), (52), (53), (58), (59), (60), (61), (62), (64), (66), (67), (68), (69), (70), (71), (72), (73), (74), (75), (76), (77), (78), (79), (80), (81), (82), (83), (84), (85), (86), (87), (88), (89) and (90) in which no individually specified chemical constitutes more than 30% by the weight of the mixture. (L.N. 6 of 2025)
 
     - 2. 1C350 does not control products identified as consumer goods packaged for retail sale for personal use or packaged for individual use.
 
@@ -4308,7 +4336,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
       - (12) Abrin;
 
-      - (13) Cholera toxin;
+      - (13) (Repealed L.N. 6 of 2025)
 
       - (14) Diacetoxyscirpenol; (L.N. 89 of 2021)
 
@@ -4321,6 +4349,16 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
       - (18) Volkensin;
 
       - (19) Viscum Album Lectin 1 (Viscumin);
+
+      - (20) Brevetoxins; (L.N. 6 of 2025)
+
+      - (21) Gonyautoxins; (L.N. 6 of 2025)
+
+      - (22) Nodularins; (L.N. 6 of 2025)
+
+      - (23) Palytoxin; (L.N. 6 of 2025)
+
+      - (24) Neosaxitoxin (NEO); (L.N. 6 of 2025)
 
     - Note: 1C351(d) does not control botulinum toxins or conotoxins in product form meeting all of the following criteria:
 
@@ -4354,7 +4392,7 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
     - (a) Any ‘genetically-modified organism’ that contains, or ‘genetic element’ that codes for, any of the following:
 
-      - (1) Any gene or genes specific to any virus specified in 1C351(a) or 1C354(a);
+      - (1) Any gene, genes, translated product or translated products, specific to any virus specified in 1C351(a) or 1C354(a); (L.N. 6 of 2025)
 
       - (2) Any gene or genes specific to any bacterium specified in 1C351(c) or 1C354(b) or fungus specified in 1C351(e) or 1C354(c), and which is any of the following: (L.N. 85 of 2023)
 
@@ -4394,11 +4432,11 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
       - (1) Xanthomonas albilineans;
 
-      - (2) Xanthomonas axonopodis pv. citri (Xanthomonas campestris pv. citri A) [Xanthomonas campestris pv. citri];
+      - (2) Xanthomonas citri pv. citri (Xanthomonas axonopodis pv. citri, Xanthomonas campestris pv. citri); (L.N. 6 of 2025)
 
       - (3) Xanthomonas oryzae pv. oryzae (Pseudomonas campestris pv. oryzae);
 
-      - (4) Clavibacter michiganensis subsp. sepedonicus (Corynebacterium michiganensis subsp. sepedonicum or Corynebacterium sepedonicum);
+      - (4) Clavibacter michiganensis subsp. sepedonicus (Clavibacter sepedonicus, Clavibacter michiganense subsp. sepedonicus, Corynebacterium michiganensis subsp. sepedonicum or Corynebacterium sepedonicum); (L.N. 6 of 2025)
 
       - (5) Ralstonia solanacearum, race 3, biovar 2; (L.N. 85 of 2023)
 
@@ -4408,9 +4446,9 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
       - (1) Colletotrichum kahawae (Colletotrichum coffeanum var. virulans);
 
-      - (2) Cochliobolus miyabeanus (Helminthosporium oryzae);
+      - (2) Bipolaris oryzae (Cochliobolus miyabeanus, Helminthosporium oryzae); (L.N. 6 of 2025)
 
-      - (3) Microcyclus ulei (syn. Dothidella ulei);
+      - (3) Pseudocercospora ulei (Microcyclus ulei, Dothidella ulei); (L.N. 6 of 2025)
 
       - (4) Puccinia graminis ssp. graminis var. graminis/ Puccinia graminis ssp. graminis var. stakmanii (Puccinia graminis [syn. Puccinia graminis f. sp. tritici]);
 
@@ -4582,9 +4620,9 @@ CATEGORY 1—SPECIAL MATERIALS AND RELATED EQUIPMENT (L.N. 226 of 2009)
 
 - 1E201
 
-  - “Technology” according to the General Technology Note for the “use” of goods specified in 1A002, 1A007, 1A202, 1A225 to 1A227, 1B201, 1B225 to 1B234, 1C002(b)(3) or (b)(4), 1C010(b), 1C202, 1C210, 1C216, 1C225 to 1C241 or 1D201;
+  - “Technology” according to the General Technology Note for the “use” of goods specified in 1A002, 1A007, 1A202, 1A225 to 1A227, 1B201, 1B225 to 1B235, 1C002(b)(3) or (b)(4), 1C010(b), 1C202, 1C210, 1C216, 1C225 to 1C241 or 1D201;
 
-- (L.N. 226 of 2009; L.N. 42 of 2017)
+- (L.N. 226 of 2009; L.N. 42 of 2017; L.N. 6 of 2025)
 
 - 1E202
 
@@ -4984,7 +5022,7 @@ CATEGORY 2—MATERIALS PROCESSING
 
     - Interferometer and optical-encoder measuring systems containing a “laser” are only specified in 2B006(b)(3) and 2B206(c).
 
-      - (1) ‘Non-contact type measuring systems’ with a resolution equal to or less (better) than 0.2 μm within 0 to 0.2 mm of the ‘measuring range’; Technical Notes:
+      - (1) ‘Non-contact type measuring systems’ with a ‘resolution’ equal to or less (better) than 0.2 μm within 0 to 0.2 mm of the ‘measuring range’; (L.N. 6 of 2025) Technical Notes:
 
         - 1. For the purposes of 2B006(b)(1), ‘non-contact type measuring systems’ are designed to measure the distance between the probe and measured object along a single vector, where the probe or measured object is in motion.
 
@@ -4996,11 +5034,15 @@ CATEGORY 2—MATERIALS PROCESSING
 
         - (a) Containing a “laser”;
 
-        - (b) A resolution over their full scale of 0.200 nm or less (better); (L.N. 85 of 2023)
+        - (b) A ‘resolution’ over their full scale of 0.200 nm or less (better); (L.N. 85 of 2023; L.N. 6 of 2025)
 
         - (c) Capable of achieving a “measurement uncertainty” equal to or less (better) than (1.6 + L/2 000) nm (L is the measured length in mm) at any point within a measuring range, when compensated for the refractive index of air and measured over a period of 30 seconds at a temperature of 20±0.01°C; or
 
       - (4) “Electronic assemblies” specially designed to provide feedback capability in systems specified in 2B006(b)(3); (L.N. 89 of 2021)
+
+    - Technical Note:
+
+    - For the purpose of 2B006(b), ‘resolution’ is the least increment of a measuring device; on digital instruments, the least significant bit. (L.N. 6 of 2025)
 
     - (c) Rotary position feedback units specially designed for machine tools or angular displacement measuring instruments, having an angular position “accuracy” equal to or less (better) than 0.9 second of arc; Note: 2B006(c) does not control optical instruments, such as autocollimators, using collimated light (e.g. “laser” light) to detect angular displacement of a mirror. (L.N. 89 of 2021)
 
@@ -5312,9 +5354,9 @@ CATEGORY 2—MATERIALS PROCESSING
 
       - (1) Containing a “laser”;
 
-      - (2) Capable of maintaining, for at least 12 hours, at a temperature of ±1 K (±1°C); around a standard temperature and standard pressure, all of the following:
+      - (2) Capable of maintaining, for at least 12 hours, over a temperature range of ±1 K (±1°C); around a standard temperature and standard pressure, all of the following: (L.N. 6 of 2025)
 
-        - (a) A resolution over their full scale of 0.1 μm or better; (L.N. 85 of 2023)
+        - (a) A ‘resolution’ over their full scale of 0.1 μm or better; (L.N. 85 of 2023; L.N. 6 of 2025) Technical Note: For the purpose of 2B206(c)(2)(a), ‘resolution’ is the least increment of a measuring device; on digital instruments, the least significant bit. (L.N. 6 of 2025)
 
         - (b) With a “measurement uncertainty” equal to or less (better) than (0.2 + L/2 000) μm (L is the measured length in mm);
 
@@ -5360,7 +5402,7 @@ CATEGORY 2—MATERIALS PROCESSING
 
       - (2) Which, according to the manufacturer’s technical specification, can be equipped with “numerical control” units or a computer control; (L.N. 65 of 2004)
 
-    - (b) Rotor-forming mandrels designed to form cylindrical rotors of inside diameter between 75 mm and 400 mm;
+    - (b) Rotor-forming mandrels designed to form cylindrical rotors of inside diameter between 75 mm and 650 mm; (L.N. 6 of 2025)
 
   - Note:
 
@@ -5458,7 +5500,7 @@ CATEGORY 2—MATERIALS PROCESSING
 
     - (c) Bellows-forming mandrels and dies for producing single-convolution bellows; Technical Note: In 2B228(c), the bellows have all of the following characteristics:
 
-      - 1. Inside diameter between 75 mm and 400 mm;
+      - 1. Inside diameter between 75 mm and 650 mm; (L.N. 6 of 2025)
 
       - 2. Length equal to or greater than 12.7 mm;
 
@@ -5784,9 +5826,15 @@ CATEGORY 2—MATERIALS PROCESSING
 
   - Toxic gas monitors and monitoring systems and their dedicated detecting components, other than those specified in 1A004, as follows; and detectors, sensor devices and replaceable sensor cartridges for the monitors, systems and components: (L.N. 161 of 2011; L.N. 89 of 2021; L.N. 85 of 2023)
 
-    - (a) Designed for continuous operation and usable for the detection of chemical warfare agents or chemicals controlled by 1C350, at concentrations of less than 0.3 mg/m3; or (L.N. 65 of 2004; L.N. 95 of 2006)
+    - (a) Designed for continuous operation and usable for the detection of chemical warfare agents or chemicals controlled by 1C350, with a ‘minimum detection limit’ of less than 0.3 mg/m3; or (L.N. 65 of 2004; L.N. 95 of 2006; L.N. 6 of 2025)
 
     - (b) Designed for the detection of cholinesterase-inhibiting activity;
+
+  - Technical Note:
+
+  - The ‘minimum detection limit’ of toxic gas monitors or monitoring systems is the lowest detectable concentration of the analyte required to produce a signal greater than three times the standard deviation of the toxic gas monitor’s or monitoring system’s signal when measuring a blank sample.
+
+  - In the case of toxic gas monitors or monitoring systems having a deadband or programmed zero suppression, the ‘minimum detection limit’ is the lowest detectable concentration required to produce a reading. (L.N. 6 of 2025)
 
 - 2B352
 
@@ -5838,7 +5886,7 @@ CATEGORY 2—MATERIALS PROCESSING
 
     - (d) Cross (tangential) flow filtration equipment and component as follows:
 
-      - (1) Cross (tangential) flow filtration equipment capable of separation of “microorganisms”, viruses, “toxins” or cell cultures, that meets all of the following descriptions: (L.N. 42 of 2017; L.N. 89 of 2021)
+      - (1) Cross (tangential) flow filtration equipment capable of separation of “microorganisms”, viruses, toxins or cell cultures, that meets all of the following descriptions: (L.N. 42 of 2017; L.N. 89 of 2021; L.N. 6 of 2025)
 
         - (a) A total filtration area equal to or greater than 1 m2; (L.N. 42 of 2017)
 
@@ -5850,7 +5898,7 @@ CATEGORY 2—MATERIALS PROCESSING
 
         - Technical Note:
 
-        - In 2B352(d)(1)(b), ‘sterilized’ denotes the elimination of all viable microbes from the equipment through the use of either physical (e.g. steam) or chemical agents. ‘Disinfected’ denotes the destruction of potential microbial infectivity in the equipment through the use of chemical agents with a germicidal effect. Disinfection and sterilization are distinct from sanitization, the latter referring to cleaning procedures designed to lower the microbial content of equipment without necessarily achieving elimination of all microbial infectivity or viability. (L.N. 42 of 2017)
+        - In 2B352(d)(1)(b), ‘sterilized’ denotes the elimination of all viable microbes from the equipment through the use of either physical (e.g. steam) or chemical agents. ‘Disinfected’ denotes a process to reduce the number of microorganisms but not usually of bacterial spores, through the use of chemical agents, without necessarily killing or removing all organisms. (L.N. 42 of 2017; L.N. 6 of 2025)
 
       - (2) Cross (tangential) flow filtration components (e.g. modules, elements, cassettes, cartridges, units or plates) with filtration area equal to or greater than 0.2 m2 for each component and designed for use in cross (tangential) flow filtration equipment controlled by 2B352(d);
 
@@ -5878,9 +5926,9 @@ CATEGORY 2—MATERIALS PROCESSING
 
         - 1. 2B352(f)(2) includes Class III biosafety cabinets, as described in the latest edition of the WHO Laboratory Biosafety Manual or constructed in accordance with national standards, regulations or guidance.
 
-        - 2. 2B352(f)(2) does not include isolators specially designed for barrier nursing or transportation of infected patients. (L.N. 89 of 2021)
+        - 2. 2B352(f)(2) includes any isolator meeting all the characteristics mentioned in 2B352(f)(2)(a) to (d), regardless of its intended use and its designation, except for medical isolators specially designed for barrier nursing or transportation of infected patients. (L.N. 6 of 2025)
 
-        - 3. 2B352(f)(2) includes any isolator meeting all the characteristics mentioned in 2B352(f)(2)(a) to (d), regardless of its intended use and its designation. (L.N. 85 of 2023)
+        - 3. (Repealed L.N. 6 of 2025)
 
     - (g) Aerosol inhalation equipment designed for aerosol challenge testing with “microorganisms”, viruses or “toxins” as follows:
 
@@ -5965,6 +6013,12 @@ CATEGORY 2—MATERIALS PROCESSING
   - “Software”, other than that specified in 1D003, specially designed for “use” of equipment specified in 2B351;
 
 - (L.N. 161 of 2011)
+
+- 2D352
+
+  - “Software” specially designed for nucleic acid assemblers and synthesisers specified in 2B352(i), that is capable of designing and building functional genetic elements from digital sequence data;
+
+- (L.N. 6 of 2025)
 
 - 2E Technology
 
@@ -6880,21 +6934,21 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
       - (7) Converters and harmonic mixers, that meet any of the following descriptions:
 
-        - (a) Designed to extend the frequency range of “signal analysers” beyond 90 GHz;
+        - (a) Designed to extend the frequency range of “signal analysers” beyond 110 GHz; (L.N. 6 of 2025)
 
         - (b) Designed to extend the operating range of signal generators:
 
-          - (1) Beyond 90 GHz;
+          - (1) Beyond 110 GHz;
 
-          - (2) To an output power greater than 100 mW (20 dBm) anywhere within the frequency range exceeding 43.5 GHz but not exceeding 90 GHz;
+          - (2) To an output power greater than 100 mW (20 dBm) anywhere within the frequency range exceeding 43.5 GHz but not exceeding 110 GHz; (L.N. 6 of 2025)
 
         - (c) Designed to extend the operating range of network analysers:
 
           - (1) Beyond 110 GHz;
 
-          - (2) To an output power greater than 31.62 mW (15 dBm) anywhere within the frequency range exceeding 43.5 GHz but not exceeding 90 GHz;
+          - (2) To an output power greater than 100 mW (20 dBm) anywhere within the frequency range exceeding 43.5 GHz but not exceeding 110 GHz; (L.N. 6 of 2025)
 
-          - (3) To an output power greater than 1 mW (0 dBm) anywhere within the frequency range exceeding 90 GHz but not exceeding 110 GHz;
+          - (3) (Repealed L.N. 6 of 2025)
 
         - (d) Designed to extend the frequency range of microwave test receivers beyond 110 GHz; (L.N. 42 of 2017)
 
@@ -6924,9 +6978,9 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
       - Technical Notes:
 
-        - 1. The ‘turn-on time’ in 3A001(b)(9)(a) refers to the time from fully-off to fully operational, i.e. it includes the warm-up time of the MPM. (E.R. 6 of 2020)
+        - 1. For the purposes of 3A001(b)(9)(a), the ‘turn-on time’ refers to the time from fully-off to fully operational, i.e. it includes the warm-up time of the MPM. (E.R. 6 of 2020; L.N. 6 of 2025)
 
-        - 2. To calculate the volume in 3A001(b)(9)(b), the following example is provided: for a maximum rated power of 20 W, the volume would be: 20 W × 10 cm3/W = 200 cm3. (L.N. 254 of 2008)
+        - 2. For the purposes of 3A001(b)(9)(b), the following example is provided to calculate the volume: for a maximum rated power of 20 W, the volume would be: 20 W × 10 cm3/W = 200 cm3. (L.N. 254 of 2008; L.N. 6 of 2025)
 
       - (10) Oscillators or oscillator assemblies, specified to operate with a single sideband (SSB) phase noise, in dBc/Hz, less (better) than -(126 + 20 log10F - 20 log10f) anywhere within the range of 10 Hz ≤ F ≤ 10 kHz; (L.N. 42 of 2017) Technical Note: In 3A001(b)(10), F is the offset from the operating frequency in Hz and f is the operating frequency in MHz. (L.N. 226 of 2009)
 
@@ -7174,19 +7228,19 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
       - (1) “Signal analysers” having a 3 dB resolution bandwidth (RBW) exceeding 40 MHz anywhere within the frequency range exceeding 31.8 GHz but not exceeding 37 GHz; (L.N. 89 of 2021)
 
-      - (2) “Signal analysers” having a Displayed Average Noise Level (DANL) less (better) than –150 dBm/Hz anywhere within the frequency range exceeding 43.5 GHz but not exceeding 90 GHz; (L.N. 89 of 2013; L.N. 85 of 2023)
+      - (2) “Signal analysers” having a Displayed Average Noise Level (DANL) less (better) than –160 dBm/Hz anywhere within the frequency range exceeding 43.5 GHz but not exceeding 110 GHz; (L.N. 89 of 2013; L.N. 85 of 2023)
 
-      - (3) “Signal analysers” having a frequency exceeding 90 GHz; (L.N. 89 of 2013)
+      - (3) “Signal analysers” having a frequency exceeding 110 GHz; (L.N. 89 of 2013)
 
       - (4) “Signal analysers” having all of the following:
 
-        - (a) ‘Real-time bandwidth’ exceeding 170 MHz;
+        - (a) ‘Real-time bandwidth’ exceeding 520 MHz;
 
         - (b) Having any of the following:
 
-          - (1) 100% probability of discovery with less than a 3 dB reduction from full amplitude due to gaps or windowing effects of signals having a duration of 15 μs or less;
+          - (1) 100% probability of discovery with less than a 3 dB reduction from full amplitude due to gaps or windowing effects of signals having a duration of 8 μs or less;
 
-          - (2) A ‘frequency mask trigger’ function with 100% probability of trigger (capture) for signals having a duration of 15 μs or less; (L.N. 85 of 2023)
+          - (2) A ‘frequency mask trigger’ function with 100% probability of trigger (capture) for signals having a duration of 8 μs or less; (L.N. 85 of 2023; L.N. 6 of 2025)
 
         - Technical Notes: (Repealed L.N. 85 of 2023)
 
@@ -7214,7 +7268,11 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
         - (b) On/off ratio equal to or exceeding 65 dB; (L.N. 89 of 2013)
 
-      - (2) An output power exceeding 100 mW (20 dBm) anywhere within the frequency range exceeding 43.5 GHz but not exceeding 90 GHz; (L.N. 161 of 2011; L.N. 89 of 2013)
+      - Technical Note:
+
+      - For the purposes of 3A002(d)(1)(a), ‘pulse duration’ is defined as the time interval from the point on the leading edge that is 50% of the pulse amplitude to the point on the trailing edge that is 50% of the pulse amplitude. (L.N. 6 of 2025)
+
+      - (2) An output power exceeding 100 mW (20 dBm) anywhere within the frequency range exceeding 43.5 GHz but not exceeding 110 GHz; (L.N. 161 of 2011; L.N. 89 of 2013; L.N. 6 of 2025)
 
       - (3) A “frequency switching time” as specified below: (L.N. 161 of 2011)
 
@@ -7230,13 +7288,13 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
         - (f) (Repealed L.N. 42 of 2017)
 
-        - (g) Less than 100 µs for any frequency change exceeding 5.0 GHz within the frequency range exceeding 75 GHz but not exceeding 90 GHz; (L.N. 85 of 2023)
+        - (g) Less than 100 µs for any frequency change exceeding 5.0 GHz within the frequency range exceeding 75 GHz but not exceeding 110 GHz; (L.N. 85 of 2023; L.N. 6 of 2025)
 
       - (4) Single sideband (SSB) phase noise, in dBc/Hz, specified as being any of the following: (L.N. 42 of 2017)
 
-        - (a) Less (better) than -(126 + 20 log10F - 20 log10f) anywhere within the range of 10 Hz ≤ F ≤ 10 kHz anywhere within the frequency range exceeding 3.2 GHz but not exceeding 90 GHz;
+        - (a) Less (better) than -(126 + 20 log10F - 20 log10f) anywhere within the range of 10 Hz ≤ F ≤ 10 kHz anywhere within the frequency range exceeding 3.2 GHz but not exceeding 110 GHz;
 
-        - (b) Less (better) than -(206 - 20 log10f) anywhere within the range of 10 kHz < F ≤ 100 kHz anywhere within the frequency range exceeding 3.2 GHz but not exceeding 90 GHz; (L.N. 89 of 2013)
+        - (b) Less (better) than -(206 - 20 log10f) anywhere within the range of 10 kHz < F ≤ 100 kHz anywhere within the frequency range exceeding 3.2 GHz but not exceeding 110 GHz; (L.N. 89 of 2013; L.N. 6 of 2025)
 
       - Technical Note:
 
@@ -7250,31 +7308,27 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
         - (c) Exceeding 2.2 GHz within the frequency range exceeding 37 GHz but not exceeding 75 GHz; (L.N. 85 of 2023)
 
-        - (d) Exceeding 5.0 GHz within the frequency range exceeding 75 GHz but not exceeding 90 GHz; (L.N. 85 of 2023)
+        - (d) Exceeding 5.0 GHz within the frequency range exceeding 75 GHz but not exceeding 110 GHz; (L.N. 85 of 2023; L.N. 6 of 2025)
 
       - Technical Note:
 
       - ‘RF modulation bandwidth’ is the Radio Frequency (RF) bandwidth occupied by a digitally encoded baseband signal modulated onto an RF signal. It is also referred to as information bandwidth or vector modulation bandwidth. I/Q digital modulation is the technical method for producing a vector-modulated RF output signal, and that output signal is typically specified as having an ‘RF modulation bandwidth’. (L.N. 89 of 2021)
 
-      - (6) A maximum frequency exceeding 90 GHz; (L.N. 89 of 2021)
+      - (6) A maximum frequency exceeding 110 GHz; (L.N. 89 of 2021; L.N. 6 of 2025)
 
     - Notes:
 
-      - 1. For the purpose of 3A002(d), signal generators include arbitrary waveform and function generators.
+      - 1. 3A002(d) includes arbitrary waveform and function generators. (L.N. 6 of 2025)
 
       - 2. 3A002(d) does not apply to equipment in which the output frequency is either produced by the addition or subtraction of two or more crystal oscillator frequencies, or by an addition or subtraction followed by a multiplication of the result. (L.N. 254 of 2008)
 
-    - Technical Notes:
-
-      - 1. The maximum frequency of an arbitrary waveform or function generator is calculated by dividing the sample rate, in samples/second, by a factor of 2.5. (L.N. 89 of 2013)
-
-      - 2. For the purposes of 3A002(d)(1)(a), ‘pulse duration’ is defined as the time interval from the point on the leading edge that is 50% of the pulse amplitude to the point on the trailing edge that is 50% of the pulse amplitude. (L.N. 27 of 2015)
+    - Technical Note: For the purposes of 3A002(d), the maximum output frequency of an arbitrary waveform or function generator is calculated by dividing the sample rate, in samples/second, by a factor of 2.5. (L.N. 6 of 2025)
 
     - (e) Network analysers having any of the following:
 
-      - (1) An output power exceeding 31.62 mW (15 dBm) anywhere within the operating frequency range exceeding 43.5 GHz but not exceeding 90 GHz; (L.N. 89 of 2013)
+      - (1) An output power exceeding 100 mW (20 dBm) anywhere within the operating frequency range exceeding 43.5 GHz but not exceeding 110 GHz; (L.N. 89 of 2013; L.N. 6 of 2025)
 
-      - (2) An output power exceeding 1 mW (0 dBm) anywhere within the operating frequency range exceeding 90 GHz but not exceeding 110 GHz; (L.N. 89 of 2013)
+      - (2) (Repealed L.N. 6 of 2025)
 
       - (3) ‘Nonlinear vector measurement functionality’ at frequencies exceeding 50 GHz but not exceeding 110 GHz; Technical Note: ‘Nonlinear vector measurement functionality’ is an instrument’s ability to analyse the test results of devices driven into the large-signal domain or the nonlinear distortion range. (L.N. 89 of 2013)
 
@@ -7654,7 +7708,9 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
         - (f) antimony;
 
-        - (g) nitrogen; (L.N. 89 of 2013)
+        - (g) oxygen; (L.N. 6 of 2025)
+
+        - (h) nitrogen; (L.N. 6 of 2025)
 
       - (3) Molecular beam epitaxial growth equipment using gas or solid sources; (L.N. 132 of 2001)
 
@@ -7682,9 +7738,9 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
     - Note: 3B001(e) does not apply to automatic robotic wafer handling systems specially designed for parallel wafer processing. Technical Notes:
 
-      - 1. For the purpose of 3B001(e), ‘semiconductor process tools’ refers to modular tools that provide physical processes for semiconductor production that are functionally different, such as deposition, implant or thermal processing. (L.N. 89 of 2021)
+      - 1. For the purpose of 3B001(e)(1), ‘semiconductor process tools’ refers to modular tools that provide physical processes for semiconductor “production” that are functionally different, such as deposition, implant or thermal processing. (L.N. 89 of 2021)
 
-      - 2. For the purpose of 3B001(e), ‘sequential multiple wafer processing’ means the capability to process each wafer in different ‘semiconductor process tools’, such as by transferring each wafer from one tool to a second tool and on to a third tool with the automatic loading multi-chamber central wafer handling systems. (L.N. 45 of 2010)
+      - 2. For the purpose of 3B001(e)(2), ‘sequential multiple wafer processing’ means the capability to process each wafer in different ‘semiconductor process tools’, such as by transferring each wafer from one tool to a second tool and on to a third tool with the automatic loading multi-chamber central wafer handling systems. (L.N. 45 of 2010; L.N. 6 of 2025)
 
     - (f) Lithography equipment, as follows: (L.N. 65 of 2004)
 
@@ -7816,13 +7872,15 @@ TABLE—DEPOSITION TECHNIQUES—NOTES
 
   - Organo-inorganic compounds, as follows:
 
-    - (a) Organo-metallic compounds of aluminium, gallium or indium having a purity (metal basis) better than 99.999%;
+    - (a) Organo-metallic compounds of aluminium, gallium or indium having a purity (metal basis) greater (better) than 99.999%;
 
-    - (b) Organo-arsenic, organo-antimony and organo-phosphorus compounds having a purity (inorganic element basis) better than 99.999%; Note: 3C003 only controls compounds whose metallic, partly metallic or non-metallic element is directly linked to carbon in the organic part of the molecule.
+    - (b) Organo-arsenic, organo-antimony and organo-phosphorus compounds having a purity (inorganic element basis) greater (better) than 99.999%; Note: 3C003 only controls compounds whose metallic, partly metallic or non-metallic element is directly linked to carbon in the organic part of the molecule.
+
+- (L.N. 6 of 2025)
 
 - 3C004
 
-  - Hydrides of phosphorus, arsenic or antimony, having a purity better than 99.999%, even diluted in inert gases or hydrogen; Note: 3C004 does not control hydrides containing 20% molar or more of inert gases or hydrogen.
+  - Hydrides of phosphorus, arsenic or antimony, having a purity greater (better) than 99.999%, even diluted in inert gases or hydrogen; (L.N. 6 of 2025) Note: 3C004 does not control hydrides containing 20% molar or more of inert gases or hydrogen.
 
 - 3C005
 
@@ -8126,7 +8184,7 @@ Notes:
 
     - (b) “Software”, other than that controlled by 4D001(a), specially designed or modified for the “development” or “production” of:
 
-      - (1) “Digital computers” having an “Adjusted Peak Performance” (“APP”) exceeding 15 Weighted TeraFLOPS (WT); or (L.N. 226 of 2009; L.N. 45 of 2010; L.N. 27 of 2015; L.N. 42 of 2017; L.N. 89 of 2021)
+      - (1) “Digital computers” having an “Adjusted Peak Performance” (“APP”) exceeding 24 Weighted TeraFLOPS (WT); or (L.N. 226 of 2009; L.N. 45 of 2010; L.N. 27 of 2015; L.N. 42 of 2017; L.N. 89 of 2021; L.N. 6 of 2025)
 
       - (2) “Electronic assemblies” specially designed or modified for enhancing performance by aggregation of processors so that the “APP” of the aggregation exceeds the limit in 4D001(b)(1); (L.N. 65 of 2004; L.N. 95 of 2006)
 
@@ -8164,7 +8222,7 @@ Notes:
 
     - (b) “Technology”, according to the General Technology Note, other than that controlled by 4E001(a), for the “development” or “production” of: (L.N. 89 of 2021)
 
-      - (1) “Digital computers” having an “Adjusted Peak Performance” (“APP”) exceeding 15 Weighted TeraFLOPS (WT); or (L.N. 226 of 2009; L.N. 45 of 2010; L.N. 27 of 2015; L.N. 42 of 2017; L.N. 89 of 2021)
+      - (1) “Digital computers” having an “Adjusted Peak Performance” (“APP”) exceeding 24 Weighted TeraFLOPS (WT); or (L.N. 226 of 2009; L.N. 45 of 2010; L.N. 27 of 2015; L.N. 42 of 2017; L.N. 89 of 2021; L.N. 6 of 2025)
 
       - (2) “Electronic assemblies” specially designed or modified for enhancing performance by aggregation of processors so that the “APP” of the aggregation exceeds the limit in 4E001(b)(1); (L.N. 65 of 2004; L.N. 95 of 2006)
 
@@ -8280,7 +8338,7 @@ Notes:
 
           - (a) Automatically predicting and selecting frequencies and “total digital transfer rates” per channel to optimize the transmission; (L.N. 254 of 2008)
 
-          - (b) Incorporating a linear power amplifier configuration having a capability to support multiple signals simultaneously at an output power of 1 kW or more in the frequency range of 1.5 MHz or more but less than 30 MHz, or 250 W or more in the frequency range of 30 MHz or more but not exceeding 87.5 MHz, over an “instantaneous bandwidth” of one octave or more and with an output harmonic and distortion content of better than -80 dB; (L.N. 65 of 2004; L.N. 254 of 2008)
+          - (b) Incorporating a linear power amplifier configuration having a capability to support multiple signals simultaneously at an output power of 1 kW or more in the frequency range of 1.5 MHz or more but less than 30 MHz, or 250 W or more in the frequency range of 30 MHz or more but not exceeding 87.5 MHz, over an “instantaneous bandwidth” of one octave or more and with an output harmonic and distortion content of less (better) than -80 dB; (L.N. 65 of 2004; L.N. 254 of 2008; L.N. 6 of 2025)
 
         - (3) Being radio equipment employing “spread spectrum” techniques, including “frequency hopping” techniques, not controlled by 5A001(b)(4), and having any of the following characteristics: (L.N. 132 of 2001; L.N. 95 of 2006)
 
@@ -8504,27 +8562,31 @@ Notes:
 
         - (4) Radio equipment employing quadrature-amplitude-modulation (QAM) techniques above level 1 024; (L.N. 132 of 2001; L.N. 65 of 2004; L.N. 89 of 2021)
 
-      - (e) “Software”, other than that specified in 5D001(a) or 5D001(c), specially designed or modified for monitoring or analysis by law enforcement, providing all of the following:
+      - (e) “Software”, other than that specified in 5D001(a) or 5D001(c), specially designed or modified for monitoring or analysis for law enforcement purposes, providing all of the following: (L.N. 6 of 2025)
 
         - (1) Execution of searches on the basis of “hard selectors” of either the content of communication or metadata acquired from a communications service provider using a ‘handover interface’;
 
-        - (2) Mapping of the relational network or tracking the movement of targeted individuals based on the results of searches on content of communication or metadata or searches as described in 5D001(e)(1); Technical Notes:
+        - (2) Mapping of the relational network or tracking the movement or location of targeted individuals based on the results of searches on content of communication or metadata or searches as described in 5D001(e)(1); (L.N. 6 of 2025) Technical Notes: (Repealed L.N. 6 of 2025) Note: (Repealed L.N. 6 of 2025)
 
-          - 1. For the purposes of 5D001(e), a ‘handover interface’ is a physical and logical interface, designed for use by an authorized law enforcement authority, across which targeted interception measures are requested from a communications service provider and the results of interception are delivered from a communications service provider to the requesting authority. The ‘handover interface’ is implemented within systems or equipment (e.g. mediation devices) that receive and validate the interception request, and deliver to the requesting authority only the results of interception that fulfil the validated request.
+      - Technical Notes:
 
-          - 2. ‘Handover interfaces’ may be specified by international standards (including but not limited to ETSI TS 101 331, ETSI TS 101 671 or 3GPP TS 33.108) or national equivalents.
+        - 1. For the purposes of 5D001(e), a ‘handover interface’ is a physical and logical interface, designed for use by an authorized law enforcement authority, across which targeted interception measures are requested from a communications service provider and the results of interception are delivered from a communications service provider to the requesting authority. The ‘handover interface’ is implemented within systems or equipment (e.g. mediation devices) that receive and validate the interception request, and deliver to the requesting authority only the results of interception that fulfil the validated request.
 
-        - Note: 5D001(e) does not control “software” specially designed or modified for any of the following:
+        - 2. ‘Handover interfaces’ may be specified by international standards (including but not limited to ETSI TS 101 331, ETSI TS 101 671 or 3GPP TS 33.108) or national equivalents. (L.N. 6 of 2025)
 
-          - (a) Billing purposes;
+      - Note:
 
-          - (b) Network Quality of Service (QoS);
+      - 5D001(e) does not control “software” specially designed or modified for any of the following:
 
-          - (c) Quality of Experience (QoE);
+        - (a) Billing purposes;
 
-          - (d) Mediation devices;
+        - (b) Network Quality of Service (QoS);
 
-          - (e) Mobile payment or banking use. (L.N. 85 of 2023)
+        - (c) Quality of Experience (QoE);
+
+        - (d) Mediation devices;
+
+        - (e) Mobile payment or banking use. (L.N. 6 of 2025)
 
   - 5D101
 
@@ -8698,7 +8760,7 @@ Notes:
 
     - “Information security” systems, equipment and components, as follows: N.B.: For “satellite navigation system” receiving equipment containing or employing decryption, see 7A005, and for related decryption “software” and “technology”, see 7D005 and 7E001.
 
-      - (a) Designed or modified to use ‘cryptography for data confidentiality’ having a ‘described security algorithm’, where that cryptographic capability is usable, has been activated, or can be activated by any means other than secure “cryptographic activation”, as follows: (L.N. 85 of 2023)
+      - (a) Designed or modified to use ‘cryptography for data confidentiality’ having a ‘described security algorithm’ as follows: (L.N. 85 of 2023; L.N. 6 of 2025)
 
         - (1) Items having “information security” as a primary function;
 
@@ -8714,7 +8776,7 @@ Notes:
 
       - Technical Notes:
 
-        - 1. For the purposes of 5A002(a), ‘cryptography for data confidentiality’ means “cryptography” that employs digital techniques and performs any cryptographic function other than any of the following:
+        - 1. For the purposes of 5A002(a), ‘cryptography for data confidentiality’ means “cryptography” that employs digital techniques for a cryptographic function or capability that is usable or can be made usable, other than any of the following: (L.N. 6 of 2025)
 
           - (a) “Authentication”;
 
@@ -8728,7 +8790,17 @@ Notes:
 
           - (f) Encryption or decryption in support of entertainment, mass commercial broadcasts or medical records management;
 
-          - (g) Key management in support of any function described in paragraphs (a) to (f) of this Note.
+          - (g) Wireless “personal area network” functionality implementing only published or commercial cryptographic standards; (L.N. 6 of 2025)
+
+          - (h) Cryptographic operations specially designed for and limited to banking use or money transactions, including the collection and settlement of fares or credit functions; (L.N. 6 of 2025)
+
+          - (i) Key management in support of and limited to functions and capabilities described in paragraphs (a) to (h) of this Note; (L.N. 6 of 2025)
+
+          - (j) Cryptographic functions or capabilities that have not been activated or enabled, and can only be activated or enabled by means of secure “cryptographic activation”. (L.N. 6 of 2025)
+
+        - N.B.:
+
+        - For ‘cryptographic activation token’ items, see 5A002(b), 5D002(b) and 5E002(b). (L.N. 6 of 2025)
 
         - 2. For the purposes of 5A002(a), ‘described security algorithm’ means any of the following:
 
@@ -8760,7 +8832,7 @@ Notes:
 
           - (a) Whether the item meets the criteria of 5A002(a)(1) to 5A002(a)(4);
 
-          - (b) Whether the cryptographic capability for data confidentiality specified in 5A002(a) is usable without “cryptographic activation”.
+          - (b) Whether the ‘cryptography for data confidentiality’ having a ‘described security algorithm’ is usable without secure “cryptographic activation”. (L.N. 6 of 2025)
 
         - 2. 5A002(a) does not control any of the following items, or specially designed “information security” components of those items:
 
@@ -8768,15 +8840,9 @@ Notes:
 
             - (1) A smart card or an electronically readable personal document (e.g. token coin, e-passport) that meets any of the following:
 
-              - (a) The cryptographic capability meets all of the following:
+              - (a) The ‘cryptography for data confidentiality’ having a ‘described security algorithm’ meets all of the following: (L.N. 6 of 2025)
 
-                - (1) It is restricted for use in any of the following:
-
-                  - (a) Equipment or systems not described by 5A002(a)(1) to 5A002(a)(4);
-
-                  - (b) Equipment or systems not using ‘cryptography for data confidentiality’ having a ‘described security algorithm’;
-
-                  - (c) Equipment or systems, excluded from 5A002(a), by paragraphs (b) to (f) of this Note;
+                - (1) It is restricted for use in equipment or systems to which 5A002(a) does not apply for reasons other than the Cryptography Note (Note 3 in Category 5—Part 2); (L.N. 6 of 2025)
 
                 - (2) It cannot be reprogrammed for any other use;
 
@@ -8786,39 +8852,51 @@ Notes:
 
                 - (2) Has been, or can only be, personalized for public or commercial transactions or individual identification;
 
-                - (3) Where the cryptographic capability is not user-accessible;
+                - (3) Where the ‘cryptography for data confidentiality’ having a ‘described security algorithm’ is not user-accessible; (L.N. 6 of 2025)
 
               - Technical Note:
 
               - ‘Personal data’ includes any data specific to a particular person or entity, such as the amount of money stored and data necessary for “authentication”.
 
-            - (2) ‘Readers/writers’ specially designed or modified, and limited, for items specified in paragraph (a)(1) of this Note; Technical Note: ‘Readers/writers’ include equipment that communicates with smart cards or electronically readable documents through a network.
+            - (2) ‘Readers/writers’; (L.N. 6 of 2025) Technical Note: ‘Readers/writers’ include equipment that communicates with smart cards or electronically readable documents through a network.
 
-          - (b) Cryptographic equipment specially designed and limited for banking use or ‘money transactions’; Technical Note: ‘Money transactions’ in 5A002(a) Note 2(b) includes the collection and settlement of fares or credit functions.
+          - (b) (Repealed L.N. 6 of 2025) Technical Note: (Repealed L.N. 6 of 2025) N.B.: See paragraph (h) of Technical Note 1 to 5A002(a) for items previously described in this Note 2(b). (L.N. 6 of 2025)
 
-          - (c) Portable or mobile radiotelephones for civil use (e.g. for use with commercial civil cellular radio communication systems) that are not capable of transmitting encrypted data directly to another radiotelephone or equipment (other than Radio Access Network (RAN) equipment), nor of passing encrypted data through RAN equipment (e.g. Radio Network Controller (RNC) or Base Station Controller (BSC));
+          - (c) Portable or mobile radiotelephones designed for civil use, other than satellite telephones, that are not capable of any of the following:
+
+            - (1) Transmitting encrypted data directly to another radiotelephone or equipment (other than Radio Access Network (RAN) equipment);
+
+            - (2) Passing encrypted data through RAN equipment (e.g. Radio Network Controller (RNC) or Base Station Controller (BSC)); (L.N. 6 of 2025)
 
           - (d) Cordless telephone equipment not capable of end-to-end encryption where the maximum effective range of unboosted cordless operation (i.e. a single, unrelayed hop between terminal and home base station) is less than 400 metres according to the manufacturer’s specifications;
 
-          - (e) Portable or mobile radiotelephones and similar client wireless devices for civil use, that implement only published or commercial cryptographic standards (except for anti-piracy functions, which may be non-published) and also meet the provisions of paragraphs (a)(2) to (4) of the Cryptography Note (Note 3 in Category 5—Part 2), that have been customized for a specific civil industry application with features that do not affect the cryptographic functionality of these original non-customized devices;
+          - (e) Portable or mobile radiotelephones and similar client wireless devices, designed for civil use, that have been customized for a specific civil industry application, meeting all of the following:
 
-          - (f) Items, where the “information security” functionality is limited to wireless “personal area network” functionality, implementing only published or commercial cryptographic standards; (L.N. 85 of 2023)
+            - (1) The non-customized devices satisfy the provisions of the Cryptography Note (Note 3 in Category 5—Part 2);
 
-          - (g) Mobile telecommunications Radio Access Network (RAN) equipment designed for civil use, which also meet the provisions of paragraphs (a)(2) to (4) of the Cryptography Note (Note 3 in Category 5—Part 2), having an RF output power limited to 0.1 W (20 dBm) or less, and supporting 16 or fewer concurrent users;
+            - (2) The ‘cryptography for data confidentiality’ having a ‘described security algorithm’ of the non-customised devices is not affected by the customisation, and implements only published or commercial cryptographic standards; (L.N. 6 of 2025)
 
-          - (h) Routers, switches, gateways or relays, where the “information security” functionality is limited to the tasks of “Operations, Administration or Maintenance” (“OAM”) implementing only published or commercial cryptographic standards; (L.N. 85 of 2023)
+          - (f) (Repealed L.N. 6 of 2025)
 
-          - (i) General purpose computing equipment or servers, where the “information security” functionality meets all of the following:
+          - N.B.:
 
-            - (1) Uses only published or commercial cryptographic standards;
+          - See paragraph (g) of Technical Note 1 to 5A002(a) for items previously described in this Note 2(f). (L.N. 6 of 2025)
+
+          - (g) Mobile telecommunications Radio Access Network (RAN) equipment designed for civil use, which also meet the provisions of paragraphs (a)(2) to (4) of the Cryptography Note (Note 3 in Category 5—Part 2), having an RF output power limited to 0.1 W (20 dBm) or less, and supporting 32 or fewer concurrent users; (L.N. 6 of 2025)
+
+          - (h) Routers, switches, gateways or relays, where the ‘cryptography for data confidentiality’ having a ‘described security algorithm’ is limited to the tasks of “Operations, Administration or Maintenance” (“OAM”) implementing only published or commercial cryptographic standards; (L.N. 85 of 2023; L.N. 6 of 2025)
+
+          - (i) General purpose computing equipment or servers, where the ‘cryptography for data confidentiality’ having a ‘described security algorithm’ meets all of the following: (L.N. 6 of 2025)
+
+            - (1) Implements only published or commercial cryptographic standards;
 
             - (2) Is any of the following:
 
               - (a) Integral to a CPU that meets the provisions of Note 3 in Category 5— Part 2;
 
-              - (b) Integral to an operating system that is not specified in 5D002;
+              - (b) Integral to an operating system to which 5D002 does not apply;
 
-              - (c) Limited to “OAM” of the equipment;
+              - (c) Limited to “OAM” of the equipment; (L.N. 6 of 2025)
 
           - (j) Items specially designed for a ‘connected civil industry application’, meeting all of the following:
 
@@ -8826,7 +8904,7 @@ Notes:
 
               - (a) A network-capable end-point device meeting any of the following:
 
-                - (1) The “information security” functionality is limited to securing ‘non-arbitrary data’ or the tasks of “Operations, Administration or Maintenance” (“OAM”);
+                - (1) The ‘cryptography for data confidentiality’ having a ‘described security algorithm’ is limited to securing ‘non-arbitrary data’ or the tasks of “Operations, Administration or Maintenance” (“OAM”);
 
                 - (2) The device is limited to a specific ‘connected civil industry application’;
 
@@ -8834,9 +8912,9 @@ Notes:
 
                 - (1) Being specially designed to communicate with the devices specified in paragraph (j)(1)(a) of this Note;
 
-                - (2) The “information security” functionality is limited to supporting the ‘connected civil industry application’ of devices specified in paragraph (j)(1)(a) of this Note, or the tasks of “OAM” of this networking equipment or of other items specified in paragraph (j) of this Note;
+                - (2) The ‘cryptography for data confidentiality’ having a ‘described security algorithm’ is limited to supporting the ‘connected civil industry application’ of devices specified in paragraph (j)(1)(a) of this Note, or the tasks of “OAM” of this networking equipment or of other items specified in paragraph (j) of this Note;
 
-            - (2) Where the “information security” functionality implements only published or commercial cryptographic standards, and the cryptographic functionality cannot easily be changed by the user.
+            - (2) Where the ‘cryptography for data confidentiality’ having a ‘described security algorithm’ implements only published or commercial cryptographic standards, and the cryptographic functionality cannot easily be changed by the user. (L.N. 6 of 2025)
 
           - Technical Notes:
 
@@ -9098,7 +9176,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (3) Side-lobe suppression exceeding 22 dB; (L.N. 132 of 2001)
 
-        - (d) Acoustic systems and equipment, designed to determine the position of surface vessels or underwater vehicles and having all of the following, and specially designed components therefor:
+        - (d) Acoustic systems and equipment, designed to determine the position of surface vessels or submersible vehicles and having all of the following, and specially designed components therefor: (L.N. 6 of 2025)
 
           - (1) Detection range exceeding 1 000 m;
 
@@ -9108,7 +9186,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
         - 6A001(a)(1)(d) includes:
 
-          - (a) Equipment using coherent “signal processing” between two or more beacons and the hydrophone unit carried by the surface vessel or underwater vehicle;
+          - (a) Equipment using coherent “signal processing” between two or more beacons and the hydrophone unit carried by the surface vessel or submersible vehicle; (L.N. 6 of 2025)
 
           - (b) Equipment capable of automatically correcting speed-of-sound propagation errors for calculation of a point. (L.N. 161 of 2011)
 
@@ -9154,11 +9232,11 @@ CATEGORY 6—SENSORS AND “LASERS”
 
             - (e) Lead-indium-niobate/lead-magnesium niobate/lead-titanate (i.e. Pb(In1/2Nb1/2)O3-Pb(Mg1/3Nb2/3) O3-PbTiO3, or PIN-PMN-PT) piezoelectric single crystals grown from solid solution; (L.N. 42 of 2017)
 
-          - (4) A ‘hydrophone sensitivity’ better than -180 dB at any depth with no acceleration compensation; (L.N. 95 of 2006)
+          - (4) A ‘hydrophone sensitivity’ greater (better) than -180 dB at any depth with no acceleration compensation; (L.N. 95 of 2006; L.N. 6 of 2025)
 
           - (5) Designed to operate at depths exceeding 35 m with acceleration compensation; or (L.N. 95 of 2006)
 
-          - (6) Designed for operation at depths exceeding 1 000 m and having a ‘hydrophone sensitivity’ better than -230 dB below 4 kHz; (L.N. 95 of 2006)
+          - (6) Designed for operation at depths exceeding 1 000 m and having a ‘hydrophone sensitivity’ greater (better) than -230 dB below 4 kHz; (L.N. 95 of 2006; L.N. 6 of 2025)
 
         - Technical Notes:
 
@@ -9172,9 +9250,9 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (1) Hydrophone group spacing of less than 12.5 m or ‘able to be modified’ to have hydrophone group spacing of less than 12.5 m; (L.N. 65 of 2004)
 
-          - (2) Designed or ‘able to be modified’ to operate at depths exceeding 35 m; (L.N. 132 of 2001) Technical Note: ‘Able to be modified’ in 6A001(a)(2)(b) means having provisions to allow a change of the wiring or interconnections to alter hydrophone group spacing or operating depth limits. These provisions are: spare wiring exceeding 10% of the number of wires, hydrophone group spacing adjustment blocks or internal depth limiting devices that are adjustable or that control more than one hydrophone group. (L.N. 65 of 2004)
+          - (2) Designed or ‘able to be modified’ to operate at depths exceeding 35 m; (L.N. 132 of 2001) Technical Note: (Repealed L.N. 6 of 2025)
 
-          - (3) Heading sensors controlled by 6A001(a)(2)(d);
+          - (3) Heading sensors specified in 6A001(a)(2)(d); (L.N. 6 of 2025)
 
           - (4) Longitudinally reinforced array hoses;
 
@@ -9186,11 +9264,15 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (8) Accelerometer-based hydro-acoustic sensors specified in 6A001(a)(2)(g); (L.N. 42 of 2017)
 
+        - Technical Note:
+
+        - ‘Able to be modified’ in 6A001(a)(2)(b) means having provisions to allow a change of the wiring or interconnections to alter hydrophone group spacing or operating depth limits. These provisions are: spare wiring exceeding 10% of the number of wires, hydrophone group spacing adjustment blocks or internal depth limiting devices that are adjustable or that control more than one hydrophone group. (L.N. 6 of 2025)
+
         - (c) Processing equipment, specially designed for towed acoustic hydrophone arrays, having “user accessible programmability” and time or frequency domain processing and correlation, including spectral analysis, digital filtering and beamforming using Fast Fourier or other transforms or processes;
 
         - (d) Heading sensors having all of the following:
 
-          - (1) An “accuracy” of better than 0.5°; and (L.N. 89 of 2021)
+          - (1) An “accuracy” of less (better) than 0.5°; and (L.N. 89 of 2021; L.N. 6 of 2025)
 
           - (2) Designed to operate at depths exceeding 35 m or having an adjustable or removable depth sensing device in order to operate at depths exceeding 35 m; (L.N. 132 of 2001)
 
@@ -9216,7 +9298,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (1) Composed of 3 accelerometers arranged along 3 distinct axes;
 
-          - (2) Having an overall ‘acceleration sensitivity’ better than 48 dB (reference 1 000 mV rms per 1 g);
+          - (2) Having an overall ‘acceleration sensitivity’ greater (better) than 48 dB (reference 1 000 mV rms per 1 g); (L.N. 6 of 2025)
 
           - (3) Designed to operate at depths greater than 35 m;
 
@@ -9240,9 +9322,9 @@ CATEGORY 6—SENSORS AND “LASERS”
 
         - (a) Designed to operate at distances between the carrier and the sea bed exceeding 500 m;
 
-        - (b) Having speed “accuracy” better than 1% of speed; and
+        - (b) Having speed “accuracy” less (better) than 1% of speed; and
 
-      - (2) Doppler-velocity sonar log equipment having speed “accuracy” better than 1% of speed;
+      - (2) Doppler-velocity sonar log equipment having speed “accuracy” less (better) than 1% of speed; (L.N. 6 of 2025)
 
     - Notes:
 
@@ -9304,7 +9386,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
             - (a) A microchannel plate with a hole pitch (centre-to-centre spacing) of 12 μm or less; or
 
-            - (b) An electron sensing device with a non-binned pixel pitch of 500 μm or less, specially designed or modified to achieve ‘charge multiplication’ other than by a microchannel plate;
+            - (b) An electron sensing device with a non-binned pixel pitch of 500 μm or less, specially designed or modified to achieve “charge multiplication” other than by a microchannel plate; (L.N. 6 of 2025)
 
           - (3) Any of the following photocathodes:
 
@@ -9322,7 +9404,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
             - (a) A microchannel plate with a hole pitch (centre-to-centre spacing) of 12 μm or less; or
 
-            - (b) An electron sensing device with a non-binned pixel pitch of 500 μm or less, specially designed or modified to achieve ‘charge multiplication’ other than by a microchannel plate;
+            - (b) An electron sensing device with a non-binned pixel pitch of 500 μm or less, specially designed or modified to achieve “charge multiplication” other than by a microchannel plate; (L.N. 6 of 2025)
 
           - (3) “III/V compound” semiconductor (e.g. GaAs or GaInAs) photocathodes and transferred electron photocathodes, having a maximum “radiant sensitivity” exceeding 15 mA/W; and (L.N. 226 of 2009; L.N. 161 of 2011)
 
@@ -9330,7 +9412,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (1) Microchannel plates having a hole pitch (centre-to-centre spacing) of 12 μm or less;
 
-          - (2) An electron sensing device with a non-binned pixel pitch of 500 μm or less, specially designed or modified to achieve ‘charge multiplication’ other than by a microchannel plate; and
+          - (2) An electron sensing device with a non-binned pixel pitch of 500 μm or less, specially designed or modified to achieve “charge multiplication” other than by a microchannel plate; and (L.N. 6 of 2025)
 
           - (3) “III/V compound” semiconductor (e.g. GaAs or GaInAs) photocathodes and transferred electron photocathodes; and (E.R. 6 of 2020)
 
@@ -9360,7 +9442,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
             - (5) Strontium barium niobate and variants; (L.N. 89 of 2021)
 
-          - (c) “Focal plane arrays” specially designed or modified to achieve ‘charge multiplication’ and limited by design to have a maximum “radiant sensitivity” of 10 mA/W or less for wavelengths exceeding 760 nm, having all of the following characteristics: (L.N. 161 of 2011)
+          - (c) “Focal plane arrays” specially designed or modified to achieve “charge multiplication” and limited by design to have a maximum “radiant sensitivity” of 10 mA/W or less for wavelengths exceeding 760 nm, having all of the following characteristics: (L.N. 161 of 2011; L.N. 6 of 2025)
 
             - (1) Incorporating a response limiting mechanism designed not to be removed or modified;
 
@@ -9384,7 +9466,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
             - (a) A response “time constant” of less than 0.5 ns;
 
-            - (b) Specially designed or modified to achieve ‘charge multiplication’ and having a maximum “radiant sensitivity” exceeding 10 mA/W; (L.N. 161 of 2011)
+            - (b) Specially designed or modified to achieve “charge multiplication” and having a maximum “radiant sensitivity” exceeding 10 mA/W; (L.N. 161 of 2011; L.N. 6 of 2025)
 
         - (b) Non-“space-qualified” “focal plane arrays” having all of the following characteristics: (L.N. 89 of 2013)
 
@@ -9394,7 +9476,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
             - (a) A response “time constant” of 95 ns or less;
 
-            - (b) Specially designed or modified to achieve ‘charge multiplication’ and having a maximum “radiant sensitivity” exceeding 10 mA/W; (L.N. 161 of 2011)
+            - (b) Specially designed or modified to achieve “charge multiplication” and having a maximum “radiant sensitivity” exceeding 10 mA/W; (L.N. 161 of 2011; L.N. 6 of 2025)
 
         - (c) Non-“space-qualified” non-linear (2-dimensional) “focal plane arrays” having individual elements with a peak response in the wavelength range exceeding 1 200 nm but not exceeding 30 000 nm; N.B.: Silicon and other material based ‘microbolometer’ non-“space-qualified” “focal plane arrays” are only specified in 6A002(a)(3)(f).
 
@@ -9424,13 +9506,13 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (1) Having individual detector elements with a peak response in the wavelength range exceeding 400 nm but not exceeding 900 nm;
 
-          - (2) Specially designed or modified to achieve ‘charge multiplication’ and having a maximum “radiant sensitivity” exceeding 10 mA/W for wavelengths exceeding 760 nm; (L.N. 161 of 2011)
+          - (2) Specially designed or modified to achieve “charge multiplication” and having a maximum “radiant sensitivity” exceeding 10 mA/W for wavelengths exceeding 760 nm; (L.N. 161 of 2011; L.N. 6 of 2025)
 
           - (3) Greater than 32 elements;
 
       - Technical Note:
 
-      - In 6A002(a), ‘charge multiplication’ is a form of electronic image amplification, and means the generation of charge carriers as a result of an impact ionization gain process. ‘Charge multiplication’ sensors may take the form of an image intensifier tube, solid-state detector or “focal plane array”. (L.N. 254 of 2008)
+      - (Repealed L.N. 6 of 2025)
 
     - (b) “Monospectral imaging sensors” and “multispectral imaging sensors” designed for remote sensing applications, having any of the following:
 
@@ -9440,9 +9522,9 @@ CATEGORY 6—SENSORS AND “LASERS”
 
       - Note: 6A002(b)(1) does not include “monospectral imaging sensors” with a peak response in the wavelength range exceeding 300 nm but not exceeding 900 nm and only incorporating any of the following non-“space-qualified” detectors or non-“space-qualified” “focal plane arrays”: (L.N. 89 of 2013)
 
-        - 1. Charge Coupled Devices (CCD) not designed or modified to achieve ‘charge multiplication’;
+        - 1. Charge Coupled Devices (CCD) not designed or modified to achieve “charge multiplication”;
 
-        - 2. Complementary Metal Oxide Semiconductor (CMOS) devices not designed or modified to achieve ‘charge multiplication’. (L.N. 226 of 2009)
+        - 2. Complementary Metal Oxide Semiconductor (CMOS) devices not designed or modified to achieve “charge multiplication”. (L.N. 226 of 2009; L.N. 6 of 2025)
 
       - (2) Being specified for operation in the wavelength range exceeding 400 nm but not exceeding 30 000 nm and having all of the following: (L.N. 85 of 2023)
 
@@ -9506,7 +9588,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
       - (1)-(2) (Repealed L.N. 89 of 2021)
 
-      - (3) Electronic streak cameras having temporal resolution better than 50 ns; (L.N. 89 of 2021)
+      - (3) Electronic streak cameras having temporal resolution less (better) than 50 ns; (L.N. 89 of 2021; L.N. 6 of 2025)
 
       - (4) Electronic framing cameras having a speed exceeding 1 000 000 frames/s;
 
@@ -9696,7 +9778,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
     - (a) Optical mirrors (reflectors), as follows: Technical Note: For the purposes of 6A004(a), Laser Induced Damage Threshold (LIDT) is measured according to ISO 21254/1 (2011). N.B.: For optical mirrors specially designed for lithography equipment, see 3B001. (L.N. 42 of 2017)
 
-      - (1) “Deformable mirrors” having an active optical aperture greater than 10 mm and either of the following, and specially designed components for such mirrors: (L.N. 42 of 2017)
+      - (1) ‘Deformable mirrors’ having an active optical aperture greater than 10 mm and either of the following, and specially designed components for such mirrors: (L.N. 42 of 2017; L.N. 6 of 2025)
 
         - (a) All of the following:
 
@@ -9709,6 +9791,16 @@ CATEGORY 6—SENSORS AND “LASERS”
           - (1) Greater than 1 kW/cm2 when using a “CW laser”; or
 
           - (2) Greater than 2 J/cm2 when using 20 ns “laser” pulses at a repetition rate of 20 Hz; (L.N. 42 of 2017)
+
+      - Technical Notes: For the purpose of 6A004(a)(1):
+
+        - 1. ‘Deformable mirrors’ are mirrors having any of the following:
+
+          - (a) A single continuous optical reflecting surface which is dynamically deformed by the application of individual torques or forces to compensate for distortions in the optical waveform incident upon the mirror; or
+
+          - (b) Multiple optical reflecting elements that can be individually and dynamically repositioned by the application of torques or forces to compensate for distortions in the optical waveform incident upon the mirror.
+
+        - 2. ‘Deformable mirrors’ are also known as adaptive optic mirrors. (L.N. 6 of 2025)
 
       - (2) Lightweight monolithic mirrors having an average “equivalent density” of less than 30 kg/m2 and a total mass exceeding 10 kg; Note: 6A004(a)(2) does not control mirrors specially designed to direct solar radiation for terrestrial heliostat installations. (L.N. 89 of 2021)
 
@@ -9948,7 +10040,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
           - (1) Output energy exceeding 1.5 J per pulse and “peak power” exceeding 50 W; or
 
-          - (2) “Average output power” exceeding 50 W; or
+          - (2) “Average output power” exceeding 80 W; or (L.N. 6 of 2025)
 
         - (b) ‘Multiple transverse mode’ output and: (L.N. 42 of 2017; L.N. 85 of 2023)
 
@@ -10136,9 +10228,9 @@ CATEGORY 6—SENSORS AND “LASERS”
 
         - (a) Individual single-transverse mode semiconductor “lasers” having:
 
-          - (1) Wavelength equal to or less than 1 510 nm and average or CW output power exceeding 1.5 W; or
+          - (1) Wavelength equal to or less than 1 570 nm and average or CW output power exceeding 2.0 W; or
 
-          - (2) Wavelength greater than 1 510 nm and average or CW output power exceeding 500 mW;
+          - (2) Wavelength greater than 1 570 nm and average or CW output power exceeding 500 mW; (L.N. 6 of 2025)
 
         - (b) Individual multiple-transverse mode semiconductor “lasers” having:
 
@@ -10336,7 +10428,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
       - (3) Optical equipment and components, specially designed for coherent beam combination in a phased-array “SHPL” system and having any of the following:
 
-        - (a) An “accuracy” of 0.1 μm or less, for wavelengths greater than 1 μm;
+        - (a) An “accuracy” of 0.1 μm or less (better), for wavelengths greater than 1 μm; (L.N. 6 of 2025)
 
         - (b) An “accuracy” of λ/10 or less (better) at the designed wavelength, for wavelengths equal to or less than 1 μm; (L.N. 89 of 2021)
 
@@ -10348,11 +10440,11 @@ CATEGORY 6—SENSORS AND “LASERS”
 
       - (1) CW “laser” output power equal to or exceeding 20 mW;
 
-      - (2) “Laser” frequency stability equal to or better (less) than 10 MHz;
+      - (2) “Laser” frequency stability equal to or less (better) than 10 MHz; (L.N. 6 of 2025)
 
       - (3) “Laser” wavelengths equal to or exceeding 1 000 nm but not exceeding 2 000 nm;
 
-      - (4) Optical system resolution better (less) than 1 nm; and
+      - (4) Optical system resolution less (better) than 1 nm; and (L.N. 6 of 2025)
 
       - (5) Optical Signal to Noise ratio equal to or exceeding 103;
 
@@ -10374,15 +10466,15 @@ CATEGORY 6—SENSORS AND “LASERS”
 
       - (1) “Magnetometers” using “superconductive” (SQUID) “technology” and having any of the following characteristics:
 
-        - (a) SQUID systems designed for stationary operation, without specially designed subsystems designed to reduce in-motion noise, and having a ‘sensitivity’ equal to or lower (better) than 50 fT (rms) per square root Hz at a frequency of 1 Hz; or
+        - (a) SQUID systems designed for stationary operation, without specially designed subsystems designed to reduce in-motion noise, and having a ‘sensitivity’ equal to or less (better) than 50 fT (rms) per square root Hz at a frequency of 1 Hz; or
 
-        - (b) SQUID systems having an in-motion-“magnetometer” ‘sensitivity’ lower (better) than 20 pT (rms) per square root Hz at a frequency of 1 Hz and specially designed to reduce in-motion noise;
+        - (b) SQUID systems having an in-motion-“magnetometer” ‘sensitivity’ less (better) than 20 pT (rms) per square root Hz at a frequency of 1 Hz and specially designed to reduce in-motion noise;
 
-      - (2) “Magnetometers” using optically pumped or nuclear precession (proton/Overhauser) “technology” having a ‘sensitivity’ lower (better) than 20 pT (rms) per square root Hz at a frequency of 1 Hz; (L.N. 226 of 2009)
+      - (2) “Magnetometers” using optically pumped or nuclear precession (proton/Overhauser) “technology” having a ‘sensitivity’ less (better) than 20 pT (rms) per square root Hz at a frequency of 1 Hz; (L.N. 226 of 2009)
 
-      - (3) “Magnetometers” using fluxgate “technology” having a ‘sensitivity’ equal to or lower (better) than 10 pT (rms) per square root Hz at a frequency of 1 Hz;
+      - (3) “Magnetometers” using fluxgate “technology” having a ‘sensitivity’ equal to or less (better) than 10 pT (rms) per square root Hz at a frequency of 1 Hz;
 
-      - (4) Induction coil “magnetometers” having a ‘sensitivity’ lower (better) than any of the following:
+      - (4) Induction coil “magnetometers” having a ‘sensitivity’ less (better) than any of the following: (L.N. 6 of 2025)
 
         - (a) 0.05 nT (rms)/square root Hz at frequencies of less than 1 Hz;
 
@@ -10390,17 +10482,17 @@ CATEGORY 6—SENSORS AND “LASERS”
 
         - (c) 1 × 10-4 nT (rms)/square root Hz at frequencies exceeding 10 Hz;
 
-      - (5) Fibre optic “magnetometers” having a ‘sensitivity’ lower (better) than 1 nT (rms) per square root Hz;
+      - (5) Fibre optic “magnetometers” having a ‘sensitivity’ less (better) than 1 nT (rms) per square root Hz;
 
-    - (b) Underwater electric field sensors having a ‘sensitivity’ lower (better) than 8 nanovolt per meter per square root Hz when measured at 1 Hz;
+    - (b) Underwater electric field sensors having a ‘sensitivity’ less (better) than 8 nanovolt per meter per square root Hz when measured at 1 Hz;
 
     - (c) “Magnetic gradiometers”, as follows:
 
-      - (1) “Magnetic gradiometers” using multiple “magnetometers” controlled by 6A006(a);
+      - (1) “Magnetic gradiometers” using multiple “magnetometers” specified in 6A006(a);
 
-      - (2) Fibre optic “intrinsic magnetic gradiometers” having a magnetic gradient field ‘sensitivity’ lower (better) than 0.3 nT/m (rms) per square root Hz;
+      - (2) Fibre optic “intrinsic magnetic gradiometers” having a magnetic gradient field ‘sensitivity’ less (better) than 0.3 nT/m (rms) per square root Hz;
 
-      - (3) “Intrinsic magnetic gradiometers”, using “technology” other than fibre-optic “technology”, having a magnetic gradient field ‘sensitivity’ lower (better) than 0.015 nT/m (rms) per square root Hz;
+      - (3) “Intrinsic magnetic gradiometers”, using “technology” other than fibre-optic “technology”, having a magnetic gradient field ‘sensitivity’ less (better) than 0.015 nT/m (rms) per square root Hz;
 
     - (d) “Compensation systems” for magnetic or underwater electric field sensors resulting in a performance equal to or better than the control parameters of 6A006(a), 6A006(b) or 6A006(c); (L.N. 254 of 2008)
 
@@ -10410,7 +10502,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
   - For the purposes of 6A006, the term ‘sensitivity’ (noise level) means the root mean square of the device-limited noise floor which is the lowest signal that can be measured. (L.N. 226 of 2009)
 
-- (L.N. 95 of 2006; L.N. 226 of 2009)
+- (L.N. 95 of 2006; L.N. 226 of 2009; L.N. 6 of 2025)
 
 - 6A007
 
@@ -10764,7 +10856,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
   - Optical equipment, as follows:
 
-    - (a) Equipment for measuring absolute reflectance to an “accuracy” of equal to or better than 0.1% of the reflectance value; (L.N. 89 of 2021)
+    - (a) Equipment for measuring absolute reflectance to an “accuracy” of equal to or less (better) than 0.1% of the reflectance value; (L.N. 89 of 2021; L.N. 6 of 2025)
 
     - (b) Equipment other than optical surface scattering measurement equipment, having an unobscured aperture of more than 10 cm, specially designed for the non-contact optical measurement of a non-planar optical surface figure (profile) to an “accuracy” of 2 nm or less (better) against the required profile;
 
@@ -10774,9 +10866,9 @@ CATEGORY 6—SENSORS AND “LASERS”
 
 - 6B007
 
-  - Equipment to produce, align and calibrate land-based gravity meters with a static “accuracy” of better than 0.1 mGal;
+  - Equipment to produce, align and calibrate land-based gravity meters with a static “accuracy” of less (better) than 0.1 mGal;
 
-- (L.N. 42 of 2017; L.N. 85 of 2023)
+- (L.N. 42 of 2017; L.N. 85 of 2023; L.N. 6 of 2025)
 
 - 6B008
 
@@ -10876,11 +10968,13 @@ CATEGORY 6—SENSORS AND “LASERS”
 
         - (b) A core ‘Numerical Aperture’ (‘NA’) that is less than 0.1;
 
-  - Technical Notes:
+    - Note:
 
-    - 1. For the purposes of 6C005(b), core ‘Numerical Aperture’ (‘NA’) is measured at the emission wavelengths of the fibre.
+    - 6C005(b) includes fibres assembled with end caps. (L.N. 6 of 2025)
 
-    - 2. 6C005(b) includes fibres assembled with end caps.
+    - Technical Note: For the purposes of 6C005(b), core ‘Numerical Aperture’ (‘NA’) is measured at the emission wavelengths of the fibre. (L.N. 6 of 2025)
+
+  - Technical Notes: (Repealed L.N. 6 of 2025)
 
 - (L.N. 42 of 2017; L.N. 85 of 2023)
 
@@ -10984,7 +11078,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
       - (1) Optical surface coating and treatment “technology” “required” to achieve an ‘optical thickness’ uniformity of 99.5% or better for optical coatings 500 mm or more in diameter or major axis length and with a total loss (absorption and scatter) of less than 5 × 10-3; (L.N. 161 of 2011) N.B.: See also 2E003(f). Technical Note: ‘Optical thickness’ is the mathematical product of the index of refraction and the physical thickness of the coating. (L.N. 161 of 2011)
 
-      - (2) Optical fabrication “technology” using single point diamond turning techniques to produce surface finish “accuracies” of better than 10 nm rms on non-planar surfaces exceeding 0.5 m2; (L.N. 85 of 2023)
+      - (2) “Technology” for the fabrication of optics using single point diamond turning techniques to produce surface finish “accuracies” of less (better) than 10 nm rms on non-planar surfaces exceeding 0.5 m2; (L.N. 85 of 2023; L.N. 6 of 2025)
 
     - (b)
 
@@ -11014,7 +11108,7 @@ CATEGORY 6—SENSORS AND “LASERS”
 
 CATEGORY 7—NAVIGATION AND AVIONICS
 
-- 7A Systems, Equipment and Components N.B.: For automatic pilots for underwater vehicles, see Category 8. For radar, see Category 6. (L.N. 65 of 2004)
+- 7A Systems, Equipment and Components N.B.: For automatic pilots for submersible vehicles, see Category 8. (L.N. 6 of 2025) For radar, see Category 6. (L.N. 65 of 2004)
 
 - 7A001
 
@@ -11070,29 +11164,17 @@ CATEGORY 7—NAVIGATION AND AVIONICS
 
 - 7A003
 
-  - ‘Inertial measurement equipment or systems’ that meet any of the following descriptions: N.B.: See also 7A103. Notes:
+  - ‘Inertial measurement equipment or systems’ that meet any of the following descriptions: N.B.: See also 7A103. Note: 7A003 does not apply to ‘inertial measurement equipment or systems’ which are certified for use on “civil aircraft” by civil aviation authorities of one or more “Participating States”. (L.N. 6 of 2025)
 
-    - 1. ‘Inertial measurement equipment or systems’ incorporate accelerometers or gyroscopes to measure changes in velocity and orientation in order to determine or maintain heading or position without requiring an external reference once aligned. ‘Inertial measurement equipment or systems’ include the following:
+  - Technical Notes:
 
-      - —Attitude and Heading Reference Systems (AHRSs);
+    - 1. ‘Inertial measurement equipment or systems’ incorporate accelerometers or gyroscopes to measure changes in velocity and orientation in order to determine or maintain heading or position without requiring an external reference once aligned. ‘Inertial measurement equipment or systems’ include the following: —Attitude and Heading Reference Systems (AHRSs); —Gyrocompasses; —Inertial Measurement Units (IMUs); —Inertial Navigation Systems (INSs); —Inertial Reference Systems (IRSs); —Inertial Reference Units (IRUs).
 
-      - —Gyrocompasses;
+    - 2. ‘Positional aiding references’ independently provide position, and include all of the following:
 
-      - —Inertial Measurement Units (IMUs);
+      - (a) “Satellite navigation system”;
 
-      - —Inertial Navigation Systems (INSs);
-
-      - —Inertial Reference Systems (IRSs);
-
-      - —Inertial Reference Units (IRUs).
-
-    - 2. 7A003 does not control ‘inertial measurement equipment or systems’ that are certified for use on “civil aircraft” by the civil aviation authority or authorities of one or more “Participating States”.
-
-  - Technical Note: ‘Positional aiding references’ independently provide position, and include all of the following:
-
-    - (a) “Satellite navigation system”;
-
-    - (b) “Data-Based Referenced Navigation” (“DBRN”). (L.N. 85 of 2023)
+      - (b) “Data-Based Referenced Navigation” (“DBRN”). (L.N. 6 of 2025)
 
     - (a) Designed for “aircraft”, land vehicles or vessels, providing position without the use of ‘positional aiding references’, and having any of the following “accuracies” subsequent to normal alignment: (L.N. 85 of 2023)
 
@@ -11104,9 +11186,9 @@ CATEGORY 7—NAVIGATION AND AVIONICS
 
     - Technical Note:
 
-    - The performance parameters in 7A003(a)(1), 7A003(a)(2) and 7A003(a)(3) typically apply to ‘inertial measurement equipment or systems’ designed for “aircraft”, vehicles and vessels, respectively. These parameters result from the utilization of specialized non-positional aiding references (e.g. altimeter, odometer, velocity log). As a consequence, the specified performance values cannot be readily converted between these parameters. Equipment designed for multiple platforms are evaluated against each applicable entry 7A003(a)(1), 7A003(a)(2) or 7A003(a)(3).
+    - The performance parameters in 7A003(a)(1), 7A003(a)(2) and 7A003(a)(3) typically apply to ‘inertial measurement equipment or systems’ designed for “aircraft”, vehicles and vessels, respectively. These parameters result from the utilization of specialized non-‘positional aiding references’ (e.g. altimeter, odometer, velocity log). As a consequence, the specified performance values cannot be readily converted between these parameters. Equipment designed for multiple platforms are evaluated against each applicable entry 7A003(a)(1), 7A003(a)(2) or 7A003(a)(3). (L.N. 6 of 2025)
 
-    - (b) Designed for “aircraft”, land vehicles or vessels, with an embedded ‘positional aiding reference’ and providing position after loss of all ‘positional aiding references’ for a period of up to 4 minutes, having an “accuracy” of less (better) than 10 metres “CEP”; Technical Note: 7A003(b) refers to systems in which ‘inertial measurement equipment or systems’ and other independent ‘positional aiding references’ are built into a single unit (i.e. embedded) in order to achieve improved performance.
+    - (b) Designed for “aircraft”, land vehicles or vessels, with an embedded ‘positional aiding reference’ and providing position after loss of all ‘positional aiding references’ for a period of up to 4 minutes, having an “accuracy” of less (better) than 10 metres “CEP”; Note: (L.N. 6 of 2025) 7A003(b) refers to systems in which ‘inertial measurement equipment or systems’ and other independent ‘positional aiding references’ are built into a single unit (i.e. embedded) in order to achieve improved performance.
 
     - (c) Designed for “aircraft”, land vehicles or vessels, providing heading or True North determination and meeting any of the following descriptions:
 
@@ -11440,7 +11522,7 @@ CATEGORY 7—NAVIGATION AND AVIONICS
 
   - Note:
 
-  - 7D004 does not control “source code” associated with common computer elements and utilities (e.g. input signal acquisition, output signal transmission, computer program and data loading, built-in test, task scheduling mechanisms) not providing a specific flight control system function.
+  - 7D004 does not control “source code” associated with common computer elements and utilities (e.g. input signal acquisition, output signal transmission, computer “program” and data loading, built-in test, task scheduling mechanisms) not providing a specific flight control system function. (L.N. 6 of 2025)
 
 - (L.N. 42 of 2017)
 
@@ -11552,7 +11634,7 @@ CATEGORY 7—NAVIGATION AND AVIONICS
 
     - Note:
 
-    - 7E004(b) does not control “technology” associated with common computer elements and utilities (e.g. input signal acquisition, output signal transmission, computer program and data loading, built-in test, task scheduling mechanisms) not providing a specific flight control system function. (L.N. 42 of 2017; E.R. 6 of 2020)
+    - 7E004(b) does not control “technology” associated with common computer elements and utilities (e.g. input signal acquisition, output signal transmission, computer “program” and data loading, built-in test, task scheduling mechanisms) not providing a specific flight control system function. (L.N. 42 of 2017; E.R. 6 of 2020; L.N. 6 of 2025)
 
     - (c) “Technology” for the “development” of helicopter systems, as follows:
 
@@ -11630,7 +11712,7 @@ CATEGORY 8—MARINE
 
         - (b) Acoustic data or command link;
 
-        - (c) Optical data or command link exceeding 1 000 m;
+        - (c) Wireless optical data or command link exceeding 1 000 m; (L.N. 6 of 2025)
 
       - (2) Unmanned submersible vehicles, not specified in 8A001(c)(1), having all of the following:
 
@@ -11666,7 +11748,7 @@ CATEGORY 8—MARINE
 
       - (3) Umbilical cables, and connectors therefor, using optical fibre and having synthetic strength members;
 
-      - (4) Components manufactured from material specified in 8C001; Technical Note: The objective of 8A002(a)(4) is not to be defeated by the export of ‘syntactic foam’ specified in 8C001 when an intermediate stage of manufacture has been performed and it is not yet in its final component form. (L.N. 254 of 2008)
+      - (4) Components manufactured from material specified in 8C001; Technical Note: (Repealed L.N. 6 of 2025)
 
     - (b) Systems specially designed or modified for the automated control of the motion of submersible vehicles controlled by 8A001 using navigation data, having closed loop servo-controls and having any of the following: (L.N. 132 of 2001; L.N. 85 of 2023)
 
@@ -11680,7 +11762,7 @@ CATEGORY 8—MARINE
 
     - (d) Underwater vision systems having all of the following:
 
-      - (1) Specially designed or modified for remote operation with an underwater vehicle;
+      - (1) Specially designed or modified for remote operation with a submersible vehicle; (L.N. 6 of 2025)
 
       - (2) Employing any of the following techniques to minimize the effects of back scatter:
 
@@ -11762,7 +11844,7 @@ CATEGORY 8—MARINE
 
     - (k)-(n) (Repealed L.N. 42 of 2017)
 
-    - (o) Propellers, power transmission systems, power generation systems and noise reduction systems, as follows:
+    - (o) Propellers, power transmission systems, power generation systems, and noise reduction systems and related equipment, as follows: (L.N. 6 of 2025)
 
       - (1) (Repealed L.N. 42 of 2017)
 
@@ -11770,19 +11852,21 @@ CATEGORY 8—MARINE
 
         - (a) Controllable-pitch propellers and hub assemblies rated at more than 30 MW;
 
-        - (b) Internally liquid-cooled electric propulsion engines with a power output exceeding 2.5 MW;
+        - (b) Internally liquid-cooled electric propulsion motors with a power output exceeding 2.5 MW; (L.N. 6 of 2025)
 
-        - (c) “Superconductive” propulsion engines, or permanent magnet electric propulsion engines, with a power output exceeding 0.1 MW;
+        - (c) “Superconductive” propulsion motors, with a power output exceeding 0.1 MW; (L.N. 6 of 2025)
 
-        - (d) Power transmission shaft systems, incorporating “composite” material components, capable of transmitting more than 2 MW;
+        - (d) Power transmission systems, incorporating “composite” shafts and designed to transmit power exceeding 10 MW; (L.N. 6 of 2025)
 
         - (e) Ventilated or base-ventilated propeller systems rated at more than 2.5 MW;
 
-      - (3) Noise reduction systems designed for use on vessels of 1 000 tonnes displacement or more, as follows:
+      - (3) Noise reduction systems and related equipment, designed for use on vessels of 1 000 tonnes displacement or more, as follows: (L.N. 6 of 2025)
 
         - (a) Systems that attenuate underwater noise at frequencies below 500 Hz and consist of compound acoustic mounts for the acoustic isolation of diesel engines, diesel generator sets, gas turbines, gas turbine generator sets, propulsion motors or propulsion reduction gears, specially designed for sound or vibration isolation, having an intermediate mass exceeding 30% of the equipment to be mounted;
 
         - (b) ‘Active noise reduction or cancellation systems’ or magnetic bearings, specially designed for power transmission systems; Technical Note: ‘Active noise reduction or cancellation systems’ incorporate electronic control systems capable of actively reducing equipment vibration by the generation of anti-noise or anti-vibration signals directly to the source. (L.N. 161 of 2011)
+
+      - (4) Permanent magnet electric propulsion motors specially designed for submersible vehicles, having a power output exceeding 0.1 MW; Note: 8A002(o)(4) includes rim-driven propulsion systems. (L.N. 6 of 2025)
 
     - (p) Pumpjet propulsion systems having all of the following:
 
@@ -11908,7 +11992,7 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
       - 2. 9A001(a) does not control aero gas turbine engines designed for Auxiliary Power Units (APUs) approved by the civil aviation authority or authorities of one or more “Participating States”. (L.N. 42 of 2017)
 
-    - (b) Designed to power an “aircraft” designed to cruise at Mach 1 or higher for more than 30 minutes;
+    - (b) (Repealed L.N. 6 of 2025)
 
 - (L.N. 95 of 2006)
 
@@ -11932,7 +12016,7 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
 - 9A003
 
-  - Specially designed assemblies and components, incorporating any of the “technologies” specified by 9E003(a), 9E003(h) or 9E003(i), for any of the following aero gas turbine engines: (L.N. 183 of 1999; L.N. 42 of 2017)
+  - Specially designed assemblies and components, incorporating any of the “technologies” specified by 9E003(a), 9E003(h), 9E003(i) or 9E003(k), for any of the following aero gas turbine engines: (L.N. 183 of 1999; L.N. 42 of 2017; L.N. 6 of 2025)
 
     - (a) Specified by 9A001;
 
@@ -11994,9 +12078,9 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
   - Systems and components specially designed for liquid rocket propulsion systems, as follows: N.B.: See also 9A106, 9A108 and 9A120. (L.N. 42 of 2017)
 
-    - (a) Cryogenic refrigerators, flightweight dewars, cryogenic heat pipes or cryogenic systems specially designed for use in space vehicles and capable of restricting cryogenic fluid losses to less than 30% per year;
+    - (a) Cryogenic refrigerators, flightweight dewars, cryogenic heat pipes or cryogenic systems, designed to restrict cryogenic fluid losses to less than 30% per year; (L.N. 6 of 2025)
 
-    - (b) Cryogenic containers or closed-cycle refrigeration systems capable of providing temperatures of 100 K (-173°C) or less for “aircraft” capable of sustained flight at speeds exceeding Mach 3, launch vehicles or “spacecraft”;
+    - (b) Cryogenic containers or closed-cycle refrigeration systems, designed to maintain or produce temperatures less than or equal to 100 K (-173.15°C); (L.N. 6 of 2025)
 
     - (c) Slush hydrogen storage or transfer systems;
 
@@ -12312,7 +12396,11 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
   - Launch support equipment as follows:
 
-    - (a) Apparatus and devices for handling, control, activation or launching, designed or modified for space launch vehicles specified in 9A004, sounding rockets specified in 9A104 or ‘missiles’; (L.N. 89 of 2013; L.N. 42 of 2017) Technical Note: In 9A115(a), ‘missile’ means complete rocket systems and unmanned aerial vehicle systems capable of a range exceeding 300 km. (L.N. 89 of 2021)
+    - (a) Apparatus and devices for handling, control, activation or launching, designed or modified for space launch vehicles specified in 9A004, sounding rockets specified in 9A104 or ‘missiles’; (L.N. 89 of 2013; L.N. 42 of 2017) Technical Notes: (L.N. 6 of 2025)
+
+      - 1. In 9A115(a), ‘missile’ means complete rocket systems and unmanned aerial vehicle systems capable of a range exceeding 300 km. (L.N. 89 of 2021; L.N. 6 of 2025)
+
+      - 2. Apparatus and devices specified in 9A115(a) include those installed on a manned aircraft or an unmanned aerial vehicle. (L.N. 6 of 2025)
 
     - (b) Vehicles for transport, handling, control, activation or launching, designed or modified for space launch vehicles specified in 9A004, sounding rockets specified in 9A104 or “missiles”; (L.N. 89 of 2013)
 
@@ -12468,15 +12556,15 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
   - Note:
 
-  - 9B009 does not control tooling for the production of powder.
+  - 9B009 does not control tooling for the “production” of powder. (L.N. 6 of 2025)
 
 - (L.N. 89 of 2021)
 
 - 9B010
 
-  - Equipment specially designed for the production of the items specified in 9A012;
+  - Equipment specially designed for the “production” of the items specified in 9A012;
 
-- (L.N. 95 of 2006; L.N. 42 of 2017)
+- (L.N. 95 of 2006; L.N. 42 of 2017; L.N. 6 of 2025)
 
 - 9B105
 
@@ -12614,7 +12702,7 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
     - Note:
 
-    - 9D004(b) does not control software for operation of the test facility or operator safety (e.g. overspeed shutdown, fire detection and suppression), or production, repair or maintenance acceptance-testing limited to determining if the item has been properly assembled or repaired. (L.N. 89 of 2021)
+    - 9D004(b) does not control software for operation of the test facility or operator safety (e.g. overspeed shutdown, fire detection and suppression), or “production”, repair or maintenance acceptance-testing limited to determining if the item has been properly assembled or repaired. (L.N. 89 of 2021; L.N. 6 of 2025)
 
     - (c) “Software” specially designed to control directional solidification or single crystal material growth in the equipment specified in 9B001(a) or 9B001(c); (L.N. 42 of 2017)
 
@@ -12674,13 +12762,13 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
 - 9E001
 
-  - “Technology” according to the General Technology Note for the “development” of equipment or “software” specified in 9A001(b), 9A004 to 9A012, 9A350, 9B or 9D;
+  - “Technology” according to the General Technology Note for the “development” of equipment or “software” specified in 9A004 to 9A012, 9A350, 9B or 9D;
 
-- (L.N. 95 of 2006; L.N. 254 of 2008)
+- (L.N. 95 of 2006; L.N. 254 of 2008; L.N. 6 of 2025)
 
 - 9E002
 
-  - “Technology” according to the General Technology Note for the “production” of equipment specified in 9A001(b), 9A004 to 9A011, 9A350 or 9B; (L.N. 254 of 2008) N.B.: For “technology” for the repair of controlled structures, laminates or materials, see 1E002(f). (L.N. 132 of 2001)
+  - “Technology” according to the General Technology Note for the “production” of equipment specified in 9A004 to 9A011, 9A350 or 9B; (L.N. 254 of 2008; L.N. 6 of 2025) N.B.: For “technology” for the repair of controlled structures, laminates or materials, see 1E002(f). (L.N. 132 of 2001)
 
 - (L.N. 89 of 2013)
 
@@ -12782,7 +12870,7 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
       - (2) “Composite” propeller blades or propfans capable of absorbing more than 2 000 kW at flight speeds exceeding Mach 0.55;
 
-    - (c) “Technology” “required” for manufacturing cooling holes, in gas turbine engine components incorporating any of the “technologies” specified in 9E003(a)(1), 9E003(a)(2) or 9E003(a)(5), and having any of the following:
+    - (c) “Technology” “required” for manufacturing cooling holes in gas turbine engine components incorporating any of the “technologies” specified in 9E003(a)(1), 9E003(a)(2) or 9E003(a)(5), and having any of the following: (L.N. 6 of 2025)
 
       - (1) Having all of the following:
 
@@ -12838,7 +12926,7 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
     - (b) | The diameter of the flywheel housing. (L.N. 65 of 2004)
 
-    - (f) “Technology” “required” for the “production” of specially designed components, as follows, for high output diesel engines:
+    - (f) “Technology” “required” for the “production” of specially designed components, as follows, for “high output diesel engines”: (L.N. 6 of 2025)
 
       - (1) “Technology” “required” for the “production” of engine systems having all of the following components employing ceramics materials controlled by 1C007:
 
@@ -12864,7 +12952,7 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
         - (b) Specially designed electronic control features for switching governor characteristics automatically depending on fuel property to provide the same torque characteristics by using the appropriate sensors; (L.N. 65 of 2004)
 
-    - (g) “Technology” “required” for the “development” or “production” of ‘high output diesel engines’ for solid, gas phase or liquid film (or combinations thereof) cylinder wall lubrication, permitting operation to temperatures exceeding 723 K (450°C), measured on the cylinder wall at the top limit of travel of the top ring of the piston; Technical Note: ‘High output diesel engines’: diesel engines with a specified brake mean effective pressure of 1.8 MPa or more at a speed of 2 300 rpm, provided the rated speed is 2 300 rpm or more. (L.N. 65 of 2004; L.N. 85 of 2023)
+    - (g) “Technology” “required” for the “development” or “production” of “high output diesel engines” for solid, gas phase or liquid film (or combinations thereof) cylinder wall lubrication, permitting operation to temperatures exceeding 723 K (450°C), measured on the cylinder wall at the top limit of travel of the top ring of the piston; (L.N. 6 of 2025) Technical Note: (Repealed L.N. 6 of 2025)
 
     - (h) “Technology” for gas turbine engine “FADEC Systems” as follows:
 
@@ -12900,7 +12988,41 @@ CATEGORY 9—AEROSPACE AND PROPULSION (L.N. 254 of 2008)
 
     - (j) “Technology” “required” for the “development” of wing-folding systems designed for fixed wing “aircraft” powered by gas turbine engines; (L.N. 42 of 2017; L.N. 85 of 2023) N.B.: For “technology” “required” for the “development” of wing-folding systems designed for fixed-wing “aircraft” specified in ML10, see ML22. (L.N. 85 of 2023)
 
+    - (k) “Technology”, not specified in 9E003(a), 9E003(h), or 9E003(i), “required” for the “development” of any of the following components or systems, specially designed for aero gas turbine engines to enable “aircraft” to cruise at Mach 1 or greater for more than 30 minutes:
+
+      - 1. Propulsion inlet systems;
+
+      - 2. Propulsion exhaust systems;
+
+      - 3. ‘Reheat systems’;
+
+      - 4. ‘Active thermal management systems’ to condition fluids used to lubricate or cool ‘engine rotor supports’;
+
+      - 5. Oil-free ‘engine rotor supports’;
+
+      - 6. Systems to remove heat from ‘compression system’ core gas path flow.
+
+    - Technical Notes: For the purposes of 9E003(k):
+
+      - 1. Propulsion inlet systems include core flow pre-coolers.
+
+      - 2. ‘Reheat systems’ provide additional thrust by combusting fuel in exhaust or bypass flow downstream of the last turbomachinery stage. ‘Reheat systems’ are also referred to as afterburners.
+
+      - 3. ‘Active thermal management systems’ employ methods other than passive oil-to-air cooling or oil-to-fuel cooling, such as vapour cycle systems.
+
+      - 4. ‘Compression system’ is any stage or combination of stages between the engine inlet face and the combustor that increases gas path pressure through mechanical work.
+
+      - 5. An ‘engine rotor support’ is the bearing supporting the main engine shaft that drives the compression system or turbine rotors.
+
+    - N.B.:
+
+      - 1. See 9E003(h) for engine control technology.
+
+      - 2. See 9E003(i) for adjustable flow path systems technology. (L.N. 6 of 2025)
+
 - 9E101
+
+  - “Technology” as follows: (L.N. 6 of 2025)
 
     - (a) “Technology” according to the General Technology Note for the “development” of goods specified in 9A101, 9A102, 9A104 to 9A111, 9A112(a) or 9A115 to 9A121;
 
@@ -12976,6 +13098,8 @@ Technical Notes: (L.N. 132 of 2001) 1. ‘Anti-idiotypic antibodies’ means ant
 
 1 | “Carbon fibre preforms” (碳纖維預製成形品) An ordered arrangement of uncoated or coated fibres intended to constitute a framework of a part before the “matrix” is introduced to form a “composite”. (L.N. 183 of 1999)
 
+6 | “Charge multiplication” (電荷倍增) A form of electronic image amplification defined as the generation of charge carriers as a result of an impact ionization gain process. “Charge multiplication” sensors may take the form of an image intensifier tube, solid state detector or “focal plane array”. (L.N. 6 of 2025)
+
 6 | “Chemical laser” (化學雷射器) A “laser” in which the excited species is produced by the output energy from a chemical reaction.
 
 1 | “Chemical mixture” (化學品混合物) A solid, liquid or gaseous product made up of two or more components which do not react together under the conditions under which the mixture is stored. (L.N. 85 of 2023)
@@ -13017,8 +13141,6 @@ Technical Notes: (L.N. 89 of 2021) 1. ‘Secret parameter’: a constant or key 
 4 ML21 | “Cyber incident response” (網絡事故回應) The process of exchanging necessary information on a cybersecurity incident with individuals or organizations responsible for conducting or coordinating remediation to address the cybersecurity incident. (L.N. 85 of 2023)
 
 7 | “Data-Based Referenced Navigation” (“DBRN”) Systems (資料庫參考導航 (“DBRN”) 系統) Systems which use various sources of previously measured geo-mapping data integrated to provide accurate navigation information under dynamic conditions. Data sources include bathymetric maps, stellar maps, gravity maps, magnetic maps or 3-D digital terrain maps. (L.N. 65 of 2004)
-
-6 | “Deformable mirrors” (可變形鏡面) Mirrors: (a) Having a single continuous optical reflecting surface which is dynamically deformed by the application of individual torques or forces to compensate for distortions in the optical waveform incident upon the mirror; or (b) Having multiple optical reflecting elements that can be individually and dynamically be repositioned by the application of torques or forces to compensate for distortions in the optical waveform incident upon the mirror. “Deformable mirrors” are also known as adaptive optic mirrors.
 
 0 | “Depleted uranium” (貧化鈾) Uranium depleted in the isotope 235 below that occurring in nature.
 
@@ -13092,7 +13214,7 @@ ML15 | “First generation image intensifier tubes” (第一代影像強化管)
 
 5 | “Hard selectors” (硬選擇器) Data or set of data, related to an individual (e.g. family name, given name, e-mail address, street address, phone number or group affiliations). (L.N. 85 of 2023)
 
-2 | “Hot isostatic densification” (熱均壓緻密化) A process of pressurising a casting at temperatures exceeding 375 K (102°C) in a closed cavity through various media (gas, liquid, solid particles, etc.) to create equal force in all directions to reduce or eliminate internal voids in the casting.
+9 | “High output diesel engines” (高輸出功率柴油引擎) Diesel engines with a specified brake mean effective pressure of 1.8 MPa or more at a speed of 2 300 r.p.m., provided the rated speed is 2 300 r.p.m. or more. (L.N. 6 of 2025)
 
 3 Def. | “Hybrid integrated circuit” (混合集成電路) (L.N. 85 of 2023) Any combination of integrated circuit(s), integrated circuits with ‘circuit elements’ or ‘discrete components’ connected together to perform (a) specific function(s), and having all of the following characteristics: (L.N. 85 of 2023) (a) Containing at least one unencapsulated device; (b) Connected together using typical integrated circuit production methods; (c) Replaceable as an entity; and (d) Not normally capable of being disassembled. N.B.: 1. ‘Circuit element’: a single active or passive functional part of an electronic circuit, such as one diode, one transistor, one resistor, one capacitor, etc. 2. ‘Discrete component’: a separately packaged ‘circuit element’ with its own external connections.
 
@@ -13114,7 +13236,7 @@ NSN GSN GISN 4 5 | “Information security” (資訊安全) (L.N. 89 of 2021) A
 
 6 | “Intrinsic magnetic gradiometer” (固有磁梯度計) A single magnetic field gradient sensing element and associated electronics, the output of which is a measure of magnetic field gradient. (See also “Magnetic gradiometer”)
 
-4 5 | “Intrusion software” (入侵軟件) (L.N. 85 of 2023) “Software” specially designed or modified to avoid detection by ‘monitoring tools’, or to defeat ‘protective countermeasures’, of a computer or network-capable device, and performing any of the following: (a) The extraction of data or information, from a computer or network-capable device, or the modification of system or user data; (b) The modification of the standard execution path of a program or process in order to allow the execution of externally provided instructions. Notes: 1. “Intrusion software” does not include any of the following: (a) Hypervisors, debuggers or Software Reverse Engineering (SRE) tools; (b) Digital Rights Management (DRM) “software”; (c) “Software” designed to be installed by manufacturers, administrators or users, for the purposes of asset tracking or recovery. 2. Network-capable devices include mobile devices and smart meters. Technical Notes: 1. ‘Monitoring tools’: “software” or hardware devices, that monitor system behaviours or processes running on a device. This includes antivirus (AV) products, end point security products, Personal Security Products (PSP), Intrusion Detection Systems (IDS), Intrusion Prevention Systems (IPS) or firewalls. 2. ‘Protective countermeasures’: techniques designed to ensure the safe execution of code, such as Data Execution Prevention (DEP), Address Space Layout Randomisation (ASLR) or sandboxing. (L.N. 27 of 2015)
+4 5 | “Intrusion software” (入侵軟件) (L.N. 85 of 2023) “Software” specially designed or modified to avoid detection by ‘monitoring tools’, or to defeat ‘protective countermeasures’, of a computer or network-capable device, and performing any of the following: (a) The extraction of data or information, from a computer or network-capable device, or the modification of system or user data; (b) The modification of the standard execution path of a “program” or process in order to allow the execution of externally provided instructions. (L.N. 6 of 2025) Notes: 1. “Intrusion software” does not include any of the following: (a) Hypervisors, debuggers or Software Reverse Engineering (SRE) tools; (b) Digital Rights Management (DRM) “software”; (c) “Software” designed to be installed by manufacturers, administrators or users, for the purposes of asset tracking or recovery. 2. Network-capable devices include mobile devices and smart meters. Technical Notes: 1. ‘Monitoring tools’: “software” or hardware devices, that monitor system behaviours or processes running on a device. This includes antivirus (AV) products, end point security products, Personal Security Products (PSP), Intrusion Detection Systems (IDS), Intrusion Prevention Systems (IPS) or firewalls. 2. ‘Protective countermeasures’: techniques designed to ensure the safe execution of code, such as Data Execution Prevention (DEP), Address Space Layout Randomisation (ASLR) or sandboxing. (L.N. 27 of 2015)
 
 1 2 5 6 9 | “ISO” (L.N. 42 of 2017) The International Standards Organisation.
 
@@ -13126,7 +13248,7 @@ NSN GSN GISN 4 5 | “Information security” (資訊安全) (L.N. 89 of 2021) A
 
 “Laser” (雷射器)—see also “Chemical laser” (L.N. 89 of 2021) “(CW) Laser” (L.N. 89 of 2021) “Pulsed laser” (L.N. 89 of 2021) “Super High Power Laser” “Transfer laser”
 
-0 1 2 3 5 6 7 9 ML9 ML17 ML19 Def. | “Laser” (雷射器) (L.N. 85 of 2023) An assembly of components which produce both spatially and temporally coherent light that is amplified by stimulated emission of radiation. (L.N. 132 of 2001)
+0 1 2 3 5 6 7 9 ML9 ML13 ML17 ML19 Def. | “Laser” (雷射器) (L.N. 85 of 2023; L.N. 6 of 2025) An assembly of components which produce both spatially and temporally coherent light that is amplified by stimulated emission of radiation. (L.N. 132 of 2001)
 
 1 ML17 | “Libraries” (parametric technical database) (圖書資料) (參數技術資料庫) A collection of technical information, reference to which may enhance the performance of relevant systems, equipment or components. (L.N. 42 of 2017)
 
@@ -13226,7 +13348,7 @@ NTN GTN All | “Production” (生產) (L.N. 89 of 2021) Means all production s
 
 7 9 | “Production facilities” (生產設施) Equipment and specially designed software therefor integrated into installations for “development” or for one or more phases of “production”.
 
-6 Def. | “Programme” (程式) (L.N. 89 of 2021) A sequence of instructions to carry out a process in, or convertible into, a form executable by an electronic computer.
+1 7 Def. | “Programme” (程式) (L.N. 89 of 2021; L.N. 6 of 2025) A sequence of instructions to carry out a process in, or convertible into, a form executable by an electronic computer.
 
 ML8 ML18 Def. | “Propellants” (推進劑) (L.N. 85 of 2023) Substances or mixtures that react chemically to produce large volumes of hot gases at controlled rates to perform mechanical work. (L.N. 65 of 2004)
 
@@ -13280,8 +13402,6 @@ Note: (L.N. 132 of 2001) The above definition does not include the following dev
 
 NSN GSN GISN All | “Software” (軟件) (L.N. 89 of 2021) A collection of one or more “programmes” or “microprogrammes” fixed in any tangible medium of expression. (L.N. 183 of 1999)
 
-Def. | “Solidify rapidly” (迅速地凝固) Solidification of molten material at cooling rates exceeding 1 000 K/sec.
-
 4 6 7 9 | “Source code” (or source language) (原始碼) (或原始語言) (L.N. 226 of 2009) A convenient expression of one or more processes which may be turned by a programming system into equipment executable form (“object code” (or object language)).
 
 9 ML11 | “Spacecraft” (太空船) (L.N. 42 of 2017) Active and passive satellites and space probes.
@@ -13300,7 +13420,7 @@ Def. | “Solidify rapidly” (迅速地凝固) Solidification of molten materia
 
 7 | “Spinning mass gyros” (旋轉物體陀螺儀) Means gyros that use a continually rotating mass to sense angular motion. (L.N. 42 of 2017)
 
-1 | “Splat quenching” (噴濺急冷) A process to ‘solidify rapidly’ a molten metal stream impinging upon a chilled block, forming a flake-like product. N.B.: ‘Solidify rapidly”: solidification of molten material at cooling rates exceeding 1 000 K/sec.
+1 | “Splat quenching” (噴濺急冷) A process to ‘solidify rapidly’ a molten metal stream impinging upon a chilled block, forming a flake-like product. N.B.: ‘Solidify rapidly’: solidification of molten material at cooling rates exceeding 1 000 K/sec.
 
 5 | “Spread spectrum” (展頻) The technique whereby energy in a relatively narrow-band communication channel is spread over a much wider energy spectrum. (L.N. 183 of 1999)
 
@@ -13370,8 +13490,8 @@ GTN NTN All | “Use” (使用) Operation, installation (including on-site inst
 
 3 | “Vacuum electronic devices” (真空電子裝置) Electronic devices based on the interaction of an electron beam with an electromagnetic wave propagating in a vacuum circuit or interacting with radio-frequency vacuum cavity resonators. “Vacuum electronic devices” include klystrons, travelling-wave tubes, and their derivatives. (L.N. 89 of 2021)
 
-4 ML21 | “Vulnerability disclosure” (漏洞披露) The process of identifying, reporting or communicating a vulnerability to, or analysing a vulnerability with, individuals or organizations responsible for conducting or coordinating remediation for the purpose of resolving the vulnerability. (L.N. 85 of 2023)
+4 ML21 | “Vulnerability disclosure” (漏洞披露) The process of identifying, reporting or communicating a vulnerability to, or analysing a vulnerability with, individuals or organizations responsible for conducting or coordinating remediation for the purposes of resolving the vulnerability. (L.N. 85 of 2023; L.N. 6 of 2025)
 
 1 | “Yarn” (紗線) A bundle of twisted ‘strands’. N.B.: ‘Strand’ is a bundle of “monofilaments” (typically over 200) arranged approximately parallel. (E.R. 6 of 2020)
 
-(L.N. 247 of 1997; L.N. 183 of 1999; L.N. 132 of 2001; L.N. 65 of 2004; L.N. 95 of 2006; L.N. 254 of 2008; L.N. 226 of 2009; L.N. 161 of 2011; E.R. 2 of 2012; L.N. 89 of 2013; L.N. 42 of 2017; L.N. 89 of 2021; L.N. 85 of 2023)
+(Schedule 1 replaced L.N. 247 of 1997. L.N. 183 of 1999; L.N. 132 of 2001; L.N. 65 of 2004; L.N. 95 of 2006; L.N. 254 of 2008; L.N. 226 of 2009; L.N. 161 of 2011; E.R. 2 of 2012; L.N. 89 of 2013; L.N. 42 of 2017; L.N. 89 of 2021; L.N. 85 of 2023; L.N. 6 of 2025)
