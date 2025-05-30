@@ -4,6 +4,7 @@ s-002.md
 s-003.md
 s-004.md
 s-005.md
+s-005A.md
 s-006.md
 s-007.md
 s-008.md
@@ -13,12 +14,14 @@ s-011.md
 s-012.md
 s-013.md
 s-014.md
+s-014A.md
 s-015.md
 s-016.md
 s-017.md
 s-018.md
 s-019.md
 s-020.md
+s-020A.md
 s-021.md
 s-022.md
 s-023.md
@@ -98,6 +101,7 @@ s-096.md
 s-097.md
 s-098.md
 s-099.md
+s-099A.md
 s-100.md
 s-101.md
 s-102.md
