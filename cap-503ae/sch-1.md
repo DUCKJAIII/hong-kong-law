@@ -1,10 +1,10 @@
-# Schedule
+# Schedule 1
 
 [s. 2]
 
 United Nations Convention against Transnational Organized Crime
 
-Article 1 Statement of purpose
+(Renumbered 20 of 2025 s. 21) Article 1 Statement of purpose
 
 The purpose of this Convention is to promote cooperation to prevent and combat transnational organized crime more effectively.
 
