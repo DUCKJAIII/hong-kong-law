@@ -2,6 +2,7 @@ intro.md
 s-001.md
 s-002.md
 s-003.md
+s-003AA.md
 s-003A.md
 s-004.md
 s-005.md
@@ -15,7 +16,14 @@ s-011A.md
 s-012.md
 s-013.md
 s-014.md
+s-014A.md
 s-015.md
+s-015AA.md
+s-015AAB.md
+s-015AAC.md
+s-015AAD.md
+s-015AAE.md
+s-015AAF.md
 s-015A.md
 s-016.md
 s-016A.md
@@ -30,5 +38,8 @@ s-022.md
 s-023.md
 s-024.md
 s-025.md
+s-026.md
+s-027.md
+s-028.md
 sch-1.md
 sch-2.md

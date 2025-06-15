@@ -1,6 +1,6 @@
 # Schedule 1
 
-[s. 12(1)]
+[s. 12 & Sch. 2] (Amended 13 of 2024 s. 22)
 
 Recognized Defences
 
