@@ -58,4 +58,12 @@ Frequency Bands
 
 - (L.N. 53 of 2024)
 
+- Part 5
+
+- MHz
+
+- 2515–2540 2635–2660
+
+- (L.N. 68 of 2025)
+
 (Schedule replaced L.N. 60 of 2021)
