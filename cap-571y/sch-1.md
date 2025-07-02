@@ -12,7 +12,7 @@ Item | Futures contract | Prescribed limit | Reporting level
 
 3. | One-Month Hong Kong Interbank Offered Rate futures contract | Nil | 1 000 open contracts for any one contract month; 4 000 open contracts for all contract months
 
-4. | (a) | Stock index futures contract that has one of the following indices as an underlying index— | 10 000 net long or short position delta limit for all contract periods (including contract months or contract weeks) combined | (a) | For a stock index futures contract, for any one contract period (including contract month or contract week), 500 open contracts multiplied by the ratio of HK$50 per index point to the contract multiplier in relation to the stock index futures contract
+4. | (a) | Stock index futures contract that has one of the following indices as an underlying index— | 15 000 net long or short position delta limit for all contract periods (including contract months or contract weeks) combined (L.N. 69 of 2025) | (a) | For a stock index futures contract, for any one contract period (including contract month or contract week), 500 open contracts multiplied by the ratio of HK$50 per index point to the contract multiplier in relation to the stock index futures contract
 
 (i) | Hang Seng Index;
 
@@ -26,7 +26,7 @@ Item | Futures contract | Prescribed limit | Reporting level
 
 (c) | Stock index futures options contract that has a stock index futures contract referred to in paragraph (a) as an underlying contract (L.N. 149 of 2023) | HK$50 per index point to the contract multiplier in relation to the stock index options contract or the stock index futures options contract
 
-5. | (a) | Stock index futures contract that has one of the following indices as an underlying index— | 12 000 net long or short position delta limit for all contract periods (including contract months or contract weeks) combined | (a) | For a stock index futures contract, for any one contract period (including contract month or contract week), 500 open contracts multiplied by the ratio of HK$50 per index point to the contract multiplier in relation to the stock index futures contract
+5. | (a) | Stock index futures contract that has one of the following indices as an underlying index— | 25 000 net long or short position delta limit for all contract periods (including contract months or contract weeks) combined (L.N. 69 of 2025) | (a) | For a stock index futures contract, for any one contract period (including contract month or contract week), 500 open contracts multiplied by the ratio of HK$50 per index point to the contract multiplier in relation to the stock index futures contract
 
 (i) | Hang Seng China Enterprises Index;
 
@@ -70,7 +70,7 @@ Item | Futures contract | Prescribed limit | Reporting level
 
 20. | (Repealed L.N. 149 of 2023)
 
-21. | (a) | Stock index futures contract that has one of the following indices as an underlying index— | 21 000 net long or short position delta limit for all contract periods (including contract months or contract weeks) combined | (a) | For a stock index futures contract, for any one contract period (including contract month or contract week), 500 open contracts multiplied by the ratio of HK$50 per index point to the contract multiplier in relation to the stock index futures contract
+21. | (a) | Stock index futures contract that has one of the following indices as an underlying index— | 30 000 net long or short position delta limit for all contract periods (including contract months or contract weeks) combined (L.N. 69 of 2025) | (a) | For a stock index futures contract, for any one contract period (including contract month or contract week), 500 open contracts multiplied by the ratio of HK$50 per index point to the contract multiplier in relation to the stock index futures contract
 
 (i) | Hang Seng TECH Index;
 
