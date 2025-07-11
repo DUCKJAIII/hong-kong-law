@@ -28,15 +28,9 @@ Item | $
 
 3. | (Repealed L.N. 156 of 2004)
 
-4. | (a) | Application for the issue of a certificate of Hong Kong origin, certificate of processing or of any other certificate mentioned in item 5 other than a generalized preference certificate—
+4. | Application for issue of a certificate of Hong Kong origin, certificate of processing or any other certificate mentioned in item 5 (30 of 2025 s. 45) | 110
 
-(i) | where the application is made on paper (Form TIC 185) | 125
-
-(ii) | where the application is made using services provided by a specified body (L.N. 195 of 1999; L.N. 19 of 2008) | 110
-
-(b) | Application for the issue of a generalized preference certificate (Form TIC 185B) (L.N. 390 of 1989; L.N. 237 of 1992; L.N. 245 of 1997) | 324
-
-5. | Issue of certificate of Hong Kong origin (Form TIC 16), certificate of processing (Form TIC 288), generalized preference certificate (Form A), any other form of certificate of origin or any certificate relating to the origin of goods (L.N. 120 of 1990) | No fee
+5. | Issue of certificate of Hong Kong origin, certificate of processing, any other form of certificate of origin or any certificate relating to the origin of goods (L.N. 120 of 1990; 30 of 2025 s. 45) | No fee
 
 6. | Issue of a landing certificate (Form TIC 42) (L.N. 106 of 1990; L.N. 160 of 1992; L.N. 19 of 2008) | 430
 
@@ -70,7 +64,7 @@ Item | $
 
 (a) | where the production notification is lodged on paper (Form TRA 579) | No fee
 
-(b) | where the production notification is lodged using services provided by a specified body (L.N. 195 of 1999; L.N. 19 of 2008; L.N. 150 of 2011; L.N. 92 of 2014) | No fee
+(b) | where the production notification is lodged in a manner specified by the Director by notice published in the Gazette (L.N. 195 of 1999; L.N. 19 of 2008; L.N. 150 of 2011; L.N. 92 of 2014; 30 of 2025 s. 45) | No fee
 
 15. | In respect of rough diamonds—
 
