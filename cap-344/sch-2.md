@@ -1,8 +1,8 @@
 # Schedule 2
 
-[ss. 2, 6, 7, 14, 18, 34K & 42 & Sch. 3]
+[ss. 2, 6, 7, 14, 18, 34K, 36A & 42 & Schs. 3 & 6B]
 
-(Amended 5 of 2007 s. 27)
+(Amended 5 of 2007 s. 27; 20 of 2024 s. 38)
 
 Composition and Procedure of Management Committee
 
@@ -20,7 +20,7 @@ Composition and Procedure of Management Committee
 
   - (2) Subject to subparagraph (1), the number of members of a management committee shall be decided by a resolution of the owners under paragraph 2(1)(a).
 
-  - (3) Subject to subparagraph (1), the number of members of a management committee as decided under paragraph 2(1)(a) may be changed from time to time by a resolution of the owners passed at a general meeting of the corporation (except a general meeting of the corporation convened under paragraph 6A(1)).
+  - (3) Subject to subparagraph (1), the number of members of a management committee as decided under paragraph 2(1)(a) may be changed from time to time by a corporation resolution (except such a resolution passed at a general meeting of the corporation convened under paragraph 6A(1)). (Amended 20 of 2024 s. 38)
 
   - (4) A management committee shall include the tenants’ representative (if any) appointed under section 15(1).
 
@@ -80,13 +80,13 @@ Composition and Procedure of Management Committee
 
   - (6) For the purposes of appointing the members, chairman, vice-chairman (if applicable), secretary and treasurer of a management committee under subparagraph (1)(b), (c) and (d) at a meeting of owners convened under section 3, 3A, 4 or 40C—
 
-    - (a) if the meeting is convened under section 3, the provisions in section 3(7), (8), (9), (10), (11), (12), (13) and (14) shall apply as they apply for the purposes of appointing a management committee under section 3;
+    - (a) if the meeting is convened under section 3, sections 3(7), (8), (9), (10), (10A), (13) and (14), 4A and 4B apply as they apply for the purposes of appointing a management committee under section 3;
 
-    - (b) if the meeting is convened under section 3A, the provisions in section 3A(3E), (3F), (3G), (3H), (3I), (3J), (3K) and (3L) shall apply as they apply for the purposes of appointing a management committee under section 3A;
+    - (b) if the meeting is convened under section 3A, sections 3A(3E), (3F), (3G), (3H), (3HA), (3K) and (3L), 4A and 4B apply as they apply for the purposes of appointing a management committee under section 3A;
 
-    - (c) if the meeting is convened under section 4, the provisions in section 4(9), (10), (11), (12), (13), (14), (15) and (16) shall apply as they apply for the purposes of appointing a management committee under section 4; or
+    - (c) if the meeting is convened under section 4, sections 4(9), (10), (11), (12), (12A), (15) and (16), 4A and 4B apply as they apply for the purposes of appointing a management committee under section 4; or
 
-    - (d) if the meeting is convened under section 40C, the provisions in section 40C(8), (9), (10), (11), (12), (13), (14) and (15) shall apply as they apply for the purposes of appointing a management committee under section 40C. (Added 5 of 2007 s. 27)
+    - (d) if the meeting is convened under section 40C, sections 40C(8), (9), (10), (11), (12), (13), (13A), (13B), (14) and (15) and 40CA apply as they apply for the purposes of appointing a management committee under section 40C. (Added 5 of 2007 s. 27. Amended 20 of 2024 s. 38)
 
 - (Replaced 27 of 1993 s. 39)
 
@@ -114,7 +114,7 @@ Composition and Procedure of Management Committee
 
     - (e) ceases to be an owner, if appointed in his capacity as an owner; or (Amended 5 of 2007 s. 27)
 
-    - (f) is removed from office by resolution of the corporation.
+    - (f) is removed from office by a corporation resolution. (Amended 20 of 2024 s. 38)
 
   - (3) Every member of the management committee appointed under section 14(2) or paragraph 2(1)(b), 5(2)(a), 6 or 6A shall, within 21 days after the appointment, lodge with the secretary of the management committee a statement, in such form as the Land Registrar may specify, stating that he does not fall within the description of subparagraph (1)(a) or (b). (Added 5 of 2007 s. 27. Amended 18 of 2014 s. 56)
 
@@ -150,9 +150,9 @@ Composition and Procedure of Management Committee
 
   - (2) At an annual general meeting of a corporation at which the members of the management committee retire under subparagraph (1)—
 
-    - (a) subject to subparagraph (2A), the corporation shall, by a resolution passed at the general meeting, appoint, from amongst the owners, the members of a new management committee;
+    - (a) subject to subparagraph (2A), the corporation shall, by a corporation resolution passed at the general meeting, appoint, from amongst the owners, the members of a new management committee;
 
-    - (b) the corporation shall, by a resolution passed at the general meeting—
+    - (b) the corporation shall, by a corporation resolution passed at the general meeting— (Amended 20 of 2024 s. 38)
 
       - (i) appoint a person, from amongst the members of the new management committee, as the chairman of the new management committee;
 
@@ -160,13 +160,13 @@ Composition and Procedure of Management Committee
 
       - (iii) appoint a person, whether or not he is a member of the new management committee, as the treasurer of the new management committee; and
 
-    - (c) the corporation may, by a resolution passed at the general meeting, appoint a person, from amongst the members of the new management committee, as the vice-chairman of the new management committee. (Replaced 5 of 2007 s. 27)
+    - (c) the corporation may, by a corporation resolution passed at the general meeting, appoint a person, from amongst the members of the new management committee, as the vice-chairman of the new management committee. (Replaced 5 of 2007 s. 27. Amended 20 of 2024 s. 38)
 
   - (2A) The tenants’ representative appointed under section 15(1) shall be deemed to be appointed by the corporation as a member of the new management committee. (Added 5 of 2007 s. 27)
 
   - (2B) For the purposes of appointing the members of the new management committee under subparagraph (2)(a)—
 
-    - (a) where the number of candidates is not more than the number of members of the new management committee to be appointed, the candidates shall be deemed to be appointed as members of the new management committee, and a resolution to that effect shall be deemed to be passed under subparagraph (2)(a) accordingly;
+    - (a) where the number of candidates is not more than the number of members of the new management committee to be appointed, the candidates shall be deemed to be appointed as members of the new management committee, and a corporation resolution to that effect shall be deemed to be passed under subparagraph (2)(a) accordingly; (Amended 20 of 2024 s. 38)
 
     - (b) where there are more candidates than the number of members of the new management committee to be appointed—
 
@@ -180,7 +180,7 @@ Composition and Procedure of Management Committee
 
   - (2C) For the purposes of appointing the chairman, vice-chairman (if applicable), secretary and treasurer of the new management committee under subparagraph (2)(b) and (c)—
 
-    - (a) where there is only one candidate for the office of the chairman, vice-chairman, secretary or treasurer of the new management committee, the candidate shall be deemed to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the new management committee, and a resolution to that effect shall be deemed to be passed under subparagraph (2)(b) or (c), as the case may be, accordingly;
+    - (a) where there is only one candidate for the office of the chairman, vice-chairman, secretary or treasurer of the new management committee, the candidate shall be deemed to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the new management committee, and a corporation resolution to that effect shall be deemed to be passed under subparagraph (2)(b) or (c), as the case may be, accordingly; (Amended 20 of 2024 s. 38)
 
     - (b) where there is more than one candidate for the office of the chairman, vice-chairman, secretary or treasurer of the new management committee—
 
@@ -206,19 +206,19 @@ Composition and Procedure of Management Committee
 
   - (3) If the vacancy occurs in the office of a member of a management committee (other than a vacancy caused by the tenants’ representative ceasing to be a member of the management committee)—
 
-    - (a) the corporation may, by a resolution passed at a general meeting of the corporation, appoint an owner to fill the vacancy till the next annual general meeting of the corporation at which the members of the management committee retire under paragraph 5(1); or
+    - (a) the corporation may, by a corporation resolution, appoint an owner to fill the vacancy till the next annual general meeting of the corporation at which the members of the management committee retire under paragraph 5(1); or
 
     - (b) if no general meeting of the corporation has been so convened or no appointment is made to fill the vacancy at a general meeting so convened, the management committee may appoint an owner to fill the vacancy till the next general meeting of the corporation. (Added 5 of 2007 s. 27)
 
   - (4) If the vacancy occurs in the office of the chairman or vice-chairman of a management committee—
 
-    - (a) the corporation may, by a resolution passed at a general meeting of the corporation, appoint a person, from amongst the members of the management committee, to fill the vacancy till the next annual general meeting of the corporation at which the members of the management committee retire under paragraph 5(1); or
+    - (a) the corporation may, by a corporation resolution, appoint a person, from amongst the members of the management committee, to fill the vacancy till the next annual general meeting of the corporation at which the members of the management committee retire under paragraph 5(1); or
 
     - (b) if no general meeting of the corporation has been so convened or no appointment is made to fill the vacancy at a general meeting so convened, the members of the management committee may appoint a person, from amongst themselves, to fill the vacancy till the next general meeting of the corporation. (Added 5 of 2007 s. 27)
 
   - (5) If the vacancy occurs in the office of the secretary or treasurer of a management committee—
 
-    - (a) the corporation may, by a resolution passed at a general meeting of the corporation, appoint a person, whether or not he is a member of the management committee, to fill the vacancy till the next annual general meeting of the corporation at which the members of the management committee retire under paragraph 5(1); or
+    - (a) the corporation may, by a corporation resolution, appoint a person, whether or not he is a member of the management committee, to fill the vacancy till the next annual general meeting of the corporation at which the members of the management committee retire under paragraph 5(1); or
 
     - (b) if no general meeting of the corporation has been so convened or no appointment is made to fill the vacancy at a general meeting so convened, the management committee may appoint a person, whether or not he is a member of the management committee, to fill the vacancy till the next general meeting of the corporation. (Added 5 of 2007 s. 27)
 
@@ -226,7 +226,7 @@ Composition and Procedure of Management Committee
 
   - (7) For the purposes of filling the vacancy occurring in the office of a member of a management committee under subparagraph (3)(a)—
 
-    - (a) where the number of candidates is not more than the number of members of the management committee to be appointed, the candidates shall be deemed to be appointed as members of the management committee, and a resolution to that effect shall be deemed to be passed under subparagraph (3)(a) accordingly;
+    - (a) where the number of candidates is not more than the number of members of the management committee to be appointed, the candidates shall be deemed to be appointed as members of the management committee, and a corporation resolution to that effect shall be deemed to be passed under subparagraph (3)(a) accordingly;
 
     - (b) where there are more candidates than the number of members of the management committee to be appointed—
 
@@ -240,13 +240,13 @@ Composition and Procedure of Management Committee
 
   - (8) For the purposes of filling the vacancy occurring in the office of the chairman or vice-chairman of a management committee under subparagraph (4)(a), or the office of the secretary or treasurer of a management committee under subparagraph (5)(a)—
 
-    - (a) where there is only one candidate for the office of the chairman, vice-chairman, secretary or treasurer of the management committee, the candidate shall be deemed to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the management committee, and a resolution to that effect shall be deemed to be passed under subparagraph (4)(a) or (5)(a), as the case may be, accordingly;
+    - (a) where there is only one candidate for the office of the chairman, vice-chairman, secretary or treasurer of the management committee, the candidate shall be deemed to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the management committee, and a corporation resolution to that effect shall be deemed to be passed under subparagraph (4)(a) or (5)(a), as the case may be, accordingly;
 
     - (b) where there is more than one candidate for the office of the chairman, vice-chairman, secretary or treasurer of the management committee—
 
       - (i) the votes shall be given and counted in accordance with the simple or relative majority system of voting (otherwise known as the “first past the post” system of voting), under which the candidate to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the management committee is the candidate who obtains the greatest number of votes;
 
-      - (ii) if, after the counting is finished, the most successful candidates for the office of the chairman, vice-chairman, secretary or treasurer of the management committee have an equal number of votes, the person who presides at the meeting shall determine the result by drawing lots, and the candidate on whom the lot falls is to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the management committee. (Added 5 of 2007 s. 27)
+      - (ii) if, after the counting is finished, the most successful candidates for the office of the chairman, vice-chairman, secretary or treasurer of the management committee have an equal number of votes, the person who presides at the meeting shall determine the result by drawing lots, and the candidate on whom the lot falls is to be appointed as the chairman, vice-chairman, secretary or treasurer, as the case may be, of the management committee. (Added 5 of 2007 s. 27. Amended 20 of 2024 s. 38)
 
 - 6A.
 
@@ -278,7 +278,7 @@ Composition and Procedure of Management Committee
 
     - (a) may be convened at any time by the chairman or the vice-chairman (if any) in the absence of the chairman; and
 
-    - (b) shall be convened by the secretary, at the request of any 2 members thereof, within 14 days of receiving such request, and held within 21 days of receiving such request. (Amended 5 of 2007 s. 27)
+    - (b) shall be convened by the secretary, at the written request of any 2 members thereof, within 14 days of receiving such request, and held within 21 days of receiving such request. (Amended 5 of 2007 s. 27; 20 of 2024 s. 38)
 
   - (2) The secretary shall, at least 7 days before the date of the meeting of the management committee, give notice of the meeting to each member of the management committee and (if the treasurer of the management committee is not a member of the management committee) the treasurer of the management committee, and display the notice of meeting in a prominent place in the building. (Replaced 5 of 2007 s. 27)
 
@@ -297,6 +297,8 @@ Composition and Procedure of Management Committee
     - (c) by leaving it at the flat of the member or, if applicable, the treasurer or depositing it in the letter box for that flat. (Replaced 5 of 2007 s. 27)
 
   - (3) (Repealed 5 of 2007 s. 27)
+
+- 8A. In paragraphs 9, 10, 10A, 10B and 11A, a reference to a meeting of a management committee is a reference to such a meeting convened under paragraph 8. (Added 20 of 2024 s. 38)
 
 - 9. The quorum at a meeting of the management committee shall be 50% of the members of the management committee (rounded up to the nearest whole number) or 3 such members, whichever is the greater. (Replaced 27 of 1993 s. 39)
 
@@ -318,17 +320,71 @@ Composition and Procedure of Management Committee
 
   - (4A) The minutes referred to in subparagraph (4) shall be certified by the person presiding over the meeting as containing a true record of the proceedings of the meeting of the management committee to which they relate. (Added 27 of 1993 s. 39)
 
-  - (4B) The secretary shall display the minutes certified in accordance with subparagraph (4A) in a prominent place in the building within 28 days of the date of the meeting of the management committee to which the minutes relate, and cause the minutes to remain so displayed for at least 7 consecutive days. (Replaced 5 of 2007 s. 27)
+  - (4B) For every meeting of the management committee, the management committee must display the certified minutes in a prominent place in the building within 28 days after the date of the meeting, and cause the minutes to remain so displayed for at least 7 consecutive days. (Replaced 20 of 2024 s. 38)
 
-  - (5) Subject to this Ordinance, the procedure at meetings of a management committee shall be as is determined by the management committee.
+  - Note—
+
+  - See section 36A for the management committee’s duty to keep the certified minutes for a meeting of the management committee. (Added 20 of 2024 s. 38)
+
+  - (5) (Repealed 20 of 2024 s. 38)
 
 - 10A.
 
-  - (1) The minutes certified in accordance with paragraph 10(4A) shall be kept by the management committee for such period, being not less than 6 years, as the corporation may determine.
+  - (1) Subject to subparagraph (3), if a specified person requests, in writing, the corporation to supply the specified person with a copy of the certified minutes for a meeting of the management committee, the management committee must supply the specified person with the copy within 28 days after the date on which the request is made.
 
-  - (2) If the tenants’ representative, an owner, a registered mortgagee or any person duly authorized in writing in that behalf by an owner or registered mortgagee requests in writing the corporation to supply him with copies of any minutes certified in accordance with paragraph 10(4A), the secretary shall, on the payment of such reasonable copying charge as the management committee may determine, supply such copies to that person.
+  - (2) The management committee—
 
-- (Added 5 of 2007 s. 27)
+    - (a) may impose a reasonable copying charge for supplying the specified person with the copy in hard copy form; and
+
+    - (b) must not impose any charge for supplying the specified person with the copy in electronic form.
+
+  - (3) If—
+
+    - (a) the request mentioned in subparagraph (1) is a request for a copy in hard copy form; and
+
+    - (b) the management committee imposes under subparagraph (2)(a) a copying charge for supplying the specified person with the copy,
+
+  - the management committee is not required to comply with the request unless the specified person pays the charge.
+
+  - (4) If the Authority or an authorized officer requests, in writing, the corporation to supply the Authority or officer with a copy of the certified minutes for a meeting of the management committee, the management committee must supply the Authority or officer with the copy—
+
+    - (a) without imposing any charge; and
+
+    - (b) within 28 days after the date on which the request is made.
+
+  - (5) In this paragraph—
+
+    - specified person (指明人士) means—
+
+      - (a) an owner;
+
+      - (b) the tenants’ representative;
+
+      - (c) a registered mortgagee; or
+
+      - (d) any person duly authorized in writing by an owner or registered mortgagee to make a request mentioned in subparagraph (1).
+
+- (Replaced 20 of 2024 s. 38)
+
+- 10B.
+
+  - (1) Without limiting paragraphs 10 and 10A and section 36A, this paragraph applies in relation to a meeting of a management committee if—
+
+    - (a) a tender submitted for any large-scale maintenance procurement in respect of the building has been assessed at the meeting; or
+
+    - (b) a proposal for varying or terminating, or avoiding under section 28I(1)(b), a contract for any large-scale maintenance procurement in respect of the building has been considered at the meeting.
+
+  - (2) The management committee must, within 28 days after the date of the meeting, supply each of the owners and the tenants’ representative (if any) (recipient) with a copy of the certified minutes for the meeting—
+
+    - (a) by delivering a copy of the minutes in hard copy form personally to the recipient;
+
+    - (b) by sending a copy of the minutes in hard copy form by post to the recipient at the recipient’s last known address;
+
+    - (c) by leaving a copy of the minutes in hard copy form at the recipient’s flat or depositing such a copy in the letter box for that flat; or
+
+    - (d) by sending validly a copy of the minutes in electronic form to the recipient.
+
+- (Added 20 of 2024 s. 38)
 
 - 11.
 
@@ -339,5 +395,7 @@ Composition and Procedure of Management Committee
   - (2) If an authorized representative ceases to be a member of a management committee under paragraph 4(2)(a), (b), (c), (d) or (f) or (4), the body corporate may appoint another authorized representative in his place, and paragraph 4(1), (2)(a), (b), (c), (d) and (f), (3), (4) and (5) shall apply to that other authorized representative. (Replaced 5 of 2007 s. 27)
 
 - (Added 27 of 1993 s. 39)
+
+- 11A. Subject to this Ordinance, the procedure at meetings of a management committee is to be determined by the management committee. (Added 20 of 2024 s. 38)
 
 - 12. In the event of any inconsistency between this Schedule and the terms of a deed of mutual covenant or any other agreement, this Schedule shall prevail. (Added 27 of 1993 s. 39) (Amended 27 of 1993 ss. 39 & 42)

@@ -26,7 +26,7 @@ Hearing and Determination of Specified Proceedings by Tribunal
 
   - (b) a management committee, and of the chairman, secretary and treasurer thereof;
 
-  - (c) a manager within the meaning of section 34D(1);
+  - (c) a manager; (Amended 20 of 2024 s. 45)
 
   - (d) an owners’ committee within the meaning of that section;
 
@@ -40,4 +40,6 @@ Hearing and Determination of Specified Proceedings by Tribunal
 
 - 8. Proceedings relating to any question of law concerning any breach or alleged breach of any covenant, term or condition specified in an instrument which is registered in the Land Registry including a deed of mutual covenant (if any).
 
-- 9. Proceedings relating to the enforcement of any contractual or proprietory right referred to in paragraph 7 or any covenant, term or condition referred to in paragraph 8, as the case may be, whether by way of specific performance, injunction, declaration, damages or otherwise. (Added 27 of 1993 s. 41)
+- 9. Proceedings relating to the enforcement of any contractual or proprietory right referred to in paragraph 7 or any covenant, term or condition referred to in paragraph 8, as the case may be, whether by way of specific performance, injunction, declaration, damages or otherwise.
+
+(Schedule 10 added 27 of 1993 s. 41)

@@ -6,9 +6,9 @@ Enumeration of Owners
 
 - For the purposes of section 5B—
 
-  - (a) sections 3(8), 3A(3F), 4(10) and 40C(9) and paragraphs 1(2) and 5 of Schedule 3, paragraph 1A of Schedule 6 and paragraph 11 of Schedule 8 are specified; (Replaced 5 of 2007 s. 36)
+  - (a) sections 3(8), 3A(3F), 4(10), 28C(1) and 40C(9) and paragraphs 1(2) and 5 of Schedule 3, paragraph 1A of Schedule 6, paragraph 4(2) of Schedule 6C, paragraphs 11(1) and 49(2) of Schedule 7 and paragraph 11 of Schedule 8 are specified; (Replaced 5 of 2007 s. 36. Amended 20 of 2024 s. 46)
 
-  - (b) the enumeration of the percentage of owners mentioned in the provisions specified in paragraph (a) shall be computed as follows—
+  - (b) the enumeration of the percentage or number of owners mentioned in the provisions specified in paragraph (a) shall be computed as follows— (Amended 20 of 2024 s. 46)
 
   - Form of ownership | Illustration | To be counted as
 

@@ -52,17 +52,11 @@ Meetings of owners
 
 - (Replaced 5 of 2007 s. 33)
 
-- 9. The person convening the meeting of owners shall, at least 14 days before the date of the meeting, give notice of the meeting to each owner. (Replaced 5 of 2007 s. 33)
+- 9. (Repealed 20 of 2024 s. 44)
 
-- 9A. The notice of meeting referred to in paragraph 9 shall specify—
+- 9A. (Repealed 20 of 2024 s. 44)
 
-  - (a) the date, time and place of the meeting; and
-
-  - (b) the resolutions (if any) that are to be proposed at the meeting.
-
-- (Added 5 of 2007 s. 33)
-
-- 10. The notice of meeting referred to in paragraph 9 may be given— (Amended 5 of 2007 s. 33)
+- 10. A notice of a meeting of owners convened under the deed of mutual covenant may be given— (Amended 5 of 2007 s. 33; 20 of 2024 s. 44)
 
   - (a) by delivering it personally to the owner;
 
@@ -72,9 +66,7 @@ Meetings of owners
 
 - (Amended 5 of 2007 s. 33)
 
-- 11.
-
-- The quorum at a meeting of owners shall be 10% of the owners.
+- 11. The quorum at a meeting of owners convened under the deed of mutual covenant is 10% of the owners. (Amended 20 of 2024 s. 44)
 
 - 11A. For the purposes of paragraph 11, the reference in that paragraph to “10% of the owners” shall—
 
@@ -84,9 +76,9 @@ Meetings of owners
 
 - (Added 69 of 2000 s. 26)
 
-- 12. A meeting of owners shall be presided over by the chairman of the owners’ committee or, if the meeting is convened under paragraph 8(b) or (c), the person convening the meeting. (Replaced 5 of 2007 s. 33)
+- 12. A meeting of owners convened under the deed of mutual covenant must be presided over by the chairman of the owners’ committee or, if the meeting is convened under paragraph 8(b) or (c), the person convening the meeting. (Replaced 5 of 2007 s. 33. Amended 20 of 2024 s. 44)
 
-- 13. At a meeting of owners—
+- 13. At a meeting of owners convened under the deed of mutual covenant— (Amended 20 of 2024 s. 44)
 
   - (a) an owner shall have one vote in respect of each share he owns; (Replaced 5 of 2007 s. 33)
 
@@ -118,4 +110,6 @@ Meetings of owners
 
 - (Replaced 5 of 2007 s. 33)
 
-- 15. The procedure at a meeting of owners shall be as is determined by the owners. (Added 27 of 1993 s. 41)
+- 15. The procedure at a meeting of owners convened under the deed of mutual covenant is as is determined by the owners. (Amended 20 of 2024 s. 44)
+
+(Schedule 8 added 27 of 1993 s. 41)
