@@ -6,8 +6,6 @@ Form
 
 Accounts:
 
-Affidavit verifying trustee’s account | 146
-
 Affidavit verifying trustee’s trading account | 149
 
 Affidavit verifying special manager’s account | 151
@@ -426,7 +424,7 @@ Search warrant | 108
 
 To apprehended persons summoned under section 29 | 115
 
-(L.N. 81 of 1998; L.N. 125 of 2007; 1 of 2016 s. 13; 22 of 2023 s. 53)
+(L.N. 81 of 1998; L.N. 125 of 2007; 1 of 2016 s. 13; 22 of 2023 ss. 13 & 53)
 
 Forms (E.R. 4 of 2020)
 
@@ -3496,9 +3494,9 @@ _
 
 Form 145 [rule 190]
 
-Certificate by creditors’ committee as to audit of trustee’s account
+Certificate by creditors’ committee as to audit of cash book
 
-We, the undersigned, members of the Creditors’ committee in the matter of , a bankrupt, hereby certify that we have examined the foregoing account with the vouchers, and that to the best of our knowledge and belief the said account contains a full, true and complete account of the trustee’s receipts and payments on account of the estate. Dated this day of .
+We, the undersigned, members of the Creditors’ committee in the matter of , a bankrupt, hereby certify that we have examined the cash book kept by the trustee for the period from the day of to the day of (both dates inclusive) with the vouchers, and that to the best of our knowledge and belief the cash book contains a full, true and complete account of the trustee’s receipts and payments on account of the estate. Dated this day of .
 
 A.B. | ｝
 
@@ -3506,17 +3504,11 @@ C.D. | Creditors’ Committee
 
 E.F.
 
-(L.N. 81 of 1998)
+(L.N. 81 of 1998; 22 of 2023 s. 13)
 
 _
 
-Form 146 [s. 93 & rule 191(3)]
-
-Affidavit verifying trustee’s account (Title)
-
-I, G.H., of , the trustee of the property of the above-named bankrupt, make oath and say—
-
-* If no receipts or payments, strike out the words in italics. | That *the account hereunto annexed marked B contains a full and true account of my receipts and payments on account of the bankrupt’s estate from the day of to the day of inclusive, *and that I have not, nor has any other person by my order or for my use during such period, received or paid any moneys on account of the said estate *other than and except the items mentioned and specified in the said account. Sworn at, etc. G.H., Trustee
+Form 146 (Repealed 22 of 2023 s. 13)
 
 _
 
