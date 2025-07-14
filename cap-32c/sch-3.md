@@ -8,7 +8,7 @@ Item | Particular | Fee $
 
 1. | On an inspection of a liquidator’s statement sent to the Registrar of Companies under section 284 (L.N. 412 of 1994; L.N. 85 of 1996; L.N. 468 of 1997) | 26.00
 
-1A. | On an inspection of a copy of the liquidator’s accounts filed under section 203(4) or (6) (L.N. 202 of 1984; L.N. 198 of 1987; L.N. 173 of 2013) | 11.00
+1A. | On an inspection of a copy of the liquidator’s accounts filed under section 203(4), (4A) or (6) (L.N. 202 of 1984; L.N. 198 of 1987; L.N. 173 of 2013; 22 of 2023 s. 20) | 11.00
 
 2. | For a copy of or extract from any such statement— (a) if the copy is made by photographic means—
 
