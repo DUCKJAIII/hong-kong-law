@@ -2368,11 +2368,13 @@ _
 
 Form 86 | [rule 161]
 
-Certificate by Committee of Inspection as to Audit of Liquidator’s Accounts (Title)
+Certificate by Committee of Inspection as to Audit of Cash Book (Title)
 
-We, the undersigned, members of the committee of inspection in the winding up of the above-named company, hereby certify that we have examined the foregoing account with the vouchers, and that to the best of our knowledge and belief the said account contains a full, true, and complete account of the liquidator’s receipts and payments. Dated this day of , 19 .
+We, the undersigned, members of the committee of inspection in the winding up of the above-named company, hereby certify that we have examined the Cash Book kept by the liquidator for the period from the day of to the day of (both dates inclusive) with the vouchers, and that to the best of our knowledge and belief the Cash Book contains a full, true, and complete account of the liquidator’s receipts and payments. Dated this day of .
 
 ｝ | Committee of Inspection.
+
+(22 of 2023 s. 26)
 
 _
 
@@ -2382,7 +2384,7 @@ _
 
 Form 88 | [rule 163]
 
-Liquidator’s Trading Account under Section 203 (Title) G.H. the liquidator of the above-named company in account with the estate.
+Liquidator’s Trading Account (Title) G.H. the liquidator of the above-named company in account with the estate.
 
 Receipts | Payments
 
@@ -2392,9 +2394,11 @@ Date | Date
 
 Liquidator (Date)
 
-We have examined this account with the vouchers and find the same correct, and we are of opinion the expenditure has been proper. Dated this day of , 19 .
+We have examined this account with the vouchers and find the same correct, and we are of opinion the expenditure has been proper. Dated this day of .
 
 Committee of Inspection [or member of the Committee of Inspection]
+
+(22 of 2023 s. 26)
 
 _
 
