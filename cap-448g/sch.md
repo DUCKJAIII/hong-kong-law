@@ -34,6 +34,8 @@ Item | Provision | Matter | Fee $
 
 (a) for operating a category B aircraft for a flight | 0
 
+(ab) for operating a category C aircraft for a flight (L.N. 82 of 2025) | 0
+
 (b) for operating a small unmanned aircraft for a flight without complying with any or all of the operating requirements applicable to the aircraft | 0
 
 (c) for operating a small unmanned aircraft for a flight within a restricted flying zone | 0
