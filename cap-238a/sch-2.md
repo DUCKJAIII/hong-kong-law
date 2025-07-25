@@ -6,7 +6,7 @@ Fees
 
 Item | Particulars | Fee $
 
-1. | For an exemption under section 4(3) of the Ordinance | 825
+1. | For an exemption under section 4(3) or 26C of the Ordinance (20 of 2025 s. 17) | 825
 
 2. | For the issue or the renewal of a licence for possession—
 
