@@ -49,6 +49,7 @@ s-028J.md
 s-028K.md
 s-028L.md
 s-028M.md
+s-028MA.md
 s-028N.md
 s-029.md
 s-030.md
