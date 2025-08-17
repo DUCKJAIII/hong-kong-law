@@ -14,9 +14,9 @@ Scheduled Offence* | Authority | Public Officer
 
 Senior Environmental Protection Inspector Environmental Protection Inspector Pollution Control Inspector (Amended 23 of 2023 s. 14)
 
-1, 2, 3, 4, 6A, 7, 8 | Director of Food and Environmental Hygiene | Senior Superintendent of Environmental Health Superintendent of Environmental Health Chief Health Inspector Senior Health Inspector Health Inspector I Health Inspector II Senior Overseer Overseer Senior Foreman Foreman Principal Hawker Control Officer Chief Hawker Control Officer Senior Hawker Control Officer
+1AA, 1, 2, 3, 4, 6A, 7, 8 | Director of Food and Environmental Hygiene | Senior Superintendent of Environmental Health Superintendent of Environmental Health Chief Health Inspector Senior Health Inspector Health Inspector I Health Inspector II Senior Overseer Overseer Senior Foreman Foreman Principal Hawker Control Officer Chief Hawker Control Officer Senior Hawker Control Officer
 
-Hawker Control Officer Assistant Hawker Control Officer (Amended 4 of 2016 s. 5; 23 of 2023 s. 14)
+Hawker Control Officer Assistant Hawker Control Officer (Amended 4 of 2016 s. 5; 23 of 2023 s. 14; 13 of 2025 s. 16)
 
 2, 3, 4, 8 | Director of Housing | Housing Manager Assistant Housing Manager Housing Officer Senior Foreman Foreman (Amended 23 of 2023 s. 14)
 

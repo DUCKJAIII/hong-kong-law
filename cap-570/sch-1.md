@@ -8,6 +8,8 @@ Item | Section or Regulation | Description | Fixed Penalty
 
 Public Health and Municipal Services Ordinance (Cap. 132)
 
+1AA. | Section 86F | Unlawful shopfront extension (Added 13 of 2025 s. 15) | $6,000
+
 1. | Section 104A(2) | Display of bills or posters without permission | $3,000
 
 Public Cleansing and Prevention of Nuisances Regulation (Cap. 132 sub. leg. BK)
