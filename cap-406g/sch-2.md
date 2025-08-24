@@ -12,61 +12,61 @@ Item | Prescribed product | Specific safety requirement
 
 (i) | the plug shall be legibly and durably marked with— (L.N. 77 of 2000)
 
-(A) | the number of BS to which the plug conforms; (L.N. 77 of 2000)
+(A) | the standard to which the plug conforms; (L.N. 77 of 2000; 31 of 2025 s. 112)
 
-(B) | its rated current in amperes (A), identities of plug pins (line (L), neutral (N) and earth (E or )) and availability of fuse in accordance with BS 1363 Part 1; and (L.N. 77 of 2000)
+(B) | its rated current in amperes (A), identities of plug pins (line (L), neutral (N) and earth (E or )) and availability of fuse in accordance with IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); and (L.N. 77 of 2000; 31 of 2025 s. 112)
 
-(b) a plug forming part of a ceiling rose connector (that is to say, a connector designed to hold up overhead electric lighting fittings); (c) a plug forming part of a luminaire comprising a track system for electric lights and their fittings; (d) a plug forming part of an audio-visual assembly (that is to say, a plug designed to be connected to the socket installed within the audio-visual assembly and not suitable for connection to a mains socket in Hong Kong); and | (C) | the word “FUSED” or “FUSE” or equivalent symbol ( ) together with the standard to which the fuse-link conforms and the rated current of the fuse-link in amperes (A) in accordance with BS 1363 Part 1; (L.N. 77 of 2000)
+(b) a plug forming part of a ceiling rose connector (that is to say, a connector designed to hold up overhead electric lighting fittings); (c) a plug forming part of a luminaire comprising a track system for electric lights and their fittings; (d) a plug forming part of an audio-visual assembly (that is to say, a plug designed to be connected to the socket installed within the audio-visual assembly and not suitable for connection to a mains socket in Hong Kong); and | (C) | the word “FUSED” or “FUSE” or equivalent symbol ( ) together with the standard to which the fuse-link conforms and the rated current of the fuse-link in amperes (A) in accordance with IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); (L.N. 77 of 2000; 31 of 2025 s. 112)
 
 (ii) | clear instructions for the safe connection of the appropriate flexible cords shall be provided in the form of a label attached to the plug showing the colour code of the flexible cores—brown or red (line), blue or black (neutral) and green/yellow or green (earth); (L.N. 259 of 1997)
 
-(e) a plug inside or forming an integral part of an electrical product which is so designed that the plug is not capable of being engaged with or disengaged from the socket without first dismantling the electrical product with the use of a tool. | (iii) | the plug shall be designed and manufactured to BS 1363 Part 1 or BS 5733 (for a plug which is manufactured to BS 5733, the construction and dimensions of plug pins, markings on the plug and fuse-links shall conform to BS 1363 Part 1);
+(e) a plug inside or forming an integral part of an electrical product which is so designed that the plug is not capable of being engaged with or disengaged from the socket without first dismantling the electrical product with the use of a tool. | (iii) | the plug shall be designed and manufactured to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); (31 of 2025 s. 112)
 
-(iv) | insulating sleeves of suitable material and length conforming to BS 1363 Part 1 shall be provided for the line and neutral plug pins; and
+(iv) | insulating sleeves of suitable material and length conforming to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard) shall be provided for the line and neutral plug pins; and (31 of 2025 s. 112)
 
-(v) | a fuse-link of suitable rating conforming to BS 1362 shall be incorporated in the plug;
+(v) | a fuse-link of suitable rating conforming to IEC 60269 or an equivalent standard shall be incorporated in the plug; (31 of 2025 s. 112)
 
 (b) | a 3-round-pin plug rated at 5A or 15A of which—
 
 (i) | the plug shall be legibly and durably marked with— (L.N. 77 of 2000)
 
-(A) | the number of BS to which the plug conforms; and (L.N. 77 of 2000)
+(A) | the standard to which the plug conforms; and (L.N. 77 of 2000; 31 of 2025 s. 112)
 
-(2) | The requirements in subparagraphs (a)(ii) and (b)(ii) of column 3 do not apply to a non-rewirable plug or a plug fitted to an electrical product. (L.N. 77 of 2000) | (B) | its rated current in amperes (A), identities of plug pins (line (L), neutral (N) and earth (E or )) in accordance with BS 546; (L.N. 77 of 2000)
+(2) | The requirements in subparagraphs (a)(ii) and (b)(ii) of column 3 do not apply to a non-rewirable plug or a plug fitted to an electrical product. (L.N. 77 of 2000) | (B) | its rated current in amperes (A), identities of plug pins (line (L), neutral (N) and earth (E or )) in accordance with IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); (L.N. 77 of 2000; 31 of 2025 s. 112)
 
 (ii) | clear instructions for the safe connection of the appropriate flexible cords shall be provided in the form of a label attached to the plug showing the colour code of the flexible cores—brown or red (line), blue or black (neutral) and green/yellow or green (earth); and
 
-(iii) | the plug shall be designed and manufactured to conform to BS 546 or BS 5733 (for a plug which is manufactured to BS 5733, the construction and dimensions of plug pins and markings on the plug shall conform to BS 546);
+(iii) | the plug shall be designed and manufactured to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); (31 of 2025 s. 112)
 
-(c) | a 2-pin reversible plug (which is designed for connecting to a shaver supply unit conforming to BS 3535 Part 1) of which—
+(c) | a 2-pin reversible plug (which is designed for connecting to a shaver supply unit conforming to IEC 61558 or an equivalent standard) of which— (31 of 2025 s. 112)
 
-(i) | the plug shall be legibly and durably marked with the number of BS to which the plug conforms and its rated current in amperes (A); and
+(i) | the plug shall be legibly and durably marked with the standard to which the plug conforms and its rated current in amperes (A); and (31 of 2025 s. 112)
 
-(ii) | the plug shall be designed and manufactured to BS 4573 or EN 50075.
+(ii) | the plug shall be designed and manufactured to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard). (31 of 2025 s. 112)
 
 2. | Any adaptor that is designed for household use at a voltage of not less than 200V alternating current single phase, except an adaptor which incorporates any other electrical equipment (other than a fuse-link, switch or indicator light). | (1) | The adaptor shall be of one of the following designs—
 
-(a) | (i) | a 5A 3-round-pin adaptor shall be designed and manufactured to BS 546; or
+(a) | (i) | a 5A 3-round-pin adaptor shall be designed and manufactured to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); or (31 of 2025 s. 112)
 
-(ii) | despite the requirements specified in BS 546—
+(ii) | despite the requirements specified in IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard)— (31 of 2025 s. 112)
 
-(A) | a 5A adaptor protected by fuse-links conforming to BS 1362 is permitted; or
+(A) | a 5A adaptor protected by fuse-links conforming to IEC 60269 or an equivalent standard is permitted; or (31 of 2025 s. 112)
 
-(B) | a 5A adaptor with not more than three 5A sockets protected by one 5A main fuse-link conforming to BS 646 or BS 1362 is permitted;
+(B) | a 5A adaptor with not more than three 5A sockets protected by one 5A main fuse-link conforming to IEC 60269 or an equivalent standard is permitted; (31 of 2025 s. 112)
 
-(b) | a 13A 3-rectangular-pin adaptor shall be designed and manufactured to BS 1363 Part 3;
+(b) | a 13A 3-rectangular-pin adaptor shall be designed and manufactured to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); (31 of 2025 s. 112)
 
-(c) | (i) | A 15A 3-round-pin adaptor shall be designed and manufactured to BS 546; or
+(c) | (i) | A 15A 3-round-pin adaptor shall be designed and manufactured to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); or (31 of 2025 s. 112)
 
-(ii) | despite the requirements specified in BS 546—
+(ii) | despite the requirements specified in IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard)— (31 of 2025 s. 112)
 
-(A) | a 15A adaptor protected by fuse-links conforming to BS 1362 is permitted;
+(A) | a 15A adaptor protected by fuse-links conforming to IEC 60269 or an equivalent standard is permitted; (31 of 2025 s. 112)
 
-(B) | the 15A non-fused socket of a 15A adaptor may be replaced by a 13A non-fused socket, the construction and dimensions of which shall comply to BS 1363 Part 2;
+(B) | the 15A non-fused socket of a 15A adaptor may be replaced by a 13A non-fused socket, the construction and dimensions of which shall conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard); (31 of 2025 s. 112)
 
-(C) | a 15A adaptor fitted with a 13A or 15A non-fused socket and not more than two 5A sockets which are protected by one 5A main fuse-link conforming to BS 646 or BS 1362 is permitted; or
+(C) | a 15A adaptor fitted with a 13A or 15A non-fused socket and not more than two 5A sockets which are protected by one 5A main fuse-link conforming to IEC 60269 or an equivalent standard is permitted; or (31 of 2025 s. 112)
 
-(D) | a 15A adaptor fitted with not more than three 5A sockets which are protected by one 5A main fuse-link conforming to BS 646 or BS 1362 is permitted.
+(D) | a 15A adaptor fitted with not more than three 5A sockets which are protected by one 5A main fuse-link conforming to IEC 60269 or an equivalent standard is permitted. (31 of 2025 s. 112)
 
 (2) | In respect of marking and labelling—
 
@@ -80,11 +80,11 @@ Item | Prescribed product | Specific safety requirement
 
 (5) | Each socket of the adaptor shall be designed to accommodate only one type of plug.
 
-(6) | A 5A socket shall be designed and constructed to BS 546 and matched with the dimensions of a 5A 3-round-pin plug.
+(6) | A 5A socket shall be designed and constructed to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard) and matched with the dimensions of a 5A 3-round-pin plug. (31 of 2025 s. 112)
 
-(7) | A 13A socket shall be designed and constructed to BS 1363 Part 2.
+(7) | A 13A socket shall be designed and constructed to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard). (31 of 2025 s. 112)
 
-(8) | A 15A socket shall be designed and constructed to BS 546 and matched with the dimensions of a 15A 3-round-pin plug.
+(8) | A 15A socket shall be designed and constructed to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard) and matched with the dimensions of a 15A 3-round-pin plug. (31 of 2025 s. 112)
 
 3. | Any lampholders, either of the Bayonet lampholder design or the Edison screw lampholder design, whether it is a loose part or fitted to an electrical product. | (1) | In respect of marking and labelling—
 
@@ -154,15 +154,15 @@ Item | Prescribed product | Specific safety requirement
 
 (8) | Safety shutters, to be automatically operated by the insertion of the earthing pin, shall be provided for all the sockets.
 
-(9) | A main fuse-link of current rating at 5A conforming to BS 646 or BS 1362 shall be provided for the protection of all the 5A sockets in the extension unit.
+(9) | A main fuse-link of current rating at 5A conforming to IEC 60269 or an equivalent standard shall be provided for the protection of all the 5A sockets in the extension unit. (31 of 2025 s. 112)
 
-(10) | For a 15A extension unit with the design described in paragraph (1)(c)(ii)(B), an individual 5A fuse-link conforming to BS 646 or BS 1362 shall be provided for the protection of each of the 5A sockets.
+(10) | For a 15A extension unit with the design described in paragraph (1)(c)(ii)(B), an individual 5A fuse-link conforming to IEC 60269 or an equivalent standard shall be provided for the protection of each of the 5A sockets. (31 of 2025 s. 112)
 
-(11) | The 5A socket shall be designed and constructed to BS 546 and matched with the dimensions of a 5A 3-round-pin plug.
+(11) | The 5A socket shall be designed and constructed to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard) and matched with the dimensions of a 5A 3-round-pin plug. (31 of 2025 s. 112)
 
-(12) | The 13A socket shall be designed and constructed to BS 1363 Part 2.
+(12) | The 13A socket shall be designed and constructed to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard). (31 of 2025 s. 112)
 
-(13) | The 15A socket shall be designed and constructed to BS 546 and matched with the dimensions of a 15A 3-round-pin plug.
+(13) | The 15A socket shall be designed and constructed to conform to IEC 60083 (or an equivalent standard) and IEC 60884 (or an equivalent standard) and matched with the dimensions of a 15A 3-round-pin plug. (31 of 2025 s. 112)
 
 (14) | The socket portion of an extension unit may be supplied separately provided it can comply with the corresponding safety requirements specified in this Schedule and information regarding the connection of the plug and the minimum cross sectional area (referred to in paragraph (4)) of a flexible cord shall be marked on the external surface of the socket portion.
 

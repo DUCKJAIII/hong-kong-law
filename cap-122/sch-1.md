@@ -28,7 +28,7 @@ Item | Accounts/Funds | Responsible public officer | Statutory provisions under 
 
 11. | Master in Lunacy Account | Registrar of the High Court in his capacity as the Master in Lunacy | Not applicable.
 
-12. | World Refugee Year Loan Fund | Director of Agriculture and Fisheries | Not applicable.
+12. | (Repealed 31 of 2025 s. 57)
 
 13. | Official Receiver in Voluntary Arrangement Account | Official Receiver | Sections 2 (definition of nominee) and 20H(1)(a)(ii) of the Bankruptcy Ordinance (Cap. 6) and rules 122C(2)(i) and 122D(3) and (4) of the Bankruptcy Rules (Cap. 6 sub. leg. A). (Added L.N. 64 of 2001)
 

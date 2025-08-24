@@ -276,19 +276,21 @@ Correlation Matrix
 
 - Region u6 | Region v6
 
-- Hong Kong | Macau | Mainland China | Taiwan | Others
+- Hong Kong | Macao | Mainland China | Taiwan | Others
 
 - Column 1 | Column 2 | Column 3 | Column 4 | Column 5 | Column 6
 
 - Hong Kong | 100% | 50% | 25% | 25% | 0%
 
-- Macau | 50% | 100% | 25% | 25% | 0%
+- Macao | 50% | 100% | 25% | 25% | 0%
 
 - Mainland China | 25% | 25% | 100% | 25% | 0%
 
 - Taiwan | 25% | 25% | 25% | 100% | 0%
 
 - Others | 0% | 0% | 0% | 0% | 100%
+
+- (31 of 2025 s. 8)
 
 - Table 11
 

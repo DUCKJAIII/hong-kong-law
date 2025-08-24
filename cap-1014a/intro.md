@@ -1,4 +1,6 @@
-Church of England Trust (Church Councils) Regulations
+English-speaking Anglican Church Trust (Church Councils) Regulations
+
+(31 of 2025 s. 215)
 
 (Cap. 1014, section 9)
 

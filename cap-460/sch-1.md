@@ -14,4 +14,4 @@ Item | Person
 
 3. | Members of visiting armed forces
 
-4. | Persons holding an office of emolument under the Crown in right of the Government of the United Kingdom
+4. | Officials, or employees, of the Central People’s Government or of other competent authorities of the People’s Republic of China (Replaced 31 of 2025 s. 117)

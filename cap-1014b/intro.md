@@ -1,4 +1,6 @@
-Church of England Trust (Trustees Meetings) Regulations
+English-speaking Anglican Church Trust (Trustees Meetings) Regulations
+
+(31 of 2025 s. 225)
 
 (Cap. 1014, section 9)
 

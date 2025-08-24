@@ -42,7 +42,7 @@ Chapter | Short title
 
 446. | Land Drainage Ordinance (Added 20 of 1994 s. 50)
 
-488. | Block Crown Lease (Cheung Chau) Ordinance (Added 97 of 1995 s. 11)
+488. | Government Lease (Cheung Chau) Ordinance (Replaced 31 of 2025 s. 136)
 
 515. | Government Rent (Assessment and Collection) Ordinance (Added 53 of 1997 s. 48)
 

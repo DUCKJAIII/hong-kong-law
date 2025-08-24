@@ -1,5 +1,1 @@
-To facilitate the reciprocal enforcement of judgments and awards in the Colony of Hong Kong and other parts of the Commonwealth.
-
-[30 December 1921]
-
-(Format changes—E.R. 4 of 2019)
+(Repealed 31 of 2025 s. 238)

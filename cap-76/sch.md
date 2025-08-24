@@ -1,10 +1,12 @@
 # Schedule
 
-[s. 2(1)]
+[s. 2]
 
-- Convention on the Law Applicable to Trusts and on their Recognition
+(Amended 31 of 2025 s. 17)
 
-- BEING THE CONVENTION A DRAFT OF WHICH WAS ANNEXED TO THE FINAL ACT OF THE FIFTEENTH SESSION OF THE HAGUE CONFERENCE ON PRIVATE INTERNATIONAL LAW DATED AT THE HAGUE 20 OCTOBER 1984 IN ENGLISH AND FRENCH, BOTH TEXTS BEING EQUALLY AUTHENTIC
+Provisions of Convention Having Force of Law in Hong Kong
+
+(Amended 31 of 2025 s. 17)
 
 - Chapter I—Scope
 
@@ -14,7 +16,7 @@
 
 - Article 2
 
-  - For the purposes of this Convention, the term “trust” refers to the legal relationship created—inter vivos or on death—by a person, the settlor, when assets have been placed under the control of a trustee for the benefit of a beneficiary or for a specified purpose.
+  - For the purposes of this Convention, the term “trust” refers to the legal relationships created—inter vivos or on death—by a person, the settlor, when assets have been placed under the control of a trustee for the benefit of a beneficiary or for a specified purpose.
 
 - A trust has the following characteristics—
 
@@ -25,6 +27,8 @@
   - (c) the trustee has the power and the duty, in respect of which he is accountable, to manage, employ or dispose of the assets in accordance with the terms of the trust and the special duties imposed upon him by law.
 
 - The reservation by the settlor of certain rights and powers, and the fact that the trustee may himself have rights as a beneficiary, are not necessarily inconsistent with the existence of a trust.
+
+- (Amended 31 of 2025 s. 17)
 
 - Article 3
 
@@ -62,7 +66,7 @@
 
 - Article 8
 
-- The law specified by Article 6 or 7 shall govern the validity of the trust, its construction, its effects and the administration of the trust.
+- The law specified by Article 6 or 7 shall govern the validity of the trust, its construction, its effects, and the administration of the trust.
 
 - In particular that law shall govern—
 
@@ -86,6 +90,8 @@
 
   - (j) the duty of trustees to account for their administration.
 
+- (Amended 31 of 2025 s. 17)
+
 - Article 9
 
 - In applying this Chapter a severable aspect of the trust, particularly matters of administration, may be governed by a different law.
@@ -98,11 +104,11 @@
 
 - Article 11
 
-- A trust created in accordance with the law specified by the preceding Chapter shall be recognized as a trust.
+- A trust created in accordance with the law specified by the preceding Chapter shall be recognised as a trust.
 
 - Such recognition shall imply, as a minimum, that the trust property constitutes a separate fund, that the trustee may sue and be sued in his capacity as trustee, and that he may appear or act in this capacity before a notary or any person acting in an official capacity.
 
-- In so far as the law applicable to the trust requires or provides, such recognition shall imply in particular—
+- In so far as the law applicable to the trust requires or provides, such recognition shall imply, in particular— (Amended 31 of 2025 s. 17)
 
   - (a) that personal creditors of the trustee shall have no recourse against the trust assets;
 
@@ -111,6 +117,8 @@
   - (c) that the trust assets shall not form part of the matrimonial property of the trustee or his spouse nor part of the trustee’s estate upon his death;
 
   - (d) that the trust assets may be recovered when the trustee, in breach of trust, has mingled trust assets with his own property or has alienated trust assets. However, the rights and obligations of any third party holder of the assets shall remain subject to the law determined by the choice of law rules of the forum.
+
+- (Amended 31 of 2025 s. 17)
 
 - Article 12
 

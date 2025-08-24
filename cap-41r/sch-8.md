@@ -78,7 +78,7 @@ Risk Region Definitions for Reserve and Premium Risk
 
 - Mainland China and Mongolia
 
-- Hong Kong, Macau and Taiwan
+- Hong Kong, Macao and Taiwan
 
 - Japan and Korea
 
@@ -115,3 +115,5 @@ Risk Region Definitions for Reserve and Premium Risk
 - Northern Africa
 
 - Southern Africa
+
+(31 of 2025 s. 9)

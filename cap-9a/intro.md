@@ -1,7 +1,3 @@
 Judgments (Facilities for Enforcement) Rules
 
-(Cap. 9, section 5)
-
-[14 March 1924]
-
-(Format changes—E.R. 4 of 2019)
+(Repealed 31 of 2025 s. 238)

@@ -30,7 +30,7 @@ Rules of Procedure for Church Councils
 
 - 12. Adjournments Any meeting of a church council may adjourn its proceedings to such time as may be determined at such meeting and to any place authorized under rule 8.
 
-- 13. Secretary of council A church council may appoint one of its number to act as secretary of the church council without remuneration. If no member is appointed so to act the church council shall appoint some other fit person with such remuneration (if any) as it may think fit. The secretary shall have charge of the electoral roll and of all documents relating to current business of the church council. He shall be responsible for keeping the minutes and shall record all resolutions passed by the church council and shall keep the secretary of the Diocesan Conference informed as to his address.
+- 13. Secretary of council A church council may appoint one of its number to act as secretary of the church council without remuneration. If no member is appointed so to act the church council shall appoint some other fit person with such remuneration (if any) as it may think fit. The secretary shall have charge of the electoral roll and of all documents relating to current business of the church council. He shall be responsible for keeping the minutes and shall record all resolutions passed by the church council and shall keep the secretary of the Diocesan Synod informed as to his address. (31 of 2025 s. 224)
 
 - 14. Treasurer of council A church council shall appoint one or more of its number to act as treasurer solely or jointly without remuneration.
 
