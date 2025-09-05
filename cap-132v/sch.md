@@ -100,7 +100,9 @@ Maximum Level of Metal
 
 - Natural mineral waters | 5
 
-- 6. | Cadmium | Bulb vegetables | 0.05
+- 6. | Cadmium | Vegetables (other than those vegetables specified in this item) | 0.1
+
+- Bulb vegetables | 0.05
 
 - Brassica vegetables, other than Brassica leafy vegetables | 0.05
 
@@ -118,7 +120,17 @@ Maximum Level of Metal
 
 - Stalk and stem vegetables | 0.1
 
-- Vegetables unless otherwise specified | 0.1
+- Edible fungi (other than those edible fungi specified in this item) | 0.2
+
+- Shiitake mushrooms (Lentinula edodes) | 0.5
+
+- Morels (Morchella importuna), shingled hedgehogs (Sarcodon imbricatus), green-cracking russulas (Russula virescens), chanterelles (Cantharellus spp.) and honey mushrooms (Armillaria mellea) | 0.6
+
+- Bolete mushrooms (Boletus bainiugan, Lanmaoa asiatica, Sutorius brunneissimus, Rugiboletus extremiorientalis), matsutake mushrooms (Tricholoma matsutake), termite mushrooms (Termitomyces spp.) and tawny milkcaps (Lactarius volemus) | 1
+
+- Truffles (Tuber spp.) and himematsutake mushrooms (Agaricus blazei) | 2
+
+- Wood ears (Auricularia cornea, Auricularia heimuer) and white jelly mushrooms (Tremella fuciformis) | 0.5 | Note 12
 
 - Cereals, other than buckwheat, cañihua, quinoa, wheat and rice | 0.1
 
@@ -127,6 +139,16 @@ Maximum Level of Metal
 - Husked rice | 0.2
 
 - Polished rice | 0.2
+
+- Cocoa powder (100% total cocoa solids on a dry matter basis) ready for consumption | 2
+
+- Chocolates containing or declaring ≧ 70% total cocoa solids on a dry matter basis | 0.9
+
+- Chocolates containing or declaring ≧ 50% to < 70% total cocoa solids on a dry matter basis | 0.8
+
+- Chocolates containing or declaring ≧ 30% to < 50% total cocoa solids on a dry matter basis | 0.7
+
+- Chocolates containing or declaring < 30% total cocoa solids on a dry matter basis | 0.3
 
 - Meat of cattle, pigs, goat and sheep | 0.05 | Note 1
 
@@ -188,9 +210,11 @@ Maximum Level of Metal
 
 - Elderberry | 0.2
 
-- Fruit juices, other than fruit juices exclusively from berries and other small fruits | 0.03 | Note 8
+- Fruit juices, other than fruit juices exclusively from berries and other small fruits | 0.03 | Note 13
 
-- Fruit juices exclusively from berries and other small fruits | 0.05 | Note 8
+- Fruit juices exclusively from berries and other small fruits, other than grape juice | 0.05 | Note 8
+
+- Grape juice | 0.04 | Note 13
 
 - Canned fruits | 0.1 | Note 9
 
@@ -198,7 +222,7 @@ Maximum Level of Metal
 
 - Table olives | 0.4
 
-- Mango chutney | 1
+- Mango chutney | 0.4
 
 - Bulb vegetables | 0.1
 
@@ -216,7 +240,15 @@ Maximum Level of Metal
 
 - Root and tuber vegetables | 0.1
 
-- Edible fungi | 1
+- Edible fungi (other than those edible fungi specified in this item) | 0.5
+
+- Fresh farmed mushrooms (common mushrooms (Agaricus bisporus), shiitake mushrooms (Lentinula edodes) and oyster mushrooms (Pleurotus ostreatus)) | 0.3
+
+- Honey mushrooms (Armillaria mellea) | 0.3
+
+- Bolete mushrooms (Boletus bainiugan, Lanmaoa asiatica, Sutorius brunneissimus, Rugiboletus extremiorientalis), matsutake mushrooms (Tricholoma matsutake), truffles (Tuber spp.), green-cracking russulas (Russula virescens), termite mushrooms (Termitomyces spp.), chanterelles (Cantharellus spp.) and tawny milkcaps (Lactarius volemus) | 1
+
+- Wood ears (Auricularia cornea, Auricularia heimuer) and white jelly mushrooms (Tremella fuciformis) | 1 | Note 12
 
 - Canned vegetables | 0.1 | Note 9
 
@@ -226,6 +258,8 @@ Maximum Level of Metal
 
 - Cereal grains, other than buckwheat, cañihua and quinoa | 0.2
 
+- Cereal-based food intended to be consumed principally by persons under the age of 36 months | 0.02 | Note 14
+
 - Canned chestnuts and canned chestnuts puree | 0.05
 
 - Coffee beans | 0.5
@@ -234,17 +268,17 @@ Maximum Level of Metal
 
 - Meat of cattle, pig, goat and sheep | 0.1 | Note 1
 
-- Edible offal of cattle | 0.5
+- Edible offal of cattle | 0.2
 
-- Edible offal of pig | 0.5
+- Edible offal of pig | 0.15
 
 - Meat of poultry | 0.1 | Note 1
 
-- Edible offal of poultry | 0.5
+- Edible offal of poultry | 0.1
 
 - Poultry eggs | 0.2
 
-- Lime preserved eggs | 0.5
+- Lime preserved eggs | 0.2
 
 - Aquatic animals, other than fish, crustaceans and bivalve molluscs | 1 | Notes 6 and 7
 
@@ -268,11 +302,21 @@ Maximum Level of Metal
 
 - Infant formula and follow-up formula | 0.01 | Note 10
 
-- Edible fats and oils | 0.1
+- Ready-to-eat complementary food (other than cereal-based food) intended to be consumed principally by persons under the age of 36 months | 0.02
 
-- Fat spreads and blended spreads | 0.1
+- Edible fats and oils | 0.08
 
-- Salt, food grade | 2
+- Fat spreads and blended spreads | 0.08
+
+- Salt, food grade, other than salt from marshes, food grade | 1
+
+- Salt from marshes, food grade | 2
+
+- Sugar-based candies and honey | 0.1
+
+- Soft brown sugar, raw sugar and non-centrifugal sugar | 0.5
+
+- White sugar, refined sugar, corn syrups and maple syrups | 0.5
 
 - Bottled or packaged drinking waters, other than natural mineral waters | 0.01
 
@@ -284,7 +328,19 @@ Maximum Level of Metal
 
 - 10. | Manganese | Natural mineral waters | 0.4
 
-- 11. | Mercury (expressed as methyl-mercury) | Fish | 0.5 | Note 2
+- 11. | Mercury (expressed as methyl-mercury) | Fish (other than those fish specified in this item), fish balls and fish cakes | 0.5 | Note 2
+
+- Tuna | 1.2 | Note 2
+
+- Alfonsino | 1.5 | Note 2
+
+- Marlin | 1.7 | Note 2
+
+- Shark | 1.6 | Note 2
+
+- Orange roughy | 0.8 | Note 2
+
+- Pink cusk-eel | 1 | Note 2
 
 - 12. | Mercury (expressed as total mercury) | Vegetables, other than edible fungi | 0.01
 
@@ -322,7 +378,7 @@ Maximum Level of Metal
 
 - Natural mineral waters | 0.01
 
-- 16. | Tin | Canned foods, other than canned beverages | 250
+- 16. | Tin | Canned food, other than canned beverages | 250
 
 - Canned beverages | 150 | Note 11
 
@@ -330,7 +386,7 @@ Maximum Level of Metal
 
 - Note 1: | Applies to edible portion after removal of bones (if any) and to fat from the meat.
 
-- Note 2: | Applies to edible portion after removal of the digestive tract.
+- Note 2: | Applies to edible portion after removal of the digestive tract (if any).
 
 - Note 3: | Crabs—applies to whole commodity (including the gonads, liver and other digestive organs) after removal of shell and gills.
 
@@ -350,7 +406,19 @@ Maximum Level of Metal
 
 - Note 11: | Applies to beverages that are, or are reconstituted to be, ready to drink.
 
-(Schedule replaced L.N. 113 of 2018)
+- Note 12: | Applies to products in dried form. (L.N. 140 of 2025)
+
+- Note 13: | Applies to—
+
+- (a) | fruit juices (not concentrated) or products reconstituted to the original juice concentration that are ready to drink;
+
+- (b) | nectars that are ready to drink; and
+
+- (c) | fruit juices intended to be consumed principally by persons under the age of 36 months. (L.N. 140 of 2025)
+
+- Note 14: | Applies to products that are not reconstituted or otherwise prepared for consumption. (L.N. 140 of 2025)
+
+(Schedule replaced L.N. 113 of 2018. L.N. 140 of 2025)
 
 Editorial Note:
 
