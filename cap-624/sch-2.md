@@ -70,11 +70,11 @@ Charges for District Cooling Services
 
     - District cooling system | Rate of charge
 
-    - 1. | Kai Tak | (a) | Capacity charge rate (CR)—
+    - 1. | Kai Tak District Cooling System | (a) | Capacity charge rate (CR)—
 
-    - District | (i) | for the initial period—
+    - (i) | for the initial period—
 
-    - Cooling System | CR | = | $112.11 per kilowatt refrigeration (kWr);
+    - CR | = | $112.11 per kilowatt refrigeration (kWr);
 
     - (ii) | for each subject period—
 
@@ -102,16 +102,80 @@ Charges for District Cooling Services
 
     - ETr | = | rate of change in electricity tariff applicable for the subject period.
 
+    - 2. | Kwu Tung North District Cooling System | (a) | Capacity charge rate (CR)—
+
+    - (i) | for the initial period—
+
+    - CR | = | $146.13 per kilowatt refrigeration (kWr);
+
+    - (ii) | for each subject period—
+
+    - CR | = | CRn-1 × (1 + CCPIr)
+
+    - where—
+
+    - CRn-1 | = | capacity charge rate applicable immediately before the subject period; and
+
+    - CCPIr | = | rate of change in CCPI applicable for the subject period.
+
+    - (b) | Consumption charge rate (ER)—
+
+    - (i) | for the initial period—
+
+    - ER | = | $0.2546 per kilowatt-hour refrigeration (kWrh);
+
+    - (ii) | for each subject period—
+
+    - ER | = | ERn-1 × (1 + ETr)
+
+    - where—
+
+    - ERn-1 | = | consumption charge rate applicable immediately before the subject period; and
+
+    - ETr | = | rate of change in electricity tariff applicable for the subject period. (Added L.N. 134 of 2025)
+
+    - 3. | Tung Chung East District Cooling System | (a) | Capacity charge rate (CR)—
+
+    - (i) | for the initial period—
+
+    - CR | = | $145.15 per kilowatt refrigeration (kWr);
+
+    - (ii) | for each subject period—
+
+    - CR | = | CRn-1 × (1 + CCPIr)
+
+    - where—
+
+    - CRn-1 | = | capacity charge rate applicable immediately before the subject period; and
+
+    - CCPIr | = | rate of change in CCPI applicable for the subject period.
+
+    - (b) | Consumption charge rate (ER)—
+
+    - (i) | for the initial period—
+
+    - ER | = | $0.2451 per kilowatt-hour refrigeration (kWrh);
+
+    - (ii) | for each subject period—
+
+    - ER | = | ERn-1 × (1 + ETr)
+
+    - where—
+
+    - ERn-1 | = | consumption charge rate applicable immediately before the subject period; and
+
+    - ETr | = | rate of change in electricity tariff applicable for the subject period. (Added L.N. 134 of 2025)
+
   - (2) In this section—
 
-    - initial period (初始期間), for the Kai Tak District Cooling System, means the period beginning on the commencement date# of this Ordinance up to and including the first 31 March that follows;
+    - initial period (初始期間) means—
+
+      - (a) for the Kai Tak District Cooling System—the period beginning on 27 March 2015 up to and including the first 31 March that follows; or
+
+      - (b) for the Kwu Tung North District Cooling System and Tung Chung East District Cooling System—the period beginning on 5 September 2025 up to and including the first 31 March that follows; (Replaced L.N. 134 of 2025)
 
     - rate of change in CCPI (物價指數變動率), in relation to a subject period beginning in a year, means the annual rate of change in the Composite Consumer Price Index recorded for the preceding year, after removing the effects of all one-off relief measures of the Government, if any, as compiled and published by the Commissioner for Census and Statistics;
 
     - rate of change in electricity tariff (電費變動率), in relation to a subject period beginning in a year, means the annual rate of change in electricity tariff applied to the year, as announced by the supplier of electricity to the district cooling system and publicized through the Internet by the Director;
 
-    - subject period (收費計算期), for the Kai Tak District Cooling System, means any 12-month period beginning on 1 April of a year up to and including 31 March in the following year that is after the initial period.
-
-Editorial Note:
-
-\# Commencement date: 27 March 2015.
+    - subject period (收費計算期), in relation to a district cooling system specified in Schedule 1, means any 12-month period beginning on 1 April of a year up to and including 31 March in the following year that is after the initial period applicable to the system. (Replaced L.N. 134 of 2025)
