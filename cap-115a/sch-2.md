@@ -46,7 +46,7 @@ Fees Payable under the Ordinance
 
 - $
 
-- 1. | Seaman’s identity book (whether of full or restricted validity) (L.N. 193 of 1992) | 310
+- 1. | Seaman’s identity book (whether of full or restricted validity) (L.N. 193 of 1992) | 430
 
 - 2. | (Repealed L.N. 193 of 1992)
 
@@ -60,9 +60,9 @@ Fees Payable under the Ordinance
 
 - (ii) | if the relevant period is not more than 180 days | 600
 
-- (b) | others (L.N. 33 of 2025) | 230
+- (b) | others (L.N. 33 of 2025) | 330
 
-- 6. | Transit visa | 120
+- 6. | Transit visa | 170
 
 - 7. | Change of condition of stay (including extension of limit of stay)—
 
@@ -72,7 +72,7 @@ Fees Payable under the Ordinance
 
 - (ii) | if the relevant period is not more than 180 days | 600
 
-- (b) | others (L.N. 33 of 2025) | 230
+- (b) | others (L.N. 33 of 2025) | 330
 
 - 8. | Hong Kong Certificate of Identity (whether of full or restricted validity)—
 
@@ -80,9 +80,9 @@ Fees Payable under the Ordinance
 
 - (b) | 92-page certificate | 540
 
-- 9. | Multiple re-entry permit (whether of full or restricted validity) | 170
+- 9. | Multiple re-entry permit (whether of full or restricted validity) | 210
 
-- 10. | Re-entry permit valid for 1 visit | 55
+- 10. | Re-entry permit valid for 1 visit | 70
 
 - 11. | (Repealed L.N. 202 of 1993)
 
@@ -96,46 +96,46 @@ Fees Payable under the Ordinance
 
 - (ii) | if the relevant period is not more than 180 days | 600
 
-- (b) | others (L.N. 33 of 2025) | 230
+- (b) | others (L.N. 33 of 2025) | 330
 
 - 14A. | (Repealed L.N. 145 of 2014)
 
 - 15. | (Repealed L.N. 516 of 1996)
 
-- 16. | Entry permit for multiple entries and valid for 1 year | 470
+- 16. | Entry permit for multiple entries and valid for 1 year | 670
 
-- 17. | Entry permit for multiple entries and valid for 3 years | 935
+- 17. | Entry permit for multiple entries and valid for 3 years | 1,350
 
-- 18. | Endorsement to a travel document for which no specific fee is provided | 240
+- 18. | Endorsement to a travel document for which no specific fee is provided | 350
 
 - 19. | Service charge for supplying, on application, a copy of any document, or for making or forwarding, or both, a request or recommendation to any authority of a place outside Hong Kong, for consular or nationality registration or for the issue or renewal of a passport or other travel document or of a document of identity or for the grant of a visa or entry permit (23 of 1998 s. 2; 31 of 2025 s. 29) | 260
 
 - 20. | Document of identity valid for 7 years—
 
-- (a) | 44-page document | 285
+- (a) | 44-page document | 325
 
-- (b) | 92-page document | 370
+- (b) | 92-page document | 450
 
 - 21. | (Repealed L.N. 33 of 2025)
 
-- 22. | (a) | APEC business travel card valid for a period of not more than 5 years | 540
+- 22. | (a) | APEC business travel card valid for a period of not more than 5 years | 700
 
-- (b) | Replacement of an APEC business travel card for the remainder of its validity period (L.N. 55 of 2001) | 210
+- (b) | Replacement of an APEC business travel card for the remainder of its validity period (L.N. 55 of 2001) | 260
 
-- 23. | Travel pass valid for not more than 3 years (L.N. 593 of 1997) | 760
+- 23. | Travel pass valid for not more than 3 years (L.N. 593 of 1997) | 920
 
 - 24. | Additional fee for delivering a seaman’s identity book or a document of identity to a place outside Hong Kong—
 
-- (a) | by double registered airmail | 47
+- (a) | by double registered airmail | 60
 
 - (b) | by express despatch service—
 
-- (i) | Asia—Pacific | 165
+- (i) | Asia—Pacific | 210
 
-- (ii) | North America and Europe | 220
+- (ii) | North America and Europe | 310
 
 - (iii) | Other places (L.N. 318 of 1998) | 320
 
 - 25. | Application fee for a specified scheme application (L.N. 33 of 2025) | 600
 
-(L.N. 69 of 1991; L.N. 202 of 1993; L.N. 331 of 1994; L.N. 193 of 1995; L.N. 228 of 1996; L.N. 516 of 1996; L.N. 432 of 1997; L.N. 69 of 2006; L.N. 145 of 2014; L.N. 9 of 2019)
+(L.N. 69 of 1991; L.N. 202 of 1993; L.N. 331 of 1994; L.N. 193 of 1995; L.N. 228 of 1996; L.N. 516 of 1996; L.N. 432 of 1997; L.N. 69 of 2006; L.N. 145 of 2014; L.N. 9 of 2019; L.N. 141 of 2025)
