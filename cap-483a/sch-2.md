@@ -14,7 +14,9 @@ Modification of Road Traffic Ordinance
 
     - (b) in subsection (1), after the words “A police officer”, there shall be added “, an Authorized Person”;
 
-    - (c) in subsection (2), after the words “a police officer”, there shall be added “, an Authorized Person”.
+    - (c) in subsection (2), after the words “a police officer”, there shall be added “, an Authorized Person”; (26 of 2025 s. 21)
+
+    - (d) in subsection (4B), after the words “the police officer”, add “, the Authorized Person”. (26 of 2025 s. 21)
 
   - 3. In section 50, for everything from “Any person” to the dash, there shall be substituted “Any person who without the consent of the Commissioner, Commissioner of Police, Director of Highways or the Authority—”.
 

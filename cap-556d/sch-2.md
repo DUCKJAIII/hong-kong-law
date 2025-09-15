@@ -132,7 +132,7 @@ Section | Summary of Offence | Maximum Penalty
 
 29(1)(b)(ii) | Failure to produce driving licence | $1,000 and 3 months imprisonment
 
-29(1)(b)(iii) | Failure to produce and supply information, etc. | $5,000 and 6 months imprisonment
+29(1)(b)(iii) | Failure to supply information, etc. (26 of 2025 s. 25) | $5,000 and 6 months imprisonment
 
 29(2) | Failure to follow direction of authorized person | $2,000
 
