@@ -30,6 +30,10 @@ section 6E | carriage, etc. of prescribed articles in Hong Kong waters
 
 section 18 | importing or exporting unmanifested cargo
 
+5A. | Dutiable Commodities Ordinance (Cap. 109)
+
+section 17 (but only where the offence is committed in relation to tobacco) | restrictions on dealing with and possession of tobacco (Added 39 of 2025 s. 16)
+
 6. | Immigration Ordinance (Cap. 115)
 
 section 37D(1) | arranging passage to Hong Kong of unauthorized entrants
