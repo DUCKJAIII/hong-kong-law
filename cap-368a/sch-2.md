@@ -12,9 +12,9 @@ Tolls and Fees
 
 - Aberdeen Tunnel | Lion Rock Tunnel | Shing Mun Tunnels
 
-- All vehicles | $5 | $8 | $5
+- All vehicles | $8 | $8 | $8
 
-- (L.N. 35 of 2020)
+- (L.N. 35 of 2020; L.N. 171 of 2025)
 
 - Part 2 Tolls (for Cross-Harbour Tunnel)
 
