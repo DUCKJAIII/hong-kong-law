@@ -1,6 +1,6 @@
 # Schedule
 
-[ss. 2, 3, 4, 5 & 17]
+[ss. 2, 5 & 17]
 
 (Amended 7 of 2025 s. 22)
 
