@@ -33,3 +33,5 @@ Ordinances under which Penalty Notices are Issued
 - 8. Product Eco-responsibility Ordinance (Cap. 603)
 
 - 9. Motor Vehicle Idling (Fixed Penalty) Ordinance (Cap. 611)
+
+- 10. Electronic Health System Ordinance (Cap. 625) (36 of 2025 s. 59)

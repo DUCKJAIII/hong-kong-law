@@ -23,3 +23,5 @@ Documents that may be Sent to Court by Means of e-system instead of Producing Th
 - 8. A document specified in section 28G(5)(a), (b) or (c) of the Product Eco-responsibility Ordinance (Cap. 603) that is produced for an application under section 28G(2) of that Ordinance
 
 - 9. A document specified in section 13(3)(a), (b) or (c) of the Motor Vehicle Idling (Fixed Penalty) Ordinance (Cap. 611) that is produced for an application under section 13(2) of that Ordinance
+
+- 10. A certificate under section 5 of Schedule 4 to the Electronic Health System Ordinance (Cap. 625) that is produced for an application under section 4(2) of that Schedule (36 of 2025 s. 60)
