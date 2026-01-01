@@ -52,6 +52,7 @@ s-048B.md
 s-049.md
 s-050.md
 s-051.md
+s-051A.md
 s-052.md
 s-053.md
 s-054.md
@@ -82,6 +83,15 @@ s-074.md
 s-075.md
 s-076.md
 s-077.md
+s-077A.md
+s-077B.md
+s-077C.md
+s-077D.md
+s-077E.md
+s-077F.md
+s-077G.md
+s-077H.md
+s-077I.md
 s-078.md
 s-079.md
 s-080.md
