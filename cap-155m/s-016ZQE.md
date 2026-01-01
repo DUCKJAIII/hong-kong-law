@@ -10,6 +10,6 @@
 
 - (b) subject to subsection (3), an explanation of the main drivers of the differences between the 2 risk-weighted amounts stated under paragraph (a).
 
-(2) To avoid doubt, in disclosing the comparison of actual risk-weighted amounts under subsection (1)(a), an authorized institution must comply with section 359 of the Capital Rules.
+(2) (Repealed L.N. 151 of 2025)
 
 (3) The disclosure under subsection (1)(b) must include the extent to which an authorized institution is using the SEC-ERBA (except the use of the internal assessment approach set out in section 266A of the Capital Rules), the SEC-SA or the SEC-FBA for the calculation of risk-weighted amount for securitization exposures if the risk-weighted amount for securitization exposures in the banking book is a main driver of the differences.
