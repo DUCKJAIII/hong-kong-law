@@ -10,6 +10,11 @@ s-008.md
 s-009.md
 s-010.md
 s-011.md
+s-011A.md
+s-011B.md
+s-011C.md
+s-011D.md
+s-011E.md
 s-012.md
 s-013.md
 s-014.md
