@@ -30,7 +30,7 @@ Requirements to be Satisfied for Synthetic Securitization Transaction to be Elig
 
     - (iv) allows for increases in the cost of credit protection to the institution in response to a deterioration in the credit quality of the pool of underlying exposures; or
 
-    - (v) increases the return to parties other than the institution, such as investors in securitization issues and third party providers of credit enhancements to the transaction, in response to a deterioration in the credit quality of the pool of underlying exposures;
+    - (v) increases the return to parties other than the institution, such as investors in securitization issues and third-party providers of credit enhancements to the transaction, in response to a deterioration in the credit quality of the pool of underlying exposures; (L.N. 150 of 2025)
 
   - (g) if the transaction includes a clean-up call—all the requirements set out in section 1 of Schedule 10A are met in respect of the clean-up call; and (L.N. 175 of 2017)
 
@@ -42,7 +42,7 @@ Requirements to be Satisfied for Synthetic Securitization Transaction to be Elig
 
   - (a) the SPE in the securitization transaction concerned may be recognized as a credit protection provider for the purposes of section 98 or 99 if—
 
-    - (i) the SPE owns assets that fall within one or more than one category of asset specified in sections 79(1) (excluding section 79(1)(o)) and 80(1)(b) and (c) and none of the SPE’s assets is a securitization exposure; (L.N. 167 of 2023)
+    - (i) the SPE owns assets that fall within one or more than one category of asset specified in sections 79(1) (excluding section 79(1)(na) and (o)) and 80(1)(b) and (c) and none of the SPE’s assets is a securitization exposure; (L.N. 167 of 2023; L.N. 150 of 2025)
 
     - (ii) relevant legal documentation provides that the SPE’s assets can be applied to pay any amounts that the SPE may become obliged to pay from time to time to the originating institution pursuant to the credit protection concerned;
 

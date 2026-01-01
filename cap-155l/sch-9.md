@@ -34,7 +34,7 @@ Requirements to be Satisfied for Traditional Securitization Transaction to be El
 
     - (iv) allows for increases in a first loss tranche retained, or credit enhancement provided, by the institution after the commencement of the transaction; or
 
-    - (v) increases the return to parties other than the institution, such as investors in securitization issues and third party providers of credit enhancements to the transaction, in response to a deterioration in the credit quality of the pool of underlying exposures;
+    - (v) increases the return to parties other than the institution, such as investors in securitization issues and third-party providers of credit enhancements to the transaction, in response to a deterioration in the credit quality of the pool of underlying exposures; (L.N. 150 of 2025)
 
   - (h) the securitization issues under the transaction do not represent payment obligations of the institution such that investors who purchase the securitization issues only have recourse for payment to the pool of underlying exposures;
 

@@ -12,7 +12,19 @@
 
   - (i) the notional amount of the foreign currency leg of the contract, converted to Hong Kong dollars at the current market spot exchange rate; or
 
-  - (ii) if both legs of the contract are denominated in currencies other than Hong Kong dollars—the notional amount of the leg that, after having been converted to Hong Kong dollars at the current market spot exchange rate, has the larger value; and
+  - (ii) if both legs of the contract are denominated in currencies other than Hong Kong dollars—the notional amount of the leg that, after having been converted to Hong Kong dollars at the current market spot exchange rate, has the larger value; (L.N. 150 of 2025)
+
+- (ba) the adjusted notional of a derivative contract falling within the asset class of group 2a cryptoasset derivative contracts is—
+
+  - (i) if the group 2a cryptoasset underlying the contract is priced in Hong Kong dollars, the notional amount of the group 2a cryptoasset expressed in Hong Kong dollars;
+
+  - (ii) if the group 2a cryptoasset underlying the contract is priced in a fiat currency other than Hong Kong dollars, the notional amount of the group 2a cryptoasset converted to Hong Kong dollars at the current market spot exchange rate; or
+
+  - (iii) if the group 2a cryptoasset underlying the contract (first cryptoasset) is priced in another group 2a cryptoasset (second cryptoasset), the larger of—
+
+    - (A) the notional amount of the first cryptoasset determined under subparagraph (i) or (ii), as the case requires; or
+
+    - (B) the notional amount of the second cryptoasset determined under subparagraph (i) or (ii), as the case requires; and (L.N. 150 of 2025)
 
 - (c) the adjusted notional of a derivative contract falling within the asset class of equity-related derivative contracts or commodity-related derivative contracts is—
 
@@ -23,6 +35,12 @@
   - (iii) if the contract is a volatility transaction—the product of the current value of the volatility measure specified in the contract and the contractual notional amount of the contract; or (L.N. 167 of 2023)
 
   - (iv) if the notional amount of the contract is a fixed amount that is expressly stated in the contract—that stated notional amount. (L.N. 167 of 2023)
+
+(1A) For the purposes of subsection (1)(ba)(iii), if the pair of a group 2a cryptoasset and Hong Kong dollars is not liquidly traded, an authorized institution must—
+
+- (a) by reference to the pair of the group 2a cryptoasset and fiat currency that is the most liquid, calculate the notional amount of the group 2a cryptoasset expressed in that fiat currency; and
+
+- (b) convert the notional amount calculated under paragraph (a) to Hong Kong dollars at the current market spot exchange rate. (L.N. 150 of 2025)
 
 (2) The supervisory duration of a derivative contract falling within the asset class of interest rate contracts or credit-related derivative contracts is calculated by using Formula 23AZ.
 

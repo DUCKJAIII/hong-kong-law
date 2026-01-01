@@ -54,6 +54,8 @@ Interest rate contracts | - | 50
 
 Exchange rate contracts | - | 15
 
+Group 2a cryptoasset derivative contracts (L.N. 150 of 2025) | - | 120
+
 Credit-related derivative contracts | Single-name | 100
 
 Index | 80

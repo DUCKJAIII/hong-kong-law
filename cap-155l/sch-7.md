@@ -120,7 +120,7 @@ Standard Supervisory Haircuts
 
 - 7. | Units or shares in collective investment schemes | (a) the highest haircut applicable to any financial instruments in which the scheme can invest; or (b) if the authorized institution concerned is able to use the look-through approach (within the meaning of section 226ZG) to determine the risk-weighted amount of the underlying exposures of the scheme—the weighted average haircut applicable to the financial instruments held by the scheme
 
-- 8. | Exposures arising from financial instruments sold, lent, or posted as collateral under securities financing transactions where the financial instruments do not fall within Table A or B in this section or item 4, 6 or 7 | 30%
+- 8. | Exposures arising from assets sold, lent or posted as collateral under securities financing transactions where the assets are— (a) group 1b cryptoassets or group 2 cryptoassets; or (b) other financial instruments that do not fall within Table A or B in this section or item 4, 6 or 7 (L.N. 150 of 2025) | 30%
 
 - 9. | Securities received under repo-style transactions booked in trading book where the securities— (a) do not fall within Table A or B in this section or item 4, 6 or 7; and (b) are eligible for being included in trading book | 30%
 
