@@ -8,4 +8,6 @@ Approved Landing Places
 
 - 1. Hong Kong International Airport
 
-- 2. The Heliport at the Hong Kong—Macau Ferry Terminal (L.N. 445 of 1990)
+- 2. The Heliport at the Hong Kong-Macao Ferry Terminal (31 of 2025 s. 31)
+
+(L.N. 445 of 1990)

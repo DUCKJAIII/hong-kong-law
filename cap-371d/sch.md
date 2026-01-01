@@ -54,7 +54,7 @@ Designated No Smoking Areas in Public Transport Facilities
 
 - Ma Hang Estate Public Transport Interchange, Stanley (赤柱馬坑邨公共運輸交匯處) | Located at Ma Hang Estate, Carmel Road, Stanley, Hong Kong, and shown coloured orange and edged red on Plan No. DH/TCO/O-024V1, signed by the Director of Health on 30 June 2010 and deposited in the Land Registry. (L.N. 100 of 2010)
 
-- Macau Ferry Bus Terminus, Sheung Wan (上環港澳碼頭巴士總站) | Located at Connaught Road West, Sheung Wan, Hong Kong, and shown coloured orange and edged red on Plan No. DH/TCO/O-006V2, signed by the Director of Health on 24 April 2018 and deposited in the Land Registry. (L.N. 70 of 2018)
+- Macao Ferry Bus Terminus, Sheung Wan (上環港澳碼頭巴士總站) | Located at Connaught Road West, Sheung Wan, Hong Kong, and shown coloured orange and edged red on Plan No. DH/TCO/O-006V3, signed by the Director of Health on 20 June 2025 and deposited in the Land Registry. (L.N. 70 of 2018; 31 of 2025 s. 104)
 
 - Moreton Terrace Bus Terminus, Causeway Bay (銅鑼灣摩頓臺巴士總站) | Located at Moreton Terrace, Causeway Bay, Hong Kong, and shown coloured orange and edged red on Plan No. DH/TCO/O-038V1, signed by the Director of Health on 30 June 2010 and deposited in the Land Registry. (L.N. 100 of 2010)
 

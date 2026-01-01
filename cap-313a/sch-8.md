@@ -78,7 +78,7 @@ The anchorage off north coast of Lantau Island known as Laid Up Ship Anchorage |
 
 Naval Base | Answering Pennant—NB
 
-The wharf at Connaught Road West known as the Hong Kong-Macau Ferry Terminal | Answering Pennant—MW
+The wharf at Connaught Road West known as the Hong Kong-Macao Ferry Terminal (31 of 2025 s. 98) | Answering Pennant—MW
 
 The wharf at Siu Lam belonging to Lok On Pai Desalination Plant | Answering Pennant—SD
 
