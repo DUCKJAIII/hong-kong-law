@@ -36,9 +36,127 @@ Savings and Transitional Provisions relating to Supplementary Medical Profession
 
 - Part 3 Matters relating to Council and Boards
 
-- Division 1
+  - Division 1 Terms of Office of Members etc. and Hearing of Inquiries
 
-- (Addition not yet in operation—see 33 of 2025 s. 38)
+    - 5. Interpretation of Division 1 of Part 3 of Schedule 3 In this Division—
+
+      - *commencement date (生效日期) means the date on which sections 7 and 10(1), (2), (3), (6), (7) and (8) of the Amendment Ordinance come into operation;
+
+      - former board (前委員會) means a board established under section 5(1) of the pre-amended Ordinance;
+
+      - former Council (前管理局) means the Council established under section 3(1) of the pre-amended Ordinance;
+
+      - PIC (初步調查小組) means—
+
+        - (a) a Preliminary Investigation Committee established under regulation 17 of the pre-amended Cap. 359A;
+
+        - (b) a Preliminary Investigation Committee established under regulation 17 of the pre-amended Cap. 359B;
+
+        - (c) a Preliminary Investigation Committee established under section 17 of the pre-amended Cap. 359F;
+
+        - (d) a Preliminary Investigation Committee established under section 20 of the pre-amended Cap. 359H; or
+
+        - (e) a Preliminary Investigation Committee established under section 17 of the pre-amended Cap. 359J;
+
+      - pre-amended Cap. 359A (《原有第359A章》) means the Medical Laboratory Technologists (Registration and Disciplinary Procedure) Regulations (Cap. 359 sub. leg. A) as in force immediately before the commencement date;
+
+      - pre-amended Cap. 359B (《原有第359B章》) means the Occupational Therapists (Registration and Disciplinary Procedure) Regulations (Cap. 359 sub. leg. B) as in force immediately before the commencement date;
+
+      - pre-amended Cap. 359F (《原有第359F章》) means the Optometrists (Registration and Disciplinary Procedure) Regulation (Cap. 359 sub. leg. F) as in force immediately before the commencement date;
+
+      - pre-amended Cap. 359H (《原有第359H章》) means the Radiographers (Registration and Disciplinary Procedure) Regulation (Cap. 359 sub. leg. H) as in force immediately before the commencement date;
+
+      - pre-amended Cap. 359J (《原有第359J章》) means the Physiotherapists (Registration and Disciplinary Procedure) Regulation (Cap. 359 sub. leg. J) as in force immediately before the commencement date;
+
+      - pre-amended Ordinance (《原有條例》) means this Ordinance as in force immediately before the commencement date.
+
+    - Editorial Note:
+
+    - * Commencement date: 1 January 2026.
+
+    - 6. Former Council members
+
+      - (1) This section applies if—
+
+        - (a) before the commencement date, a person was appointed as a member of the former Council described in section 3(1) of the pre-amended Ordinance; and
+
+        - (b) immediately before the commencement date, the term of office of the member has not yet expired.
+
+      - (2) Despite section 3 of the pre-amended Ordinance, the term of office of the person is to be regarded as having expired when the commencement date begins.
+
+    - 7. Former members of boards
+
+      - (1) This section applies if—
+
+        - (a) before the commencement date, a person was appointed as a member of a former board described in section 5(1)(a), (b) or (c) of the pre-amended Ordinance; and
+
+        - (b) immediately before the commencement date, the term of office of the member has not yet expired.
+
+      - (2) Despite section 5 of the pre-amended Ordinance, the term of office of the person is, subject to section 9 of this Schedule, to be regarded as having expired when the commencement date begins.
+
+    - 8. Secretary of, and legal adviser to, Council
+
+      - (1) On and after the commencement date, the person who was appointed under section 3(4)(a) of the pre-amended Ordinance as the secretary of the former Council and was holding that office immediately before the commencement date continues to hold office as the secretary of the Council as if the person were appointed as the secretary of the Council under section 3(4)(a) of the amended Ordinance.
+
+      - (2) On and after the commencement date, the person who was appointed under section 3(4)(b) of the pre-amended Ordinance as a legal adviser to the former Council and was holding that office immediately before the commencement date continues to hold office as a legal adviser to the Council as if the person were appointed as a legal adviser of the Council under section 3(4)(b) of the amended Ordinance.
+
+    - 9. Cases referred to board
+
+      - (1) This section applies if, before the commencement date—
+
+        - (a) a PIC has determined to refer a case against a person (person charged) to a former board under any of the following provisions (whichever is applicable) for an inquiry to be held—
+
+          - (i) regulation 21(2)(b) of the pre-amended Cap. 359A;
+
+          - (ii) regulation 21(2)(b) of the pre-amended Cap. 359B;
+
+          - (iii) section 21(2)(b) of the pre-amended Cap. 359F;
+
+          - (iv) section 24(2)(b) of the pre-amended Cap. 359H;
+
+          - (v) section 21(2)(b) of the pre-amended Cap. 359J;
+
+        - (b) the secretary of the former board has read the notice of inquiry at the opening of an inquiry held for the case in accordance with any of the following provisions (whichever is applicable)—
+
+          - (i) regulation 32(1) of the pre-amended Cap. 359A;
+
+          - (ii) regulation 32(1) of the pre-amended Cap. 359B;
+
+          - (iii) section 32(1) of the pre-amended Cap. 359F;
+
+          - (iv) section 35(1) of the pre-amended Cap. 359H;
+
+          - (v) section 32(1) of the pre-amended Cap. 359J; and
+
+        - (c) the case has not been disposed of by the former board.
+
+      - (2) For the purposes of subsection (1)(c), a case has been disposed of by a former board if—
+
+        - (a) the former board has announced, under any of the following provisions (whichever is applicable), that the person charged is not guilty—
+
+          - (i) regulation 35 or 37 of the pre-amended Cap. 359A;
+
+          - (ii) regulation 35 or 37 of the pre-amended Cap. 359B;
+
+          - (iii) section 35 or 37 of the pre-amended Cap. 359F;
+
+          - (iv) section 38 or 40 of the pre-amended Cap. 359H;
+
+          - (v) section 35 or 37 of the pre-amended Cap. 359J; or
+
+        - (b) the former board has announced under any of the provisions (whichever is applicable) referred to in paragraph (a) that the person charged is guilty and an order has been made or a decision has been announced by the former board under any of the following provisions (whichever is applicable)—
+
+          - (i) regulation 38 or 40 of the pre-amended Cap. 359A;
+
+          - (ii) regulation 38 or 40 of the pre-amended Cap. 359B;
+
+          - (iii) section 38 or 40 of the pre-amended Cap. 359F;
+
+          - (iv) section 41 or 43 of the pre-amended Cap. 359H;
+
+          - (v) section 38 or 40 of the pre-amended Cap. 359J.
+
+      - (3) On and after the commencement date, to the extent that it relates to the hearing of the inquiry, section 5 of the pre-amended Ordinance continues to apply in relation to the membership of the former board (including a vacancy in the membership).
 
   - Division 2 Complaints to Preliminary Investigation Committee
 
