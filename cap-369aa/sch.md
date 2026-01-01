@@ -24,7 +24,7 @@ Loading of Grain in Bulk in Accordance with the Grain Code
 
   - (f) When bulk grain is stowed on top of closed ’tween-deck hatch covers which are not grain-tight, such covers shall be made grain-tight by taping the joints, covering the entire hatchway with tarpaulins or separation cloths, or other suitable means.
 
-  - (g) After loading, all free grain surfaces in partly filled compartments shall be level.
+  - (g) After loading, all free grain surfaces in a partly filled compartment must be levelled, but if the compartment is a specially suitable compartment referred to in subparagraph (k), then in relation to that compartment, only the free grain surface in way of the hatch opening has to be levelled. (L.N. 98 of 2025)
 
   - (h) Unless account is taken of the adverse heeling effect due to the grain shift according to the Grain Code, the surface of the bulk grain in any partly filled compartment shall be secured so as to prevent a grain shift by either of the following methods—
 
@@ -40,7 +40,9 @@ Loading of Grain in Bulk in Accordance with the Grain Code
 
     - (ii) the construction meets the requirements of A11, A12 and A13 of the Grain Code; and
 
-    - (iii) in ’tween-decks the division extends from deck to deck and in other cargo spaces the division extends downwards from the underside of the deck or hatch covers, as described in paragraph (2) of the Notes on figure B2-1 in B2.8.2, paragraph (3) of the Notes on figure B.2-3 in B2.9.2 or B5.2 of the Grain Code, as applicable.
+    - (iii) in ’tween-decks the division extends from deck to deck and in other cargo spaces the division extends downwards from the underside of the deck or hatch covers, as described in paragraph (2) of the Notes on figure B2-1 in B2.8.2, paragraph (3) of the Notes on figure B.2-3 in B2.9.2 or B6.2 of the Grain Code, as applicable. (L.N. 98 of 2025)
+
+  - (k) In a specially suitable compartment that falls within the description in A2.8 of the Grain Code for which the Certifying Authority issuing the document of authorization has granted dispensation from trimming the ends of that compartment, the bulk grain must be filled to a level equal to or above the bottom edge of the hatch end beams but may be at its natural angle of repose outside the periphery of the hatch opening. (L.N. 98 of 2025)
 
 - 2. Stability requirements
 
