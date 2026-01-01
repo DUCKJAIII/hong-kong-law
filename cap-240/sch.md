@@ -8,13 +8,13 @@ Item | Section or Regulation | Description | Fixed Penalty
 
 Road Traffic Ordinance (Cap. 374)
 
-1. | Section 41 | Driving in excess of speed limit by 15 km/h or less | $320
+1. | Section 41 | Driving in excess of speed limit by 15 km/h or less (Amended L.N. 187 of 2025) | $480
 
-2. | Section 41 | Driving in excess of speed limit by more than 15 km/h, other than where item 2A or 2B applies | $450
+2. | Section 41 | Driving in excess of speed limit by more than 15 km/h, other than where item 2A or 2B applies (Amended L.N. 187 of 2025) | $675
 
-2A. | Section 41 | Driving in excess of speed limit by more than 30 km/h, other than where item 2B applies | $600
+2A. | Section 41 | Driving in excess of speed limit by more than 30 km/h, other than where item 2B applies (Amended L.N. 187 of 2025) | $900
 
-2B. | Section 41 | Driving in excess of speed limit by more than 45 km/h | $1,000
+2B. | Section 41 | Driving in excess of speed limit by more than 45 km/h (Amended L.N. 187 of 2025) | $1,500
 
 3. | Section 42(1) | Driving with an expired driving licence | $320
 
@@ -22,7 +22,7 @@ Road Traffic Ordinance (Cap. 374)
 
 5. | Section 43(3) | Failing to produce driving licence | $320
 
-6. | Section 52(1) | Driving unlicensed vehicle | $450
+6. | Section 52(1) | Driving unlicensed vehicle (Amended L.N. 187 of 2025) | $675
 
 7. | Section 52(8) | Driving a private car which is carrying goods weighing more than 200 kg | $320
 
@@ -30,33 +30,33 @@ Road Traffic Ordinance (Cap. 374)
 
 Road Traffic (Traffic Control) Regulations (Cap. 374 sub. leg. G)
 
-9. | Regulation 10(1) | Unlawfully entering box junction (Amended L.N. 6 of 2018) | $400
+9. | Regulation 10(1) | Unlawfully entering box junction (Amended L.N. 6 of 2018; L.N. 187 of 2025) | $600
 
-9A. | Regulation 10A | Unlawfully entering yellow striped light signal crossing (Added L.N. 88 of 1990) | $320
+9A. | Regulation 10A | Unlawfully entering yellow striped light signal crossing (Added L.N. 88 of 1990. Amended L.N. 187 of 2025) | $480
 
-10. | Regulation 11(1) | Crossing continuous double white line or white line with a broken white line | $450
+10. | Regulation 11(1) | Crossing continuous double white line or white line with a broken white line (Amended L.N. 187 of 2025) | $675
 
 11. | Regulation 14(5) | Driving in prohibited zone | $450
 
-12. | Regulation 14(6) | Picking up/setting down passengers in restricted zone (Amended L.N. 6 of 2018) | $560
+12. | Regulation 14(6) | Picking up/setting down passengers in restricted zone (Amended L.N. 6 of 2018; L.N. 187 of 2025) | $840
 
-13. | Regulation 14(7) | Loading/unloading goods in restricted zone | $450
+13. | Regulation 14(7) | Loading/unloading goods in restricted zone (Amended L.N. 187 of 2025) | $675
 
-14. | Regulation 18 | Failing to comply with traffic signals (Amended L.N. 117 of 2005) | $600
+14. | Regulation 18 | Failing to comply with traffic signals (Amended L.N. 117 of 2005; L.N. 187 of 2025) | $900
 
 15. | Regulation 27(4) | Driving on closed road without permit | $320
 
-16. | Regulation 31 | Failing to give precedence to pedestrians on a zebra crossing | $450
+16. | Regulation 31 | Failing to give precedence to pedestrians on a zebra crossing (Amended L.N. 187 of 2025) | $675
 
-17. | Regulation 38(2) | Failing to stop for school crossing patrol | $450
+17. | Regulation 38(2) | Failing to stop for school crossing patrol (Amended L.N. 187 of 2025) | $675
 
-18. | Regulation 42(1)(d) | “U” turn causing obstruction (Amended L.N. 117 of 2005; L.N. 6 of 2018) | $400
+18. | Regulation 42(1)(d) | “U” turn causing obstruction (Amended L.N. 117 of 2005; L.N. 6 of 2018; L.N. 187 of 2025) | $600
 
-18A. | Regulation 42(1)(g) | Using a mobile telephone or other telecommunications equipment or an accessory to such telephone or equipment while the vehicle is in motion (Added L.N. 117 of 2005) | $450
+18A. | Regulation 42(1)(g) | Using a mobile telephone or other telecommunications equipment or an accessory to such telephone or equipment while the vehicle is in motion (Added L.N. 117 of 2005. Amended L.N. 187 of 2025) | $675
 
 19. | Regulation 43 | Sounding audible warning device unnecessarily | $320
 
-20. | Regulation 45 | Unauthorized stopping at bus stop/public light bus stand/taxi stand/fleet taxi stopping place/public light bus stopping place (Amended L.N. 6 of 2018; 34 of 2023 s. 36) | $400
+20. | Regulation 45 | Unauthorized stopping at bus stop/public light bus stand/taxi stand/fleet taxi stopping place/public light bus stopping place (Amended L.N. 6 of 2018; 34 of 2023 s. 36; L.N. 187 of 2025) | $600
 
 21. | Regulation 47(1)(a) | Driving without necessary lights illuminated | $320
 
@@ -70,9 +70,9 @@ Road Traffic (Traffic Control) Regulations (Cap. 374 sub. leg. G)
 
 25. | Regulation 57 | Insecure load | $450
 
-26. | Regulation 59 | Failing to comply with traffic signs | $450
+26. | Regulation 59 | Failing to comply with traffic signs (Amended L.N. 187 of 2025) | $675
 
-27. | Regulation 59 | Failing to comply with road markings | $450
+27. | Regulation 59 | Failing to comply with road markings (Amended L.N. 187 of 2025) | $675
 
 Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374 sub. leg. A)
 
@@ -130,7 +130,7 @@ Road Traffic (Public Service Vehicles) Regulations (Cap. 374 sub. leg. D)
 
 47. | Regulation 45(1)(d) | Driver not taking all reasonable precautions to ensure safety of passengers of a public bus, public light bus or taxi | $320
 
-48. | Regulation 45(1)(h) | Stopping public bus, public light bus or taxi longer than necessary when picking up/setting down passengers (Amended L.N. 6 of 2018) | $400
+48. | Regulation 45(1)(h) | Stopping public bus, public light bus or taxi longer than necessary when picking up/setting down passengers (Amended L.N. 6 of 2018; L.N. 187 of 2025) | $600
 
 49. | Regulation 49(2) | Not setting taxi meter to recording position | $320
 
