@@ -6,11 +6,11 @@ Designated Waste Disposal Facilities
 
 Item | Name | Address | Boundaries delineated by drawing number/plan number
 
-1. | West New Territories (WENT) Landfill | Lung Kwu Tan Road, Nim Wan, Tuen Mun, N.T. | Drawing number WENT/GEN/102 Rev. B (Contract Document Vol. 3 of 12)
+1. | West New Territories (WENT) Landfill | Nim Wan and southern side of Tsang Tsui, Tuen Mun, N.T. | Drawing number 245706/01/005A (L.N. 128 of 2025)
 
 2. | South East New Territories (SENT) Landfill | Area 101 and Area 137, Tseung Kwan O, N.T. | Drawing number 90872/SP10/014 Rev. C (L.N. 187 of 2019)
 
-3. | North East New Territories (NENT) Landfill | Wo Keng Shan Road, Ta Kwu Ling, N.T. | Drawing number 90303/CON-01 TO 04
+3. | North East New Territories (NENT) Landfill | Wo Keng Shan Road, Ta Kwu Ling, N.T. | Drawing number 215523/01/501 Rev. A (L.N. 128 of 2025)
 
 4. | Chemical Waste Treatment Centre | 51 Tsing Yi Road South, Tsing Yi, N.T. | Plan number KT 1047-DA
 
@@ -50,11 +50,11 @@ Item | Name | Address | Boundaries delineated by drawing number/plan number
 
 22. | Tuen Mun Area 38 Fill Bank | Tuen Mun Area 38, near River Trade Terminal, Tuen Mun, N.T. | Plan number P 20332-4 (L.N. 165 of 2004)
 
-23. | (Addition not yet in operation—see L.N. 65 of 2004)
+23. | (Addition not yet in operation—see L.N. 165 of 2004)
 
 24. | (Repealed L.N. 231 of 2008)
 
-25. | (Addition not yet in operation—see L.N. 65 of 2004)
+25. | (Addition not yet in operation—see L.N. 165 of 2004)
 
 26. | Mui Wo Temporary Public Fill Reception Facility | Mui Wo Ferry Pier Road, Mui Wo, Lantau, N.T. | Plan number P 20332-8 (L.N. 165 of 2004)
 
