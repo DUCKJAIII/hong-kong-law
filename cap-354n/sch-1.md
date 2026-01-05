@@ -8,11 +8,11 @@ Charges for Disposal of Construction Waste at Landfills
 
 Item | Name | Address | Number of drawing or plan held by the Director by which boundaries of the facility are delineated
 
-1. | West New Territories (WENT) Landfill | Lung Kwu Tan Road, Nim Wan, Tuen Mun, N.T. | Drawing number WENT/GEN/102 Rev. B (Contract Document Vol. 3 of 12)
+1. | West New Territories (WENT) Landfill | Nim Wan and southern side of Tsang Tsui, Tuen Mun, N.T. | Drawing number 245706/01/005A (L.N. 127 of 2025)
 
 2. | South East New Territories (SENT) Landfill | Area 101 and Area 137, Tseung Kwan O, N.T. | Drawing number 90872/SP10/014 Rev. C (L.N. 188 of 2019)
 
-3. | North East New Territories (NENT) Landfill | Wo Keng Shan Road, Ta Kwu Ling, N.T. | Drawing number 90303/CON-01 TO 04
+3. | North East New Territories (NENT) Landfill | Wo Keng Shan Road, Ta Kwu Ling, N.T. | Drawing number 215523/01/501 Rev. A (L.N. 127 of 2025)
 
 - Part 2 Landfill Charge
 
