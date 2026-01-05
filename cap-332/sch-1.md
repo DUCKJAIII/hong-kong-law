@@ -2,16 +2,28 @@ Editorial Note: * Commencement date : 3 March 2014.
 
 # Schedule 1
 
-[s. 17]
+[ss. 17, 17AA and 17A]
 
-- Any offence involving—
+(Amended 29 of 2025 s. 84)
 
-  - (a) fraud;
+Offences Specified for Purposes of Section 17(2A) and (3)
 
-  - (b) dishonesty;
+(Added 29 of 2025 s. 84)
 
-  - (c) extortion;
+- Part 1 Offences Specified for Purposes of Section 17(2A) (Part 1 added 29 of 2025 s. 84)
 
-  - (d) membership of a triad society.
+  - 1. Any offence endangering national security.
 
-- (Added 15 of 1971 s. 29)
+- Part 2 Offences Specified for Purposes of Section 17(3) (Added 29 of 2025 s. 84)
+
+  - 1. Any offence involving— (Amended 29 of 2025 s. 84)
+
+    - (a) fraud;
+
+    - (b) dishonesty;
+
+    - (c) extortion;
+
+    - (d) membership of a triad society.
+
+  - (Schedule 1 added 15 of 1971 s. 29)

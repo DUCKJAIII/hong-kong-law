@@ -1,6 +1,8 @@
 # Schedule 2
 
-[s. 18]
+[ss. 18, 18AA, 27, 33A and 52]
+
+(Amended 29 of 2025 s. 85)
 
 Matters for which Provision must be Made in the Rules of Every Registered Trade Union
 
@@ -16,11 +18,7 @@ Matters for which Provision must be Made in the Rules of Every Registered Trade 
 
     - (ii) non-voting membership;
 
-  - (d)
-
-    - (i) provide for the keeping of a register of members of the trade union; and
-
-    - (ii) make provision for the maintenance of discipline within the trade union, including provision for appeal to the voting members at a general meeting of the trade union against any decision of the executive cancelling the membership of any member or dismissing any officer;
+  - (d) make provision for the maintenance of discipline within the trade union, including provision for appeal to the voting members at a general meeting of the trade union against any decision of the executive cancelling the membership of any member or dismissing any officer; (Amended 29 of 2025 s. 85)
 
   - (e) specify the method of convening and conducting annual general meetings and extraordinary general meetings, and the matters to be presented to the members of the trade union at such meetings, including in the case of annual general meetings the presentation of audited accounts;
 
@@ -28,7 +26,7 @@ Matters for which Provision must be Made in the Rules of Every Registered Trade 
 
   - (g) provide that every voting member of the trade union shall have a reasonable opportunity of voting;
 
-  - (h) provide that all decisions in respect of the following matters be taken by decision of the voting members of the trade union by means of secret ballot—
+  - (h) provide that all decisions in respect of the following matters be taken by decision of the voting members or (if applicable) the members’ representatives of the trade union by means of secret ballot— (Amended 29 of 2025 s. 85)
 
     - (i) the appointment of members of the executive; (Amended 18 of 1977 s. 7)
 
@@ -40,7 +38,7 @@ Matters for which Provision must be Made in the Rules of Every Registered Trade 
 
     - (iiib) the payment of any expenses of a kind mentioned in section 33A(1); (Added 135 of 1997 s. 11)
 
-    - (iiic) being or becoming a member of an organization which is established in a foreign country; and (Added 135 of 1997 s. 11)
+    - (iiic) being or becoming a member of an organization which is established in an external place; and (Added 135 of 1997 s. 11. Amended 29 of 2025 s. 85)
 
     - (iv) federation of the trade union with any other trade union or with a trade union federation;
 
@@ -58,7 +56,7 @@ Matters for which Provision must be Made in the Rules of Every Registered Trade 
 
   - (l) specify the commencement and termination of the financial year of the trade union;
 
-  - (m) ensure reasonable opportunity for the inspection by members of the trade union of the rules of the trade union, its account books and the registers of the names of the members thereof;
+  - (m) ensure reasonable opportunity for the inspection by members of the trade union of the rules of the trade union, its account books and its registers of members; (Amended 29 of 2025 s. 85)
 
   - (n) provide for the making, altering, amending and rescinding of the rules of the trade union;
 
