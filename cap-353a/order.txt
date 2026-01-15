@@ -14,4 +14,5 @@ s-010A.md
 s-010B.md
 s-010C.md
 s-010D.md
+s-010E.md
 s-011.md
