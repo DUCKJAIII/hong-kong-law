@@ -70,4 +70,30 @@
 
 - (Part III added L.N. 105 of 2019)
 
+- Part IV Rates of Surcharge for Billing Period Specified in Section 3(1)(e)
+
+- (N1 × R) + (N2 × R × 50%)
+
+- N1 + N2
+
+    - (a) In this formula—
+
+      - N1: number of days of the relevant billing period that do not fall within the concession period;
+
+      - N2: number of days of the relevant billing period that fall within the concession period;
+
+      - R: the rate specified in column 4 of Schedule 1 for the trade, business or manufacture concerned or (if applicable) the rate determined under section 4 for the case concerned.
+
+    - (b) In paragraph (a)—
+
+      - concession period (寬免期) means the period from 15 January 2026 to 14 January 2027 (both dates inclusive);
+
+      - relevant billing period (有關發單收費期間) means a billing period that—
+
+        - (i) begins before 15 January 2026 and ends on or after that date; or
+
+        - (ii) begins on a date between 15 January 2026 and 14 January 2027 (both dates inclusive).
+
+- (Part IV added L.N. 5 of 2026)
+
 (Schedule 5 added L.N. 106 of 2008 and L.N. 199 of 2008)
