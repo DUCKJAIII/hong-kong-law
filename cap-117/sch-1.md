@@ -1,8 +1,8 @@
 # First Schedule
 
-[ss. 2, 4, 5, 5A, 13, 18D, 19, 19A, 29, 29A, 29AB, 29AC, 29AD, 29AE, 29AH, 29AI, 29AIA, 29AJ, 29AK, 29AL, 29AM, 29AN, 29AO, 29AP, 29AQ, 29AR, 29AS, 29BA, 29BAB, 29BB, 29BC, 29BD, 29BE, 29BF, 29BG, 29BH, 29BI, 29BJ, 29BK, 29C, 29CA, 29CB, 29CC, 29D, 29DA, 29DB, 29DC, 29DE, 29DF, 29DG, 29DH, 29DI, 29DJ, 29DM, 29DO, 29DV, 29G, 29H, 30, 44, 45, 47B, 47F, 47G, 63A, 70, 71, 72 & 73 & 2nd Sch. & Schs. 7, 8, 9, 10 & 11A]
+[ss. 2, 4, 5, 5A, 13, 18D, 19, 19A, 29, 29A, 29AB, 29AC, 29AD, 29AE, 29AH, 29AI, 29AIA, 29AJ, 29AK, 29AL, 29AM, 29AN, 29AO, 29AP, 29AQ, 29AR, 29AS, 29BA, 29BAB, 29BB, 29BC, 29BD, 29BE, 29BF, 29BG, 29BH, 29BI, 29BJ, 29BK, 29C, 29CA, 29CB, 29CC, 29D, 29DA, 29DB, 29DC, 29DE, 29DF, 29DG, 29DH, 29DI, 29DJ, 29DM, 29DO, 29DV, 29G, 29H, 30, 44, 45, 47B, 47F, 47G, 63A, 70, 71, 72, 73 & 79 & 2nd Sch. & Schs. 7, 8, 9, 10 & 11A]
 
-(Replaced 14 of 2011 s. 15. Amended 10 of 2013 s. 34; 2 of 2014 s. 20; 14 of 2014 s. 28; 4 of 2015 s. 5; 12 of 2016 s. 26; 16 of 2016 s. 31; 2 of 2018 s. 11; 18 of 2018 s. 9; 14 of 2023 s. 5; L.N. 148 of 2023 and 3 of 2024 s. 14; 33 of 2024 s. 7) (Format changes—E.R. 1 of 2015)
+(Replaced 14 of 2011 s. 15. Amended 10 of 2013 s. 34; 2 of 2014 s. 20; 14 of 2014 s. 28; 4 of 2015 s. 5; 12 of 2016 s. 26; 16 of 2016 s. 31; 2 of 2018 s. 11; 18 of 2018 s. 9; 14 of 2023 s. 5; L.N. 148 of 2023 and 3 of 2024 s. 14; 33 of 2024 s. 7; 3 of 2026 s. 14) (Format changes—E.R. 1 of 2015)
 
 Nature of Instrument | (A) (B) (C) | Stamp Duty Time for stamping Persons liable
 
@@ -38,7 +38,11 @@ Part 1
 
 (j) | where the amount or value of the consideration exceeds $20,000,000 but does not exceed $21,739,120 and the instrument is certified in accordance with section 29 at $21,739,120 | (j) | $750,000 plus 10% of the amount by which the amount or value of the consideration exceeds $20,000,000
 
-(k) | in any other case | (k) | 4.25% of the amount or value of the consideration
+(k) | where the amount or value of the consideration exceeds $21,739,120 but does not exceed $100,000,000 and the instrument is certified in accordance with section 29 at $100,000,000 | (k) | 4.25% of the amount or value of the consideration (Replaced 3 of 2026 s. 14)
+
+(l) | where the amount or value of the consideration exceeds $100,000,000 but does not exceed $109,574,470 and the instrument is certified in accordance with section 29 at $109,574,470 | (l) | $4,250,000 plus 30% of the amount by which the amount or value of the consideration exceeds $100,000,000 (Added 3 of 2026 s. 14)
+
+(m) | in any other case | (m) | 6.5% of the amount or value of the consideration (Added 3 of 2026 s. 14)
 
 (Replaced L.N. 26 of 2024 and 8 of 2024 s. 6)
 
@@ -70,11 +74,45 @@ SCALE 2— (Added 14 of 2014 s. 28)
 
 (j) | where the amount or value of the consideration exceeds $20,000,000 but does not exceed $21,739,120 and the instrument is certified in accordance with section 29 at $21,739,120 | (j) | $750,000 plus 10% of the amount by which the amount or value of the consideration exceeds $20,000,000 (Added L.N. 18 of 2010 and 16 of 2010 s. 4)
 
-(k) | in any other case | (k) | 4.25% of the amount or value of the consideration (Added L.N. 18 of 2010 and 16 of 2010 s. 4)
+(k) | where the amount or value of the consideration exceeds $21,739,120 but does not exceed $100,000,000 and the instrument is certified in accordance with section 29 at $100,000,000 | (k) | 4.25% of the amount or value of the consideration (Replaced 3 of 2026 s. 14)
+
+(l) | where the amount or value of the consideration exceeds $100,000,000 but does not exceed $109,574,470 and the instrument is certified in accordance with section 29 at $109,574,470 | (l) | $4,250,000 plus 30% of the amount by which the amount or value of the consideration exceeds $100,000,000 (Added 3 of 2026 s. 14)
+
+(m) | in any other case | (m) | 6.5% of the amount or value of the consideration (Added 3 of 2026 s. 14)
 
 (B) | 30 days after the execution; but see Note 2 to this sub-head
 
 (C) | All parties, and all other persons executing; but see Notes 2 and 7 to this sub-head (Replaced 36 of 1994 s. 3. Amended 14 of 2014 s. 28)
+
+SCALE 3—
+
+(a) | where the amount or value of the consideration does not exceed $4,000,000 and the instrument is certified in accordance with section 29 at $4,000,000 | (A) | (a) | $100
+
+(b) | where the amount or value of the consideration exceeds $4,000,000 but does not exceed $4,323,780 and the instrument is certified in accordance with section 29 at $4,323,780 | (b) | $100 plus 20% of the amount by which the amount or value of the consideration exceeds $4,000,000
+
+(c) | where the amount or value of the consideration exceeds $4,323,780 but does not exceed $4,500,000 and the instrument is certified in accordance with section 29 at $4,500,000 | (c) | 1.5% of the amount or value of the consideration
+
+(d) | where the amount or value of the consideration exceeds $4,500,000 but does not exceed $4,935,480 and the instrument is certified in accordance with section 29 at $4,935,480 | (d) | $67,500 plus 10% of the amount by which the amount or value of the consideration exceeds $4,500,000
+
+(e) | where the amount or value of the consideration exceeds $4,935,480 but does not exceed $6,000,000 and the instrument is certified in accordance with section 29 at $6,000,000 | (e) | 2.25% of the amount or value of the consideration
+
+(f) | where the amount or value of the consideration exceeds $6,000,000 but does not exceed $6,642,860 and the instrument is certified in accordance with section 29 at $6,642,860 | (f) | $135,000 plus 10% of the amount by which the amount or value of the consideration exceeds $6,000,000
+
+(g) | where the amount or value of the consideration exceeds $6,642,860 but does not exceed $9,000,000 and the instrument is certified in accordance with section 29 at $9,000,000 | (g) | 3% of the amount or value of the consideration
+
+(h) | where the amount or value of the consideration exceeds $9,000,000 but does not exceed $10,080,000 and the instrument is certified in accordance with section 29 at $10,080,000 | (h) | $270,000 plus 10% of the amount by which the amount or value of the consideration exceeds $9,000,000
+
+(i) | where the amount or value of the consideration exceeds $10,080,000 but does not exceed $20,000,000 and the instrument is certified in accordance with section 29 at $20,000,000 | (i) | 3.75% of the amount or value of the consideration
+
+(j) | where the amount or value of the consideration exceeds $20,000,000 but does not exceed $21,739,120 and the instrument is certified in accordance with section 29 at $21,739,120 | (j) | $750,000 plus 10% of the amount by which the amount or value of the consideration exceeds $20,000,000
+
+(k) | in any other case | (k) | 4.25% of the amount or value of the consideration
+
+(Added 3 of 2026 s. 14)
+
+(B) | 30 days after the execution; but see Note 2 to this sub-head
+
+(C) | All parties, and all other persons executing; but see Note 2 to this sub-head
 
 And see sections 2, 4, 22, 23, 24, 25, 27, 28, 29, 39, 43, 44 and 45 (Amended 14 of 2014 s. 28)
 
@@ -84,15 +122,21 @@ This sub-head applies to a conveyance on sale according to section 29AI (Added 1
 
 Note 1B
 
-Scale 2 of this sub-head applies in relation to the stamp duty chargeable on a conveyance on sale by which a leasehold interest in land is transferred to, or vested in, a person by another person (transferor) if it is shown to the satisfaction of the Collector that the leasehold interest was acquired by the transferor under an instrument that was stamped or chargeable with stamp duty under sub-head (2) (Added 14 of 2014 s. 28)
+(a) | Scale 2 of this sub-head applies in relation to the stamp duty chargeable on a conveyance on sale by which a leasehold interest in residential property is transferred to, or vested in, a person by another person (transferor) if it is shown to the satisfaction of the Collector that the leasehold interest was acquired by the transferor under an instrument that was stamped or chargeable with stamp duty under sub-head (2)
+
+(b) | Scale 3 of this sub-head applies in relation to the stamp duty chargeable on a conveyance on sale by which a leasehold interest in non-residential property is transferred to, or vested in, a person by another person (transferor) if it is shown to the satisfaction of the Collector that the leasehold interest was acquired by the transferor under an instrument that was stamped or chargeable with stamp duty under sub-head (2) (Replaced 3 of 2026 s. 14)
 
 Note 1C
 
-Scale 2 of this sub-head applies in relation to the stamp duty chargeable on a lease or an agreement for a lease if the lease or agreement is chargeable with stamp duty as a conveyance on sale under section 27(1) by virtue of section 27(4) (Added 14 of 2014 s. 28)
+(a) | Scale 2 of this sub-head applies in relation to the stamp duty chargeable on a lease of residential property or an agreement for a lease of residential property if the lease or agreement is chargeable with stamp duty as a conveyance on sale under section 27(1) by virtue of section 27(4)
+
+(b) | Scale 3 of this sub-head applies in relation to the stamp duty chargeable on a lease of non-residential property or an agreement for a lease of non-residential property if the lease or agreement is chargeable with stamp duty as a conveyance on sale under section 27(1) by virtue of section 27(4) (Replaced 3 of 2026 s. 14)
 
 Note 1
 
-Scale 2 of this sub-head applies in relation to the stamp duty chargeable by reference to it by virtue of sub-head (2)(a), in a case where part of the consideration for a lease consists of rent, as if paragraphs (a), (b), (c), (d), (e), (f), (g), (h), (i) and (j) in Scale 2 and the words “in any other case” in paragraph (k) in Scale 2 were omitted (Replaced 14 of 2014 s. 28)
+(a) | Scale 2 of this sub-head applies in relation to the stamp duty chargeable by reference to it by virtue of sub-head (2)(a), in a case where part of the consideration for a lease of residential property consists of rent, as if paragraphs (a), (b), (c), (d), (e), (f), (g), (h), (i), (j), (k) and (l) in Scale 2 and the words “in any other case” in paragraph (m) in Scale 2 were omitted
+
+(b) | Scale 3 of this sub-head applies in relation to the stamp duty chargeable by reference to it by virtue of sub-head (2)(a), in a case where part of the consideration for a lease of non-residential property consists of rent, as if paragraphs (a), (b), (c), (d), (e), (f), (g), (h), (i) and (j) in Scale 3 and the words “in any other case” in paragraph (k) in Scale 3 were omitted (Replaced 3 of 2026 s. 14)
 
 Note 2
 
@@ -218,7 +262,11 @@ Part 1
 
 (j) | where the amount or value of the consideration exceeds $20,000,000 but does not exceed $21,739,120 and the instrument is certified in accordance with section 29G at $21,739,120 | (j) | $750,000 plus 10% of the amount by which the amount or value of the consideration exceeds $20,000,000
 
-(k) | in any other case | (k) | 4.25% of the amount or value of the consideration
+(k) | where the amount or value of the consideration exceeds $21,739,120 but does not exceed $100,000,000 and the instrument is certified in accordance with section 29G at $100,000,000 | (k) | 4.25% of the amount or value of the consideration (Replaced 3 of 2026 s. 14)
+
+(l) | where the amount or value of the consideration exceeds $100,000,000 but does not exceed $109,574,470 and the instrument is certified in accordance with section 29G at $109,574,470 | (l) | $4,250,000 plus 30% of the amount by which the amount or value of the consideration exceeds $100,000,000 (Added 3 of 2026 s. 14)
+
+(m) | in any other case | (m) | 6.5% of the amount or value of the consideration (Added 3 of 2026 s. 14)
 
 (Replaced L.N. 26 of 2024 and 8 of 2024 s. 6)
 
@@ -250,11 +298,45 @@ SCALE 2— (Added 14 of 2014 s. 28)
 
 (j) | where the amount or value of the consideration exceeds $20,000,000 but does not exceed $21,739,120 and the instrument is certified in accordance with section 29G at $21,739,120 | (j) | $750,000 plus 10% of the amount by which the amount or value of the consideration exceeds $20,000,000 (Added L.N. 18 of 2010 and 16 of 2010 s. 4)
 
-(k) | in any other case | (k) | 4.25% of the amount or value of the consideration (Added L.N. 18 of 2010 and 16 of 2010 s. 4)
+(k) | where the amount or value of the consideration exceeds $21,739,120 but does not exceed $100,000,000 and the instrument is certified in accordance with section 29G at $100,000,000 | (k) | 4.25% of the amount or value of the consideration (Replaced 3 of 2026 s. 14)
+
+(l) | where the amount or value of the consideration exceeds $100,000,000 but does not exceed $109,574,470 and the instrument is certified in accordance with section 29G at $109,574,470 | (l) | $4,250,000 plus 30% of the amount by which the amount or value of the consideration exceeds $100,000,000 (Added 3 of 2026 s. 14)
+
+(m) | in any other case | (m) | 6.5% of the amount or value of the consideration (Added 3 of 2026 s. 14)
 
 (B) | 30 days after the relevant date (within the meaning of section 29B(3)); but see Notes 2 and 3 to this sub-head (Amended L.N. 90 of 1999 and 44 of 1999 s. 22; 14 of 2011 s. 15)
 
-(C) | All parties except a party who on the relevant date (within the meaning of section 29B(3)) does not know that the agreement affects him, and all other persons executing; but see Note 7 to this sub-head (Replaced 36 of 1994 s. 3. Amended 14 of 2014 s. 28)
+(C) | All parties except a party who on the relevant date (within the meaning of section 29B(3)) does not know that the agreement affects that party, and all other persons executing; but see Note 7 to this sub-head (Replaced 36 of 1994 s. 3. Amended 14 of 2014 s. 28; 3 of 2026 s. 14)
+
+SCALE 3—
+
+(a) | where the amount or value of the consideration does not exceed $4,000,000 and the instrument is certified in accordance with section 29G at $4,000,000 | (A) | (a) | $100
+
+(b) | where the amount or value of the consideration exceeds $4,000,000 but does not exceed $4,323,780 and the instrument is certified in accordance with section 29G at $4,323,780 | (b) | $100 plus 20% of the amount by which the amount or value of the consideration exceeds $4,000,000
+
+(c) | where the amount or value of the consideration exceeds $4,323,780 but does not exceed $4,500,000 and the instrument is certified in accordance with section 29G at $4,500,000 | (c) | 1.5% of the amount or value of the consideration
+
+(d) | where the amount or value of the consideration exceeds $4,500,000 but does not exceed $4,935,480 and the instrument is certified in accordance with section 29G at $4,935,480 | (d) | $67,500 plus 10% of the amount by which the amount or value of the consideration exceeds $4,500,000
+
+(e) | where the amount or value of the consideration exceeds $4,935,480 but does not exceed $6,000,000 and the instrument is certified in accordance with section 29G at $6,000,000 | (e) | 2.25% of the amount or value of the consideration
+
+(f) | where the amount or value of the consideration exceeds $6,000,000 but does not exceed $6,642,860 and the instrument is certified in accordance with section 29G at $6,642,860 | (f) | $135,000 plus 10% of the amount by which the amount or value of the consideration exceeds $6,000,000
+
+(g) | where the amount or value of the consideration exceeds $6,642,860 but does not exceed $9,000,000 and the instrument is certified in accordance with section 29G at $9,000,000 | (g) | 3% of the amount or value of the consideration
+
+(h) | where the amount or value of the consideration exceeds $9,000,000 but does not exceed $10,080,000 and the instrument is certified in accordance with section 29G at $10,080,000 | (h) | $270,000 plus 10% of the amount by which the amount or value of the consideration exceeds $9,000,000
+
+(i) | where the amount or value of the consideration exceeds $10,080,000 but does not exceed $20,000,000 and the instrument is certified in accordance with section 29G at $20,000,000 | (i) | 3.75% of the amount or value of the consideration
+
+(j) | where the amount or value of the consideration exceeds $20,000,000 but does not exceed $21,739,120 and the instrument is certified in accordance with section 29G at $21,739,120 | (j) | $750,000 plus 10% of the amount by which the amount or value of the consideration exceeds $20,000,000
+
+(k) | in any other case | (k) | 4.25% of the amount or value of the consideration
+
+(Added 3 of 2026 s. 14)
+
+(B) | 30 days after the relevant date (within the meaning of section 29B(3)); but see Notes 2 and 3 to this sub-head
+
+(C) | All parties except a party who on the relevant date (within the meaning of section 29B(3)) does not know that the agreement affects that party, and all other persons executing
 
 And see section 4 and Part IIIA
 
@@ -264,11 +346,19 @@ This sub-head applies to an agreement for sale according to section 29BA (Replac
 
 Note 1A
 
-Scale 2 of this sub-head applies in relation to the stamp duty chargeable on an agreement for sale if it is shown to the satisfaction of the Collector that—
+Scale 2 of this sub-head applies in relation to the stamp duty chargeable on an agreement for sale of residential property if it is shown to the satisfaction of the Collector that—
 
 (a) | the agreement is an instrument which, if implemented, would be implemented by a conveyance on sale; and
 
-(b) | the conveyance on sale would, by the operation of Note 1B to sub-head (1), be chargeable with stamp duty under Scale 2 of sub-head (1) (Added 14 of 2014 s. 28)
+(b) | the conveyance on sale would, by the operation of paragraph (a) of Note 1B to sub-head (1), be chargeable with stamp duty under Scale 2 of sub-head (1) (Replaced 3 of 2026 s. 14)
+
+Note 1B
+
+Scale 3 of this sub-head applies in relation to the stamp duty chargeable on an agreement for sale of non-residential property if it is shown to the satisfaction of the Collector that—
+
+(a) | the agreement is an instrument which, if implemented, would be implemented by a conveyance on sale; and
+
+(b) | the conveyance on sale would, by the operation of paragraph (b) of Note 1B to sub-head (1), be chargeable with stamp duty under Scale 3 of sub-head (1) (Added 3 of 2026 s. 14)
 
 Note 2
 
