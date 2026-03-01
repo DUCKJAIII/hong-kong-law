@@ -4,8 +4,6 @@
 
 Prescribed Fees
 
-(Not yet in operation)
-
 Column 1 | Column 2 | Column 3
 
 Item | Matter | Fee

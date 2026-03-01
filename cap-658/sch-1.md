@@ -6,8 +6,6 @@
 
 Minimum Standards of Living Conditions
 
-(Not yet in operation)
-
 - 1. Minimum internal floor area
 
   - (1) The internal floor area of the subdivided unit must be at least 8 m2.
