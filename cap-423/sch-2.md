@@ -54,7 +54,7 @@ Item | Body
 
 24. | (Repealed L.N. 99 of 2001)
 
-25. | Hong Kong Federation of Women Limited (Amended L.N. 149 of 2002)
+25. | (Repealed L.N. 25 of 2026)
 
 26. | (Repealed L.N. 160 of 2023)
 
@@ -182,7 +182,7 @@ Item | Body
 
 89. | (Repealed L.N. 37 of 2025)
 
-90. | Monita Hair & Beauty Academy (Added L.N. 221 of 2009)
+90. | (Repealed L.N. 25 of 2026)
 
 91. | Hospital & Clinic Nurses Association (Added L.N. 221 of 2009)
 
@@ -226,7 +226,7 @@ Item | Body
 
 117. | (Repealed L.N. 78 of 2017)
 
-118. | Hongkong School of Commerce (Added L.N. 173 of 2010)
+118. | (Repealed L.N. 25 of 2026)
 
 119. | (Repealed L.N. 142 of 2014)
 
@@ -325,5 +325,9 @@ Item | Body
 170. | HKU School of Professional and Continuing Education (Added L.N. 37 of 2025)
 
 171. | The Hang Seng University of Hong Kong (Added L.N. 37 of 2025)
+
+172. | Saint Francis University (Added L.N. 25 of 2026)
+
+173. | The Hong Kong Academy for Performing Arts (Added L.N. 25 of 2026)
 
 (Schedule 2 replaced L.N. 269 of 1999)
