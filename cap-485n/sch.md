@@ -49,3 +49,7 @@ Item | Pre-existing scheme | Material day
 21. | Hang Seng Mandatory Provident Fund - SuperTrust Plus (L.N. 198 of 2025) | 29 January 2026
 
 22. | HSBC Mandatory Provident Fund - SuperTrust Plus (L.N. 198 of 2025) | 29 January 2026
+
+23. | BCT (MPF) Industry Choice (L.N. 12 of 2026) | 26 March 2026
+
+24. | BEA (MPF) Industry Scheme (L.N. 12 of 2026) | 30 April 2026
