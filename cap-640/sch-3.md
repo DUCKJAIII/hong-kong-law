@@ -8,9 +8,9 @@ Mercury-added Products
 
 - Column 1 Item | Column 2 Description of mercury-added product
 
-- 1. | Battery, other than— (a) button zinc silver oxide battery having a mercury content of less than 2% by weight; or (b) button zinc air battery having a mercury content of less than 2% by weight.
+- 1. | Battery. (Replaced L.N. 114 of 2025)
 
-- 2. | Switch and relay, other than— (a) very high accuracy capacitance and loss measurement bridge having a mercury content not exceeding 20 mg per bridge; or (b) high frequency radio frequency switch and relay, having a mercury content not exceeding 20 mg per switch or relay, in a monitoring and control instrument.
+- 2. | Switch and relay, other than any of the following items that is used for research and development purposes— (a) a very high accuracy capacitance and loss measurement bridge that has a mercury content not exceeding 20 mg per bridge; (b) a high frequency radio frequency switch and relay that has a mercury content not exceeding 20 mg per switch or relay, in a monitoring and control instrument. (Replaced L.N. 114 of 2025)
 
 - 3. | Compact fluorescent lamp for general lighting— (Amended L.N. 114 of 2025) (a) that— (i) is equipped with an integrated ballast; and (ii) has a power output not exceeding 30 W; or (b) that— (i) is equipped with a non-integrated ballast; (ii) has a power output not exceeding 30 W; and (iii) has a mercury content exceeding 5 mg per lamp. (Amended L.N. 114 of 2025)
 
@@ -20,7 +20,7 @@ Mercury-added Products
 
 - 6. | Cold cathode fluorescent lamp, and external electrode fluorescent lamp, of any length for electronic display. (Replaced L.N. 114 of 2025)
 
-- 7. | Cosmetics having a mercury content exceeding 1 ppm— (a) including skin lightening soap and cream; and (b) excluding a cosmetic product that is intended by its manufacturer to be applied only in the vicinity of the eyes and— (i) that contains mercury as preservative; (ii) for which no effective and safe substitute for preservative is available; and (iii) that has a mercury content not exceeding 70 ppm.
+- 7. | Cosmetics, including skin lightening soap and cream, other than— (a) a cosmetic product that has unintentional trace quantities of mercury with a mercury content not exceeding 1 ppm; or (b) a cosmetic product that is intended by its manufacturer to be applied only in the vicinity of the eyes and— (i) that contains mercury as preservative; (ii) for which no effective and safe substitute for preservative is available; and (iii) that has a mercury content not exceeding 70 ppm. (Replaced L.N. 114 of 2025)
 
 - 8. | Biocide and topical antiseptic.
 
