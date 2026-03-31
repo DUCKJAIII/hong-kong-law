@@ -30,6 +30,7 @@ s-019A.md
 s-020.md
 s-021.md
 s-022.md
+s-022A.md
 s-023.md
 s-024.md
 s-025.md
@@ -40,11 +41,14 @@ s-025D.md
 s-026.md
 s-026A.md
 s-026B.md
+s-026C.md
 s-027.md
 s-027A.md
 s-028.md
+s-028A.md
 s-029.md
 s-029A.md
+s-029B.md
 s-030.md
 s-031.md
 s-032.md
