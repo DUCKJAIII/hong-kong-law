@@ -400,4 +400,6 @@ Item | Periods | Rate of interest
 
 198. | On or after 6 October 2025 and before 5 January 2026 (L.N. 204 of 2025; L.N. 219 of 2025) | 0.2583% per annum
 
-199. | On or after 5 January 2026 (L.N. 219 of 2025) | 0.2417% per annum
+199. | On or after 5 January 2026 and before 8 April 2026 (L.N. 219 of 2025; L.N. 31 of 2026) | 0.2417% per annum
+
+200. | On or after 8 April 2026 (L.N. 31 of 2026) | 0.1500% per annum
