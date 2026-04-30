@@ -14,6 +14,8 @@ List of Contracting States
 
 - Andorra, The Principality of | 25 January 2006
 
+- Angola, The Republic of | 1 July 2024
+
 - Armenia, The Republic of | 1 June 2007
 
 - Austria, The Republic of | 25 January 2006
@@ -30,6 +32,8 @@ List of Contracting States
 
 - Bolivia, The Republic of | 25 January 2006
 
+- Botswana, The Republic of | 1 March 2023
+
 - Brazil, The Federative Republic of | 25 January 2006
 
 - Bulgaria, The Republic of | 25 January 2006
@@ -45,6 +49,8 @@ List of Contracting States
 - Chile, The Republic of | 25 January 2006
 
 - Colombia, The Republic of | 25 January 2006
+
+- Congo, The Republic of the | 1 April 2020
 
 - Costa Rica, The Republic of | 25 January 2006
 
@@ -106,6 +112,8 @@ List of Contracting States
 
 - Kenya, The Republic of | 1 June 2007
 
+- Korea, Republic of | 1 October 2025
+
 - Kyrgyz Republic, The | 1 November 2016
 
 - Latvia, The Republic of | 25 January 2006
@@ -142,6 +150,8 @@ List of Contracting States
 
 - New Zealand | 25 January 2006
 
+- Niger, The Republic of | 1 September 2021
+
 - Norway, The Kingdom of | 25 January 2006
 
 - Panama, The Republic of | 25 January 2006
@@ -159,6 +169,8 @@ List of Contracting States
 - Romania | 25 January 2006
 
 - Rwanda, The Republic of | 1 July 2012
+
+- Saint Kitts and Nevis, The Federation of | 1 February 2021
 
 - San Marino, The Republic of | 25 January 2006
 
@@ -200,7 +212,7 @@ List of Contracting States
 
 - Zambia, The Republic of | 1 October 2015
 
-- (L.N. 153 of 2014; L.N. 90 of 2020)
+- (L.N. 153 of 2014; L.N. 90 of 2020; L.N. 43 of 2026)
 
 - Part 2
 
