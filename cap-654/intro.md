@@ -2,4 +2,4 @@ An Ordinance to provide for the application for, and the operation and effect of
 
 [28 March 2025]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2026)

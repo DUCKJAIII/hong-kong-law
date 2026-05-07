@@ -2,4 +2,4 @@ An Ordinance to prohibit the unauthorized use of the title of, and the unauthori
 
 [23 May 2025]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 1 of 2026)

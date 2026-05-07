@@ -1,5 +1,7 @@
 Firearms and Ammunition (Marking of Firearms) Regulation
 
-(Made by the Commissioner of Police under section 52(1B), (2) and (3) of the Firearms and Ammunition Ordinance (Cap. 238))
+(Cap. 238, section 52(1B), (2) and (3))
+
+(Enacting provision omitted—E.R. 1 of 2026)
 
 [25 July 2025]

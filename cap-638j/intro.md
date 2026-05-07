@@ -1,5 +1,7 @@
 Court Proceedings (Electronic Technology) (High Court Civil Proceedings) Rules
 
-(Made by the Chief Justice under section 26 of the Court Proceedings (Electronic Technology) Ordinance (Cap. 638))
+(Cap. 638, section 26)
+
+(Enacting provision omitted—E.R. 1 of 2026)
 
 [30 June 2025]
