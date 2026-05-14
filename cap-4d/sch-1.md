@@ -60,7 +60,7 @@ Copies, Translations and Searches
 
 9. | (a) | Copy of a document made in the Registry, per page | $ | 4.00
 
-Note (with no legislative effect)— No fee is payable for the copy if it is an electronic copy obtained from a designated information system: see rule 4 of the Court Proceedings (Electronic Technology) (High Court) (Electronic Fees) Rules. (L.N. 58 of 2025)
+Note (with no legislative effect)— No fee is payable for the copy if it is an electronic copy obtained from a designated information system: see rule 4 of the Court Proceedings (Electronic Technology) (High Court) (Electronic Fees) Rules (Cap. 638 sub. leg. K). (L.N. 58 of 2025; E.R. 1 of 2026)
 
 (b) | Copy of a document made in the Registry and certification, per page (L.N. 58 of 2025) | $ | 5.50
 

@@ -2,9 +2,9 @@
 
 [reg. 6H]
 
-Transitional Arrangements Arising from Import and Export (General) (Amendment) (No. 2) Regulation 2003
+Transitional Arrangements Arising from Import and Export (General) (Amendment) (No. 2) Regulation 2003 (L.N. 93 of 2003)
 
-In respect of the period specified in regulation 6H(2), the Import and Export (General) Regulations (Cap. 60 sub. leg. A) shall have effect as if the following provisions were substituted for regulations 6A, 6B, 6BA, 6BB and 6C— (L.N. 43 of 2011) “Import of Textiles otherwise than as Transhipment Cargo
+(E.R. 1 of 2026) In respect of the period specified in regulation 6H(2), the Import and Export (General) Regulations (Cap. 60 sub. leg. A) shall have effect as if the following provisions were substituted for regulations 6A, 6B, 6BA, 6BB and 6C— (L.N. 43 of 2011) “Import of Textiles otherwise than as Transhipment Cargo
 
 - 6A. Obligations of registered textiles trader
 
@@ -36,51 +36,51 @@ In respect of the period specified in regulation 6H(2), the Import and Export (G
 
   - (5) Any person who contravenes paragraph (3) commits an offence and is liable on conviction to a fine at level 2.
 
-- (30 of 2025 s. 43)
+(30 of 2025 s. 43)
 
-- 6B. Obligations of carrier
+  - 6B. Obligations of carrier
 
-  - (1) This regulation applies where textiles are imported otherwise than as transhipment cargo in or on any vessel, aircraft or vehicle under an exemption issued to a registered textiles trader under regulation 6(3A).
+    - (1) This regulation applies where textiles are imported otherwise than as transhipment cargo in or on any vessel, aircraft or vehicle under an exemption issued to a registered textiles trader under regulation 6(3A).
 
-  - (2) The import carrier shall not release possession of the textiles imported until he has received from the registered textiles trader—
+    - (2) The import carrier shall not release possession of the textiles imported until he has received from the registered textiles trader—
 
-    - (a) information, in electronic form or in paper form, that—
+      - (a) information, in electronic form or in paper form, that—
 
-      - (i) includes all the items of particulars required to be contained in an import notification;
+        - (i) includes all the items of particulars required to be contained in an import notification;
 
-      - (ii) appears on its face to be information in respect of the textiles; and
+        - (ii) appears on its face to be information in respect of the textiles; and
 
-      - (iii) is indicated by the registered textiles trader to be—
+        - (iii) is indicated by the registered textiles trader to be—
 
-        - (A) all the particulars contained in an import notification that the registered textiles trader has delivered to the Director in respect of the textiles as required in regulation 6A(1)(a)(i); and
+          - (A) all the particulars contained in an import notification that the registered textiles trader has delivered to the Director in respect of the textiles as required in regulation 6A(1)(a)(i); and
 
-        - (B) the reference number assigned by the Director to that notification (reference number as informed); or
+          - (B) the reference number assigned by the Director to that notification (reference number as informed); or
 
-    - (b) an import notification in paper form that the registered textiles trader delivers to him under regulation 6A(1)(b) in respect of the textiles.
+      - (b) an import notification in paper form that the registered textiles trader delivers to him under regulation 6A(1)(b) in respect of the textiles.
 
-  - (3) The import carrier shall—
+    - (3) The import carrier shall—
 
-    - (a) (where he has received the reference number as informed) within 14 days after the day of that receipt or the day on which the textiles are imported (whichever is the later)—
+      - (a) (where he has received the reference number as informed) within 14 days after the day of that receipt or the day on which the textiles are imported (whichever is the later)—
 
-      - (i) deliver to the Director in paper form a copy or extract of the manifest of the importing vessel, aircraft or vehicle, duly certified by the import carrier; or
+        - (i) deliver to the Director in paper form a copy or extract of the manifest of the importing vessel, aircraft or vehicle, duly certified by the import carrier; or
 
-      - (ii) deliver to the Director, in a manner specified by the Director by notice published in the Gazette, a copy or extract of the manifest of the importing vessel, aircraft or vehicle,
+        - (ii) deliver to the Director, in a manner specified by the Director by notice published in the Gazette, a copy or extract of the manifest of the importing vessel, aircraft or vehicle,
 
-    - which certified copy or certified extract, or copy or extract, shall contain, in addition to the particulars required to be contained in a manifest under paragraph 2 of the Import and Export Manifests Notice (Cap. 60 sub. leg. C), that reference number; or
+      - which certified copy or certified extract, or copy or extract, shall contain, in addition to the particulars required to be contained in a manifest under paragraph 2 of the Import and Export Manifests Notice (Cap. 60 sub. leg. C), that reference number; or
 
-    - (b) (where he has received an import notification in paper form as stated in paragraph (2)(b)) within 14 days after the day of that receipt or the day on which the textiles are imported (whichever is the later)—
+      - (b) (where he has received an import notification in paper form as stated in paragraph (2)(b)) within 14 days after the day of that receipt or the day on which the textiles are imported (whichever is the later)—
 
-      - (i) deliver to the Director the import notification in paper form; and
+        - (i) deliver to the Director the import notification in paper form; and
 
-      - (ii) deliver to the Director—
+        - (ii) deliver to the Director—
 
-        - (A) in paper form a copy or extract of the manifest of the importing vessel, aircraft or vehicle, duly certified by the import carrier; or
+          - (A) in paper form a copy or extract of the manifest of the importing vessel, aircraft or vehicle, duly certified by the import carrier; or
 
-        - (B) in a manner specified by the Director by notice published in the Gazette a copy or extract of the manifest of the importing vessel, aircraft or vehicle. (L.N. 116 of 2003; 30 of 2025 s. 43)
+          - (B) in a manner specified by the Director by notice published in the Gazette a copy or extract of the manifest of the importing vessel, aircraft or vehicle. (L.N. 116 of 2003; 30 of 2025 s. 43)
 
-  - (4) Any person who contravenes paragraph (2) commits an offence and is liable on conviction to a fine of $500,000 and to imprisonment for 1 year.
+    - (4) Any person who contravenes paragraph (2) commits an offence and is liable on conviction to a fine of $500,000 and to imprisonment for 1 year.
 
-  - (5) Subject to regulation 6C, any person who contravenes paragraph (3) commits an offence and is liable on conviction to a fine at level 2.
+    - (5) Subject to regulation 6C, any person who contravenes paragraph (3) commits an offence and is liable on conviction to a fine at level 2.
 
 Export of Textiles otherwise than as Transhipment Cargo
 
