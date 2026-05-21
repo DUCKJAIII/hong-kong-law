@@ -512,7 +512,7 @@ as referred to in section 30. (Added 28 of 2004 s. 35)
 
 (d) | to cancel the registration of a body corporate as a nominating body under section 62(2)(b). (Added 35 of 2024 s. 72)
 
-81. | Firearms and Ammunition (Marking of Firearms) Regulation | A decision of the Commissioner of Police to—
+81. | Firearms and Ammunition (Marking of Firearms) Regulation (Cap. 238 sub. leg. E) (Amended E.R. 1 of 2026) | A decision of the Commissioner of Police to—
 
 (a) | refuse an application under section 8(1), 9(1) or 10(1); or
 

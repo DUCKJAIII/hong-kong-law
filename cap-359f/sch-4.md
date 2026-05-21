@@ -16,7 +16,7 @@ Item | Person Exempt | Exempt Section
 
 (b) a qualification under consideration by the Council for specification under section 4(1),
 
-at the university, school or institution operating that programme (33 of 2025 s. 124)
+at the university, school or institution operating that programme (33 of 2025 s. 124. Format changes—E.R. 1 of 2026)
 
 3. | Any person while— | 21(1)
 
