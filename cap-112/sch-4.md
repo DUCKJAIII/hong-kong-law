@@ -1104,9 +1104,7 @@ First Column (section) | Second Column (the prescribed amount)
 
 9. | Section 32(1) (single parent allowance) | $ 132,000
 
-(Added 20 of 2018 s. 15. Amended 4 of 2023 s. 3) For the year of assessment 2023/24 and
-
-for each year after that year
+(Added 20 of 2018 s. 15. Amended 4 of 2023 s. 3) For the years of assessment 2023/24 to 2025/26 inclusive
 
 First Column (section) | Second Column (the prescribed amount)
 
@@ -1156,7 +1154,63 @@ First Column (section) | Second Column (the prescribed amount)
 
 9. | Section 32(1) (single parent allowance) | $ 132,000
 
-(Added 4 of 2023 s. 3)
+(Added 4 of 2023 s. 3. Amended 2 of 2026 s. 5) For the year of assessment 2026/27 and
+
+for each year after that year
+
+First Column (section) | Second Column (the prescribed amount)
+
+1. | Section 28 (basic allowance) | $ 145,000
+
+2. | Section 28A (personal disability allowance) | $ 75,000
+
+3. | Section 29 (married person’s allowance) | $ 290,000
+
+4. | Section 30 (dependent parent allowance)—
+
+(a) | subsection (3)(a) | $ 55,000
+
+(b) | subsection (3)(b) | $ 55,000
+
+(c) | subsection (3A)(a) | $ 27,500
+
+(d) | subsection (3A)(b) | $ 27,500
+
+(e) | subsection (4)(a) | $ 12,000
+
+5. | Section 30A (dependent grandparent allowance)—
+
+(a) | subsection (3)(a) | $ 55,000
+
+(b) | subsection (3)(b) | $ 55,000
+
+(c) | subsection (3A)(a) | $ 27,500
+
+(d) | subsection (3A)(b) | $ 27,500
+
+(e) | subsection (4)(a) | $ 12,000
+
+6. | Section 30B(1) (dependent brother or dependent sister allowance) | $ 37,500
+
+7. | Section 31 (child allowance)—
+
+(a) | subsection (1) | $140,000 for each child
+
+(b) | subsection (1A) | $140,000 for each child
+
+(c) | subsection (1B) | $140,000 for each child
+
+(d) | subsection (5) (in relation to subsection (1)) | $1,260,000
+
+(e) | subsection (5) (in relation to subsection (1A)) | $1,260,000
+
+(f) | subsection (5) (in relation to subsection (1B)) | $1,260,000
+
+8. | Section 31A(1) (disabled dependant allowance) | $ 75,000
+
+9. | Section 32(1) (single parent allowance) | $ 145,000
+
+(Added 2 of 2026 s. 5)
 
 Editorial Note:
 

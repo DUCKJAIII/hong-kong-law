@@ -16,6 +16,8 @@ Elderly Residential Care Expenses Deduction
 
 5. | For the years of assessment 2016/17 and 2017/18 (Replaced 20 of 2018 s. 13) | $ 92,000
 
-6. | For the year of assessment 2018/19 and for each year after that year (Added 20 of 2018 s. 13) | $100,000
+6. | For the years of assessment 2018/19 to 2025/26 inclusive (Replaced 2 of 2026 s. 4) | $100,000
+
+7. | For the year of assessment 2026/27 and for each year after that year (Added 2 of 2026 s. 4) | $110,000
 
 (Added 31 of 1998 s. 22)
