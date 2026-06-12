@@ -10,6 +10,8 @@
 
 - 4. Grantham Hospital Mortuary
 
+- 4A. Kai Tak Hospital Mortuary (L.N. 36 of 2026)
+
 - 5. Kowloon Public Mortuary
 
 - 6. Kwai Chung Public Mortuary
