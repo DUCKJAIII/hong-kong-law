@@ -10,6 +10,8 @@ Hong Kong Children’s Hospital (Added L.N. 20 of 2018)
 
 Hong Kong Eye Hospital (Added L.N. 385 of 1993)
 
+Kai Tak Hospital (Added L.N. 35 of 2026)
+
 Kowloon Hospital
 
 Kwai Chung Hospital
