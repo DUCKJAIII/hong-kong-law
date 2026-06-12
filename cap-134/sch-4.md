@@ -94,6 +94,8 @@ Reporting Agencies
 
 - 31. (Repealed L.N. 84 of 2023)
 
+- 31A. Light Up the Darkness Service Center Limited (Added L.N. 34 of 2026)
+
 - 32. Lingnan University
 
 - 33. Matilda and War Memorial Hospital
@@ -104,9 +106,13 @@ Reporting Agencies
 
 - 35. Operation Dawn Limited
 
+- 35A. Po Leung Kuk (Added L.N. 34 of 2026)
+
 - 36. Precious Blood Hospital (Caritas)
 
 - 36A. Saint Francis University (Added L.N. 118 of 2025)
+
+- 36B. Scout Association of Hong Kong - The Friends of Scouting (Added L.N. 34 of 2026)
 
 - 37. Social Welfare Department
 
@@ -181,6 +187,8 @@ Reporting Agencies
 - 65. Yan Oi Tong Limited
 
 - 66. Yang Memorial Methodist Social Service
+
+- 66A. Youth Outreach (Added L.N. 34 of 2026)
 
 - 67. Zion Social Service Limited (Fourth Schedule replaced L.N. 36 of 2005)
 
