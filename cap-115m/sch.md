@@ -41,3 +41,5 @@
 - 22. Custodial ward of Queen Mary Hospital under the control of the Correctional Services Department, except that part of the ward located therein controlled by the police (L.N. 258 of 1992)
 
 - 23. Custodial ward of Queen Elizabeth Hospital under the control of the Correctional Services Department, except that part of the ward located therein controlled by the police (L.N. 258 of 1992)
+
+- 24. Custodial ward of Kai Tak Hospital under the control of the Correctional Services Department, except the part of the ward that is controlled by the police (L.N. 39 of 2026)
