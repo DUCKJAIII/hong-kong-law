@@ -290,6 +290,30 @@ List of Recognized Medical Qualifications
 
 - 140. | The United States of America | Vanderbilt University | Doctor of Medicine and Doctor of Philosophy (7-year Medical Scientist Training Programme medical programme) (Added L.N. 135 of 2025)
 
+- 141. | Canada | McMaster University | Doctor of Medicine (3-year medical programme) (Added L.N. 75 of 2026)
+
+- 142. | Canada | McMaster University | Doctor of Medicine and Doctor of Philosophy (7-year medical programme) (Added L.N. 75 of 2026)
+
+- 143. | Canada | University of Calgary | Doctor of Medicine (3-year medical programme) (Added L.N. 75 of 2026)
+
+- 144. | Canada | University of Calgary | Doctor of Medicine and Doctor of Philosophy (7-year to 8-year medical programme) (Added L.N. 75 of 2026)
+
+- 145. | China | Huazhong University of Science and Technology | Bachelor of Medicine; Doctor of Medicine (a translation of “醫學學士；臨床醫學博士”) (8-year Clinical Medicine (a translation of “臨床醫學專業八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 146. | China | Peking University | Bachelor of Medicine (a translation of “醫學學士”) (5-year Clinical Medicine (a translation of “臨床醫學專業五年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 147. | China | Peking University | Bachelor of Medicine (a translation of “醫學學士”) (6-year Clinical Medicine (a translation of “臨床醫學專業六年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 148. | China | Peking University | Bachelor of Medicine; Doctor of Medicine (a translation of “醫學學士；臨床醫學博士”) (8-year Clinical Medicine (a translation of “臨床醫學專業八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 149. | China | Wuhan University | Bachelor’s Degree in Medicine (5-year Clinical Medicine (a translation of “臨床醫學專業五年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 150. | China | Wuhan University | Bachelor’s Degree in Medicine; Doctor of Clinical Medicine (8-year Clinical Medicine (a translation of “臨床醫學專業八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 151. | China | Wuhan University | Bachelor’s Degree in Medicine; Master of Clinical Medicine (8-year (“5+3”) Integrated Clinical Medicine (a translation of “臨床醫學專業(“5+3”)一體化八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 152. | The United States of America | Emory University | Doctor of Medicine and Doctor of Philosophy (8-year medical programme) (Added L.N. 75 of 2026)
+
 - (Amended L.N. 56 of 2022)
 
 - Part 2
@@ -596,6 +620,38 @@ List of Recognized Medical Qualifications
 
 - 149. | The United States of America | University of Washington | Doctor of Medicine and Doctor of Philosophy (8-year Medical Scientist Training Programme medical programme) (Added L.N. 135 of 2025)
 
-- 150. | The United States of America | Vanderbilt University | Doctor of Medicine and Doctor of Philosophy (7-year Medical Scientist Training Programme medical programme) (Added L.N. 135 of 2025)
+- 150. | The United States of America | Vanderbilt University | Doctor of Medicine and Doctor of Philosophy (7-year Medical Scientist Training Programme medical programme) (Replaced L.N. 75 of 2026)
+
+- 151. | Australia | University of New South Wales | Bachelor of Science (Medicine); Bachelor of Medicine, Bachelor of Surgery (6-year medical programme) (Added L.N. 75 of 2026)
+
+- 152. | Canada | McMaster University | Doctor of Medicine (3-year medical programme) (Added L.N. 75 of 2026)
+
+- 153. | Canada | McMaster University | Doctor of Medicine and Doctor of Philosophy (7-year medical programme) (Added L.N. 75 of 2026)
+
+- 154. | Canada | University of Calgary | Doctor of Medicine (3-year medical programme) (Added L.N. 75 of 2026)
+
+- 155. | Canada | University of Calgary | Doctor of Medicine and Doctor of Philosophy (7-year to 8-year medical programme) (Added L.N. 75 of 2026)
+
+- 156. | China | Huazhong University of Science and Technology | Bachelor of Medicine; Doctor of Medicine (a translation of “醫學學士；臨床醫學博士”) (8-year Clinical Medicine (a translation of “臨床醫學專業八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 157. | China | Peking University | Bachelor of Medicine (a translation of “醫學學士”) (5-year Clinical Medicine (a translation of “臨床醫學專業五年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 158. | China | Peking University | Bachelor of Medicine (a translation of “醫學學士”) (6-year Clinical Medicine (a translation of “臨床醫學專業六年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 159. | China | Peking University | Bachelor of Medicine; Doctor of Medicine (a translation of “醫學學士；臨床醫學博士”) (8-year Clinical Medicine (a translation of “臨床醫學專業八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 160. | China | Wuhan University | Bachelor’s Degree in Medicine (5-year Clinical Medicine (a translation of “臨床醫學專業五年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 161. | China | Wuhan University | Bachelor’s Degree in Medicine; Doctor of Clinical Medicine (8-year Clinical Medicine (a translation of “臨床醫學專業八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 162. | China | Wuhan University | Bachelor’s Degree in Medicine; Master of Clinical Medicine (8-year (“5+3”) Integrated Clinical Medicine (a translation of “臨床醫學專業(“5+3”)一體化八年制”) medical programme) (Added L.N. 75 of 2026)
+
+- 163. | The United Kingdom | University of Southampton | Bachelor of Medicine (5-year medical programme) (Added L.N. 75 of 2026)
+
+- 164. | The United States of America | Emory University | Doctor of Medicine and Doctor of Philosophy (8-year medical programme) (Added L.N. 75 of 2026)
+
+- 165. | The United Kingdom | Jointly by— (a) Imperial College London; and (b) University of London | Associateship of Imperial College School of Medicine of Imperial College London; Bachelor of Medicine, Bachelor of Surgery of University of London (5-year medical programme) (Added L.N. 75 of 2026)
+
+- 166. | The United Kingdom | Jointly by— (a) Queen Mary University of London; and (b) University of London | Bachelor of Medicine, Bachelor of Surgery (5-year medical programme) (Added L.N. 75 of 2026)
 
 - (Amended L.N. 56 of 2022) (Schedule 1A added 37 of 2021 s. 14)
