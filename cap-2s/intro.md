@@ -38,4 +38,4 @@ Resolved that—
 
 (f) the Director of Accounting Services, under the authority of a funds warrant issued by the Financial Secretary, is to pay from the Fund any sums that may be required to meet expenditures from the Fund; and
 
-(g) the Financial Secretary may transfer from the Fund to the general revenue the balance held in the Fund, if so approved by the Legislative Council, when all financial obligations and liabilities are met in relation to any sums that have been borrowed under section 3 of the Loans Ordinance (Cap. 61) for the purposes of the Fund.
+(g) the Financial Secretary may transfer from the Fund to the general revenue the balance held in the Fund if sufficient funds have been set aside to meet all financial obligations and liabilities in relation to any sums that have been borrowed under section 3 of the Loans Ordinance (Cap. 61) for the purposes of the Fund. (L.N. 81 of 2026)
