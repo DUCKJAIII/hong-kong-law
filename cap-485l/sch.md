@@ -673,3 +673,47 @@ Item | Constituent fund of a registered scheme | Relevant day
 333. | ValueChoice Europe Equity Tracker Fund of the HSBC Mandatory Provident Fund - SuperTrust Plus (L.N. 201 of 2025) | 29 April 2026
 
 334. | ValueChoice North America Equity Tracker Fund of the HSBC Mandatory Provident Fund - SuperTrust Plus (L.N. 201 of 2025) | 29 April 2026
+
+335. | BCT (Industry) Age 65 Plus Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+336. | BCT (Industry) Asian Equity Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+337. | BCT (Industry) China and Hong Kong Equity Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+338. | BCT (Industry) Core Accumulation Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+339. | BCT (Industry) E30 Mixed Asset Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+340. | BCT (Industry) E50 Mixed Asset Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+341. | BCT (Industry) E70 Mixed Asset Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+342. | BCT (Industry) Flexi Mixed Asset Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+343. | BCT (Industry) Global Bond Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+344. | BCT (Industry) Global Equity Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+345. | BCT (Industry) RMB Bond Fund of the BCT (MPF) Industry Choice (L.N. 11 of 2026) | 26 June 2026
+
+346. | BEA China Tracker Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+347. | BEA Hong Kong Tracker Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+348. | BEA (Industry Scheme) Age 65 Plus Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+349. | BEA (Industry Scheme) Asian Equity Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+350. | BEA (Industry Scheme) Balanced Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+351. | BEA (Industry Scheme) Core Accumulation Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+352. | BEA (Industry Scheme) Greater China Equity Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+353. | BEA (Industry Scheme) Growth Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+354. | BEA (Industry Scheme) Hong Kong Equity Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+355. | BEA (Industry Scheme) RMB & HKD Money Market Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
+
+356. | BEA (Industry Scheme) Stable Fund of the BEA (MPF) Industry Scheme (L.N. 11 of 2026) | 30 July 2026
