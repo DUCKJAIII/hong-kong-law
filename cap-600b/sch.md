@@ -86,6 +86,8 @@ Assistant Leisure Services Manager I
 
 Assistant Leisure Services Manager II
 
+1 | Commissioner for Labour | Occupational safety officers (as defined by section 3(1) of the Occupational Safety and Health Ordinance (Cap. 509) (L.N. 56 of 2026)
+
 * | In this column, a scheduled offence is described by reference to the item number set out opposite to the scheduled offence in column 1 of the Schedule to the Ordinance. (39 of 2025 s. 59)
 
 (39 of 2025 s.59)
