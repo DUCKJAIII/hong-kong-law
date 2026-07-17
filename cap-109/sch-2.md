@@ -48,9 +48,11 @@ Offences and Penalties
 
 - 71 | $1,000,000 | 2 years
 
+- 71A | level 5 | 6 months
+
 - 73 | $1,000,000 | 2 years
 
-- (Added 46 of 1996 s. 33. Amended 39 of 2025 s. 14)
+- (Added 46 of 1996 s. 33. Amended 39 of 2025 s. 14; 6 of 2026 s. 8)
 
 - Part 2 Penalties for Offences for Purposes of Section 46(3)(b) (Part 2 added 39 of 2025 s. 14)
 
