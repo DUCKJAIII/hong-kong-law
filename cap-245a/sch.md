@@ -2,7 +2,7 @@
 
 [para. 2]
 
-- 1. The area enclosed by joining the positions from Point 1 to Point 85 and from Point 85 back to Point 1. (L.N. 49 of 2013; L.N. 217 of 2015)
+- 1. The area enclosed by joining the positions from Point 1 to Point 84 and from Point 84 back to Point 1. (L.N. 49 of 2013; L.N. 217 of 2015; L.N. 46 of 2026)
 
 - 2. In this Schedule—
 
@@ -20,7 +20,7 @@ Column 1 | Column 2 | Column 3 | Column 4
 
 Point number | Northing (m) | Easting (m) | Remarks
 
-1 | 839637 | 821002 | From there NORTHEAST following a line of bearing 61° until it stops at the centre line of the Shenzhen River, then EAST following the centre line of the Shenzhen River and the boundary of the administrative division of the Hong Kong Special Administrative Region of the People’s Republic of China to Point 2.
+1 | 840208 | 823089 | From there DUE NORTH following a straight line until it stops at the centre line of the Shenzhen River, then EAST following the centre line of the Shenzhen River and the boundary of the administrative division of the Hong Kong Special Administrative Region of the People’s Republic of China to Point 2.
 
 2 | 844880 | 842107 | From there NORTHEAST following the mouth of Sha Tau Kok Hoi (Starling Inlet) to Point 3.
 
@@ -184,15 +184,13 @@ Point number | Northing (m) | Easting (m) | Remarks
 
 82 | 841743 | 824681 | From there SOUTHWEST following the fence to Point 83, which is located at the junction of the fences.
 
-83 | 839649 | 823018 | From there SOUTHWEST following the fence to Point 84, which is located at the end of the fence.
+83 | 839996 | 823152 | From there SOUTHWEST following the gate across a road to Point 84.
 
-84 | 838112 | 821425 | From there WEST to Point 85.
-
-85 | 838108 | 821030 | Finally NORTH returning to Point 1.
+84 | 839991 | 823147 | Finally NORTHWEST following the fence returning to Point 1.
 
 Notes:
 
-- 1. Point 1 and Points 69 to 85 are shown on the plan titled “PLAN 1 OF FRONTIER CLOSED AREA” annexed to this Schedule.
+- 1. Point 1 and Points 69 to 84 are shown on the plan titled “PLAN 1 OF FRONTIER CLOSED AREA” annexed to this Schedule.
 
 - 2. Points 19 to 68 are shown on the plan titled “PLAN 2 OF FRONTIER CLOSED AREA” annexed to this Schedule.
 
@@ -200,4 +198,4 @@ Notes:
 
 - 4. The plans annexed to this Schedule are provided for information only.
 
-(Schedule replaced L.N. 170 of 2011. Amended L.N. 49 of 2013; L.N. 217 of 2015; L.N. 92 of 2023)
+(Schedule replaced L.N. 170 of 2011. L.N. 49 of 2013; L.N. 217 of 2015; L.N. 92 of 2023; L.N. 46 of 2026)
