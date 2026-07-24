@@ -36,6 +36,8 @@
 
 - 2J. | The drivers of public buses that are not franchised buses and that are arranged by HSITPL who enter or leave the Frontier Closed Area for the sole purpose of carrying persons travelling between the Lok Ma Chau Spur Line Elevated Public Transport Interchange and HSITP. | At any time | The driver— (a) must not leave the immediate vicinity of the vehicle; and (b) must leave the Frontier Closed Area without undue delay. (L.N. 39 of 2025)
 
+- 2K. | The following persons— (a) the drivers of public light buses on a scheduled service who enter or leave the Frontier Closed Area for the sole purpose of carrying persons to or from Lin Ma Hang; (b) the passengers on those vehicles. | At any time | The driver— (a) must drive the vehicle directly from 846395 m (N), 836304 m (E) to 846027 m (N), 836716 m (E), or vice versa; (b) must not leave the immediate vicinity of the vehicle; and (c) must leave the Frontier Closed Area without undue delay. The passenger— (a) must not leave the immediate vicinity of the vehicle; and (b) must leave the Frontier Closed Area without undue delay. (L.N. 47 of 2026)
+
 - Part 2
 
 - Item | Persons permitted to enter or leave | Times
