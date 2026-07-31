@@ -35,3 +35,5 @@ Specified Control Points
 15. | Hong Kong-Zhuhai-Macao Bridge Hong Kong Port (Added L.N. 199 of 2018)
 
 16. | Heung Yuen Wai Boundary Control Point (Added L.N. 156 of 2020)
+
+17. | Huanggang Port Hong Kong Port Area (Added L.N. 95 of 2026)
