@@ -4,8 +4,6 @@
 
 Model Forms of Advance Medical Directive
 
-(Not yet in operation)
-
 Form 1
 
 __________ Form 2

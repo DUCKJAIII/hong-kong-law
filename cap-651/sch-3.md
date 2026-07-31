@@ -4,8 +4,6 @@
 
 Forms of DNACPR Order and Continuation Sheets
 
-(Not yet in operation)
-
 Form 1
 
 __________ Form 2

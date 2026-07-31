@@ -4,15 +4,19 @@
 
 Provisions for Pre-existing Instruments
 
-(Not yet in operation)
-
 - Part 1 Preliminary
 
   - 1. Interpretation of Schedule 1 In this Schedule—
 
-    - pre-existing directive (原有指示) means an advance medical directive that was made before the commencement of Subdivision 1 of Division 1 of Part 2;
+    - pre-existing directive (原有指示) means an advance medical directive that was made before the commencement* of Subdivision 1 of Division 1 of Part 2;
 
-    - pre-existing order (原有命令) means a DNACPR order that was made before the commencement of Subdivision 1 of Division 2 of Part 3.
+    - pre-existing order (原有命令) means a DNACPR order that was made before the commencement# of Subdivision 1 of Division 2 of Part 3.
+
+  - Editorial Note:
+
+  - * | Commencement date: 31 July 2026.
+
+  - # | Commencement date: 31 July 2026.
 
 - Part 2 Pre-existing Directives
 
@@ -54,12 +58,24 @@ Provisions for Pre-existing Instruments
 
         - (d) the form set out in Appendix 1 or 2 to the Guidance for HA Clinicians on Advance Directives in Adults issued by the Hospital Authority on 2 July 2020.
 
-  - 3. Circumstances in which pre-existing directive regarded as having been revoked If circumstances that would constitute revocation of an advance medical directive under section 13 existed in relation to a pre-existing directive before the commencement of that section, the pre-existing directive is regarded as having been revoked under that section.
+  - 3. Circumstances in which pre-existing directive regarded as having been revoked If circumstances that would constitute revocation of an advance medical directive under section 13 existed in relation to a pre-existing directive before the commencement* of that section, the pre-existing directive is regarded as having been revoked under that section.
+
+  - Editorial Note:
+
+  - * Commencement date: 31 July 2026.
 
 - Part 3 Pre-existing Orders
 
   - 4. Pre-existing order regarded as made for purposes of section 29 if certain conditions met A pre-existing order is regarded, for the purposes of section 29, as made if all the conditions set out in sections 30, 31, 32 and 33 (relevant provisions) were met in relation to it when it was made as if the relevant provisions and Schedule 3 were in force then.
 
-  - 5. Circumstances in which pre-existing order regarded as having been revoked If circumstances that would constitute revocation of a DNACPR order under section 34 existed in relation to a pre-existing order before the commencement of sections 34 and 35, the pre-existing order is regarded as having been revoked under section 34.
+  - 5. Circumstances in which pre-existing order regarded as having been revoked If circumstances that would constitute revocation of a DNACPR order under section 34 existed in relation to a pre-existing order before the commencement* of sections 34 and 35, the pre-existing order is regarded as having been revoked under section 34.
 
-  - 6. Extension of effective period of pre-existing order before commencement of section 36 If section 36 was complied with in relation to an extension of the effective period (within the meaning of Part 3) of a pre-existing order before the commencement of that section, the effective period of the order is regarded as having been extended under that section.
+  - Editorial Note:
+
+  - * Commencement date: 31 July 2026.
+
+  - 6. Extension of effective period of pre-existing order before commencement* of section 36 If section 36 was complied with in relation to an extension of the effective period (within the meaning of Part 3) of a pre-existing order before the commencement of that section, the effective period of the order is regarded as having been extended under that section.
+
+  - Editorial Note:
+
+  - * Commencement date: 31 July 2026.
