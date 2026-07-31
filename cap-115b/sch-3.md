@@ -51,3 +51,5 @@
 - 32. The area within the Passenger Terminal Building at Heung Yuen Wai Boundary Control Point that is set aside as detention quarters for use by the Immigration Department. (L.N. 162 of 2018)
 
 - 33. The detention centre at 2nd floor of the Enforcement Tower of the Immigration Headquarters, 61 Po Yap Road, Tseung Kwan O. (L.N. 39 of 2024)
+
+- 34. The area within the Huanggang Port Hong Kong Port Area that is set aside as detention quarters for use by the Immigration Department. (L.N. 93 of 2026)
