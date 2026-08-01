@@ -30,9 +30,9 @@ Standards
 
 (b) | BS EN 71-2:2020 “Safety of toys—Part 2: Flammability”
 
-(c) | BS EN 71-3:2019 + A1:2021 “Safety of toys—Part 3: Migration of certain elements”
+(c) | BS EN 71-3:2019 + A2:2024 “Safety of toys—Part 3: Migration of certain elements”
 
-(d) | BS EN 71-4:2020 “Safety of toys—Part 4: Experimental sets for chemistry and related activities”
+(d) | BS EN 71-4:2020 + A1:2025 “Safety of toys—Part 4: Experimental sets for chemistry and related activities”
 
 (e) | BS EN 71-5:2015 “Safety of toys—Part 5: Chemical toys (sets) other than experimental sets”
 
@@ -44,7 +44,7 @@ Standards
 
 (ha) | BS EN 71-12:2016 “Safety of toys—Part 12: N-Nitrosamines and N-nitrosatable substances” (Added L.N. 17 of 2015)
 
-(hab) | BS EN 71-13:2021 + A1:2022 “Safety of toys—Part 13: Olfactory board games, cosmetic kits and gustative games” (Added L.N. 102 of 2017)
+(hab) | BS EN 71-13:2021 + A2:2024 “Safety of toys—Part 13: Olfactory board games, cosmetic kits and gustative games” (Added L.N. 102 of 2017)
 
 (hb) | BS EN 71-14:2018 “Safety of toys—Part 14: Trampolines for domestic use” (Added L.N. 7 of 2016)
 
@@ -54,4 +54,4 @@ Standards
 
 ASTM F963-23 “Standard consumer safety specification for toy safety”
 
-(Schedule 1 replaced 5 of 2010 s. 20. Amended L.N. 184 of 2011; 26 of 2012 s. 15; L.N. 30 of 2013; L.N. 17 of 2015; L.N. 7 of 2016; L.N. 102 of 2017; L.N. 63 of 2018; L.N. 49 of 2019; L.N. 19 of 2020; L.N. 23 of 2021; L.N. 20 of 2022; L.N. 17 of 2024; L.N. 21 of 2025)
+(Schedule 1 replaced 5 of 2010 s. 20. Amended L.N. 184 of 2011; 26 of 2012 s. 15; L.N. 30 of 2013; L.N. 17 of 2015; L.N. 7 of 2016; L.N. 102 of 2017; L.N. 63 of 2018; L.N. 49 of 2019; L.N. 19 of 2020; L.N. 23 of 2021; L.N. 20 of 2022; L.N. 17 of 2024; L.N. 21 of 2025; L.N. 23 of 2026)
