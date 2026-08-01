@@ -12,7 +12,7 @@ Educational establishment | Responsible body
 
 3. | The Hong Kong Polytechnic University established by The Hong Kong Polytechnic University Ordinance (Cap. 1075) | The Council of The Hong Kong Polytechnic University established under section 5 of The Hong Kong Polytechnic University Ordinance (Cap. 1075) (Amended 18 of 2014 s. 21)
 
-4. | Any post secondary college registered under the Post Secondary Colleges Ordinance (Cap. 320) | The Board of Governors (or Board of Trustees where no Board of Governors exists) or the College Council, according to which of them has the function concerned
+4. | Any registered college defined in section 2 of the Post Secondary Colleges Ordinance (Cap. 320) | The Board of Governors (Amended 28 of 2025 s. 42)
 
 5. | Any technical college or technical institute defined in section 2 of the Vocational Training Council Ordinance (Cap. 1130) | The Vocational Training Council established by section 4 of the Vocational Training Council Ordinance (Cap. 1130)
 

@@ -1872,7 +1872,7 @@ Election Committee
 
         - (a) institutions of higher education funded through the University Grants Committee;
 
-        - (b) post secondary colleges registered under the Post Secondary Colleges Ordinance (Cap. 320);
+        - (b) registered colleges as defined in the Post Secondary Colleges Ordinance (Cap. 320); (Amended 28 of 2025 s. 46)
 
         - (c) the Hong Kong Metropolitan University; (Amended 22 of 2021 s. 2)
 

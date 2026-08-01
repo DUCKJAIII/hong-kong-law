@@ -56,7 +56,7 @@
 
     - (x) the Hong Kong Metropolitan University established by the Hong Kong Metropolitan University Ordinance (Cap. 1145); (22 of 2021 s. 2)
 
-    - (xi) any Post Secondary College registered under the Post Secondary Colleges Ordinance (Cap. 320). (1 of 2004 s. 18)
+    - (xi) any registered college as defined in the Post Secondary Colleges Ordinance (Cap. 320). (1 of 2004 s. 18; 28 of 2025 s. 39)
 
 - Part 2
 

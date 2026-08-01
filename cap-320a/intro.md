@@ -1,4 +1,6 @@
-Post Secondary Colleges Regulations
+Post Secondary Colleges Regulation
+
+(28 of 2025 s. 21)
 
 (Cap. 320, section 12)
 

@@ -8,7 +8,7 @@ Educational Establishments
 
 - 2. Any school which is registered or provisionally registered under the Education Ordinance (Cap. 279).
 
-- 3. Any post secondary college registered under the Post Secondary Colleges Ordinance (Cap. 320).
+- 3. Any registered college defined in section 2 of the Post Secondary Colleges Ordinance (Cap. 320). (Amended 28 of 2025 s. 44)
 
 - 4. Lingnan University established by the Lingnan University Ordinance (Cap. 1165). (Replaced 54 of 1999 s. 36)
 

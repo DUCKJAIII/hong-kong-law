@@ -386,7 +386,7 @@ Monetary Authority | Crimes Ordinance (Cap. 200), sections 103(1) and 104(1).
 
 Monetary Authority | Financial Institutions (Resolution) Ordinance (Cap. 628). (23 of 2016 s. 205 and E.R. 2 of 2017)
 
-Permanent Secretary for Education | Post Secondary Colleges Ordinance (Cap. 320), sections 3, 8, 9, 11 and 12(2).
+Permanent Secretary for Education | Post Secondary Colleges Ordinance (Cap. 320), sections 3, 4A, 5, 5A, 6A, 6B, 6C and 12(2). (28 of 2025 s. 37)
 
 Principal Probation Officer | Probation of Offenders Rules (Cap. 298 sub. leg. A), rules 15, 20(2) and 21.
 
@@ -421,6 +421,8 @@ Secretary for Constitutional and Mainland Affairs | Personal Data (Privacy) Ordi
 Secretary for Culture, Sports and Tourism | Books Registration Ordinance (Cap. 142). (L.N. 144 of 2022)
 
 Secretary for Development | Buildings Ordinance (Cap. 123).
+
+Secretary for Education | Post Secondary Colleges Ordinance (Cap. 320), sections 4, 4A, 5, 6A, 6C and 8 and section 9(2)(a) of the Schedule. (28 of 2025 s. 37)
 
 Secretary for Education | Non-local Higher and Professional Education (Regulation) Ordinance (Cap. 493), section 8(1)(a)(ii)(B).
 

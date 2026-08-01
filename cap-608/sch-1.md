@@ -24,7 +24,7 @@ Education Institutions
 
 - 10. Lingnan University established by the Lingnan University Ordinance (Cap. 1165).
 
-- 11. Approved post secondary colleges registered under the Post Secondary Colleges Ordinance (Cap. 320).
+- 11. Registered colleges as defined in the Post Secondary Colleges Ordinance (Cap. 320). (Amended 28 of 2025 s. 48)
 
 - 12. Bodies established under section 6(2)(h) of the Vocational Training Council Ordinance (Cap. 1130).
 
