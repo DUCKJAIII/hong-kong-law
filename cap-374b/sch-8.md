@@ -26,11 +26,7 @@ The requirements as to which a candidate for a driving test shall satisfy an aut
 
 - 10. give signals in a clear and unmistakable manner at appropriate times to indicate his intended action;
 
-- 11. in the case of a candidate for a driving test to enable him to drive a taxi—
-
-  - (a) demonstrate that he is conversant with the regulations relating to the use of taxis; and
-
-  - (b) identify prominent places and the most appropriate routes between specified locations; (L.N. 95 of 1993)
+- 11. (Repealed L.N. 62 of 2026)
 
 - 12. in the case of a candidate for a driving test to enable him to drive a public light bus, private light bus, public bus, private bus, light goods vehicle, medium goods vehicle, heavy goods vehicle, articulated vehicle, or special purpose vehicle, fulfil such other requirements as the Commissioner may specify; (L.N. 259 of 1984; L.N. 195 of 1990)
 
