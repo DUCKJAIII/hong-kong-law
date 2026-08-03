@@ -32,6 +32,8 @@ under the Road Traffic Ordinance (Cap. 374) other than when hired to any person 
 
 4. | A registered taxi within the meaning of the Road Traffic Ordinance (Cap. 374) other than when hired to any person under regulation 38 of the Road Traffic (Public Service Vehicles) Regulations (Cap. 374 sub. leg. D).
 
+4A. | A ride-hailing vehicle (as defined by section 55A(1) of the Road Traffic Ordinance (Cap. 374)) that is in the course of providing ride-hailing passenger transport service within the meaning of section 2C(2) of that Ordinance. (Added 43 of 2025 s. 22)
+
 5. | A train operated on the Mass Transit Railway under the Mass Transit Railway Ordinance (Cap. 556). (Amended 13 of 2000 s. 65)
 
 6. | A train operated on the Kowloon-Canton Railway under the Kowloon-Canton Railway Corporation Ordinance (Cap. 372) at any time outside the Concession Period within the meaning of section 2(1) of the Mass Transit Railway Ordinance (Cap. 556). (Amended 11 of 2007 s. 36)
@@ -48,4 +50,4 @@ under the Road Traffic Ordinance (Cap. 374) other than when hired to any person 
 
 10. | Those parts of a ferry vessel operated under a franchise or a licence granted under the Ferry Services Ordinance (Cap. 104) opened, kept or used for or in connection with the carriage of passengers or to which the passengers have or are permitted to have access.
 
-(Added 9 of 1992 s. 16)
+(Schedule 1 added 9 of 1992 s. 16)
