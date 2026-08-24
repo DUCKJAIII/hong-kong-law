@@ -10,7 +10,7 @@ Specified Professionals
 
   - 2. A registered dentist within the meaning of the Dentists Registration Ordinance (Cap. 156).
 
-  - 3. An enrolled dental hygienist within the meaning of the Ancillary Dental Workers (Dental Hygienists) Regulations (Cap. 156 sub. leg. B).
+  - 3. A registered dental care professional as defined by section 2(1) of the Dentists Registration Ordinance (Cap. 156). (Replaced L.N. 53 of 2026)
 
   - 4. A registered medical practitioner within the meaning of the Medical Registration Ordinance (Cap. 161).
 
