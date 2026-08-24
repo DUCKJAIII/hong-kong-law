@@ -3,6 +3,7 @@ s-001.md
 s-002.md
 s-002A.md
 s-002B.md
+s-002C.md
 s-002D.md
 s-003.md
 s-004.md
@@ -84,6 +85,15 @@ s-014.md
 s-015.md
 s-015A.md
 s-015B.md
+s-015C.md
+s-015D.md
+s-015E.md
+s-015F.md
+s-015G.md
+s-015H.md
+s-015I.md
+s-015J.md
+s-015K.md
 s-016.md
 s-017.md
 s-018.md
@@ -95,6 +105,7 @@ s-023.md
 s-024.md
 s-025.md
 s-025A.md
+s-025B.md
 s-026.md
 s-027.md
 s-027A.md
@@ -113,6 +124,7 @@ s-033.md
 s-034.md
 sch-1.md
 sch-2.md
+sch-3.md
 sch-4.md
 sch-5.md
 sch-6.md
