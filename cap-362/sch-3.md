@@ -16,7 +16,7 @@ Exempt Persons
 
 - 4. A registered dentist, or a person with provisional registration, within the meaning of the Dentists Registration Ordinance (Cap. 156), or a person deemed to be a registered dentist under that Ordinance. (Replaced 22 of 2024 s. 132)
 
-- 5. A person whose name is recorded in the roll maintained under regulation 4(2) of the Ancillary Dental Workers (Dental Hygienists) Regulations (Cap. 156 sub. leg. B).
+- 5. A registered dental care professional as defined by section 2(1) of the Dentists Registration Ordinance (Cap. 156). (Replaced 22 of 2024 s. 132)
 
 - 6. A barrister, solicitor, foreign lawyer, foreign firm, Hong Kong firm or notary public, as defined by section 2(1) of the Legal Practitioners Ordinance (Cap. 159).
 
