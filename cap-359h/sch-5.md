@@ -12,6 +12,8 @@ Part 1
 
 2. A registered dentist while practising dentistry | 21(1)
 
+*2A. A registered dental hygienist or dental therapist within the meaning of the Dentists Registration Ordinance (Cap. 156) taking a radiograph intraorally or extraorally for the examination of the mouth, teeth or jaws of another person, or their associated structures in accordance with Schedule 3 to that Ordinance (33 of 2025 s. 156) | 21(1) and (2)
+
 2B. A dental surgery assistant as defined by Schedule 3 to the Radiation (Control of Irradiating Apparatus) Regulations (Cap. 303 sub. leg. B) taking a radiograph intraorally or extraorally for the examination of the mouth, teeth or jaws of another person, or their associated structures in accordance with Schedule 3 to those Regulations (33 of 2025 s. 156) | 21(1) and (2)
 
 3. A veterinary surgeon registered under the Veterinary Surgeons Registration Ordinance (Cap. 529) in relation to any treatment by him of an animal (L.N. 7 of 1999 ) | 21(1) and (2)
@@ -41,3 +43,7 @@ Part 2
 11. A medical clinic carried on by a corporation and registered under the Medical Clinics Ordinance (Cap. 343) | 20 and 21(1)
 
 12. The Chinese Medicine Hospital of Hong Kong (15 of 2025 s. 3; 33 of 2025 s. 156) | 20 and 21(1)
+
+Editorial Note:
+
+* | Addition of item 2A by the Supplementary Medical Professions (Amendment) Ordinance 2025 (33 of 2025) is partially commenced—see 33 of 2025 s. 1(4) and L.N. 54 of 2026.
