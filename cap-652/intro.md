@@ -2,4 +2,4 @@ An Ordinance to facilitate the recovery of payments under construction contracts
 
 [27 December 2024]
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 2 of 2026)

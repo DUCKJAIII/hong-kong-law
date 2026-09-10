@@ -12,7 +12,7 @@ Fees Payable under Fire Services (Registered Fire Engineers) Regulation
 
   - registered fire engineer (註冊消防工程師) has the meaning given by section 2 of the Registered Fire Engineers Regulation;
 
-  - Registered Fire Engineers Regulation (《註冊消防工程師規例》) means the Fire Services (Registered Fire Engineers) Regulation;
+  - Registered Fire Engineers Regulation (《註冊消防工程師規例》) means the Fire Services (Registered Fire Engineers) Regulation (Cap. 95 sub. leg. H); (E.R. 2 of 2026)
 
   - registration card (註冊證) has the meaning given by section 2 of the Registered Fire Engineers Regulation.
 

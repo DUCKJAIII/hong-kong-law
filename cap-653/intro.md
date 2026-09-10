@@ -2,4 +2,4 @@ An Ordinance to protect the security of the computer systems of Hong Kong’s cr
 
 [1 January 2026] L.N. 144 of 2025
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 2 of 2026)

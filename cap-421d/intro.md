@@ -1,5 +1,7 @@
 Rabies (Transponders on Imported Dogs) (Exemption) Notice
 
-(Made by the Director of Agriculture, Fisheries and Conservation under section 47(1) of the Rabies Ordinance (Cap. 421))
+(Cap. 421, section 47(1))
+
+(Enacting provision omitted—E.R. 2 of 2026)
 
 [1 August 2025]

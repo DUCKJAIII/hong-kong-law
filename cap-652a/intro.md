@@ -1,5 +1,7 @@
 Construction Industry Security of Payment Rules
 
-(Made by the Chief Judge under section 50 of the Construction Industry Security of Payment Ordinance (Cap. 652))
+(Cap. 652, section 50)
+
+(Enacting provision omitted—E.R. 2 of 2026)
 
 [5 September 2025]

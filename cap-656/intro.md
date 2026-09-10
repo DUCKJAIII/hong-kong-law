@@ -2,4 +2,4 @@ An Ordinance to provide for the supervision of activities involving stablecoins;
 
 [1 August 2025] L.N. 125 of 2025
 
-Enacted by the Legislative Council.
+(Enacting provision omitted—E.R. 2 of 2026)
