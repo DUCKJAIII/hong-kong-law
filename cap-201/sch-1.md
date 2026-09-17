@@ -290,13 +290,13 @@ Public Bodies
 
 141. | CMU OmniClear Limited. (Added L.N. 132 of 2025)
 
-142. | The registration committee as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation. (Added L.N. 173 of 2025)
+142. | The registration committee as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation (Cap. 95 sub. leg. H). (Added L.N. 173 of 2025. Amended E.R. 2 of 2026)
 
-143. | The interview board panel as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation, including an interview board as defined by that section. (Added L.N. 173 of 2025)
+143. | The interview board panel as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation (Cap. 95 sub. leg. H), including an interview board as defined by that section. (Added L.N. 173 of 2025. Amended E.R. 2 of 2026)
 
-144. | The disciplinary board panel as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation, including a disciplinary board as defined by that section. (Added L.N. 173 of 2025)
+144. | The disciplinary board panel as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation (Cap. 95 sub. leg. H), including a disciplinary board as defined by that section. (Added L.N. 173 of 2025. Amended E.R. 2 of 2026)
 
-145. | The appeal board panel as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation, including an appeal board as defined by that section. (Added L.N. 173 of 2025)
+145. | The appeal board panel as defined by section 2 of the Fire Services (Registered Fire Engineers) Regulation (Cap. 95 sub. leg. H), including an appeal board as defined by that section. (Added L.N. 173 of 2025. Amended E.R. 2 of 2026)
 
 146. | The appeal panel as defined by section 2(1) of the Basic Housing Units Ordinance (Cap. 658), including an appeal board as defined by that section. (Added 41 of 2025 s. 96 and E.R. 2 of 2025)
 
