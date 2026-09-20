@@ -2,16 +2,30 @@
 
 [ss. 22 & 43]
 
-Schedule of the First Energy Audit for Buildings without Certificate of Compliance Registration
+Interval of Energy Audit to be Carried Out under Section 22(1)
 
-(Format changes—E.R. 1 of 2017)
+(Schedule 5 replaced 24 of 2025 s. 19)
 
-Date of issue of occupation approval in respect of the building | Period within which the first energy audit must be carried out
+- Part 1 Definitions
 
-On or after 1 January 1988 | 12 months from the commencement of Part 4 of this Ordinance
+  - 1. In this Schedule—
 
-After 31 December 1977 but before 1 January 1988 | 24 months from the commencement of Part 4 of this Ordinance
+    - audit date (審核日期), in relation to a building (or a portion of a building) specified in Schedule 4, means the starting date of an energy audit that is carried out in respect of the central building services installations of the building (or the portion of the building) under section 22(1).
 
-After 31 December 1969 but before 1 January 1978 | 36 months from the commencement of Part 4 of this Ordinance
+- Part 2 Type 1 or 2 Building
 
-On or before 31 December 1969 | 48 months from the commencement of Part 4 of this Ordinance
+  - 2. For a building of type 1 or 2 specified in Schedule 4—
+
+  - Preceding audit date (including first audit date) | Period within which the next energy audit must be carried out
+
+  - Falls before the relevant date | 10 years after the preceding audit date
+
+  - Falls on or after the relevant date | 5 years after the preceding audit date
+
+- Part 3 Type 3, 4, 5, 6, 7, 8, 9, 10 or 11 Building
+
+  - 3. For a building of type 3, 4, 5, 6, 7, 8, 9, 10 or 11 specified in Schedule 4—
+
+  - Preceding audit date (including first audit date) | Period within which the next energy audit must be carried out
+
+  - Falls on or after the relevant date | 5 years after the preceding audit date
