@@ -288,9 +288,9 @@ Interpretation
 
     - settlement institution (交收機構) has the meaning given by section 2 of the Payment Systems and Stored Value Facilities Ordinance (Cap. 584); (Added 18 of 2015 s. 71)
 
-    - stablecoin licence (穩定幣牌照) means a licence as defined by section 2(1) of the Stablecoins Ordinance (17 of 2025); (Added 17 of 2025 s. 176)
+    - stablecoin licence (穩定幣牌照) means a licence as defined by section 2(1) of the Stablecoins Ordinance (Cap. 656); (Added 17 of 2025 s. 176. Amended E.R. 2 of 2026)
 
-    - stablecoin licensee (穩定幣持牌人) means a licensee as defined by section 2(1) of the Stablecoins Ordinance (17 of 2025); (Added 17 of 2025 s. 176)
+    - stablecoin licensee (穩定幣持牌人) means a licensee as defined by section 2(1) of the Stablecoins Ordinance (Cap. 656); (Added 17 of 2025 s. 176. Amended E.R. 2 of 2026)
 
     - SVF licensee (工具持牌人) means a person who is granted a licence under section 8F of the Payment Systems and Stored Value Facilities Ordinance (Cap. 584); (Added 18 of 2015 s. 71)
 
