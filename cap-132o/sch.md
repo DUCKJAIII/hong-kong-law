@@ -160,4 +160,6 @@
 
 - 79. The ground and first floors of Sham Shui Po Leisure and Cultural Building, 38 Sham Mong Road, Sham Shui Po, Kowloon. (L.N. 217 of 2021)
 
+- 80. The ground to third floors of Sai Wan Ho Complex, 63 Lei King Road, Sai Wan Ho, except to the extent used for or in connection with residential accommodation with the provision of care. (L.N. 80 of 2026)
+
 (Schedule replaced 78 of 1999 s. 7)
