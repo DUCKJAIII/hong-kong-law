@@ -14,7 +14,7 @@ Minimum Staffing Requirements
 
     - specified period (指明期間), in relation to a day, means the period from 6 a.m. to 10 p.m. on that day;
 
-    - staff member (員工) means a home manager, a nurse, a health worker, a care worker or an ancillary worker.
+    - staff member (員工) means a home manager, a nurse, a health and care practitioner, a health worker, a care worker or an ancillary worker. (L.N. 66 of 2026)
 
   - 2. Number of residents to be rounded up to next multiple If, in relation to a residential care home for PWDs—
 
@@ -32,9 +32,9 @@ Minimum Staffing Requirements
 
   - Item | Time | Minimum staffing requirement
 
-  - Nurse and Health Worker
+  - Nurse, Health and Care Practitioner and Health Worker (L.N. 66 of 2026)
 
-  - 1. | 13 hours within the specified period (12 of 2023 s. 106) | 1 health worker (on duty) for every 30 residents, and for this purpose, 1 nurse (on duty) is considered equivalent to 2 health workers (on duty)
+  - 1. | 13 hours within the specified period (12 of 2023 s. 106) | 1 health worker (on duty) for every 30 residents, and for this purpose, 1 nurse (on duty) or health and care practitioner (on duty) is considered equivalent to 2 health workers (on duty) (L.N. 66 of 2026)
 
   - Care Worker
 
@@ -58,11 +58,13 @@ Minimum Staffing Requirements
 
   - Item | Time | Minimum staffing requirement
 
-  - Nurse and Health Worker
+  - Nurse, Health and Care Practitioner and Health Worker (L.N. 66 of 2026)
 
-  - 1. | 6 hours within the specified period | (a) | 1 nurse (on duty); or
+  - 1. | 6 hours within the specified period | (a) | 1 nurse (on duty);
 
-  - (b) | 1 health worker (on duty) for every 60 residents
+  - (b) | 1 health and care practitioner (on duty); or
+
+  - (c) | 1 health worker (on duty) for every 60 residents (L.N. 66 of 2026)
 
   - Care Worker and Ancillary Worker
 
