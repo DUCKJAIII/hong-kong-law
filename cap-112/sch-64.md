@@ -34,6 +34,10 @@ OECD GloBE Rules Guidance
 
 - 11. | OECD/G20 Base Erosion and Profit Shifting Project: Tax Challenges Arising from the Digitalisation of the Economy—Administrative Guidance on the Global Anti-Base Erosion Model Rules (Pillar Two), Central Record of Legislation with Transitional Qualified Status | 31 March 2025 | Mar-2025 Administrative Guidance | 1 January 2025
 
+- 12. | OECD/G20 Base Erosion and Profit Shifting Project: Tax Challenges Arising from the Digitalisation of the Economy—Consolidated Commentary to the Global Anti-Base Erosion Model Rules (2025) (Added 8 of 2026 s. 29) | 9 May 2025 | 2025 Commentary | 1 January 2025
+
+- 13. | OECD/G20 Base Erosion and Profit Shifting Project: Tax Challenges Arising from the Digitalisation of the Economy—Global Anti-Base Erosion Model Rules (Pillar Two) Examples (Added 8 of 2026 s. 29) | 9 May 2025 | May-2025 Illustrative Examples | 1 January 2025
+
 - Part 2 Specified OECD GloBE Rules Guidance
 
 - Column 1 | Column 2 | Column 3 | Column 4
