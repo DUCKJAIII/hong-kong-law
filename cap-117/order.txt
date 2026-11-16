@@ -5,6 +5,8 @@ s-002A.md
 s-003.md
 s-004.md
 s-005.md
+s-005AA.md
+s-005AAB.md
 s-005A.md
 s-006.md
 s-007.md

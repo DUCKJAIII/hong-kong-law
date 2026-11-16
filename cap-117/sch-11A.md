@@ -26,7 +26,7 @@ Transactions and Transfers relating to Real Estate Investment Trusts
 
   - 1. A sale or purchase of a share or unit of a real estate investment trust.
 
-  - 2. A transaction that is deemed under section 19(1E)(a) or (12) to be a sale and purchase of Hong Kong stock where the stock involved is a share or unit of a real estate investment trust.
+  - 2. A transaction that is deemed under section 19(1E)(a), (1EA) or (12) to be a sale and purchase of Hong Kong stock where the stock involved is a share or unit of a real estate investment trust. (Amended 33 of 2024 s. 14)
 
 - Part 3 Transfers on which Stamp Duty under Head 2(3) in First Schedule is not Payable
 
