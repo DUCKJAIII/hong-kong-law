@@ -180,6 +180,12 @@ Securities and Futures Appeals Tribunal
 
 - 4. | Section 98(1) of this Ordinance | Withdrawal of an authorization.
 
+- 4AA. | Section 101AAG(6) of this Ordinance | Refusal to grant an approval to a person to provide securities registrar services. (Added 17 of 2021 s. 29)
+
+- 4AAB. | Section 101AAI(1) of this Ordinance | Imposition of any condition. (Added 17 of 2021 s. 29)
+
+- 4AAC. | Section 101AAI(4) of this Ordinance | Amendment or revocation of any condition, or imposition of any new condition. (Added 17 of 2021 s. 29)
+
 - 4A. | Section 101H(1)(a) or (b) of this Ordinance | Refusal to grant an exemption, or imposition of any condition. (Added 6 of 2014 s. 54)
 
 - 4B. | Section 101H(2)(a) or (b) of this Ordinance | Suspension or withdrawal of an exemption, or amendment of any condition. (Added 6 of 2014 s. 54)
@@ -330,7 +336,7 @@ Securities and Futures Appeals Tribunal
 
 - 50. | Section 160(8) of this Ordinance | Direction to pay any of the costs and expenses of any examination and audit.
 
-- 51. | Section 194(1)(i), (ii), (iii) or (iv) of this Ordinance | Exercise of power to revoke or suspend a licence or the approval of a person as a responsible officer, to publicly or privately reprimand a person, or to impose a prohibition on a person.
+- 51. | Section 194(1)(i), (ii), (iia), (iii) or (iv) of this Ordinance | Exercise of power to revoke or suspend a licence, the approval of an approved securities registrar or the approval of a person as a responsible officer, to publicly or privately reprimand a person, or to impose a prohibition on a person. (Amended 17 of 2021 s. 29)
 
 - 52. | Section 194(2) of this Ordinance | Order to pay a pecuniary penalty.
 
@@ -340,6 +346,8 @@ Securities and Futures Appeals Tribunal
 
 - 55. | Section 195(7) of this Ordinance | Revocation or suspension of the approval of a person as a responsible officer.
 
+- 55A. | Section 195A(1)(a) or (b) of this Ordinance | Revocation or suspension of the approval of a person to provide securities registrar services. (Added 17 of 2021 s. 29)
+
 - 56. | Section 196(1)(i), (ii) or (iii) of this Ordinance | Exercise of power to revoke or suspend any registration, to publicly or privately reprimand a person, or to impose a prohibition on a person.
 
 - 57. | Section 196(2) of this Ordinance | Order to pay a pecuniary penalty.
@@ -348,11 +356,13 @@ Securities and Futures Appeals Tribunal
 
 - 59. | Section 197(2) of this Ordinance | Revocation of any registration.
 
-- 60. | Section 202(1) of this Ordinance | Requirement to transfer records.
+- 60. | Section 202(1) or (1A) of this Ordinance | Requirement to transfer records. (Amended 17 of 2021 s. 29)
 
 - 61. | Section 203(1F) of this Ordinance | Imposition of any condition. (Amended 19 of 2015 s. 26)
 
-- 62. | Section 204(1)(a) or (b) of this Ordinance | Prohibition or requirement imposed on a licensed corporation concerning transactions, etc.
+- 61A. | Section 203AA(3) of this Ordinance | Imposition of any condition. (Added 17 of 2021 s. 29)
+
+- 62. | Section 204(1)(a) or (b) or (3)(a) or (b) of this Ordinance | Prohibition or requirement imposed on a licensed corporation or an approved securities registrar concerning business etc. (Amended 17 of 2021 s. 29)
 
 - 63. | Section 205(1)(a) or (b) of this Ordinance | Prohibition or requirement imposed on a licensed corporation concerning relevant property.
 
@@ -385,6 +395,12 @@ Securities and Futures Appeals Tribunal
 - 77. | Section 8(6) of the Securities and Futures (Disclosure of Interests-Securities Borrowing and Lending) Rules (Cap. 571 sub. leg. X) | Withdrawal of an approval. (Added L.N. 231 of 2002)
 
 - 78. | Section 4(4)(c) of the Securities and Futures (Contracts Limits and Reportable Positions) Rules (Cap. 571 sub. leg. Y) | Refusal to give notice. (Added L.N. 231 of 2002)
+
+- 79. | Rule 25(2) of the Securities and Futures (Approved Securities Registrars) Rules | Refusal to give a permission. (Added L.N. 14 of 2025)
+
+- 80. | Rule 29(1) of the Securities and Futures (Approved Securities Registrars) Rules | Requirement to appoint a skilled person to make a report on an applicable matter and to submit the report. (Added L.N. 14 of 2025)
+
+- 81. | Rule 29(3)(b) of the Securities and Futures (Approved Securities Registrars) Rules | Requirement to pay any of the costs and expenses incurred in making a report on an applicable matter. (Added L.N. 14 of 2025)
 
   - Division 2—Specified Decisions Made by Monetary Authority
 
@@ -454,6 +470,10 @@ Securities and Futures Appeals Tribunal
 
 - 2. | A specified decision set out in item 4 of Division 1 of Part 2. | Section 98(6) of this Ordinance.
 
+- 2AA. | A specified decision set out in item 4AAB of Division 1 of Part 2. | Section 101AAI(3) of this Ordinance. (Added 17 of 2021 s. 29)
+
+- 2AAB. | A specified decision set out in item 4AAC of Division 1 of Part 2. | Section 101AAI(5) of this Ordinance. (Added 17 of 2021 s. 29)
+
 - 2A. | A specified decision set out in item 4E of Division 1 of Part 2. | Section 101J(7) of this Ordinance. (Added 6 of 2014 s. 54)
 
 - 2B. | A specified decision set out in item 4F of Division 1 of Part 2. | Section 101J(8) of this Ordinance. (Added 6 of 2014 s. 54)
@@ -462,7 +482,7 @@ Securities and Futures Appeals Tribunal
 
 - 2D. | A specified decision set out in item 15E of Division 1 of Part 2. | Section 112ZF(4) of this Ordinance. (Replaced 21 of 2020 s. 124)
 
-- 2E | A specified decision set out in item 15L of Division 1 of Part 2. | Section 112ZJ(5) of this Ordinance. (Added 21 of 2020 s. 124)
+- 2E. | A specified decision set out in item 15L of Division 1 of Part 2. | Section 112ZJ(5) of this Ordinance. (Added 21 of 2020 s. 124)
 
 - 2F. | A specified decision set out in item 15M of Division 1 of Part 2. | Section 112ZJ(7) of this Ordinance. (Added 21 of 2020 s. 124)
 
@@ -489,6 +509,8 @@ Securities and Futures Appeals Tribunal
 - 12. | A specified decision set out in item 45 or 46 of Division 1 of Part 2. | Section 147(8) of this Ordinance.
 
 - 13. | A specified decision set out in item 61 of Division 1 of Part 2. | Section 203(3) of this Ordinance.
+
+- 13A. | A specified decision set out in item 61A of Division 1 of Part 2. | Section 203AA(7) of this Ordinance. (Added 17 of 2021 s. 29)
 
 - 14. | A specified decision set out in item 62, 63, 64 or 65 of Division 1 of Part 2. | Section 209(1) of this Ordinance.
 
