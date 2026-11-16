@@ -12,7 +12,13 @@ Matters Excluded from Application of Sections 5, 5A, 6, 7, 8 and 17 of this Ordi
 
 - 3. The creation, execution, variation or revocation of a power of attorney.
 
-- 4. The making, execution or making and execution of any instrument which is required to be stamped or endorsed under the Stamp Duty Ordinance (Cap. 117) other than a contract note to which an agreement under section 5A of that Ordinance relates.
+- 4. The making, execution or making and execution of any instrument which is required to be stamped or endorsed under the Stamp Duty Ordinance (Cap. 117), other than— (Amended 17 of 2021 s. 65)
+
+  - (a) a contract note to which an agreement under section 5A of that Ordinance relates;
+
+  - (b) a contract note that is stamped under section 5AA(2) of that Ordinance; and
+
+  - (c) a contract note that is regarded as having been executed under section 19(1H) of that Ordinance. (Amended 17 of 2021 s. 65 and 33 of 2024 s. 15)
 
 - 5. Government conditions of grant and Government leases.
 
