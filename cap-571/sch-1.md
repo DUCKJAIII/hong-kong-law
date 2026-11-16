@@ -1,6 +1,6 @@
 # Schedule 1
 
-[ss. 2, 19, 66, 101A, 102, 164, 171, 174, 175, 202, 381E, 392A & 406 & Schs. 9 & 10] (Amended 8 of 2011 s. 14; 6 of 2014 s. 52)
+[ss. 2, 19, 66, 101AAM, 101A, 102, 164, 171, 174, 175, 202, 381E, 392A & 406 & Schs. 9 & 10] (Amended 8 of 2011 s. 14; 6 of 2014 s. 52; 17 of 2021 s. 27)
 
 Interpretation and General Provisions
 
@@ -17,6 +17,8 @@ Interpretation and General Provisions
     - affiliated operational entity (相聯營運實體) has the meaning given by section 2(1) of the Financial Institutions (Resolution) Ordinance (Cap. 628); (Added 23 of 2016 s. 221. Amended E.R. 2 of 2017)
 
     - approved money broker (核准貨幣經紀) has the meaning given by section 2(1) of the Banking Ordinance (Cap. 155); (Added 6 of 2014 s. 52)
+
+    - approved securities registrar (核准證券登記機構) means a person approved under section 101AAG(6) of this Ordinance to provide securities registrar services; (Added 17 of 2021 s. 27)
 
     - associate (有聯繫者), in relation to a person, means—
 
@@ -134,11 +136,15 @@ Interpretation and General Provisions
 
     - clearing obligation (結算責任) has the meaning given by section 101A of this Ordinance; (Added 6 of 2014 s. 52)
 
-    - clearing participant (結算所參與者) means a person—
+    - clearing participant (結算所參與者)—
 
-      - (a) who, in accordance with the rules of a recognized clearing house, may participate in one or more of the services provided by the clearing house in its capacity as a clearing house; and
+      - (a) means a person—
 
-      - (b) whose name is entered in a list, roll or register kept by that recognized clearing house as a person who may participate in one or more of the services provided by that clearing house;
+        - (i) who, in accordance with the rules of a recognized clearing house, may participate in one or more of the services provided by the clearing house in its capacity as a clearing house; and
+
+        - (ii) whose name is entered in a list, roll or register kept by the clearing house as a person who may participate in one or more of the services provided by the clearing house; but
+
+      - (b) does not include a registrar participant; (Replaced 17 of 2021 s. 27)
 
     - client (客戶), in relation to an intermediary, means a person for whom the intermediary provides a service the provision of which constitutes a regulated activity, and—
 
@@ -598,11 +604,15 @@ Interpretation and General Provisions
 
         - (B) to facilitate the provision by the registered institution of financial accommodation under an arrangement that confers on the registered institution a collateral interest in the property;
 
+    - Part IIIAA rules (《第IIIAA部規則》) means rules made under section 101AAM of this Ordinance; (Added 17 of 2021 s. 27)
+
     - performance (執行), in relation to a function, includes discharge and exercise;
 
     - possession (管有), in relation to any matter, includes custody, control and power of or over the matter;
 
     - prescribed person (訂明人士) has the meaning given by section 101A of this Ordinance; (Added 6 of 2014 s. 52)
+
+    - prescribed securities (訂明證券)—see section 101AA of this Ordinance; (Added 17 of 2021 s. 27)
 
     - printed licence (印刷本牌照) means a certificate printed on paper or in any other physical form certifying the grant of a licence (whether issued before, on or after the commencement date§ of Part 2 of the Securities and Futures (Amendment) Ordinance 2015 (19 of 2015)); (Added 19 of 2015 s. 12)
 
@@ -710,6 +720,12 @@ Interpretation and General Provisions
 
     - Registrar of Companies (公司註冊處處長) means the Registrar of Companies appointed under section 21(1) of the Companies Ordinance (Cap. 622); (Amended 28 of 2012 ss. 912 & 920)
 
+    - registrar participant (登記機構參與者) means a person—
+
+      - (a) who, in accordance with the rules of a recognized clearing house, may send instructions to, and receive instructions from, the clearing house (or its nominee) to facilitate the transfer of legal title to prescribed securities; and
+
+      - (b) whose name is entered in a list, roll or register kept by the clearing house as a person who may send instructions to, and receive instructions from, the clearing house (or its nominee) to facilitate the transfer of legal title to prescribed securities; (Added 17 of 2021 s. 27)
+
     - regulated activity (受規管活動) means any of the regulated activities specified in Part 1 of Schedule 5 to this Ordinance, and a reference to a type of regulated activity by number shall be construed as a reference to the type of regulated activity of that number as specified in that Part;
 
     - regulated investment agreement (受規管投資協議) means an agreement the purpose or effect, or pretended purpose or effect, of which is to provide, whether conditionally or unconditionally, to any party to the agreement a profit, income or other returns calculated by reference to changes in the value of any property, but does not include an interest in a collective investment scheme;
@@ -800,7 +816,7 @@ Interpretation and General Provisions
 
       - (b) in relation to a recognized clearing house, means the rules, regulations and directions, by whatever name they may be called and wherever contained, governing—
 
-        - (i) its clearing participants;
+        - (i) its clearing participants or registrar participants; (Amended 17 of 2021 s. 27)
 
         - (ii) the persons who may participate in any of the services it provides;
 
@@ -908,6 +924,14 @@ Interpretation and General Provisions
 
     - securities margin financing (證券保證金融資) has the meaning assigned to it by Part 2 of Schedule 5 to this Ordinance;
 
+    - securities registrar service (證券登記機構服務), in relation to any prescribed securities, means—
+
+      - (a) the maintenance in Hong Kong of a register of holders of the prescribed securities;
+
+      - (b) the provision and operation of a UNSRT system in respect of the prescribed securities; or
+
+      - (c) any other service specified in the Part IIIAA rules; (Added 17 of 2021 s. 27)
+
     - served (送達) includes given;
 
     - shadow director (幕後董事) means a person in accordance with whose directions or instructions the directors of a corporation are accustomed or obliged to act, but a person shall not be regarded as a shadow director by reason only of the fact that the directors act on advice given by him in a professional capacity;
@@ -978,6 +1002,8 @@ Interpretation and General Provisions
 
     - trading right (交易權), in relation to a recognized exchange company, means a right to be eligible to trade through that exchange company or on a recognized stock market or a recognized futures market operated by that exchange company and entered as such a right in a list, roll or register kept by that exchange company.
 
+    - UNSRT system (無紙證券登記及轉讓系統)—see section 101AAB of this Ordinance; (Added 17 of 2021 s. 27)
+
     - within scope financial institution (受涵蓋金融機構) has the meaning given by section 2(1) of the Financial Institutions (Resolution) Ordinance (Cap. 628). (Added 23 of 2016 s. 221. Amended E.R. 2 of 2017)
 
   - (Amended 23 of 2004 s. 56; 30 of 2004 s. 3; 28 of 2012 ss. 912 & 920)
@@ -1043,6 +1069,14 @@ Interpretation and General Provisions
       - (j) any interests, rights or property prescribed, or of a class or description prescribed, by notice under section 392 of this Ordinance as not being regarded as structured products in accordance with the notice.
 
   - (Added 8 of 2011 s. 14)
+
+  - 1AB. How to determine whether prescribed securities are in uncertificated form or in certificated form For the purposes of this Ordinance, prescribed securities—
+
+    - (a) are in uncertificated form if they are recorded in accordance with the Part IIIAA rules in the register of holders concerned as being held in uncertificated form; and
+
+    - (b) are in certificated form if they are not in uncertificated form.
+
+  - (Added 17 of 2021 s. 27)
 
   - 1B. Meaning of OTC derivative product
 

@@ -14,6 +14,12 @@ Fees relating to Part III of Ordinance
 
 2. | Prescribed fee payable under section 99(5)(b) of the Ordinance for a copy of an entry in or extract of a register maintained under section 99 of the Ordinance | $9 per page
 
+Fees relating to Part IIIAA of Ordinance
+
+2AA. | Prescribed fee payable under section 101AAG(3)(c) of the Ordinance on an application for approval to provide securities registrar services (17 of 2021 s. 68) | $10,000
+
+2AAB. | Prescribed fee payable under section 101AAL(4)(b) of the Ordinance for a copy of an entry in or extract of a register maintained under section 101AAL of the Ordinance (17 of 2021 s. 68) | $9 per page
+
 Fees relating to Part IIIA of Ordinance
 
 2A. | Prescribed fee payable under section 101J(1) of the Ordinance on an application for designation as a central counterparty (L.N. 32 of 2016) | $10,000

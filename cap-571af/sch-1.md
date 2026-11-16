@@ -12,6 +12,10 @@ Fees relating to Part III of Ordinance
 
 1. | Annual fee payable in respect of authorization of the provision of automated trading services under section 95(2) of the Ordinance | $10,000
 
+Fees relating to Part IIIAA of Ordinance
+
+1AA. | Annual fee payable in respect of approval of an approved securities registrar under section 101AAG(6) of the Ordinance (17 of 2021 s. 67) | $10,000
+
 Fees relating to Part IIIA of Ordinance
 
 1A. | Annual fee payable in respect of designation as a central counterparty under section 101J(1)(a) of the Ordinance (L.N. 32 of 2016) | $10,000

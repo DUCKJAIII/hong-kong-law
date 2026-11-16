@@ -64,7 +64,7 @@ Transactions and Transfers Relating to Exchange Traded Funds
 
   - 1. A sale or purchase of a share or unit of an exchange traded fund.
 
-  - 2. A transaction that is deemed under section 19(1E)(a) or (12) to be a sale and purchase of Hong Kong stock where the stock involved is a share or unit of an exchange traded fund.
+  - 2. A transaction that is deemed under section 19(1E)(a), (1EA) or (12) to be a sale and purchase of Hong Kong stock where the stock involved is a share or unit of an exchange traded fund. (Amended 17 of 2021 s. 61)
 
   - 3. Each of the following transactions that is made for the allotment of a share or unit of an exchange traded fund—
 

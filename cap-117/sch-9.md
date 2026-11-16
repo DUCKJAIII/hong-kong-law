@@ -16,7 +16,7 @@ Part 2 Transactions to which Section 19(1) does not Apply
 
 1. A sale or purchase of a regulatory capital security.
 
-2. A transaction that is deemed under section 19(1E)(a) or (12) to be a sale and purchase of Hong Kong stock where the stock involved is a regulatory capital security.
+2. A transaction that is deemed under section 19(1E)(a), (1EA) or (12) to be a sale and purchase of Hong Kong stock where the stock involved is a regulatory capital security. (Amended 17 of 2021 s. 62)
 
 Part 3 Transfers on which Stamp Duty under Head 2(3) in First Schedule is not Payable
 

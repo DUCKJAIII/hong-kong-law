@@ -20,7 +20,7 @@ Scope of Sections 7, 8, 9 and 12
 
   - (e) any contract so far as it relates to the creation or transfer of securities or of any right or interest in securities; (Amended 68 of 1992 s. 20)
 
-  - (f) any contract so far as it relates to a person specified in that contract being a clearing participant within the meaning of section 1 of Part 1 of Schedule 1 to the Securities and Futures Ordinance (Cap. 571), and includes any other contract entered into by that person— (Amended 62 of 1995 s. 12; 5 of 2002 s. 407)
+  - (f) any contract so far as it relates to a person specified in that contract being a clearing participant or a registrar participant (both as defined by section 1 of Part 1 of Schedule 1 to the Securities and Futures Ordinance (Cap. 571)), and includes any other contract entered into by that person— (Amended 62 of 1995 s. 12; 5 of 2002 s. 407; 17 of 2021 s. 51)
 
     - (i) which is required by that first-mentioned contract to be so entered into; and
 
