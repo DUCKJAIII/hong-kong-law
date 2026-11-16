@@ -368,6 +368,22 @@ Regulated Activities
 
     - (xia) being an open-ended fund company, issues any advertisement, invitation or document in respect of the shares in the company; (Added 16 of 2016 s. 21)
 
+    - (xib) is an approved securities registrar and, solely for the purposes of providing any service in connection with a public offer of prescribed securities (as described in rule 3(1)(a) of the Securities and Futures (Approved Securities Registrars) Rules), the person—
+
+      - (A) makes available (whether by providing copies of, facilitating access to, or otherwise)—
+
+        - (I) a prospectus referred to in paragraph (vii), (ix)(A) or (x) in respect of the public offer;
+
+        - (II) a document referred to in paragraph (viii) or (ix)(B) in respect of the public offer;
+
+        - (III) an advertisement, invitation or document referred to in paragraph (xi) or (xia) in respect of the public offer; or
+
+        - (IV) any means for making an application for the prescribed securities pursuant to the public offer;
+
+      - (B) receives, processes or confirms an application for the prescribed securities made pursuant to the public offer; or
+
+      - (C) provides or operates an electronic platform (regardless of whether the platform provides any other function) through which an application for the prescribed securities may be made pursuant to the public offer; (Added L.N. 19 of 2025)
+
     - (xii) is a trust company registered under Part 8 of the Trustee Ordinance (Cap. 29) acting as an agent for a collective investment scheme which, by performing the act, is carrying out its functions of distributing application forms, redemption notices, conversion notices and contract notes, receiving money and issuing receipts on behalf of its principal;
 
     - (xiii) is licensed or registered for Type 4 or Type 6 regulated activity and, solely for the purposes of carrying on that regulated activity, he issues a document under section 175(1)(a)(i) or (ii) of this Ordinance, the content of which complies with the requirements of section 175(1)(b) and (c) of this Ordinance; (Amended L.N. 197 of 2005)
