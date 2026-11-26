@@ -18,7 +18,7 @@
 
 - 4. New Territories East Psychiatric Observation Unit The following parts of the Tai Po Hospital, Chuen On Road, Tai Po (collectively known as the New Territories East Psychiatric Observation Unit)—
 
-  - (a) Ward 1DL on the first floor of the Main Block;
+  - (a) Wards 1CR, 1CL and 1DL on the first floor of the Main Block; (L.N. 109 of 2026)
 
   - (b) Wards 2AR, 2AL, 2BR, 2BL, 2CR, 2CL, 2DR and 2DL on the second floor of the Main Block. (L.N. 106 of 2022)
 
