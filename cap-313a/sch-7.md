@@ -12,7 +12,7 @@ Special Anchorages
 
   - (i) | latitude | 22°18.258΄ | north,
 
-  - longitude | 114°12.147 | east;
+  - longitude | 114°12.147΄ | east;
 
   - (ii) | latitude | 22°17.975΄ | north,
 
@@ -34,27 +34,21 @@ Special Anchorages
 
   - (b) Western Quarantine Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (i) | latitude | 22°18.858΄ | north,
+  - (i) | latitude | 22°17.617´ | north,
 
-  - longitude | 114°06.197΄ | east; (L.N. 123 of 2002)
+  - longitude | 114°06.937´ | east;
 
-  - (ii) | latitude | 22°18.325΄ | north,
+  - (ii) | latitude | 22°17.923´ | north,
 
-  - longitude | 114°05.914΄ | east; (L.N. 123 of 2002)
+  - longitude | 114°07.114΄ | east;
 
-  - (iii) | latitude | 22°17.825΄ | north,
+  - (iii) | latitude | 22°17.617΄ | north,
 
-  - longitude | 114°05.964΄ | east; (L.N. 123 of 2002)
+  - longitude | 114°07.309΄ | east. (L.N. 103 of 2026)
 
-  - (iv) | latitude | 22°18.409΄ | north,
+  - (iv)-(v) | (Repealed L.N. 103 of 2026)
 
-  - longitude | 114°06.515΄ | east; (L.N. 123 of 2002)
-
-  - (v) | latitude | 22°19.000΄ | north,
-
-  - longitude | 114°06.459΄ | east. (L.N. 123 of 2002)
-
-  - (vi)-(vii) (Repealed L.N. 123 of 2002)
+  - (vi)-(vii) | (Repealed L.N. 123 of 2002)
 
   - (L.N. 303 of 1994)
 
@@ -94,45 +88,27 @@ Special Anchorages
 
   - (c) Western Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (i) | latitude | 22°18.409´ | north,
+  - (i) | latitude | 22°18.932΄ | north,
 
-  - longitude | 114°06.515´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.295΄ | east;
 
-  - (ii) | latitude | 22°19.000´ | north,
+  - (ii) | latitude | 22°18.773΄ | north,
 
-  - longitude | 114°06.459´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.606΄ | east;
 
-  - (iii) | latitude | 22°19.185´ | north,
+  - (iii) | latitude | 22°18.408΄ | north,
 
-  - longitude | 114°06.798´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.395΄ | east;
 
-  - (iv) | latitude | 22°18.900´ | north,
+  - (iv) | latitude | 22°18.625΄ | north,
 
-  - longitude | 114°07.356´ | east; (L.N. 180 of 2017)
+  - longitude | 114°06.968΄ | east. (L.N. 103 of 2026)
 
-  - (v) | latitude | 22°18.383´ | north,
-
-  - longitude | 114°06.867´ | east. (L.N. 180 of 2017)
+  - (v) | (Repealed L.N. 103 of 2026)
 
   - (vi) | (Repealed L.N. 180 of 2017)
 
-  - (d) Rocky Harbour Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
-
-  - (i) | latitude | 22°20.708΄ | north,
-
-  - longitude | 114°20.298΄ | east;
-
-  - (ii) | latitude | 22°20.708΄ | north,
-
-  - longitude | 114°20.598΄ | east;
-
-  - (iii) | latitude | 22°20.425΄ | north,
-
-  - longitude | 114°20.598΄ | east;
-
-  - (iv) | latitude | 22°20.425΄ | north,
-
-  - longitude | 114°20.298΄ | east. (L.N. 124 of 2024)
+  - (d) (Repealed L.N. 103 of 2026)
 
   - (e) Junk Bay Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
@@ -152,41 +128,7 @@ Special Anchorages
 
   - longitude | 114°14.914΄ | east. (L.N. 129 of 1996; L.N. 124 of 2024)
 
-  - (f) Mirs Bay Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
-
-  - (i) | latitude | 22°32.208΄ | north,
-
-  - longitude | 114°22.148΄ | east;
-
-  - (ii) | latitude | 22°32.208΄ | north,
-
-  - longitude | 114°23.148΄ | east;
-
-  - (iii) | latitude | 22°31.208΄ | north,
-
-  - longitude | 114°23.148΄ | east;
-
-  - (iv) | latitude | 22°31.208΄ | north,
-
-  - longitude | 114°22.148΄ | east. (L.N. 292 of 1986; L.N. 124 of 2024)
-
-  - (g) South Lamma Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
-
-  - (i) | latitude | 22°10.308΄ | north,
-
-  - longitude | 114°08.947΄ | east;
-
-  - (ii) | latitude | 22°09.408΄ | north,
-
-  - longitude | 114°08.947΄ | east;
-
-  - (iii) | latitude | 22°09.408΄ | north,
-
-  - longitude | 114°08.147΄ | east;
-
-  - (iv) | latitude | 22°10.308΄ | north,
-
-  - longitude | 114°08.147΄ | east. (L.N. 97 of 1987; L.N. 124 of 2024)
+  - (f)-(g) (Repealed L.N. 103 of 2026)
 
   - (h) Reserved Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
@@ -205,6 +147,106 @@ Special Anchorages
   - (iv) | latitude | 22°17.225΄ | north,
 
   - longitude | 114°05.464΄ | east. (L.N. 303 of 1994; L.N. 124 of 2024)
+
+  - (i) Hei Ling Chau Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°14.058΄ | north,
+
+  - longitude | 114°02.964΄ | east;
+
+  - (ii) | latitude | 22°14.838΄ | north,
+
+  - longitude | 114°03.862΄ | east;
+
+  - (iii) | latitude | 22°14.533΄ | north,
+
+  - longitude | 114°04.427΄ | east;
+
+  - (iv) | latitude | 22°13.520΄ | north,
+
+  - longitude | 114°03.980΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (j) South-east Lamma Dangerous Goods Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°10.308΄ | north,
+
+  - longitude | 114°08.872΄ | east;
+
+  - (ii) | latitude | 22°10.308΄ | north,
+
+  - longitude | 114°10.146΄ | east;
+
+  - (iii) | latitude | 22°10.046΄ | north,
+
+  - longitude | 114°10.780΄ | east;
+
+  - (iv) | latitude | 22°09.408΄ | north,
+
+  - longitude | 114°11.117΄ | east;
+
+  - (v) | latitude | 22°09.408΄ | north,
+
+  - longitude | 114°08.872΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (k) Kellett Dangerous Goods Anchorage No. 1 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°18.858΄ | north,
+
+  - longitude | 114°06.197΄ | east;
+
+  - (ii) | latitude | 22°19.185΄ | north,
+
+  - longitude | 114°06.798΄ | east;
+
+  - (iii) | latitude | 22°18.932΄ | north,
+
+  - longitude | 114°07.295΄ | east;
+
+  - (iv) | latitude | 22°18.318΄ | north,
+
+  - longitude | 114°06.642΄ | east;
+
+  - (v) | latitude | 22°18.507΄ | north,
+
+  - longitude | 114°06.610΄ | east;
+
+  - (vi) | latitude | 22°18.719΄ | north,
+
+  - longitude | 114°06.486΄ | east;
+
+  - (vii) | latitude | 22°18.719΄ | north,
+
+  - longitude | 114°06.123΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (l) Kellett Dangerous Goods Anchorage No. 2 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°17.617΄ | north,
+
+  - longitude | 114°06.763΄ | east;
+
+  - (ii) | latitude | 22°17.617΄ | north,
+
+  - longitude | 114°06.937΄ | east;
+
+  - (iii) | latitude | 22°18.408΄ | north,
+
+  - longitude | 114°07.395΄ | east;
+
+  - (iv) | latitude | 22°18.625΄ | north,
+
+  - longitude | 114°06.968΄ | east;
+
+  - (v) | latitude | 22°18.318΄ | north,
+
+  - longitude | 114°06.642΄ | east.
+
+  - (L.N. 103 of 2026)
 
 - 3. Service Anchorages
 
@@ -366,105 +408,81 @@ Special Anchorages
 
   - longitude | 114°04.730΄ | east. (L.N. 124 of 2024)
 
-  - (h) Yau Ma Tei Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
-
-  - (i) | latitude | 22°18.992΄ | north,
-
-  - longitude | 114°08.747΄ | east;
-
-  - (ii) | latitude | 22°19.108΄ | north,
-
-  - longitude | 114°08.864΄ | east;
-
-  - (iii) | latitude | 22°19.092΄ | north,
-
-  - longitude | 114°09.064΄ | east;
-
-  - (iv) | latitude | 22°18.008΄ | north,
-
-  - longitude | 114°09.064΄ | east;
-
-  - (v) | latitude | 22°18.008΄ | north,
-
-  - longitude | 114°08.747΄ | east. (L.N. 270 of 1999; L.N. 124 of 2024)
+  - (h) (Repealed L.N. 103 of 2026)
 
   - (i) Kellett Anchorage No. 1 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (i) | latitude | 22°17.825´ | north,
+  - (i) | latitude | 22°18.507΄ | north,
 
-  - longitude | 114°05.964´ | east; (L.N. 180 of 2017)
+  - longitude | 114°06.610΄ | east;
 
-  - (ii) | latitude | 22°17.617´ | north,
+  - (ii) | latitude | 22°18.719΄ | north,
 
-  - longitude | 114°06.086´ | east; (L.N. 180 of 2017)
+  - longitude | 114°06.486΄ | east;
 
-  - (iii) | latitude | 22°17.617´ | north,
+  - (iii) | latitude | 22°18.719΄ | north,
 
-  - longitude | 114°06.590´ | east; (L.N. 180 of 2017)
+  - longitude | 114°06.123΄ | east;
 
-  - (iv) | latitude | 22°17.901´ | north,
+  - (iv) | latitude | 22°18.325΄ | north,
 
-  - longitude | 114°06.478´ | east; (L.N. 180 of 2017)
+  - longitude | 114°05.914΄ | east;
 
-  - (v) | latitude | 22°18.339´ | north,
+  - (v) | latitude | 22°17.825΄ | north,
 
-  - longitude | 114°06.449´ | east. (L.N. 180 of 2017)
+  - longitude | 114°05.964΄ | east; (L.N. 103 of 2026)
+
+  - (vi) | latitude | 22°17.617΄ | north,
+
+  - longitude | 114°06.086΄ | east; (L.N. 103 of 2026)
+
+  - (vii) | latitude | 22°17.617΄ | north,
+
+  - longitude | 114°06.763΄ | east. (L.N. 103 of 2026)
 
   - (j) Kellett Anchorage No. 2 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (i) | latitude | 22°18.383´ | north,
+  - (i) | latitude | 22°17.923΄ | north,
 
-  - longitude | 114°06.867´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.114΄ | east;
 
-  - (ii) | latitude | 22°18.708´ | north,
+  - (ii) | latitude | 22°17.617΄ | north,
 
-  - longitude | 114°07.174´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.309΄ | east;
 
-  - (iii) | latitude | 22°18.512´ | north,
+  - (iii) | latitude | 22°17.788΄ | north,
 
-  - longitude | 114°07.549´ | east; (L.N. 180 of 2017)
+  - longitude | 114°08.148΄ | east;
 
-  - (iv) | latitude | 22°17.789´ | north,
+  - (iv) | latitude | 22°18.550΄ | north,
 
-  - longitude | 114°08.147´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.477΄ | east. (L.N. 103 of 2026)
 
-  - (v) | latitude | 22°17.617´ | north,
-
-  - longitude | 114°07.309´ | east; (L.N. 180 of 2017)
-
-  - (vi) | latitude | 22°17.617´ | north,
-
-  - longitude | 114°07.024´ | east; (L.N. 180 of 2017)
-
-  - (vii) | latitude | 22°17.983´ | north,
-
-  - longitude | 114°07.024´ | east. (L.N. 180 of 2017)
+  - (v)-(vii) | (Repealed L.N. 103 of 2026)
 
   - (k) Kellett Anchorage No. 3 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (i) | latitude | 22°18.708´ | north,
+  - (i) | latitude | 22°17.788΄ | north,
 
-  - longitude | 114°07.174´ | east; (L.N. 180 of 2017)
+  - longitude | 114°08.148΄ | east;
 
-  - (ii) | latitude | 22°18.900´ | north,
+  - (ii) | latitude | 22°18.550΄ | north,
 
-  - longitude | 114°07.356´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.477΄ | east;
 
-  - (iii) | latitude | 22°18.722´ | north,
+  - (iii) | latitude | 22°18.773΄ | north,
 
-  - longitude | 114°07.707´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.606΄ | east;
 
-  - (iv) | latitude | 22°17.845´ | north,
+  - (iv) | latitude | 22°18.722΄ | north,
 
-  - longitude | 114°08.425´ | east; (L.N. 180 of 2017)
+  - longitude | 114°07.707΄ | east;
 
-  - (v) | latitude | 22°17.789´ | north,
+  - (v) | latitude | 22°17.845΄ | north,
 
-  - longitude | 114°08.147´ | east; (L.N. 180 of 2017)
+  - longitude | 114°08.425΄ | east. (L.N. 103 of 2026)
 
-  - (vi) | latitude | 22°18.512´ | north,
-
-  - longitude | 114°07.549´ | east. (L.N. 180 of 2017)
+  - (vi) | (Repealed L.N. 103 of 2026)
 
   - (l) Sham Shui Kok Anchorage No. 1 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
@@ -502,65 +520,141 @@ Special Anchorages
 
   - longitude | 113°59.427΄ | east.
 
-  - (n) South-east Lamma Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
-
-  - (i) | latitude | 22°10.308΄ | north,
-
-  - longitude | 114°10.147΄ | east;
-
-  - (ii) | latitude | 22°09.408΄ | north,
-
-  - longitude | 114°10.147΄ | east;
-
-  - (iii) | latitude | 22°09.408΄ | north,
-
-  - longitude | 114°09.147΄ | east;
-
-  - (iv) | latitude | 22°10.308΄ | north,
-
-  - longitude | 114°09.147΄ | east.
-
-  - (L.N. 124 of 2024)
+  - (n) (Repealed L.N. 103 of 2026)
 
   - (o) South-west Lamma Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
   - (i) | latitude | 22°10.308΄ | north,
 
-  - longitude | 114°07.947΄ | east;
+  - longitude | 114°04.095΄ | east;
 
-  - (ii) | latitude | 22°09.408΄ | north,
+  - (ii) | latitude | 22°10.308΄ | north,
 
-  - longitude | 114°07.947΄ | east;
+  - longitude | 114°05.551΄ | east;
+
+  - (iii) | latitude | 22°09.521΄ | north,
+
+  - longitude | 114°05.551΄ | east;
+
+  - (iv) | latitude | 22°10.058΄ | north,
+
+  - longitude | 114°04.095΄ | east. (L.N. 103 of 2026)
+
+  - (L.N. 124 of 2024)
+
+  - (p) (Repealed L.N. 103 of 2026)
+
+  - (q) Ha Mei Wan Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°12.027΄ | north,
+
+  - longitude | 114°06.549΄ | east;
+
+  - (ii) | latitude | 22°12.080΄ | north,
+
+  - longitude | 114°06.896΄ | east;
+
+  - (iii) | latitude | 22°11.722΄ | north,
+
+  - longitude | 114°06.958΄ | east;
+
+  - (iv) | latitude | 22°11.426΄ | north,
+
+  - longitude | 114°06.654΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (r) East Lamma Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°11.776΄ | north,
+
+  - longitude | 114°09.792΄ | east;
+
+  - (ii) | latitude | 22°11.776΄ | north,
+
+  - longitude | 114°10.196΄ | east;
+
+  - (iii) | latitude | 22°11.131΄ | north,
+
+  - longitude | 114°10.537΄ | east;
+
+  - (iv) | latitude | 22°11.131΄ | north,
+
+  - longitude | 114°09.240΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (s) South Lamma Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°10.308΄ | north,
+
+  - longitude | 114°06.747΄ | east;
+
+  - (ii) | latitude | 22°10.308΄ | north,
+
+  - longitude | 114°08.672΄ | east;
 
   - (iii) | latitude | 22°09.408΄ | north,
 
-  - longitude | 114°07.147΄ | east;
+  - longitude | 114°08.672΄ | east;
 
-  - (iv) | latitude | 22°10.308΄ | north,
+  - (iv) | latitude | 22°09.408΄ | north,
 
-  - longitude | 114°07.147΄ | east.
+  - longitude | 114°07.069΄ | east;
 
-  - (L.N. 124 of 2024)
+  - (v) | latitude | 22°09.568΄ | north,
 
-  - (p) Urmston Road Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+  - longitude | 114°06.747΄ | east.
 
-  - (i) | latitude | 22°24.909΄ | north,
+  - (L.N. 103 of 2026)
 
-  - longitude | 113°52.647΄ | east;
+  - (t) Yau Ma Tei Anchorage No. 1 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (ii) | latitude | 22°24.909΄ | north,
+  - (i) | latitude | 22°18.329΄ | north,
 
-  - longitude | 113°53.147΄ | east;
+  - longitude | 114°08.747΄ | east;
 
-  - (iii) | latitude | 22°23.709΄ | north,
+  - (ii) | latitude | 22°18.329΄ | north,
 
-  - longitude | 113°53.447΄ | east;
+  - longitude | 114°09.064΄ | east;
 
-  - (iv) | latitude | 22°23.709΄ | north,
+  - (iii) | latitude | 22°18.044΄ | north,
 
-  - longitude | 113°52.947΄ | east.
+  - longitude | 114°09.064΄ | east;
 
-  - (L.N. 124 of 2024)
+  - (iv) | latitude | 22°17.934΄ | north,
+
+  - longitude | 114°08.943΄ | east;
+
+  - (v) | latitude | 22°18.027΄ | north,
+
+  - longitude | 114°08.600΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (u) Yau Ma Tei Anchorage No. 2 The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°18.992΄ | north,
+
+  - longitude | 114°08.747΄ | east;
+
+  - (ii) | latitude | 22°19.108΄ | north,
+
+  - longitude | 114°08.864΄ | east;
+
+  - (iii) | latitude | 22°19.092΄ | north,
+
+  - longitude | 114°09.064΄ | east;
+
+  - (iv) | latitude | 22°18.798΄ | north,
+
+  - longitude | 114°09.064΄ | east;
+
+  - (v) | latitude | 22°18.798΄ | north,
+
+  - longitude | 114°08.747΄ | east.
+
+  - (L.N. 103 of 2026)
 
 - (L.N. 303 of 1994)
 
@@ -584,25 +678,89 @@ Special Anchorages
 
 - (L.N. 270 of 1999; L.N. 124 of 2024)
 
-- 5. Multi-purpose Anchorage
+- 5. Multi-purpose Anchorages (L.N. 103 of 2026)
 
   - (a) South Cheung Chau Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-  - (i) | latitude | 22°10.060´ | north,
+  - (i) | latitude | 22°10.060΄ | north,
 
-  - longitude | 114°03.819´ | east;
+  - longitude | 114°02.325΄ | east;
 
-  - (ii) | latitude | 22°09.291´ | north,
+  - (ii) | latitude | 22°10.060΄ | north,
 
-  - longitude | 114°03.819´ | east;
+  - longitude | 114°03.747΄ | east;
 
-  - (iii) | latitude | 22°09.291´ | north,
+  - (iii) | latitude | 22°09.771΄ | north,
 
-  - longitude | 114°02.325´ | east;
+  - longitude | 114°04.534΄ | east;
 
-  - (iv) | latitude | 22°10.060´ | north,
+  - (iv) | latitude | 22°09.291΄ | north,
 
-  - longitude | 114°02.325´ | east.
+  - longitude | 114°04.534΄ | east; (L.N. 103 of 2026)
+
+  - (v) | latitude | 22°09.291΄ | north,
+
+  - longitude | 114°02.325΄ | east. (L.N. 103 of 2026)
+
+  - (b) Rocky Harbour Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°20.708΄ | north,
+
+  - longitude | 114°20.298΄ | east;
+
+  - (ii) | latitude | 22°20.708΄ | north,
+
+  - longitude | 114°20.598΄ | east;
+
+  - (iii) | latitude | 22°20.425΄ | north,
+
+  - longitude | 114°20.598΄ | east;
+
+  - (iv) | latitude | 22°20.425΄ | north,
+
+  - longitude | 114°20.298΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (c) Mirs Bay Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°32.208΄ | north,
+
+  - longitude | 114°22.148΄ | east;
+
+  - (ii) | latitude | 22°32.208΄ | north,
+
+  - longitude | 114°23.148΄ | east;
+
+  - (iii) | latitude | 22°31.208΄ | north,
+
+  - longitude | 114°23.148΄ | east;
+
+  - (iv) | latitude | 22°31.208΄ | north,
+
+  - longitude | 114°22.148΄ | east.
+
+  - (L.N. 103 of 2026)
+
+  - (d) Urmston Road Anchorage The area of the waters of Hong Kong bounded by straight lines joining the following positions—
+
+  - (i) | latitude | 22°24.909΄ | north,
+
+  - longitude | 113°52.647΄ | east;
+
+  - (ii) | latitude | 22°24.909΄ | north,
+
+  - longitude | 113°53.147΄ | east;
+
+  - (iii) | latitude | 22°23.709΄ | north,
+
+  - longitude | 113°53.447΄ | east;
+
+  - (iv) | latitude | 22°23.709΄ | north,
+
+  - longitude | 113°52.947΄ | east.
+
+  - (L.N. 103 of 2026)
 
 - (L.N. 28 of 2023)
 

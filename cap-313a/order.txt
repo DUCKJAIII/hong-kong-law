@@ -41,6 +41,7 @@ s-023A.md
 s-023B.md
 s-023C.md
 s-024.md
+s-024A.md
 s-025.md
 s-025A.md
 s-026.md
@@ -63,6 +64,7 @@ s-041.md
 s-041A.md
 s-042.md
 s-043.md
+s-043A.md
 s-044.md
 s-045.md
 s-046.md
@@ -71,6 +73,7 @@ s-048.md
 s-049.md
 s-050.md
 s-051.md
+s-051A.md
 s-052.md
 s-052A.md
 s-052B.md
@@ -124,3 +127,4 @@ sch-16.md
 sch-17.md
 sch-18.md
 sch-19.md
+sch-20.md

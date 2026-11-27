@@ -1,8 +1,8 @@
 # Thirteenth Schedule
 
-[regs. 48, 49, 50, 51, 52, 68 & 72]
+[regs. 48, 49, 50, 51, 51A, 52, 68 & 72]
 
-(E.R. 2 of 2025)
+(E.R. 2 of 2025; L.N. 103 of 2026)
 
 Port Dues and Fees
 
@@ -22,15 +22,25 @@ For a vessel lying at anchor, the higher of—
 
 (L.N. 201 of 2005)
 
-2. | Buoy dues—
+2. | Mooring buoy dues—
 
-For each day or part of a day that a buoy is occupied or reserved—
+(a) | For a Class A Government mooring buoy—
 
-(a) | A Class A buoy | 3,685
+(i) | for each day, or part of a day, that the vessel is permitted to moor to the mooring buoy | 1,190
 
-(b) | A Class B buoy | 2,455
+(ii) | for each period of 30 days that the vessel is permitted to moor to the mooring buoy | 15,900
 
-Note: | (1) A buoy may be reserved up to a maximum of 2 days in advance of a vessel’s estimated time of arrival. (2) Where in the opinion of the Director it is essential because of the length or draft of a particular ship that adjacent buoys be left vacant, the owner or master of the ship may be charged the hire rate appropriate for each buoy so left vacant. (3) In this item, day (天) means a period of 24 hours beginning at midnight.
+(iii) | for each year that the vessel is permitted to moor to the mooring buoy | 173,200
+
+(b) | For a Class B Government mooring buoy—
+
+(i) | for each day, or part of a day, that the vessel is permitted to moor to the mooring buoy | 1,180
+
+(ii) | for each period of 30 days that the vessel is permitted to moor to the mooring buoy | 15,450
+
+(iii) | for each year that the vessel is permitted to moor to the mooring buoy | 168,000
+
+(L.N. 103 of 2026)
 
 3. | Port facilities and light dues—
 
