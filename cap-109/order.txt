@@ -93,6 +93,13 @@ s-065.md
 s-066.md
 s-067.md
 s-068.md
+s-068A.md
+s-068C.md
+s-068G.md
+s-068H.md
+s-068I.md
+s-068J.md
+s-068K.md
 s-069.md
 s-069A.md
 s-070.md
@@ -113,3 +120,4 @@ sch-1.md
 sch-2.md
 sch-3.md
 sch-4.md
+sch-5.md
