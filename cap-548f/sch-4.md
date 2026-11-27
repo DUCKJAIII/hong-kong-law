@@ -20,17 +20,7 @@ Designated Bunkering Areas
 
     - (iv) latitude 22°17.581´ north, longitude 114°13.630´ east;
 
-  - (b) Cheung Sha Wan
-
-  - Area bounded by straight lines joining the following positions—
-
-    - (i) latitude 22°19.603´ north, longitude 114°08.826´ east;
-
-    - (ii) latitude 22°19.558´ north, longitude 114°08.900´ east;
-
-    - (iii) latitude 22°19.518´ north, longitude 114°08.870´ east;
-
-    - (iv) latitude 22°19.580´ north, longitude 114°08.772´ east;
+  - (b) (Repealed L.N. 104 of 2026)
 
   - (c) Outside Aberdeen West Typhoon Shelter
 
@@ -80,9 +70,9 @@ Designated Bunkering Areas
 
     - (iv) latitude 22°21.140´ north, longitude 113°57.497´ east;
 
-  - (g) North of Yau Ma Tei Anchorage
+  - (g) North of Yau Ma Tei Anchorage No. 2
 
-  - Area bounded by straight lines joining the following positions—
+  - Area bounded by straight lines joining the following positions— (L.N. 104 of 2026)
 
     - (i) latitude 22°19.160´ north, longitude 114°08.940´ east;
 
@@ -102,4 +92,16 @@ Designated Bunkering Areas
 
     - (iii) latitude 22°22.674´ north, longitude 114°16.499´ east;
 
-    - (iv) latitude 22°22.713´ north, longitude 114°16.458´ east.
+    - (iv) latitude 22°22.713´ north, longitude 114°16.458´ east; (L.N. 104 of 2026)
+
+  - (i) South-east Stonecutters Island
+
+  - Area bounded by straight lines joining the following positions—
+
+    - (i) latitude 22°18.765´ north, longitude 114°08.747´ east;
+
+    - (ii) latitude 22°18.765´ north, longitude 114°08.852´ east;
+
+    - (iii) latitude 22°18.716´ north, longitude 114°08.852´ east;
+
+    - (iv) latitude 22°18.716´ north, longitude 114°08.747´ east. (L.N. 104 of 2026)
