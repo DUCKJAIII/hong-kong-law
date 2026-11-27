@@ -34,29 +34,21 @@ Note: In item I, a reference to the co-ordinates of a point is a reference to th
 
 II. | Western Immigration Anchorage | The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
-(a) | latitude | 22° | 18.858´ north,
+(a) | latitude | 22° | 17.617´ north,
 
-longitude | 114° | 06.197´ east;
+longitude | 114° | 06.937´ east;
 
-(b) | latitude | 22° | 18.325´ north,
+(b) | latitude | 22° | 17.923´ north,
 
-longitude | 114° | 05.914´ east;
+longitude | 114° | 07.114´ east;
 
-(c) | latitude | 22° | 17.825´ north,
+(c) | latitude | 22° | 17.617´ north,
 
-longitude | 114° | 05.964´ east;
+longitude | 114° | 07.309´ east.
 
-(d) | latitude | 22° | 18.409´ north,
+Note: In item II, a reference to the co-ordinates of a point is a reference to the co-ordinates of that point based on the World Geodetic System 1984 (WGS 84).
 
-longitude | 114° | 06.515´ east;
-
-(e) | latitude | 22° | 19.000´ north,
-
-longitude | 114° | 06.459´ east.
-
-Note: In item II, a reference to the co-ordinates of a point is a reference to the co-ordinates of that point based on the World Geodetic System 1984 (WGS 84). (L.N. 46 of 2014)
-
-(L.N. 66 of 2003)
+(L.N. 105 of 2026)
 
 III. | Tuen Mun Immigration Anchorage | The area of the waters of Hong Kong bounded by straight lines joining the following positions—
 
