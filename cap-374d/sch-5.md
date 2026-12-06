@@ -58,7 +58,7 @@ Taxi Fares
 
 (c) | Taxis licensed to operate within Lantau (L.N. 140 of 1990; L.N. 225 of 1996) | $5.00
 
-(iii) | For every hiring involving the use of the Lion Rock Tunnel, the Shing Mun Tunnels, the Tate’s Cairn Tunnel, the Aberdeen Tunnel, the Cross-Harbour Tunnel, the Eastern Harbour Crossing, the Western Harbour Crossing or the Tai Lam Tunnel (20 of 2021 s. 81; L.N. 36 of 2020; 18 of 2023 s. 25; 3 of 2025 s. 20) | The appropriate toll for the use of the tunnel concerned, as specified in Part 1, 2, 3, 3A, 3B or 3C of Schedule 2 to the Road Tunnels (Government) Regulations (Cap. 368 sub. leg. A).
+(iii) | For every hiring involving the use of the Lion Rock Tunnel, the Shing Mun Tunnels, the Tate’s Cairn Tunnel, the Aberdeen Tunnel, the Cross-Harbour Tunnel, the Eastern Harbour Crossing, the Western Harbour Crossing, the Tai Lam Tunnel or the Central Kowloon Bypass (Yau Ma Tei Section Tunnel) (20 of 2021 s. 81; L.N. 36 of 2020; 18 of 2023 s. 25; 3 of 2025 s. 20; L.N. 122 of 2026) | The appropriate toll for the use of the tunnel concerned, as specified in Part 1, 2, 3, 3A, 3B or 3C of Schedule 2 to the Road Tunnels (Government) Regulations (Cap. 368 sub. leg. A).
 
 (iiia) | (Repealed 3 of 2025 s. 20)
 
