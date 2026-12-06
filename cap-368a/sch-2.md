@@ -8,11 +8,17 @@ Tolls and Fees
 
 - Part 1 Tolls (for Tunnels other than Cross-Harbour Tunnel, Eastern Harbour Crossing, Tate’s Cairn Tunnel, Western Harbour Crossing and Tai Lam Tunnel) (7 of 2016 s. 18; 9 of 2018 s. 9; 18 of 2023 s. 20; 3 of 2025 s. 15)
 
-- Vehicle | Tolls
+- Column 1 | Column 2 | Column 3 | Column 4
 
-- Aberdeen Tunnel | Lion Rock Tunnel | Shing Mun Tunnels
+- Item | Tunnel | Vehicle | Toll
 
-- All vehicles | $8 | $8 | $8
+- 1. | Aberdeen Tunnel | All vehicles | $8
+
+- 2. | Central Kowloon Bypass (Yau Ma Tei Section Tunnel) | All vehicles | $8
+
+- 3. | Lion Rock Tunnel | All vehicles | $8
+
+- 4. | Shing Mun Tunnels | All vehicles | $8
 
 - (L.N. 35 of 2020; L.N. 171 of 2025)
 
