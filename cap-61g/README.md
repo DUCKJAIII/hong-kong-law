@@ -1,0 +1,7 @@
+# Cap. 61G: 
+
+2 versions in the record, in force from 2021-07-23 (the last from 2021-08-19).
+
+| Provision | File | Changes | Last changed |
+| --- | --- | ---: | --- |
+| Long title and commencement | [intro.md](intro.md) | 1 | 2021-08-19 |
