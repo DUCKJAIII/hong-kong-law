@@ -2,11 +2,12 @@
 files, read back from git on the day it took effect, must equal that version's official text.
 
     python -X utf8 scripts/hong-kong-law/check_repo.py [--repo ../hong-kong-law] [--caps 383,486] [--no-record]
+                                                       [--sources <folder>]
 
 Three checks per version, from the retrieved bulk ZIPs (no network), run by a pool of 4 workers:
-1. File by file: the Cap.'s files in git on that day (the last commit touching the Cap. whose In-force day is on or
-   before it, as tools/hkhistory.py reads it) are exactly the files the build's parser makes from that version's XML
-   (same set of files, same bytes).
+1. File by file: the Cap.'s files in git on that day (the last law commit touching the Cap. whose In-force day is on or
+   before it, with any `Kind: correction` commits applied, as tools/hkhistory.py reads it) are exactly the files the
+   build's parser makes from that version's XML (same set of files, same bytes).
 2. Word for word: the whole Cap. as tools/hkhistory.py prints it (files in its order), with its markdown marks removed,
    has the same words and punctuation in the same order as the whole official text, read independently of the parser
    (every text node under <main>).
@@ -15,6 +16,7 @@ The tool itself is then run on a few provisions at several dates. The result is 
 this script (unless --no-record or --caps), for REPRODUCE.md.
 """
 import argparse
+import datetime as dt
 import json
 import multiprocessing as mp
 import os
@@ -101,29 +103,79 @@ def files_at(repo: str, commit: str, slug: str) -> dict[str, str]:
     return res
 
 
-def commits_by_cap(repo: str) -> dict[str, list[tuple[str, str]]]:
-    """For each Cap. folder, the commits that touch it, newest first, with their In-force days: one git log."""
-    out = subprocess.run(['git', 'log', '--format=\x1e%H\t%(trailers:key=In-force,valueonly,separator=)', '--name-only',
-                          'main'], cwd=repo, capture_output=True, text=True, encoding='utf-8').stdout
+def commits_by_cap(repo: str) -> tuple[dict[str, list[tuple[str, str]]], dict[str, list[dict]]]:
+    """For each Cap. folder, the law commits that touch it (newest first, excluding README.md and documentation/
+    correction commits), plus any `Kind: correction` commits (oldest first)."""
+    out = subprocess.run(
+        ['git', 'log', '--format=\x1e%H\t%(trailers:key=In-force,valueonly,separator=)\t'
+         '%(trailers:key=Kind,valueonly,separator=)\t%(trailers:key=Corrects,valueonly,separator=\x1f)\t'
+         '%(trailers:key=Files,valueonly,separator=\x1f)', '--name-only', 'main'],
+        cwd=repo, capture_output=True, text=True, encoding='utf-8',
+    ).stdout
     res: dict[str, list[tuple[str, str]]] = {}
+    corr_rev: dict[str, list[dict]] = {}
     for rec in out.split('\x1e')[1:]:
         head, _, names = rec.partition('\n')
-        h, _, day = head.partition('\t')
-        for slug in sorted({n.split('/', 1)[0] for n in names.split('\n') if n.startswith('cap-')}):
-            res.setdefault(slug, []).append((h, day.strip()))
-    return res
+        parts = (head.split('\t') + ['', '', '', ''])[:5]
+        h, day, kind, cor, named = parts[0], parts[1].strip(), parts[2].strip().lower(), parts[3], parts[4]
+        if kind == 'documentation':
+            continue
+        if kind == 'correction':
+            flist = [f.strip() for f in named.split('\x1f') if f.strip()]
+            for line in cor.split('\x1f'):
+                ps = line.split()
+                if len(ps) == 2 and '..' in ps[1]:
+                    slug = ps[0]
+                    fr, _, to = ps[1].partition('..')
+                    corr_rev.setdefault(slug, []).append({
+                        'commit': h,
+                        'from': fr,
+                        'to': to or None,
+                        'files': [f[len(slug) + 1:] for f in flist if f.startswith(slug + '/')],
+                    })
+            continue
+        slugs = sorted({
+            n.split('/', 1)[0]
+            for n in names.split('\n')
+            if n.startswith('cap-') and not n.endswith('/README.md')
+        })
+        for slug in slugs:
+            res.setdefault(slug, []).append((h, day))
+    corr = {slug: list(reversed(items)) for slug, items in corr_rev.items()}
+    return res, corr
+
+
+def files_on_day(repo: str, slug: str, day: str, commits: list[tuple[str, str]],
+                 corrections: list[dict]) -> dict[str, str]:
+    commit = next((h for h, d in commits if d and d <= day), '')
+    got = files_at(repo, commit, slug) if commit else {}
+    for fx in corrections:
+        fr, to = fx['from'], fx['to']
+        if to is None:
+            nxt = min((d for _, d in commits if d > fr), default='9999-12-31')
+            end = (dt.date.fromisoformat(nxt) - dt.timedelta(days=1)).isoformat() if nxt != '9999-12-31' else '9999-12-31'
+        else:
+            end = to
+        if fr <= day <= end:
+            fx_files = files_at(repo, fx['commit'], slug)
+            targets = fx['files'] or list(fx_files)
+            for fname in targets:
+                if fname in fx_files:
+                    got[fname] = fx_files[fname]
+                else:
+                    got.pop(fname, None)
+    return got
 
 
 def check_cap(args):
-    act, repo, commits = args
+    act, repo, commits, corrections = args
     out = {'slug': act['slug'], 'versions': 0, 'files': 0, 'bad': [], 'wbad': [], 'lbad': [], 'words': 0}
     for v in build.versions(act, offline=True):
         raw = build.open_zip(v['zip']).read(v['member'])
         parsed = build.read_version(raw)
         expected = {build.file_name(k): u['text'] for k, u in parsed['units'].items()}
         expected[build.ORDER_FILE] = build.order_text(parsed['order']).decode('utf-8')
-        commit = next((h for h, d in commits if d and d <= v['in_force']), '')
-        got = files_at(repo, commit, act['slug']) if commit else {}
+        got = files_on_day(repo, act['slug'], v['in_force'], commits, corrections)
         out['versions'] += 1
         out['files'] += len(expected)
         if got != expected:
@@ -162,9 +214,14 @@ def tool_checks(repo: str) -> list[str]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--repo', default=str(build.ROOT.parent / 'hong-kong-law'))
+    ap.add_argument('--sources', default=None)
     ap.add_argument('--caps', default=None)
     ap.add_argument('--no-record', action='store_true')
     args = ap.parse_args()
+    if args.sources:
+        build.CACHE = Path(args.sources).resolve()
+        os.environ['HK_SOURCES'] = str(build.CACHE)
+        build._zips.clear()
     # The build day: versions dated later are not in the record yet. It is the In-force day of the documentation
     # commit at the tip of main (set HK_BUILD_DAY to override); the parse workers read it from the environment.
     if not os.environ.get('HK_BUILD_DAY'):
@@ -174,11 +231,16 @@ def main():
     build.BUILD_DAY = os.environ['HK_BUILD_DAY']
     acts, _undated = build.discover(True)
     acts = build.select(acts, args.caps)
-    by_cap = commits_by_cap(args.repo)
+    # Close cached ZipFile handles before spawning/forking worker processes so workers never share an OS file offset.
+    for zf in build._zips.values():
+        zf.close()
+    build._zips.clear()
+    by_cap, corr_by_cap = commits_by_cap(args.repo)
     versions = files = words = 0
     bad, wbad, lbad = [], [], []
     with mp.Pool(4) as pool:   # at most 4 workers: the machine runs several builders at once
-        for i, r in enumerate(pool.imap(check_cap, [(a, args.repo, by_cap.get(a['slug'], [])) for a in acts], chunksize=4)):
+        tasks = [(a, args.repo, by_cap.get(a['slug'], []), corr_by_cap.get(a['slug'], [])) for a in acts]
+        for i, r in enumerate(pool.imap(check_cap, tasks, chunksize=4)):
             versions += r['versions']
             files += r['files']
             words += r['words']

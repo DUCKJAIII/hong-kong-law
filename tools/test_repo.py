@@ -9,7 +9,8 @@ It asserts that:
 3. `git log --follow` on a file lists its amending laws in the order they took effect;
 4. every tag resolves to a commit, every commit has an `In-force:` trailer that git parses, and no subject is longer
    than 72 characters;
-5. no commit is authored by Lexifina except the documentation commit (the last one);
+5. no commit is authored by Lexifina except documentation (and any explicit `Kind: correction`) commits, with a
+   documentation commit at the tip;
 6. every git or tool command in the README's table runs and prints something.
 With --record the result is written to verification.json next to this script (for REPRODUCE.md).
 """
@@ -124,14 +125,24 @@ class Smoke:
 
     # 5
     def lexifina(self):
-        rows = self.git('log', '--format=%H%x09%an%x09%ae%x09%cn', 'main').splitlines()
-        by_lex = [r for r in rows if r.split('\t')[1] == 'Lexifina']
-        assert len(by_lex) == 1 and by_lex[0] == rows[0], f'{len(by_lex)} commits by Lexifina'
-        assert all(r.split('\t')[3] == 'Lexifina' for r in rows), 'a committer other than Lexifina'
-        authors = {r.split('\t')[1] for r in rows[1:]}
+        rows = self.git(
+            'log', '--format=%H%x09%an%x09%ae%x09%cn%x09%(trailers:key=Kind,valueonly,separator=)', 'main'
+        ).splitlines()
+        parsed = [((r.split('\t') + [''])[:5]) for r in rows]
+        assert parsed and parsed[0][1] == 'Lexifina' and parsed[0][4].strip().lower() == 'documentation', (
+            f'tip commit {rows[0][:10]} must be a documentation commit by Lexifina'
+        )
+        by_lex = [p for p in parsed if p[1] == 'Lexifina']
+        bad_lex = [p[0][:10] for p in by_lex if p[4].strip().lower() not in ('documentation', 'correction')]
+        assert not bad_lex, f'Lexifina commits without Kind: documentation/correction: {bad_lex}'
+        assert all(p[3] == 'Lexifina' for p in parsed), 'a committer other than Lexifina'
+        non_lex = [p for p in parsed if p[1] != 'Lexifina']
+        authors = {p[1] for p in non_lex}
         assert all(ok_author(a) for a in authors), f'unexpected authors {[a for a in authors if not ok_author(a)]}'
-        assert all(r.split('\t')[2].endswith('.invalid') for r in rows[1:]), 'a law author address not ending .invalid'
-        return f'only the documentation commit {rows[0][:10]} is by Lexifina; {len(authors)} distinct authors'
+        assert all(p[2].endswith('.invalid') for p in non_lex), 'a law author address not ending .invalid'
+        if len(by_lex) == 1:
+            return f'only the documentation commit {rows[0][:10]} is by Lexifina; {len(authors)} distinct authors'
+        return f'{len(by_lex)} documentation/correction commits by Lexifina (tip {rows[0][:10]}); {len(authors)} distinct authors'
 
     # 6
     def readme(self):
